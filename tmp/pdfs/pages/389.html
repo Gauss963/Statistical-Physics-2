@@ -1,0 +1,42 @@
+<div data-bbox="106 16 157 34" data-label="Page-Header">
+<p>§ 90</p>
+</div>
+<div data-bbox="264 16 811 36" data-label="Page-Header">
+<p><i>Operator Expressions for the Transport Coefficients</i></p>
+</div>
+<div data-bbox="916 16 960 33" data-label="Page-Header">
+<p>379</p>
+</div>
+<div data-bbox="106 57 960 77" data-label="Text">
+<p>hydrodynamics, consists of the convective energy flux and the heat flux <math>\mathbf{q}</math>:</p>
+</div>
+<div data-bbox="316 88 960 110" data-label="Equation-Block">
+<math display="block">\mathbf{Q} = (\frac{1}{2}v^2 + w) \varrho \mathbf{v} + \mathbf{q} \approx \varrho w \mathbf{v} - \kappa \nabla T + \mathbf{g}, \quad (90.2)</math>
+</div>
+<div data-bbox="105 125 960 335" data-label="Text">
+<p>where <math>w</math> is the heat function per unit mass of the liquid; in the last expression, we omit the term containing a higher power of the fluctuation velocity <math>\mathbf{v}</math>. For small <math>\mathbf{k}</math>, however, the fluctuations of the actual physical quantities <math>\mathbf{v}</math>, <math>T</math>, <math>\varrho</math>, etc., contain an extra power of <math>\mathbf{k}</math> in comparison with those of the random fluxes, and therefore the fluctuations of <math>\mathbf{g}</math> are the same as those of <math>\mathbf{Q}</math> in the limit <math>\mathbf{k} \rightarrow 0</math>. This is immediately evident from the fact that the fluxes <math>\mathbf{g}</math> and <math>s_{ik}</math> appear in the equation of motion (88.6)–(88.8) of the hydrodynamic fluctuations only as spatial derivatives, but the physical quantities mentioned occur also as time derivatives; when the Fourier components are taken, the latter quantities are therefore of order <math>k/\omega</math> relative to the former.</p>
+</div>
+<div data-bbox="105 335 960 441" data-label="Text">
+<p>Unlike <math>\mathbf{g}</math>, the total energy flux <math>\mathbf{Q}</math> has a direct mechanical significance and corresponds to a definite quantum-mechanical operator <math>\hat{\mathbf{Q}}(t, \mathbf{r})</math> expressible in terms of the operators of dynamic variables of particles in the medium. With the definition of the correlation functions in terms of the (Heisenberg) operators of the corresponding quantities, we thus arrive at the formula</p>
+</div>
+<div data-bbox="117 458 959 571" data-label="Equation-Block">
+<math display="block">re \kappa(\omega) = \frac{1}{6\hbar\omega T} \tanh \frac{\hbar\omega}{2T} \times \lim_{\mathbf{k} \rightarrow 0} \int \int_{-\infty}^{\infty} e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{\mathbf{Q}}(t, \mathbf{r}) \hat{\mathbf{Q}}(0, 0) + \hat{\mathbf{Q}}(0, 0) \hat{\mathbf{Q}}(t, \mathbf{r}) \rangle dt d^3x \quad (90.3)</math>
+</div>
+<div data-bbox="104 594 325 613" data-label="Text">
+<p>(M. S. Green 1954).</p>
+</div>
+<div data-bbox="104 613 960 678" data-label="Text">
+<p>A more useful representation of the function <math>\kappa(\omega)</math> is, however, obtained by means of a formula expressing the correlation function in terms of the commutator of the corresponding operators.</p>
+</div>
+<div data-bbox="104 678 958 742" data-label="Text">
+<p>If <math>x_a(\mathbf{r})</math> and <math>x_b(\mathbf{r})</math> are two fluctuating quantities (equal to zero in equilibrium and behaving in the same way under time reversal), their correlation function may be written, according to (76.1) and (75.11), as</p>
+</div>
+<div data-bbox="222 761 827 822" data-label="Equation-Block">
+<math display="block">(x_a^{(1)} x_b^{(2)})_\omega = \coth \frac{\hbar\omega}{2T} \cdot re \int_0^\infty e^{i\omega t} \langle [\hat{x}_a(t, \mathbf{r}_1), \hat{x}_b(0, \mathbf{r}_2)] \rangle dt,</math>
+</div>
+<div data-bbox="103 842 958 884" data-label="Text">
+<p>where [...] denotes the commutator. Changing to a Fourier expansion with respect to the coordinates <math>\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2</math>, we obtain</p>
+</div>
+<div data-bbox="176 901 958 961" data-label="Equation-Block">
+<math display="block">(x_a x_b)_{\omega \mathbf{k}} = \coth \frac{\hbar\omega}{2T} \cdot re \int_0^\infty \int_0^\infty e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{x}_a(t, \mathbf{r}), \hat{x}_b(0, 0)] \rangle dt d^3x. \quad (90.4)</math>
+</div>

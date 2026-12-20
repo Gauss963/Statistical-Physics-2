@@ -1,0 +1,53 @@
+<div data-bbox="102 24 146 42" data-label="Page-Header">374</div>
+<div data-bbox="386 24 682 44" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="101 59 957 120" data-label="Text">
+<p>tuations (but also so small that the equations of motion may be linearized). We can then say that similar equations are satisfied (when <math>t &gt; 0</math>) by the correlation functions of the fluctuations:</p>
+</div>
+<div data-bbox="269 128 957 170" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \langle x_a(t) x_c(0) \rangle = - \sum_b \lambda_{ab} \langle x_b(t) x_c(0) \rangle, \quad t &gt; 0. \quad (89.2)</math>
+</div>
+<div data-bbox="101 183 727 202" data-label="Text">
+<p>The initial condition for these is formed by the equations</p>
+</div>
+<div data-bbox="377 212 957 232" data-label="Equation-Block">
+<math display="block">[\langle x_a(t) x_c(0) \rangle]_{t=+0} = \langle x_a x_c \rangle, \quad (89.3)</math>
+</div>
+<div data-bbox="101 245 957 286" data-label="Text">
+<p>where <math>\langle x_a x_c \rangle</math> is the one-time correlation function, assumed known. In the range <math>t &lt; 0</math>, the correlation functions are continued by the rule</p>
+</div>
+<div data-bbox="347 296 957 316" data-label="Equation-Block">
+<math display="block">\langle x_a(t) x_c(0) \rangle = \pm \langle x_a(-t) x_c(0) \rangle, \quad (89.4)</math>
+</div>
+<div data-bbox="101 329 957 455" data-label="Text">
+<p>the upper sign relating to the case where <math>x_a</math> and <math>x_c</math> are both even or both odd under time reversal, and the lower sign to the case where one is even and the other odd. The solution of equation (89.2) with the condition (89.3) is obtained by means of a one-sided Fourier transformation: multiplying the equation by <math>e^{i\omega t}</math> and integrating with respect to <math>t</math> from 0 to <math>\infty</math> (with integration by parts on the left-hand side), we obtain the equations</p>
+</div>
+<div data-bbox="307 463 957 497" data-label="Equation-Block">
+<math display="block">-i\omega(x_a x_c)_\omega^{(+)} = - \sum_b \lambda_{ab} (x_b x_c)_\omega^{(+)} + \langle x_a x_c \rangle \quad (89.5)</math>
+</div>
+<div data-bbox="101 509 558 529" data-label="Text">
+<p>for the quantities (functions of frequency)</p>
+</div>
+<div data-bbox="345 538 957 580" data-label="Equation-Block">
+<math display="block">(x_a x_b)_\omega^{(+)} = \int_0^\infty e^{i\omega t} \langle x_a(t) x_b(0) \rangle dt. \quad (89.6)</math>
+</div>
+<div data-bbox="101 590 957 631" data-label="Text">
+<p>The ordinary Fourier components of the correlation function are expressed in terms of the quantities (89.6) by</p>
+</div>
+<div data-bbox="355 637 957 729" data-label="Equation-Block">
+<math display="block">\begin{aligned} (x_a x_b)_\omega &amp;= \int_{-\infty}^{\infty} e^{i\omega t} \langle x_a(t) x_b(0) \rangle dt \\ &amp;= (x_a x_b)_\omega^{(+)} \pm [(x_a x_b)_\omega^{(+)}]^* \\ &amp;= (x_a x_b)_\omega^{(+)} + (x_b x_a)_\omega^{(-)}, \end{aligned} \quad (89.7)</math>
+</div>
+<div data-bbox="101 738 628 759" data-label="Text">
+<p>where the signs <math>\pm</math> correspond to those in (89.4).</p>
+</div>
+<div data-bbox="101 760 957 843" data-label="Text">
+<p>Proceeding to the stated problem of fluctuations in a liquid at rest, we first linearize the hydrodynamic equations (88.6)–(88.8) with <math>\sigma'_{ik}</math> and <math>\mathbf{q}</math> from (88.9) and (88.10) (without the final terms). Putting <math>\varrho = \varrho_0 + \delta\varrho</math>, <math>\mathbf{v} = \delta\mathbf{v}</math>, ..., and omitting the non-linear terms we find</p>
+</div>
+<div data-bbox="258 850 957 887" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta\varrho}{\partial t} + \varrho \operatorname{div} \mathbf{v} = 0, \quad (89.8)</math>
+</div>
+<div data-bbox="323 895 957 919" data-label="Equation-Block">
+<math display="block">\varrho \frac{\partial \mathbf{v}}{\partial t} = - \nabla \delta P + \eta \Delta \mathbf{v} + (\zeta + \frac{1}{3}\eta) \nabla \operatorname{div} \mathbf{v}, \quad (89.9)</math>
+</div>
+<div data-bbox="351 922 957 962" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta s}{\partial t} = \frac{\kappa}{\varrho T} \Delta \delta T; \quad (89.10)</math>
+</div>

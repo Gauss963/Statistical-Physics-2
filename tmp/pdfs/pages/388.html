@@ -1,0 +1,53 @@
+<div data-bbox="100 15 143 32" data-label="Page-Header">378</div>
+<div data-bbox="371 16 667 34" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="99 48 956 97" data-label="Text">
+<p>where <math>D</math> is the diffusion coefficient. In a weak solution, the simultaneous values of the density at different points are uncorrelated (just as there is no one-time correlation for the density of an ideal gas); the one-time correlation function is therefore</p>
+</div>
+<div data-bbox="394 104 650 122" data-label="Equation-Block">
+<math display="block">\langle \delta n(\mathbf{r}_1) \delta n(\mathbf{r}_2) \rangle = \bar{n} \delta(\mathbf{r}_1 - \mathbf{r}_2).</math>
+</div>
+<div data-bbox="99 130 350 146" data-label="Text">
+<p>Similarly to (89.25), we find</p>
+</div>
+<div data-bbox="387 152 659 169" data-label="Equation-Block">
+<math display="block">(\delta n^2)_{\omega \mathbf{k}} = 2\bar{n} k^2 D / (\omega^2 + k^4 D^2).</math>
+</div>
+<div data-bbox="99 177 956 210" data-label="Text">
+<p>Here, thermal diffusion is neglected, and the fluctuations of <math>n</math> may therefore be treated independently of those of temperature.</p>
+</div>
+<div data-bbox="99 223 956 256" data-label="Text">
+<p><b>PROBLEM 2.</b> Find the correlation function of pressure fluctuations in a liquid having a large and dispersive second viscosity <math>\zeta(\omega)</math> (due to slow relaxation of some parameter).</p>
+</div>
+<div data-bbox="129 269 954 286" data-label="Text">
+<p><b>SOLUTION.</b> The presence of slow relaxation processes causes a second viscosity of the form</p>
+</div>
+<div data-bbox="393 295 647 324" data-label="Equation-Block">
+<math display="block">\zeta(\omega) = \frac{\tau \varrho}{1 - i\omega\tau} (u_\infty^2 - u_0^2),</math>
+</div>
+<div data-bbox="99 335 956 401" data-label="Text">
+<p>where <math>\tau</math> is the relaxation time, <math>u_0</math> the equilibrium velocity of sound, and <math>u_\infty</math> the velocity of sound for a constant value of the relaxation parameter; see FM, §78. Equations (89.20) and (89.21), and therefore (89.22), are valid also in the presence of dispersion. Putting <math>\zeta = \zeta(\omega)</math> and neglecting the terms arising from <math>\eta</math> and <math>\kappa</math>, we obtain after some calculation</p>
+</div>
+<div data-bbox="306 405 737 440" data-label="Equation-Block">
+<math display="block">(\delta P^2)_{\omega \mathbf{k}} = \frac{2T\tau \varrho u^4 (u_\infty^2 - u_0^2)}{(u_0^2 - \omega^2/k^2)^2 + \omega^2 \tau^2 (u_\infty^2 - \omega^2/k^2)^2}.</math>
+</div>
+<div data-bbox="99 472 694 490" data-label="Section-Header">
+<h3>§ 90. Operator expressions for the transport coefficients</h3>
+</div>
+<div data-bbox="99 502 956 628" data-label="Text">
+<p>The formulae (88.20) and (88.21) may be viewed differently by reading them “from right to left”, i.e. by regarding them as expressions for the thermal conductivity and the viscosity. The correlation functions on the left may then be expressed, in accordance with their definition, in terms of the operators of certain quantities having microscopic significance; we thereby obtain the transport coefficients of the liquid, expressed in terms of these operators.</p>
+</div>
+<div data-bbox="99 629 956 798" data-label="Text">
+<p>First of all, we must note that the absence of any correlation between the fluctuations of the “random” energy and momentum fluxes at different points in space (the delta function <math>\delta(\mathbf{r}_1 - \mathbf{r}_2)</math> in (88.20) and (88.21)) is a consequence of the hydrodynamic approximation, which is valid only for small values of the wave vector. In order to express this condition explicitly, we write the formulae in Fourier components with respect to the spatial coordinates (which amounts to substituting unity for the factors <math>\delta(\mathbf{r}_1 - \mathbf{r}_2)</math>) and take the limit <math>\mathbf{k} \rightarrow 0</math>. For example, formula (88.20) contracted with respect to the suffixes <math>i</math> and <math>k</math>,</p>
+</div>
+<div data-bbox="247 807 800 828" data-label="Equation-Block">
+<math display="block">(\mathbf{g}^{(1)} \cdot \mathbf{g}^{(2)})_\omega = 3\delta(\mathbf{r}_1 - \mathbf{r}_2) \hbar\omega T \coth(\hbar\omega/2T) \cdot \text{re } \kappa(\omega),</math>
+</div>
+<div data-bbox="96 842 233 860" data-label="Text">
+<p>is written as</p>
+</div>
+<div data-bbox="309 860 953 900" data-label="Equation-Block">
+<math display="block">\text{re } \kappa(\omega) = \frac{1}{3\hbar\omega T} \tanh \frac{\hbar\omega}{2T} \lim_{\mathbf{k} \rightarrow 0} (g^2)_{\omega \mathbf{k}}. \quad (90.1)</math>
+</div>
+<div data-bbox="96 914 951 956" data-label="Text">
+<p>It is easy to see that in this formula we can replace the “random” heat flux <math>\mathbf{g}</math> by the total energy flux, which we shall denote by <math>\mathbf{Q}</math>. The latter, as we know from</p>
+</div>

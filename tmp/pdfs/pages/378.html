@@ -1,0 +1,48 @@
+<div data-bbox="99 12 142 29" data-label="Page-Header">368</div>
+<div data-bbox="372 15 669 33" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="458 60 585 74" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="96 84 953 116" data-label="Text">
+<p>PROBLEM 1. Find the correlation function <math>\nu(r)</math> in a Bose liquid at distances <math>r \gtrsim \hbar u/T</math> and temperatures <math>T \ll T_\lambda</math>.</p>
+</div>
+<div data-bbox="94 128 956 209" data-label="Text">
+<p>SOLUTION. The required correlation function is determined by the form factor for <math>k \sim 1/r \lesssim T/\hbar u \ll 1/a</math>, for which the liquid has a phonon energy spectrum. When <math>T \neq 0</math>, <math>\sigma(\omega, k)</math> contains a term in <math>\delta(\omega + ku)</math> corresponding to phonon absorption, as well as one in <math>\delta(\omega - ku)</math> corresponding to phonon emission. The coefficients in these terms can be found from (86.14) and (87.3):</p>
+</div>
+<div data-bbox="243 216 956 247" data-label="Equation-Block">
+<math display="block">\sigma(\omega, k) = \frac{\pi \hbar k}{mu} [1 - e^{-\hbar k u/T}]^{-1} \{ \delta(\omega - ku) + e^{-\hbar k u/T} \delta(\omega + ku) \}. \quad (1)</math>
+</div>
+<div data-bbox="94 264 409 281" data-label="Text">
+<p>Integration of this expression gives</p>
+</div>
+<div data-bbox="415 287 953 319" data-label="Equation-Block">
+<math display="block">\sigma(k) = \frac{\hbar k}{2mu} \coth \frac{\hbar k u}{2T} \quad (2)</math>
+</div>
+<div data-bbox="94 326 190 341" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="407 343 769 435" data-label="Equation-Block">
+<math display="block">\begin{aligned} \nu(r) &amp;= \int e^{ik \cdot r} \sigma(k) \frac{d^3 k}{(2\pi)^3} \\ &amp;= \frac{\hbar}{8\pi^2 imur} \int_{-\infty}^{\infty} e^{ikr} k^2 \coth \frac{\hbar k u}{2T} dk. \end{aligned}</math>
+</div>
+<div data-bbox="91 448 952 512" data-label="Text">
+<p>By completing the contour of integration with respect to <math>k</math> by an infinite semicircle in the upper half-plane of complex <math>k</math>, we reduce the integral to a sum of residues at the poles (which lie on the imaginary axis). For <math>r \gg \hbar u/T</math>, the main contribution to the integral comes from the residue at the pole <math>\hbar k u/2T = i\pi</math>:</p>
+</div>
+<div data-bbox="364 516 950 548" data-label="Equation-Block">
+<math display="block">\nu(r) = -\frac{2\pi T^3}{mu^4 \hbar^2 r} \exp \left( -\frac{2\pi T r}{\hbar u} \right). \quad (3)</math>
+</div>
+<div data-bbox="89 561 949 708" data-label="Text">
+<p>With the condition <math>aT/\hbar u \ll 1</math>, the characteristic decay length for the function <math>\nu(r)</math> is much greater than the interatomic distances over which effects decay that are due to the direct interaction between atoms. In formula (3), <math>\hbar</math> is essentially involved, and the correlation described by this formula is therefore a quantum effect. In the derivation, the contribution from the van der Waals forces has been neglected. It follows from the results of §83 that this contribution has a power-law form and predominates at sufficiently large distances. The distances at which (3) is replaced by (83.16) depend on the specific relation between the coefficients, but a range of applicability of formula (3) always exists at sufficiently low temperatures, since at the limit of this range with <math>r \sim \hbar u/T</math>, according to (3) <math>\nu \propto T^4</math>, and according to (83.16) <math>\nu \propto T^7</math>.</p>
+</div>
+<div data-bbox="88 719 948 767" data-label="Text">
+<p>PROBLEM 2. Find the limiting form (at large distances) of the correlation function for the fluctuations of the condensate wave function in a Bose superfluid (P. C. Hohenberg and P. C. Martin 1965).</p>
+</div>
+<div data-bbox="86 781 945 847" data-label="Text">
+<p>SOLUTION. In the long-wave limit, the strongest fluctuations are those of the condensate wave function <math>\Phi</math>, since they involve only the relatively small energy of the macroscopic superfluid motion. The corresponding contribution to the total thermodynamic potential <math>\Omega</math> of the liquid (in a volume <math>V</math> with given <math>T</math> and <math>\mu</math>) is</p>
+</div>
+<div data-bbox="317 858 703 892" data-label="Equation-Block">
+<math display="block">\delta\Omega = \int \frac{1}{2} \varrho_s \mathbf{v}_s^* dV = \frac{\hbar^2 \varrho_s}{2m^2} \int (\nabla \Phi)^2 dV.</math>
+</div>
+<div data-bbox="87 903 402 921" data-label="Text">
+<p>Expressing <math>\delta\Phi</math> as a Fourier series,</p>
+</div>
+<div data-bbox="349 931 670 957" data-label="Equation-Block">
+<math display="block">\delta\Phi = \sum_k \delta\Phi_k e^{ik \cdot r}, \quad \delta\Phi_{-k} = \delta\Phi_k^*,</math>
+</div>

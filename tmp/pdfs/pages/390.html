@@ -1,0 +1,35 @@
+<div data-bbox="87 20 131 38" data-label="Page-Header">380</div>
+<div data-bbox="365 21 662 40" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="85 55 946 96" data-label="Text">
+<p>Applying this formula to the correlation function <math>(\mathbf{Q}^2)_{\omega \mathbf{k}}</math> and substituting in (90.1), we have</p>
+</div>
+<div data-bbox="164 102 852 161" data-label="Equation-Block">
+<math display="block">\operatorname{re} \varkappa(\omega) = \frac{1}{3\omega T} \lim_{\mathbf{k} \rightarrow 0} \operatorname{re} \int \int_0^\infty e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\mathbf{Q}}(t, \mathbf{r}), \hat{\mathbf{Q}}(0, 0)] \rangle dt d^3x.</math>
+</div>
+<div data-bbox="85 178 946 280" data-label="Text">
+<p>The two sides of this equation contain the real parts of functions of <math>\omega</math> that tend to zero as <math>\omega \rightarrow \infty</math> and have no singularity in the upper half-plane of the complex variable <math>\omega</math>. If the real parts of such functions are equal on the real axis of <math>\omega</math>, it follows that the functions themselves are equal, and we arrive at the final formula</p>
+</div>
+<div data-bbox="181 287 944 347" data-label="Equation-Block">
+<math display="block">\varkappa(\omega) = \frac{1}{3\omega T} \lim_{\mathbf{k} \rightarrow 0} \int \int_0^\infty e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\mathbf{Q}}(t, \mathbf{r}), \hat{\mathbf{Q}}(0, 0)] \rangle dt d^3x. \quad (90.5)</math>
+</div>
+<div data-bbox="85 364 944 404" data-label="Text">
+<p>In order to derive the static value of the thermal conductivity, we must then also take the limit <math>\omega \rightarrow 0</math>.</p>
+</div>
+<div data-bbox="85 406 944 447" data-label="Text">
+<p>Similarly, formula (88.21) may be transformed into an operator expression for the viscosity coefficients.</p>
+</div>
+<div data-bbox="85 447 944 530" data-label="Text">
+<p>If we use the total momentum flux <math>\sigma_{ik} = -P\delta_{ik} + \sigma'_{ik}</math> (with <math>\sigma'_{ik}</math> from (88.9)) then in the limit <math>\mathbf{k} \rightarrow 0</math> the fluctuations of all terms except <math>s_{ik}</math> become zero, and so in this limit we can replace the correlation function <math>(s_{ik} s_{lm})_{\omega \mathbf{k}}</math> by <math>(\sigma_{ik} \sigma_{lm})_{\omega \mathbf{k}}</math>. The result is</p>
+</div>
+<div data-bbox="125 538 942 651" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \eta(\omega) \left( \delta_{il} \delta_{km} + \delta_{im} \delta_{kl} - \frac{2}{3} \delta_{ik} \delta_{lm} \right) + \zeta(\omega) \delta_{ik} \delta_{lm} \\ &amp;= \frac{1}{\omega} \lim_{\mathbf{k} \rightarrow 0} \int \int_0^\infty e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\sigma}_{ik}(t, \mathbf{r}), \hat{\sigma}_{lm}(0, 0)] \rangle dt d^3x, \end{aligned} \quad (90.6)</math>
+</div>
+<div data-bbox="83 667 944 731" data-label="Text">
+<p>where <math>\hat{\sigma}_{ik}(t, \mathbf{r})</math> is the momentum flux density operator (H. Mori 1958). Contracting this equation with respect to the pairs of suffixes <math>i, k</math> and <math>l, m</math> or <math>i, l</math> and <math>k, m</math>, we obtain separate expressions for <math>9\zeta</math> or for <math>10\eta + 3\zeta</math> respectively.</p>
+</div>
+<div data-bbox="85 764 561 784" data-label="Section-Header">
+<h3>§ 91. Dynamic form factor of a Fermi liquid</h3>
+</div>
+<div data-bbox="81 796 944 962" data-label="Text">
+<p>Formulae (87.4)–(87.6) for the form factor at <math>T = 0</math> are not applicable to a Fermi liquid, since their derivation assumes the existence (for small <math>\omega</math> and <math>\mathbf{k}</math>) of only the phonon branch of the spectrum of elementary excitations. The hydrodynamic theory of fluctuations developed in §§88 and 89 is also inapplicable to a Fermi liquid. It requires the fulfilment of the condition <math>kl \ll 1</math> (where <math>l</math> is the quasi-particle mean free path), which is certainly not satisfied in a Fermi liquid, since <math>l \propto T^{-2}</math> and tends to infinity as <math>T \rightarrow 0</math>. Hence the transport equation must be used to calculate the form factor of a Fermi liquid.</p>
+</div>

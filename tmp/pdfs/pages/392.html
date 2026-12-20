@@ -1,0 +1,62 @@
+<div data-bbox="87 19 132 36" data-label="Page-Header">382</div>
+<div data-bbox="368 20 664 39" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="87 54 946 136" data-label="Text">
+<p>sages round poles in the integrals that arise during the process of solution. The rule for these passages depends on the requirement that the field <math>U \propto e^{-i\omega t}</math> applied to the system is applied adiabatically from <math>t = -\infty</math> onwards; for this purpose, its frequency <math>\omega</math> must be replaced by <math>\omega + i0</math>.</p>
+</div>
+<div data-bbox="87 137 946 200" data-label="Text">
+<p>The specific form of the solution depends on the form of the quasi-particle interaction function <math>F(\theta)</math>. We shall illustrate the process of solution and the resulting properties for the simplest example, in which <math>F \equiv F_0</math>, a constant.</p>
+</div>
+<div data-bbox="115 200 730 220" data-label="Text">
+<p>In this case, the solution of equation (91.5) has the form</p>
+</div>
+<div data-bbox="326 230 943 250" data-label="Equation-Block">
+<math display="block">\chi(\mathbf{n}) = C v_F \mathbf{k} \cdot \mathbf{n} / (v_F \mathbf{k} \cdot \mathbf{n} - \omega - i0), \quad (91.6)</math>
+</div>
+<div data-bbox="87 264 943 304" data-label="Text">
+<p>where <math>C</math> is a constant. This constant is determined by substituting (91.6) back into (91.5), which gives</p>
+</div>
+<div data-bbox="381 313 943 334" data-label="Equation-Block">
+<math display="block">C(1+I) = 2m^* p_F / \pi^2 \hbar^2, \quad (91.7)</math>
+</div>
+<div data-bbox="87 342 157 359" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="337 360 680 405" data-label="Equation-Block">
+<math display="block">I = \int \frac{\mathbf{k} \cdot \mathbf{n}' v_F}{\mathbf{k} \cdot \mathbf{n}' v_F - \omega - i0} \cdot \frac{do'}{4\pi}.</math>
+</div>
+<div data-bbox="87 418 943 459" data-label="Text">
+<p>The integrand depends only on the angle between <math>\mathbf{n}'</math> and <math>\mathbf{k}</math>, and an obvious substitution gives</p>
+</div>
+<div data-bbox="124 467 943 530" data-label="Equation-Block">
+<math display="block">I(s) = \frac{1}{2} \int_{-1}^1 \frac{x dx}{x - s - i0} = 1 - \frac{1}{2} s \log \left| \frac{s+1}{s-1} \right| + \begin{cases} \frac{1}{2} is\pi, &amp; s &lt; 1, \\ 0, &amp; s &gt; 1, \end{cases} \quad (91.8)</math>
+</div>
+<div data-bbox="87 545 943 585" data-label="Text">
+<p>where <math>s = \omega/kv_F</math>; the imaginary part of the integral is determined by the rule (8.11).</p>
+</div>
+<div data-bbox="87 587 943 626" data-label="Text">
+<p>Substituting the function <math>\chi(\mathbf{n})</math> from (91.6)–(91.8) in (91.4), we get the dynamic form factor</p>
+</div>
+<div data-bbox="321 629 943 669" data-label="Equation-Block">
+<math display="block">\bar{n}\sigma(\omega, k) = \frac{2m^* p_F}{\pi^2 \hbar^2} \operatorname{im} \frac{I(s)}{1 + F_0 I(s)} \quad (91.9)</math>
+</div>
+<div data-bbox="87 683 943 725" data-label="Text">
+<p>(A. A. Abrikosov and I. M. Khalatnikov 1958). According to (91.8), this is non-zero for <math>s &lt; 1</math>, i.e. for all <math>\omega &lt; kv_F</math>.</p>
+</div>
+<div data-bbox="87 726 943 766" data-label="Text">
+<p>If <math>F_0 &gt; 0</math>, zero sound can be propagated in a Fermi liquid with a velocity <math>u_0</math> determined by (4.15):</p>
+</div>
+<div data-bbox="345 774 674 793" data-label="Equation-Block">
+<math display="block">1 + F_0 I(s_0) = 0, \quad s_0 = u_0/v_F.</math>
+</div>
+<div data-bbox="87 807 707 827" data-label="Text">
+<p>For values of <math>s</math> close to <math>s_0</math>, the expression (91.9) becomes</p>
+</div>
+<div data-bbox="369 837 647 856" data-label="Equation-Block">
+<math display="block">\text{constant} \times \operatorname{im} 1/(s - s_0);</math>
+</div>
+<div data-bbox="87 869 943 932" data-label="Text">
+<p>according to the comment made above, <math>s = \omega/kv_F</math> is to be taken as <math>s + i0</math>. This means that <math>\sigma(\omega, k)</math> contains also a delta-function term having the form <math>\text{constant} \times \delta(s - s_0)</math>, or</p>
+</div>
+<div data-bbox="316 940 943 961" data-label="Equation-Block">
+<math display="block">\sigma(\omega, k) = \text{constant} \times k\delta(\omega - ku_0). \quad (91.10)</math>
+</div>
