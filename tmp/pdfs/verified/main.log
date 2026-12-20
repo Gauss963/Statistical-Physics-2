@@ -1275,10 +1275,28 @@ File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 
 )) [8
 
-] (chapter1) (chapter2)
-(chapter3) (chapter4) (chapter5) (chapter6) (chapter7) (chapter8) (chapter9)
-(index) (main.aux (cover.aux))
+] (chapter1
+Chapter I.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 15.
+[1
+
+
+] [2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]
+[18] [19] [20]) (chapter2 [21]
+Chapter II.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <17.28> on input line 2.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <12> on input line 2.
+[22
+
+]) (chapter3) (chapter4) (chapter5) (chapter6) (chapter7) (chapter8)
+(chapter9) [23] (index [24
+
+
+] [25]) [26] (main.aux (cover.aux))
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 55440391EF1FEDA26C47C8731ECFBB27;163.
+(rerunfilecheck)             Checksum: 422840A6D762CCDBA5A6D38459E35AE3;2523.
  )
-Output written on main.xdv (10 pages, 226692 bytes).
+Output written on main.xdv (36 pages, 978512 bytes).

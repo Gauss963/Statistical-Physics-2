@@ -1,0 +1,53 @@
+% Source PDF 38
+\chapter{Green's Functions in a Fermi System at \texorpdfstring{$T=0$}{T = 0}}
+\origpage{28}%
+\section{Green's functions in a macroscopic system}
+
+\lead{The} method used in \S{}6 becomes laborious and in practice unusable in the higher orders of perturbation theory. This disadvantage is the more important in that the interaction between particles in actual physical problems is certainly not weak, and so, to ascertain the various general properties of macroscopic systems, we have to consider infinite sequences of terms in the perturbation-theory series. To overcome such difficulties, we can use a mathematical formalism similar to the one in quantum field theory.
+
+The specific form of this treatment depends essentially on the nature of the macroscopic system to which it is to be applied. The subsequent sections of this chapter deal with the development of the formalism for a Fermi liquid at absolute zero.\fn{The systematic construction of this formalism is due to V. M. Galitskii and A. B. Migdal (1958).} The purpose of the exposition is not only the practical application of the method to such a system, but also to show how the formalism itself is constructed.
+
+The starting-point is the second-quantized $\psi$ operators, whose properties are known from quantum mechanics (see QM, \S{}\S{}64, 65). Here we shall need them in the Heisenberg representation, in which they depend explicitly on the time. We therefore begin by establishing some properties of the $\psi$ operators in that representation.
+
+We shall consider systems of spin-$\frac{1}{2}$ particles. Accordingly, the $\psi$ operators must be given a suffix that indicates the value of the spin component and takes the values $\pm \frac{1}{2}$; these suffixes will again be written as Greek letters, and summation over repeated suffixes is implied.
+
+By the general rule (see QM, \S{}13), the operator $f^i(t)$ of any physical quantity in the Heisenberg representation is expressed in terms of the time-independent (Schrödinger) operator $f$ of the same quantity by\fn{In order to simplify the formulae, we shall often use units such that the quantum constant $\hbar = 1$ (so that the momentum and energy have dimensions of reciprocal length and recipro-}
+\[f^i(t) = \e^{i\hat{H}t} f \e^{-i\hat{H}t},\]
+where $\hat{H}$ is the Hamiltonian of the system.
+
+% Source PDF 39
+\origpage{29}%
+Here, however, it will be appropriate to modify this definition somewhat. The reason is that in quantum statistics it is more convenient to consider the states of the system not for a specified number $N$ of particles in it but for a specified chemical potential $\mu$. The ground state of the system, in which it is found at $T = 0$, can then be defined as the state having the lowest eigenvalue of the operator
+\[\hat{H}' = \hat{H} - \mu\hat{N},\tag{7.1}\]
+and not of $\hat{H}$ as when $N$ is specified: the probability that the system is (for a specified value of $\mu$) in a state with energy $E_n$ and number of particles $N_n$ is
+\[w \propto \exp\left(-\frac{E_n - \mu N_n}{T}\right) = \exp\left(-\frac{E'_n}{T}\right);\]
+see Part 1, (35.1). Here $E'_n$ are the eigenvalues of the operator $\hat{H}'$. We see that at $T = 0$ only the state with the lowest $E'_n$ remains.\fn{cal time respectively). To change from these to ordinary units, all momenta $\mathbf{p}$ and energies $E$ in the formulae are to be replaced by $\mathbf{p}/\hbar$ and $E/\hbar$. Such units will, in particular, be used in the present chapter.}
+
+Thus we define the Heisenberg $\psi$ operators by the formulae
+\[\left. \begin{aligned} \Psi_\alpha(t, \mathbf{r}) &= \e^{i\hat{H}'t}\hat{\psi}_\alpha(\mathbf{r}) \e^{-i\hat{H}'t}, \\ \Psi_\alpha^+(t, \mathbf{r}) &= \e^{i\hat{H}'t}\hat{\psi}_\alpha^+(\mathbf{r}) \e^{-i\hat{H}'t}. \end{aligned} \right\}\tag{7.2}\]
+The Heisenberg $\psi$ operators will be denoted by the capital letter $\Psi$, and the Schrödinger $\psi$ operators by $\hat{\psi}$.
+
+The Schrödinger $\psi$ operators obey the familiar commutation rules. The commutators of the Heisenberg operators taken at different times $t$ and $t'$ cannot be calculated in a general form, however. When $t = t'$, the commutation rules are the same as for the Schrödinger operators. Thus, from the rule
+\[\hat{\psi}_\alpha(\mathbf{r})\hat{\psi}_\beta^+(\mathbf{r}') + \hat{\psi}_\beta^+(\mathbf{r}')\hat{\psi}_\alpha(\mathbf{r}) = \delta_{\alpha\beta} \delta(\mathbf{r} - \mathbf{r}')\]
+we have the corresponding rule
+\[\begin{aligned} \Psi_\alpha(t, \mathbf{r})\Psi_\beta^+(t, \mathbf{r}') + \Psi_\beta^+(t, \mathbf{r}')\Psi_\alpha(t, \mathbf{r}) \\ = \e^{i\hat{H}'t}[\hat{\psi}_\alpha(\mathbf{r})\hat{\psi}_\beta^+(\mathbf{r}') + \hat{\psi}_\beta^+(\mathbf{r}')\hat{\psi}_\alpha(\mathbf{r})] \e^{-i\hat{H}'t} \\ = \delta_{\alpha\beta}\delta(\mathbf{r} - \mathbf{r}'). \end{aligned}\tag{7.3}\]
+Similarly,
+\[\left. \begin{aligned} \Psi_\alpha(t, \mathbf{r})\Psi_\beta(t, \mathbf{r}') + \Psi_\beta(t, \mathbf{r}')\Psi_\alpha(t, \mathbf{r}) &= 0, \\ \Psi_\alpha^+(t, \mathbf{r})\Psi_\beta^+(t, \mathbf{r}') + \Psi_\beta^+(t, \mathbf{r}')\Psi_\alpha^+(t, \mathbf{r}) &= 0. \end{aligned} \right\}\tag{7.4}\]\fn{The term 'Hamiltonian' will be used for both $\hat{H}$ and $\hat{H}'$.}
+
+% Source PDF 40
+\origpage{30}%
+Differentiating the definition (7.2) with respect to time, we find that the Heisenberg $\psi$ operator satisfies the equation
+\[-i \frac{\partial}{\partial t} \hat{\Psi}_\alpha(t, \mathbf{r}) = \hat{H}' \hat{\Psi}_\alpha(t, \mathbf{r}) - \hat{\Psi}_\alpha(t, \mathbf{r}) \hat{H}';\tag{7.5}\]
+cf.~QM, (13.7).
+
+The Heisenberg and Schrödinger representations are identical for the operator of any conserved quantity (i.e.~an operator that commutes with the Hamiltonian). This is true, in particular, of the Hamiltonian itself, and of the particle number operator, which also of course belongs to a conserved quantity. The expressions for these operators in terms of Schrödinger and Heisenberg $\psi$ operators are the same. For example, the particle number operator is
+\[\begin{aligned} \hat{N} &= \int \hat{\Psi}_\alpha^+(\mathbf{r}) \hat{\psi}_\alpha(\mathbf{r}) \dd^3x \\ &= \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \hat{\Psi}_\alpha(t, \mathbf{r}) \dd^3x. \end{aligned}\tag{7.6}\]
+The Hamiltonian of a system of interacting particles is
+\[\left. \begin{aligned} \hat{H}' &= \hat{H}'^{(0)} + \hat{\mathcal{V}}^{(1)} + \hat{\mathcal{V}}^{(2)} + \dots, \\ \hat{H}'^{(0)} &= -\frac{1}{2m} \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \Delta \hat{\Psi}_\alpha(t, \mathbf{r}) \dd^3x - \mu \hat{N}, \\ \hat{\mathcal{V}}^{(1)} &= \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) U^{(1)}(\mathbf{r}) \hat{\Psi}_\alpha(t, \mathbf{r}) \dd^3x, \\ \hat{\mathcal{V}}^{(2)} &= \frac{1}{2} \int \hat{\Psi}_\beta^+(t, \mathbf{r}) \hat{\Psi}_\alpha^+(t, \mathbf{r}') U^{(2)}(\mathbf{r} - \mathbf{r}') \hat{\Psi}_\alpha(t, \mathbf{r}') \hat{\Psi}_\beta(t, \mathbf{r}) \dd^3x \dd^3x', \end{aligned} \right\}\tag{7.7}\]
+where $\hat{H}'^{(0)}$ is the Hamiltonian of a system of free particles; $\hat{\mathcal{V}}^{(1)}$ is the operator of their interaction with the external field $U^{(1)}(\mathbf{r})$; $\hat{\mathcal{V}}^{(2)}$ the operator of their pair interaction, $U^{(2)}(\mathbf{r} - \mathbf{r}')$ being the interaction energy of two particles. The omitted terms represent triple etc. interactions; cf.~QM, (64.25). For simplicity, all interactions are assumed to be independent of the spins of the particles.
+
+The commutator of $\hat{H}'$ and $\hat{\Psi}_\alpha$ in (7.5) is calculated by means of the rules (7.3) and (7.4); the delta functions that appear are removed by integration. We thus obtain a ``Schrödinger equation'' for $\hat{\Psi}_\alpha(t, \mathbf{r})$, in the form
+\[\begin{aligned} i \frac{\partial}{\partial t} \hat{\Psi}_\alpha(t, \mathbf{r}) &= \left( -\frac{1}{2m} \Delta - \mu + U^{(1)}(\mathbf{r}) \right) \hat{\Psi}_\alpha(t, \mathbf{r}) \\ &\quad + \int \hat{\Psi}_\beta^+(t, \mathbf{r}') U^{(2)}(\mathbf{r} - \mathbf{r}') \hat{\Psi}_\beta(t, \mathbf{r}') \dd^3x' \hat{\Psi}_\alpha(t, \mathbf{r}) + \dots \end{aligned}\tag{7.8}\]
+The concept of the \emph{Green's function} for a macroscopic system is fundamental in the method described here. This function is defined by\fn{This definition is analogous to that of the exact Green's functions (propagators) in quantum electrodynamics (cf.~RQT, \S{}\S{}100, 102).}
+\[G_{\alpha\beta}(X_1, X_2) = -i \langle T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle.\tag{7.9}\]
+Here and and below, $X$ denotes for brevity the time $t$ together with the position vector $\mathbf{r}$. The angle brackets $\langle \dots \rangle$ denote averaging with respect to the ground

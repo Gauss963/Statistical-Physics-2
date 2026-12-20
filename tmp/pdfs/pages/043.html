@@ -1,0 +1,54 @@
+<div data-bbox="71 10 109 29" data-label="Page-Header">§ 8</div>
+<div data-bbox="251 10 733 31" data-label="Page-Header">Energy Spectrum from the Green's Function</div>
+<div data-bbox="897 10 933 29" data-label="Page-Header">33</div>
+<div data-bbox="71 45 933 149" data-label="Text">
+<p>This is the number of particles (per unit volume) with a specified value of the spin component and with momenta in the range <math>d^3p/(2\pi)^3</math>. Here we are referring to actual particles, not to quasi-particles (which have not yet made an appearance in the formalism being described). The notation <math>N(\mathbf{p})</math> is used in contrast to the quasi-particle distribution function <math>n(\mathbf{p})</math>.</p>
+</div>
+<div data-bbox="71 149 933 212" data-label="Text">
+<p>We shall usually be concerned with the Green's function in the momentum representation, defined as the component of the Fourier expansion of <math>G(t, \mathbf{r})</math> with respect to <math>t</math> and <math>\mathbf{r}</math>:</p>
+</div>
+<div data-bbox="274 216 930 242" data-label="Equation-Block">
+<math display="block">G(t, \mathbf{r}) = \int G(\omega, \mathbf{p}) e^{i(\mathbf{p} \cdot \mathbf{r} - \omega t)} d\omega d^3p/(2\pi)^4, \quad (7.21)</math>
+</div>
+<div data-bbox="264 241 930 266" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) = \int G(t, \mathbf{r}) e^{-i(\mathbf{p} \cdot \mathbf{r} - \omega t)} dt d^3x. \quad (7.22)</math>
+</div>
+<div data-bbox="94 276 930 297" data-label="Text">
+<p>The particle momentum distribution is expressed in terms of this function by</p>
+</div>
+<div data-bbox="277 310 930 371" data-label="Equation-Block">
+<math display="block">N(\mathbf{p}) = -i \lim_{t \rightarrow -\infty} \int_{-\infty}^{\infty} G(\omega, \mathbf{p}) e^{-i\omega t} \frac{d\omega}{2\pi}, \quad (7.23)</math>
+</div>
+<div data-bbox="69 382 787 403" data-label="Text">
+<p>which is found by substituting (7.21) in (7.20). It is normalized by</p>
+</div>
+<div data-bbox="269 412 930 457" data-label="Equation-Block">
+<math display="block">-2i \lim_{t \rightarrow -\infty} \int G(\omega, \mathbf{p}) e^{-i\omega t} \frac{d\omega d^3p}{(2\pi)^4} = \frac{N}{V}, \quad (7.24)</math>
+</div>
+<div data-bbox="69 467 927 509" data-label="Text">
+<p>which is the condition (7.19) in the momentum representation. Thus the distribution <math>N(\mathbf{p})</math> automatically has the correct normalization</p>
+</div>
+<div data-bbox="349 516 632 541" data-label="Equation-Block">
+<math display="block">2 \int N(\mathbf{p}) d^3p/(2\pi)^3 = N/V.</math>
+</div>
+<div data-bbox="66 552 929 656" data-label="Text">
+<p>The limit in which the integrals (7.23) and (7.24) are taken is equivalent to a particular contour rule in the plane of the complex variable <math>\omega</math>. The presence of the factor <math>e^{-i\omega t}</math> with <math>t &lt; 0</math> allows the path of integration (the real axis) to be closed by an infinite semicircle in the upper half-plane of <math>\omega</math>, so that the integral is determined by the residues of <math>G(\omega, \mathbf{p})</math> at its poles in that half-plane.</p>
+</div>
+<div data-bbox="66 689 811 709" data-label="Section-Header">
+<h3>§ 8. Determination of the energy spectrum from the Green's function</h3>
+</div>
+<div data-bbox="66 721 926 803" data-label="Text">
+<p>For a microscopically homogeneous system, it is easy to determine the time and coordinate dependence of the matrix elements of the Heisenberg <math>\psi</math> operator with respect to stationary states having definite values of the energy and momentum.</p>
+</div>
+<div data-bbox="89 805 770 826" data-label="Text">
+<p>The time dependence is given by the usual exponential factor:</p>
+</div>
+<div data-bbox="292 834 925 857" data-label="Equation-Block">
+<math display="block">\langle n | \hat{\Psi}_\alpha(t, \mathbf{r}) | m \rangle = e^{i\omega_{nm}t} \langle n | \hat{\psi}_\alpha(\mathbf{r}) | m \rangle, \quad (8.1)</math>
+</div>
+<div data-bbox="63 868 924 909" data-label="Text">
+<p>but, since the Heisenberg <math>\psi</math> operator is defined by means of the Hamiltonian <math>\hat{H}'</math>, we have</p>
+</div>
+<div data-bbox="406 909 720 954" data-label="Equation-Block">
+<math display="block">\begin{aligned} \omega_{nm} &amp;= E'_n - E'_m \\ &amp;= E_n - E_m - \mu(N_n - N_m). \end{aligned}</math>
+</div>

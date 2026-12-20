@@ -1,0 +1,62 @@
+<div data-bbox="81 12 114 30" data-label="Page-Header">32</div>
+<div data-bbox="254 12 758 32" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="79 46 938 87" data-label="Text">
+<p>second-quantization formalism, such an operator is written (in the Heisenberg representation) as</p>
+</div>
+<div data-bbox="324 84 937 109" data-label="Equation-Block">
+<math display="block">F_{\alpha\beta}(t) = \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \hat{f}_{\beta\gamma} \hat{\Psi}_\gamma(t, \mathbf{r}) d^3x; \quad (7.15)</math>
+</div>
+<div data-bbox="79 115 937 156" data-label="Text">
+<p>cf. QM, (64.23). Hence it is clear that the mean value of <math>F</math> can be expressed in terms of the density matrix as</p>
+</div>
+<div data-bbox="273 160 937 186" data-label="Equation-Block">
+<math display="block">\langle F \rangle = N \langle f \rangle = \int [\hat{f}_{\beta\alpha}^{(1)} \varrho_{\beta\alpha}(\mathbf{r}_1, \mathbf{r}_2)]_{\mathbf{r}_1=\mathbf{r}_2} d^3x_1, \quad (7.16)</math>
+</div>
+<div data-bbox="79 190 938 234" data-label="Text">
+<p>where <math>\hat{f}_{\alpha\beta}^{(1)}</math> is an operator acting on the coordinates <math>\mathbf{r}_1</math> (we put <math>\mathbf{r}_2 = \mathbf{r}_1</math> after applying this operator but before integrating).</p>
+</div>
+<div data-bbox="79 234 937 275" data-label="Text">
+<p>According to (7.10), the density matrix can be expressed in terms of the Green's function:</p>
+</div>
+<div data-bbox="294 276 937 312" data-label="Equation-Block">
+<math display="block">\varrho_{\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = -\frac{i}{N} G_{\alpha\beta}(t_1, \mathbf{r}_1; t_1+0, \mathbf{r}_2). \quad (7.17)</math>
+</div>
+<div data-bbox="79 332 937 396" data-label="Text">
+<p>Here, and everywhere henceforward, writing the argument of the function as <math>t_1+0</math> signifies taking the limit as it tends to <math>t_1</math> from above. This ensures the correct arrangement of the <math>\psi</math> operators, as in the product (7.13).</p>
+</div>
+<div data-bbox="79 396 937 457" data-label="Text">
+<p>For a microscopically homogeneous system, the density matrix depends only on the difference <math>\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2</math>, and if there is no spin dependence, <math>\varrho_{\alpha\beta} = \delta_{\alpha\beta} \varrho</math>, with</p>
+</div>
+<div data-bbox="359 459 937 494" data-label="Equation-Block">
+<math display="block">\varrho(\mathbf{r}) = -\frac{i}{N} G(t = -0, \mathbf{r}); \quad (7.18)</math>
+</div>
+<div data-bbox="77 515 937 599" data-label="Text">
+<p>here <math>G_{\alpha\beta}(X_1, X_2)</math> has been replaced by <math>G(X_1 - X_2) \equiv G(X)</math> in accordance with (7.12). With <math>\mathbf{r}_1 = \mathbf{r}_2</math>, after taking the trace with respect to the spin variables, the operator product in (7.13) becomes <math>\hat{\Psi}_\alpha^+ \hat{\Psi}_\alpha</math>, the operator of the particle number density in the system. The mean density of the body is therefore</p>
+</div>
+<div data-bbox="279 604 937 626" data-label="Equation-Block">
+<math display="block">N/V = 2N\varrho(0) = -2iG(t = -0, \mathbf{r} = 0), \quad (7.19)</math>
+</div>
+<div data-bbox="77 635 937 695" data-label="Text">
+<p>where <math>t</math> tends to zero from below. This equation relates the chemical potential <math>\mu</math> at <math>T = 0</math> (on which <math>G</math> depends as a parameter) to the particle number density <math>N/V</math>.</p>
+</div>
+<div data-bbox="77 698 937 740" data-label="Text">
+<p>The Fourier expansion of the function <math>\varrho(\mathbf{r}_1, \mathbf{r}_2)</math> determines the momentum distribution of the particles:<sup>†</sup></p>
+</div>
+<div data-bbox="277 751 937 801" data-label="Equation-Block">
+<math display="block">\begin{aligned} N(\mathbf{p}) &amp;= N \int \varrho(\mathbf{r}_1, \mathbf{r}_2) e^{-i\mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} d^3(x_1 - x_2) \\ &amp;= -i \int [G(t, \mathbf{r})]_{t=-0} e^{-i\mathbf{p} \cdot \mathbf{r}} d^3x. \end{aligned} \quad (7.20)</math>
+</div>
+<div data-bbox="103 814 660 834" data-label="Footnote">
+<p><sup>†</sup> The one-particle density matrix is (see QM,§14) the integral</p>
+</div>
+<div data-bbox="345 836 660 857" data-label="Equation-Block">
+<math display="block">\varrho(\mathbf{r}_1, \mathbf{r}_2) = \int \Psi^*(\mathbf{r}_2, q) \Psi(\mathbf{r}_1, q) dq,</math>
+</div>
+<div data-bbox="77 859 937 909" data-label="Footnote">
+<p>where <math>\Psi(\mathbf{r}, q)</math> is the wave function of the system as a whole, <math>\mathbf{r}</math> denoting the position vector of one particle and <math>q</math> the set of coordinates of all the other particles, with integration over these. The Fourier components of the density matrix are equal to</p>
+</div>
+<div data-bbox="388 910 632 933" data-label="Equation-Block">
+<math display="block">\int | \int \Psi(\mathbf{r}, q) e^{i\mathbf{p} \cdot \mathbf{r}} d^3x |^2 dq,</math>
+</div>
+<div data-bbox="77 935 657 953" data-label="Footnote">
+<p>and this gives its relation to the particle momentum distribution.</p>
+</div>

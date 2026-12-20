@@ -1,0 +1,44 @@
+<div data-bbox="78 12 109 30" data-label="Page-Header">30</div>
+<div data-bbox="251 14 750 33" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="78 48 939 90" data-label="Text">
+<p>Differentiating the definition (7.2) with respect to time, we find that the Heisenberg <math>\psi</math> operator satisfies the equation</p>
+</div>
+<div data-bbox="276 100 937 136" data-label="Equation-Block">
+<math display="block">-i \frac{\partial}{\partial t} \hat{\Psi}_\alpha(t, \mathbf{r}) = \hat{H}' \hat{\Psi}_\alpha(t, \mathbf{r}) - \hat{\Psi}_\alpha(t, \mathbf{r}) \hat{H}'; \quad (7.5)</math>
+</div>
+<div data-bbox="76 144 240 163" data-label="Text">
+<p>cf. QM, (13.7).</p>
+</div>
+<div data-bbox="76 164 939 289" data-label="Text">
+<p>The Heisenberg and Schrödinger representations are identical for the operator of any conserved quantity (i.e. an operator that commutes with the Hamiltonian). This is true, in particular, of the Hamiltonian itself, and of the particle number operator, which also of course belongs to a conserved quantity. The expressions for these operators in terms of Schrödinger and Heisenberg <math>\psi</math> operators are the same. For example, the particle number operator is</p>
+</div>
+<div data-bbox="362 296 937 345" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{N} &amp;= \int \hat{\Psi}_\alpha^+(\mathbf{r}) \hat{\psi}_\alpha(\mathbf{r}) d^3x \\ &amp;= \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \hat{\Psi}_\alpha(t, \mathbf{r}) d^3x. \end{aligned} \quad (7.6)</math>
+</div>
+<div data-bbox="76 353 670 373" data-label="Text">
+<p>The Hamiltonian of a system of interacting particles is</p>
+</div>
+<div data-bbox="127 384 937 511" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \hat{H}' &amp;= \hat{H}'^{(0)} + \hat{\mathcal{V}}^{(1)} + \hat{\mathcal{V}}^{(2)} + \dots, \\ \hat{H}'^{(0)} &amp;= -\frac{1}{2m} \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \Delta \hat{\Psi}_\alpha(t, \mathbf{r}) d^3x - \mu \hat{N}, \\ \hat{\mathcal{V}}^{(1)} &amp;= \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) U^{(1)}(\mathbf{r}) \hat{\Psi}_\alpha(t, \mathbf{r}) d^3x, \\ \hat{\mathcal{V}}^{(2)} &amp;= \frac{1}{2} \int \hat{\Psi}_\beta^+(t, \mathbf{r}) \hat{\Psi}_\alpha^+(t, \mathbf{r}') U^{(2)}(\mathbf{r} - \mathbf{r}') \hat{\Psi}_\alpha(t, \mathbf{r}') \hat{\Psi}_\beta(t, \mathbf{r}) d^3x d^3x', \end{aligned} \right\} \quad (7.7)</math>
+</div>
+<div data-bbox="73 520 937 625" data-label="Text">
+<p>where <math>\hat{H}'^{(0)}</math> is the Hamiltonian of a system of free particles; <math>\hat{\mathcal{V}}^{(1)}</math> is the operator of their interaction with the external field <math>U^{(1)}(\mathbf{r})</math>; <math>\hat{\mathcal{V}}^{(2)}</math> the operator of their pair interaction, <math>U^{(2)}(\mathbf{r} - \mathbf{r}')</math> being the interaction energy of two particles. The omitted terms represent triple etc. interactions; cf. QM, (64.25). For simplicity, all interactions are assumed to be independent of the spins of the particles.</p>
+</div>
+<div data-bbox="73 625 937 690" data-label="Text">
+<p>The commutator of <math>\hat{H}'</math> and <math>\hat{\Psi}_\alpha</math> in (7.5) is calculated by means of the rules (7.3) and (7.4); the delta functions that appear are removed by integration. We thus obtain a "Schrödinger equation" for <math>\hat{\Psi}_\alpha(t, \mathbf{r})</math>, in the form</p>
+</div>
+<div data-bbox="135 698 937 770" data-label="Equation-Block">
+<math display="block">\begin{aligned} i \frac{\partial}{\partial t} \hat{\Psi}_\alpha(t, \mathbf{r}) &amp;= \left( -\frac{1}{2m} \Delta - \mu + U^{(1)}(\mathbf{r}) \right) \hat{\Psi}_\alpha(t, \mathbf{r}) \\ &amp;\quad + \int \hat{\Psi}_\beta^+(t, \mathbf{r}') U^{(2)}(\mathbf{r} - \mathbf{r}') \hat{\Psi}_\beta(t, \mathbf{r}') d^3x' \hat{\Psi}_\alpha(t, \mathbf{r}) + \dots \end{aligned} \quad (7.8)</math>
+</div>
+<div data-bbox="71 780 933 822" data-label="Text">
+<p>The concept of the <i>Green's function</i> for a macroscopic system is fundamental in the method described here. This function is defined by<sup>†</sup></p>
+</div>
+<div data-bbox="280 830 933 853" data-label="Equation-Block">
+<math display="block">G_{\alpha\beta}(X_1, X_2) = -i \langle T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle. \quad (7.9)</math>
+</div>
+<div data-bbox="71 864 933 907" data-label="Text">
+<p>Here and and below, <math>X</math> denotes for brevity the time <math>t</math> together with the position vector <math>\mathbf{r}</math>. The angle brackets <math>\langle \dots \rangle</math> denote averaging with respect to the ground</p>
+</div>
+<div data-bbox="71 917 933 953" data-label="Footnote">
+<p><sup>†</sup> This definition is analogous to that of the exact Green's functions (propagators) in quantum electrodynamics (cf. RQT, §§100, 102).</p>
+</div>

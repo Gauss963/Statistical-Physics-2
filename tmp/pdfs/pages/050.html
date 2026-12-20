@@ -1,0 +1,47 @@
+<div data-bbox="79 12 112 30" data-label="Page-Header">40</div>
+<div data-bbox="253 14 752 33" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="78 48 933 89" data-label="Text">
+<p>cf. (7.8). Substituting this derivative in (9.5) and again using the definition (7.10), we get as the equation for the Green's function</p>
+</div>
+<div data-bbox="304 100 933 141" data-label="Equation-Block">
+<math display="block">\left(i \frac{\partial}{\partial t} + \frac{\Delta}{2m} + \mu\right) G^{(0)}(t, \mathbf{r}) = \delta(t) \delta(\mathbf{r}), \quad (9.6)</math>
+</div>
+<div data-bbox="78 151 931 194" data-label="Text">
+<p>where we have put <math>G_{\alpha\beta}^{(0)} = \delta_{\alpha\beta} G^{(0)}</math>; the superscript (0) to <math>G</math> indicates that there is no interaction between the particles.</p>
+</div>
+<div data-bbox="103 195 546 214" data-label="Text">
+<p>This equation has the Fourier transform</p>
+</div>
+<div data-bbox="339 226 666 267" data-label="Equation-Block">
+<math display="block">\left(\omega - \frac{p^2}{2m} + \mu\right) G^{(0)}(\omega, \mathbf{p}) = 1.</math>
+</div>
+<div data-bbox="77 279 930 341" data-label="Text">
+<p>In determining the Green's function from this, we must add to <math>\omega</math> an infinitesimal imaginary part in such a way that the imaginary part of <math>G</math> has the correct sign in accordance with (8.14): .</p>
+</div>
+<div data-bbox="287 352 930 394" data-label="Equation-Block">
+<math display="block">G^{(0)}(\omega, \mathbf{p}) = \left[ \omega - \frac{p^2}{2m} + \mu + i0. \operatorname{sgn} \omega \right]^{-1}. \quad (9.7)</math>
+</div>
+<div data-bbox="74 405 930 510" data-label="Text">
+<p>The pole of this expression is at <math>\omega + \mu = \varepsilon(\mathbf{p}) = p^2/2m</math>, in accordance with the fact that in an ideal gas the quasi-particles are the same as the actual particles. The chemical potential of an ideal Fermi gas is <math>\mu = p_F^2/2m</math>. For weakly excited states, <math>p</math> is close to <math>p_F</math>, so that we can put <math>p^2/2m \approx \mu + v_F(p - p_F)</math>, where <math>v_F = p_F/m</math>, and write the Green's function for such states in the form</p>
+</div>
+<div data-bbox="269 519 930 540" data-label="Equation-Block">
+<math display="block">G^{(0)}(\omega, \mathbf{p}) = [\omega - v_F(p - p_F) + i0. \operatorname{sgn} \omega]^{-1}. \quad (9.8)</math>
+</div>
+<div data-bbox="74 553 930 634" data-label="Text">
+<p>In all integrations involving the function <math>G^{(0)}</math>, the presence of the infinitesimal imaginary part in its denominator is important only near the pole, when <math>\omega \approx v_F(p - p_F)</math>. In this sense, <math>\operatorname{sgn} \omega</math> in (9.7) may be replaced by <math>\operatorname{sgn}(p - p_F)</math>, and <math>G^{(0)}</math> written as</p>
+</div>
+<div data-bbox="236 646 928 668" data-label="Equation-Block">
+<math display="block">G^{(0)}(\omega, \mathbf{p}) = [\omega^2 - p^2/2m + \mu + i0. \operatorname{sgn}(p - p_F)]^{-1}. \quad (9.9)</math>
+</div>
+<div data-bbox="74 678 927 743" data-label="Text">
+<p>This change is important in that <math>G^{(0)}</math> in the form (9.9) is a single function of the complex variable <math>\omega</math>, analytic throughout the plane, and the methods of the theory of analytic functions can be used to calculate the integrals.</p>
+</div>
+<div data-bbox="72 742 926 826" data-label="Text">
+<p>For instance, to calculate the integral (7.23) (the particle momentum distribution) for a non-zero negative <math>t</math>, we close the contour of integration (the real <math>\omega</math>-axis) by an infinite semicircle in the upper half-plane (and can then put <math>t = 0</math>). The integral</p>
+</div>
+<div data-bbox="246 834 744 879" data-label="Equation-Block">
+<math display="block">N(\mathbf{p}) = -\frac{i}{2\pi} \int \frac{d\omega}{\omega - p^2/2m + \mu + i0. \operatorname{sgn}(p - p_F)}</math>
+</div>
+<div data-bbox="70 891 922 954" data-label="Text">
+<p>is now determined by the residue of the integrand at the pole in the upper half-plane. When <math>p &gt; p_F</math> there is no such pole, and <math>N(\mathbf{p}) = 0</math>. If <math>p &lt; p_F</math>, however, we find <math>N(\mathbf{p}) = 1</math>, as it should be for the ground state of an ideal Fermi gas.</p>
+</div>

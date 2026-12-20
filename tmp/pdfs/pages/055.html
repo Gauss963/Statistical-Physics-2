@@ -1,0 +1,57 @@
+<div data-bbox="81 15 132 34" data-label="Page-Header">§ 12</div>
+<div data-bbox="261 15 757 35" data-label="Page-Header"><math>\Psi</math> Operators in the Interaction Representation</div>
+<div data-bbox="907 18 940 33" data-label="Page-Header">45</div>
+<div data-bbox="81 50 940 174" data-label="Text">
+<p>To simplify the subsequent analysis, we make the formal hypothesis (which does not affect the final results) that the interaction <math>\mathcal{V}_0(t)</math> is adiabatically “switched on” between <math>t = -\infty</math> and a finite time, and adiabatically “switched off” at <math>t = +\infty</math>. Then, as <math>t \rightarrow -\infty</math>, before the interaction begins, the wave function <math>\Phi_0(t)</math> coincides with the Heisenberg function <math>\Phi</math>. Putting <math>t_0 = -\infty</math> in (12.6), we get</p>
+</div>
+<div data-bbox="411 173 940 194" data-label="Equation-Block">
+<math display="block">\Phi_0(t) = \hat{S}(t, -\infty)\Phi. \quad (12.10)</math>
+</div>
+<div data-bbox="81 210 938 272" data-label="Text">
+<p>Having thus established the relation between the wave functions in the two representations, we also have the transformation rule for operators, including <math>\psi</math> operators:</p>
+</div>
+<div data-bbox="306 269 937 293" data-label="Equation-Block">
+<math display="block">\Psi = \hat{S}^{-1}(t, -\infty) \Psi_0 \hat{S}(t, -\infty). \quad (12.11)</math>
+</div>
+<div data-bbox="81 307 852 330" data-label="Text">
+<p>Since <math>\hat{S}</math> is unitary, the operators <math>\Psi^+</math> are transformed in the same way.</p>
+</div>
+<div data-bbox="81 329 937 371" data-label="Text">
+<p>Let us now express the Green’s function in terms of <math>\psi</math> operators in the interaction representation.<sup>†</sup> Let <math>t_1 &gt; t_2</math>; then</p>
+</div>
+<div data-bbox="306 384 882 456" data-label="Equation-Block">
+<math display="block">\begin{aligned} G_{\alpha\beta}(X_1, X_2) &amp;= -i\langle \Psi_\alpha(t_1) \Psi_\beta^+(t_2) \rangle \\ &amp;= -i\langle \hat{S}^{-1}(t_1, -\infty) \Psi_{0\alpha}(t_1) \hat{S}(t_1, -\infty) \times \\ &amp;\quad \times \hat{S}^{-1}(t_2, -\infty) \Psi_{0\beta}^+(t_2) \hat{S}(t_2, -\infty) \rangle. \end{aligned}</math>
+</div>
+<div data-bbox="79 461 301 480" data-label="Text">
+<p>According to (12.9),</p>
+</div>
+<div data-bbox="170 492 833 596" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{S}(t_1, -\infty) \hat{S}^{-1}(t_2, -\infty) &amp;= \hat{S}(t_1, t_2) \hat{S}(t_2, -\infty) \hat{S}^{-1}(t_2, -\infty) \\ &amp;= \hat{S}(t_1, t_2), \\ \hat{S}^{-1}(t_1, -\infty) &amp;= \hat{S}^{-1}(t_1, -\infty) \hat{S}^{-1}(\infty, t_1) \hat{S}(\infty, t_1) \\ &amp;= \hat{S}^{-1}(\infty, -\infty) \hat{S}(\infty, t_1). \end{aligned}</math>
+</div>
+<div data-bbox="79 608 578 629" data-label="Text">
+<p>Substitution in the preceding expression gives</p>
+</div>
+<div data-bbox="79 637 920 661" data-label="Equation-Block">
+<math display="block">G_{\alpha\beta}(X_1, X_2) = -i\langle \hat{S}^{-1}(\infty, -\infty) \hat{S}(\infty, t_1) \Psi_{0\alpha}(t_1) \hat{S}(t_1, t_2) \Psi_{0\beta}^+(t_2) \hat{S}(t_2, -\infty) \rangle.</math>
+</div>
+<div data-bbox="77 672 933 736" data-label="Text">
+<p>Taking the operators <math>\hat{S}</math> as the products (12.7) we see that all factors from the second onwards in the averaged expression are in chronological order from right to left, <math>t = -\infty</math> to <math>t = \infty</math>. We can therefore write</p>
+</div>
+<div data-bbox="248 748 932 771" data-label="Equation-Block">
+<math display="block">G_{\alpha\beta}(X_1, X_2) = -i\langle \hat{S}^{-1} T[\Psi_{0\alpha}(t_1) \Psi_{0\beta}^+(t_2) \hat{S}] \rangle, \quad (12.12)</math>
+</div>
+<div data-bbox="77 769 130 787" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="268 790 932 834" data-label="Equation-Block">
+<math display="block">\hat{S} = \hat{S}(\infty, -\infty) = T \exp \left\{ -i \int_{-\infty}^{\infty} \mathcal{V}_0(t) dt \right\}. \quad (12.13)</math>
+</div>
+<div data-bbox="77 847 930 890" data-label="Text">
+<p>The calculation with <math>t_1 &lt; t_2</math> differs from the above only in the notation, and the final result (12.12), (12.13) is valid for any <math>t_1</math> and <math>t_2</math>.</p>
+</div>
+<div data-bbox="77 890 932 932" data-label="Text">
+<p>The transformation made does not depend on the state of the system with respect to which the averaging is done. However, if the averaging is with</p>
+</div>
+<div data-bbox="102 940 614 960" data-label="Footnote">
+<p><sup>†</sup> This derivation repeats the one given in RQT, §100.</p>
+</div>

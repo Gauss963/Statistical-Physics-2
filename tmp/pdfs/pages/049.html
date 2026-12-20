@@ -1,0 +1,48 @@
+<div data-bbox="64 17 103 36" data-label="Page-Header">§ 9</div>
+<div data-bbox="277 18 703 38" data-label="Page-Header">Green's Function of an Ideal Fermi Gas</div>
+<div data-bbox="888 18 920 35" data-label="Page-Header">39</div>
+<div data-bbox="64 52 920 94" data-label="Text">
+<p>in terms of a complete set of functions <math>\psi_{p_\alpha}</math>, the spinor wave functions of a free particle with momentum <math>\mathbf{p}</math> (and spin projection <math>\sigma</math>), i.e. in plane waves</p>
+</div>
+<div data-bbox="401 103 920 143" data-label="Equation-Block">
+<math display="block">\psi_{p_\alpha} = \frac{u_\alpha(\sigma)}{\sqrt{V}} e^{i\mathbf{p}\cdot\mathbf{r}}, \quad (9.2)</math>
+</div>
+<div data-bbox="64 157 920 220" data-label="Text">
+<p>where <math>u_\alpha</math> is the spinor amplitude normalized by the condition <math>u_\alpha u_\alpha^* = 1</math>; this choice of the functions <math>\psi_{p_\alpha}</math> has no connection with the actual interaction of the particles in the system.</p>
+</div>
+<div data-bbox="64 222 920 304" data-label="Text">
+<p>For a system of non-interacting particles, the Heisenberg <math>\psi</math> operator can also be written in an explicit form. In this case, the change from the Schrödinger to the Heisenberg representation consists in placing in each term of the sum in (9.1) the corresponding time factor:</p>
+</div>
+<div data-bbox="227 312 920 355" data-label="Equation-Block">
+<math display="block">\Psi_\alpha(t, \mathbf{r}) = \sum_{\mathbf{p}, \sigma} \hat{a}_{\mathbf{p}\sigma} \psi_{p_\alpha}(\mathbf{r}, \sigma) \exp \left[ -i \left( \frac{p^2}{2m} - \mu \right) t \right]. \quad (9.3)</math>
+</div>
+<div data-bbox="64 369 920 493" data-label="Text">
+<p>This is easily seen if we note that the matrix elements of the Heisenberg operator for every transition <math>i \rightarrow f</math> must contain factors <math>\exp [-i(E'_i - E'_f)t]</math>, where <math>E'_i</math> and <math>E'_f</math> are the energies of the initial and final states (in this case, eigenvalues of the Hamiltonian <math>\hat{H}' = \hat{H} - \mu \hat{N}</math>). For a transition with decrease in the number of particles in the state <math>\mathbf{p}</math>, <math>\alpha</math> by one, the difference <math>E'_i - E'_f = p^2/2m - \mu</math>, so that the condition stated is satisfied.</p>
+</div>
+<div data-bbox="64 496 920 621" data-label="Text">
+<p>However, instead of directly calculating the Green's function by means of (9.3) from the definition (7.10), it is more convenient to begin by converting this definition into an equivalent differential equation. To do so, we differentiate <math>G_{\alpha\beta}(X_1 - X_2)</math> with respect to <math>t_1</math>. It is necessary to take account of the discontinuity of this function at <math>t_1 = t_2</math>: according to the definition (7.10), the amount of the discontinuity is</p>
+</div>
+<div data-bbox="227 635 813 681" data-label="Equation-Block">
+<math display="block">\begin{aligned} [G_{\alpha\beta}] &amp;\equiv [G_{\alpha\beta}]_{t_1=t_2+0} - [G_{\alpha\beta}]_{t_1=t_2-0} \\ &amp;= -i \langle \Psi_\alpha(t_1, \mathbf{r}_1) \Psi_{\beta}^+(t_1, \mathbf{r}_2) + \Psi_{\beta}^+(t_1, \mathbf{r}_2) \Psi_\alpha(t_1, \mathbf{r}_1) \rangle \end{aligned}</math>
+</div>
+<div data-bbox="64 679 234 700" data-label="Text">
+<p>or, from (7.3),<sup>†</sup></p>
+</div>
+<div data-bbox="360 699 917 720" data-label="Equation-Block">
+<math display="block">[G_{\alpha\beta}] = -i \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2). \quad (9.4)</math>
+</div>
+<div data-bbox="64 732 917 772" data-label="Text">
+<p>The presence of the discontinuity gives rise to a term <math>[G_{\alpha\beta}] \delta(t_1 - t_2)</math> on differentiation. Hence</p>
+</div>
+<div data-bbox="160 783 917 829" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial t_1} G_{\alpha\beta} = -i \left\langle T \frac{\partial \Psi_\alpha(X_1)}{\partial t_1} \Psi_{\beta}^+(X_2) \right\rangle - i \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2) \delta(t_1 - t_2). \quad (9.5)</math>
+</div>
+<div data-bbox="89 843 917 864" data-label="Text">
+<p>For a system of free particles, the Heisenberg <math>\psi</math> operator satisfies the equation</p>
+</div>
+<div data-bbox="337 871 639 910" data-label="Equation-Block">
+<math display="block">i \frac{\partial \Psi_\alpha}{\partial t} = -\frac{1}{2m} \Delta \Psi_\alpha - \mu \Psi_\alpha;</math>
+</div>
+<div data-bbox="64 927 917 961" data-label="Footnote">
+<p><sup>†</sup> It must be emphasized that the magnitude of the discontinuity does not depend on the interaction of the particles.</p>
+</div>

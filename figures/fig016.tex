@@ -1,0 +1,23 @@
+% Equal-area construction. The two lobes are related by point reflection.
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (0,6.7) node[left] {$H$}--(0,0)--(5.82,0) node[below] {$B$};
+\draw[track] (.36,.57) .. controls (.49,1.15) and (.74,1.82) .. (.9,2.14)
+ --(2.58,2.14) .. controls (2.81,2.6) and (3.03,3.45) .. (3.32,4.04)
+ --(5,4.04) .. controls (5.18,4.42) and (5.38,4.95) .. (5.53,5.4);
+\foreach \x/\y in {1.74/2.14,4.16/4.04}{
+ \begin{scope}[shift={(\x,\y)}]
+ \foreach \s in {-1,1}{
+  \begin{scope}[scale=\s]
+   \def\lobe{(-.84,0) .. controls (-.59,.52) and (-.29,.83) .. (0,0)}
+   \ifdim\x pt<2pt
+    \fill[FieldTeal!12] \lobe--cycle;
+    \fill[pattern=north east lines,pattern color=FieldTeal] \lobe--cycle;
+   \fi
+   \draw[ForceRed,thick,densely dashed] \lobe;
+  \end{scope}}
+ \end{scope}}
+\node[left] at (.9,2.14) {$a$};
+\node[above] at (1.34,2.68) {$b$};
+\node[below] at (2.14,1.6) {$c$};
+\node[right] at (2.58,2.14) {$d$};
+\end{tikzpicture}

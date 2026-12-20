@@ -1,0 +1,56 @@
+<div data-bbox="83 14 114 31" data-label="Page-Header">34</div>
+<div data-bbox="258 14 759 33" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="81 47 937 110" data-label="Text">
+<p>According to the general properties of <math>\psi</math> operators, <math>\hat{\mathcal{U}}</math> decreases (and <math>\hat{\mathcal{U}}^+</math> increases) by one the number of particles in the system. Hence <math>N_n = N_m - 1</math> in the matrix element (8.1), so that</p>
+</div>
+<div data-bbox="347 117 939 137" data-label="Equation-Block">
+<math display="block">\omega_{nm} = E_n(N) - E_m(N+1) + \mu, \quad (8.2)</math>
+</div>
+<div data-bbox="81 143 939 163" data-label="Text">
+<p>where the arguments are the numbers of particles in the corresponding states.</p>
+</div>
+<div data-bbox="81 164 940 373" data-label="Text">
+<p>To determine the dependence on the coordinates, we note that, since the system is homogeneous, a displacement relative to the system through an arbitrary distance <math>\mathbf{r}</math> cannot alter the matrix elements of its <math>\psi</math> operators. This does not mean, however, that the matrix elements are independent of the coordinates. The reason is that the difference between <math>\psi_{nm}(\mathbf{r})</math> and the value <math>\psi_{nm}(0)</math> at some specified point <math>\mathbf{r} = 0</math> is due to two causes: the displacement through <math>\mathbf{r}</math> relative to the system itself, and the movement of the point of observation to a different position, which also changes the phases of the wave functions. In order to exclude this latter change, we shift the system through <math>-\mathbf{r}</math>, i.e. apply to its wave functions the parallel-translation operator</p>
+</div>
+<div data-bbox="411 376 587 399" data-label="Equation-Block">
+<math display="block">\hat{T}(-\mathbf{r}) = e^{-i\mathbf{r} \cdot \hat{\mathbf{P}}},</math>
+</div>
+<div data-bbox="81 408 939 493" data-label="Text">
+<p>where <math>\hat{\mathbf{P}}</math> is the operator of the total momentum of the system; see QM, (15.13). These operations return the point of observation to its original position, but it remains shifted by <math>\mathbf{r}</math> relative to the system. The invariance of the matrix elements under this transformation is expressed by</p>
+</div>
+<div data-bbox="297 500 939 523" data-label="Equation-Block">
+<math display="block">\langle n | \hat{\psi}_\alpha(0) | m \rangle = \langle n | e^{i\mathbf{r} \cdot \hat{\mathbf{P}}} \hat{\psi}_\alpha(\mathbf{r}) e^{-i\mathbf{r} \cdot \hat{\mathbf{P}}} | m \rangle. \quad (8.3)</math>
+</div>
+<div data-bbox="81 532 859 554" data-label="Text">
+<p>If the system has definite momenta <math>\mathbf{P}_n</math> and <math>\mathbf{P}_m</math> in the states <math>n</math> and <math>m</math>, then</p>
+</div>
+<div data-bbox="345 558 732 580" data-label="Equation-Block">
+<math display="block">\langle n | \hat{\psi}_\alpha(0) | m \rangle = e^{i\mathbf{k}_{nm} \cdot \mathbf{r}} \langle n | \hat{\psi}_\alpha(\mathbf{r}) | m \rangle,</math>
+</div>
+<div data-bbox="81 579 166 596" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="307 596 939 644" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \langle n | \hat{\mathcal{U}}_\alpha(t, \mathbf{r}) | m \rangle &amp;= e^{i(\omega_{nm}t - \mathbf{k}_{nm} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha(0) | m \rangle, \\ \langle n | \hat{\mathcal{U}}_\alpha^+(t, \mathbf{r}) | m \rangle &amp;= \langle m | \hat{\mathcal{U}}_\alpha(t, \mathbf{r}) | n \rangle^*, \end{aligned} \right\} \quad (8.4)</math>
+</div>
+<div data-bbox="81 652 317 673" data-label="Text">
+<p>where <math>\mathbf{k}_{nm} = \mathbf{P}_n - \mathbf{P}_m</math>.</p>
+</div>
+<div data-bbox="81 673 939 716" data-label="Text">
+<p>Using these formulae, we can deduce an important expansion of the Green's function in momentum space, which clarifies its physical significance.</p>
+</div>
+<div data-bbox="81 715 939 800" data-label="Text">
+<p>Because of the "discontinuous" definition of the function <math>G(t, \mathbf{r})</math>, in calculating <math>G(\omega, \mathbf{p})</math> we must separate the integral over <math>t</math> in (7.22) into two, from <math>-\infty</math> to 0 and from 0 to <math>\infty</math>. In the second (i.e. when <math>t = t_1 - t_2 &gt; 0</math>), we expand the definition (7.10) by the matrix multiplication rule and find</p>
+</div>
+<div data-bbox="187 807 824 843" data-label="Equation-Block">
+<math display="block">G(t, \mathbf{r}) = \frac{1}{2} i G_{\alpha\alpha} = -\frac{1}{2} i \sum_m \langle 0 | \hat{\mathcal{U}}_\alpha(X_1) | m \rangle \langle m | \hat{\mathcal{U}}_\alpha^+(X_2) | 0 \rangle,</math>
+</div>
+<div data-bbox="81 850 939 891" data-label="Text">
+<p>with summation over all quantum states of the system. Substituting (8.4) and noting that <math>\mathbf{P}_0 = 0</math> in the ground state, we have</p>
+</div>
+<div data-bbox="269 897 939 930" data-label="Equation-Block">
+<math display="block">G(t, \mathbf{r}) = -\frac{1}{2} i \sum_m |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2 e^{i(\omega_{0m}t + \mathbf{P}_m \cdot \mathbf{r})}, \quad (8.5)</math>
+</div>
+<div data-bbox="81 934 469 955" data-label="Text">
+<p>where <math>\omega_{0m} = E_0(N) - E_m(N+1) + \mu</math>.</p>
+</div>

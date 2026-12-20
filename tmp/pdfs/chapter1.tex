@@ -304,3 +304,184 @@ The function on the left decreases from infinity to zero when $s$ varies from 1 
 
 When $F_0 \rightarrow 0$, (4.15) shows that $s$ tends to unity:
 \[s-1 \approx \frac{2}{e^2} e^{-2/F_0}.\tag{4.16}\]
+% Source PDF 28
+\origpage{18}%
+This case has more general significance than (4.15) (in which it is assumed that $F$ is a constant $\equiv F_0$): it corresponds to zero sound in an almost ideal Fermi gas for any function $F(\theta)$. An almost ideal gas has $F(\theta)$ small in magnitude. It is seen from (4.12) that $s$ is then close to 1, and $\nu$ is appreciably different from zero only for small angles $\theta$. Hence, considering only the range of small angles, we can replace $F(\theta)$ on the right of (4.12) by its value when $\theta = 0$ (which corresponds to $\theta = \theta' = 0$). We then return to (4.14) and (4.16), with the constant $F_0$ replaced by $F(0)$.\fn{Vibrations corresponding to zero sound in a slightly non-ideal Fermi gas were first discussed by Yu. L. Klimontovich and V. P. Silin (1952).} In a slightly non-ideal gas, the velocity of zero sound exceeds that of ordinary sound by a factor $\sqrt{3}$: for the former $u_0 \approx v_F$, and for the latter (2.17) gives (with $F$ neglected and $m \approx m^*$) $u^2 \approx \approx p_F^2/3m^*^2 = v_F^2/3$.
+
+In the general case of an arbitrary function $F(\theta)$, the solution of (4.12) is not unique. The equation, in principle, allows the existence of various types of zero sound differing in the angular dependence of the amplitude $\nu(\theta, \phi)$ and propagated at various velocities. As well as the axially symmetrical solutions $\nu(\theta)$, there can also exist asymmetric solutions in which $\nu$ contains azimuthal factors $e^{\pm im\phi}$ with integral $m$ (see Problem). For all such solutions, the integral $\int \nu \dd o = 0$, i.e.~the volume within the Fermi surface is fixed. This means that the vibrations do not alter the density of the liquid.
+
+The possibility of wave propagation in a Fermi liquid at absolute zero implies that its energy spectrum may contain a branch corresponding to elementary excitations with momentum $\mathbf{p} = \hbar\mathbf{k}$ and energy $\epsilon = \hbar\omega = u_0p$, which are ``quanta of zero sound''. The fact that zero sound (with any $\mathbf{k}$) can have an arbitrary (small) intensity means, in terms of the elementary excitations, that these can occupy their quantum states in any numbers; that is, they obey Bose statistics and form what is called the \emph{Bose branch} of the spectrum of the Fermi liquid. It must be stressed, however, that in the Landau theory it would be improper to apply the corrections, corresponding to this branch, to the thermodynamic quantities for the Fermi liquid, since these contain higher powers of the temperature ($T^3$ in the specific heat) than even the first corrections to the approximate theory given above.
+
+The problem of the absorption of zero sound requires a consideration of the collisions of quasi-particles, and is outside the scope of this book.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the velocity of propagation of asymmetric waves of zero sound when $F = F_0 + F_1 \cos \theta$.
+
+\solution When
+\[F = F_0 + F_1[\cos \theta \cos \theta' + \sin \theta \sin \theta' \cos(\phi' - \phi)],\]
+% Source PDF 29
+\origpage{19}%
+there can exist solutions with $\nu \propto e^{\pm \ii \phi}$: putting $\nu = f(\theta)\e^{\ii \phi}$, substituting in (4.12) and integrating over $\phi'$, we obtain
+\[(s - \cos \theta)f = \frac{1}{4} F_1 \cos \theta \sin \theta \int_0^\pi \sin^2 \theta' f(\theta') \dd \theta'.\]
+Hence
+\[\nu = \text{constant} \times \frac{\sin \theta \cos \theta}{s - \cos \theta} \e^{\ii \phi}.\]
+Substituting this expression back into the equation, we get
+\[\int_0^\pi \frac{\sin^3 \theta \cos \theta}{s - \cos \theta} \dd \theta = 4/F_1,\]
+which gives the dependence of the velocity of propagation on $F_1$. The integral on the left is a monotonically decreasing function of $s$. Its greatest value therefore occurs when $s = 1$. Calculating the integral for $s = 1$, we find that an asymmetric wave of the type considered can be propagated if $F_1 > 6$.\fn{For liquid $\text{He}^3$, $F_0$ and $F_1$ can be calculated from the known values of $m^*$ and $u^2$ by means of (2.12) and (2.17): $F_0 = 10.8$, $F_1 = 6.3$ (at zero pressure).}
+
+\section{Spin waves in a Fermi liquid}
+
+As well as the spin-independent solutions $\nu(\mathbf{n})$ considered in \S{}4, (4.10) has solutions of the form
+\[\hat{\nu} = \sigma \cdot \mu(\mathbf{n}),\tag{5.1}\]
+in which the variation of the quasi-particle distribution function depends on the spin component. These may be called \emph{spin waves}.
+
+Substituting (5.1) in (4.10), again taking $\hat{f}$ in the form (2.4), and noting that $\text{tr}' \sigma'(\sigma \cdot \sigma') = 2\sigma$, we get (after cancelling $\sigma$)
+\[(s - \cos \theta) \mu(\theta, \phi) = \cos \theta \int G(\theta) \mu(\theta', \phi') \dd \theta' / 4\pi.\tag{5.2}\]
+Thus, for each component of the vector $\mu$, we get an equation that differs from (4.12) only in that $F$ is replaced by $G$. Hence the subsequent calculations in \S{}4 are applicable to spin waves also.\fn{In liquid $\text{He}^3$, $G_0 = \bar{G}(\theta) < 0$; see the second footnote to \S{}3. Such waves therefore cannot be propagated in it.}
+
+Spin waves of another kind can be propagated in a Fermi liquid when a magnetic field is present (V. P. Silin 1958). Here we shall consider only vibrations with $\mathbf{k} = 0$, in which $\delta\theta$ is independent of the coordinates.
+
+When a magnetic field $\mathbf{H}$ is present, even the quasi-particle energy and distribution function ``unperturbed'' by the vibrations are spin-dependent. These dependences are interrelated, and are given by (see \S{}3)
+\[\hat{\epsilon}_0 = \epsilon_0(\mathbf{p}) - \beta_1 \sigma \cdot \mathbf{H}, \quad \beta_1 = \beta/(1 + \bar{G}),\tag{5.3}\]
+\[\begin{aligned} \hat{n}_0 &= n_0(\mathbf{p}) - (\dd n_0/\dd \epsilon) \beta_1 \sigma \cdot \mathbf{H} \\ &= n_0(\mathbf{p}) + \delta(\epsilon - \epsilon_F) \beta_1 \sigma \cdot \mathbf{H}, \end{aligned}\tag{5.4}\]
+% Source PDF 30
+\origpage{20}%
+where $\varepsilon_0(\mathbf{p})$ is the energy in the absence of the field; the suffix 0 again indicates that these expressions relate to the equilibrium liquid.
+
+We again seek the small variable part of the distribution function in the wave in the form
+\[\delta\hat{n} = \delta(\varepsilon - \varepsilon_F) \sigma \cdot \mu(\mathbf{n}) \e^{-\ii \omega t}.\]
+The corresponding change in the quasi-particle energy is
+\[\delta\hat{\varepsilon} = \sigma \cdot \int \mu(\mathbf{n}') G(\theta) \frac{\dd o'}{4\pi} \e^{-\ii \omega t}.\]
+In the transport equation, we must now take into account the term (4.4) containing the commutator $[\hat{\varepsilon}, \hat{n}]$; for distributions independent of the coordinates, it becomes
+\[\frac{\partial \delta\hat{n}}{\partial t} + \frac{i}{\hbar} [\hat{\varepsilon}, \hat{n}] = 0.\tag{5.5}\]
+As far as terms linear in $\delta\hat{n}$ we have
+\[[\hat{\varepsilon}, \hat{n}] = -\beta_1 [\sigma \cdot \mathbf{H}, \delta\hat{n}] + \beta_1 \delta(\varepsilon - \varepsilon_F) [\delta\hat{\varepsilon}, \sigma \cdot \mathbf{H}].\]
+The commutators are given by the formula
+\[[\sigma \cdot \mathbf{a}, \sigma \cdot \mathbf{b}] = 2i\sigma \cdot \mathbf{a} \times \mathbf{b},\]
+where $\mathbf{a}$ and $\mathbf{b}$ are any vectors; see QM (55.10). The transport equation thus becomes
+\[\ii \omega\mu(\mathbf{n}) = (2\beta_1/\hbar) \mathbf{H} \times \rho(\mathbf{n}),\tag{5.6}\]
+where
+\[\rho(\mathbf{n}) = \mu(\mathbf{n}) + \int \mu(\mathbf{n}') G(\theta) \dd o'/4\pi.\tag{5.7}\]
+In the general case, the solution of (5.6) can be expanded as a series of spherical harmonics $Y_{lm}(\theta, \phi)$, with the polar axis along $\mathbf{H}$. Each term in the expansion represents a particular type of vibration with its frequency $\omega_{lm}$.
+
+The first frequency $\omega_{00}$ corresponds to vibrations with $\mu = \text{constant}$; then $\rho = \mu(1 + \bar{G})$, and (5.6) becomes
+\[\ii \omega_{00}\mu = (2\beta/\hbar) \mathbf{H} \times \mu;\]
+the vibrations are transverse to the field ($\mu \perp \mathbf{H}$). Writing the equation in components in the plane perpendicular to $\mathbf{H}$ and taking the determinant, we find the frequency
+\[\omega_{00} = 2\beta H/\hbar.\tag{5.8}\]
+Here $\beta$ is the magnetic moment of a particle (actual) in the liquid. Thus $\omega_{00}$ is independent of the specific properties of the liquid. The values of all the other frequencies $\omega_{lm}$, however, depend on the specific form of the function $G(\theta)$.
+
+% Source PDF 31
+\origpage{21}%
+\section{A degenerate almost ideal Fermi gas with repulsion between the particles}
+
+The problem of the thermodynamic properties of an ``almost ideal'' degenerate gas has no direct physical significance, since the gases that actually exist in Nature condense at temperatures near absolute zero. Nevertheless, in view of the considerable methodological interest of this problem, there is value in discussing it for a hypothetical model of a gas whose particles interact in such a way that the gas cannot condense.
+
+The condition for the gas to be almost ideal is that the range $r_0$ of the molecular forces be small compared with the mean distance $l \sim (V/N)^{1/3}$ between the particles. As well as the condition $r_0 \ll l$, the inequality
+\[pr_0/\hbar \ll 1\tag{6.1}\]
+is valid for the particle momenta $p$: in a degenerate Fermi gas, the limiting momentum $p_F$ is estimated from (1.1), which gives $p_F/\hbar \sim (N/V)^{1/3} \ll 1/r_0$.
+
+We shall consider here only a pair interaction between particles, and assume for simplicity that the interaction $U(r)$ is independent of the particle spins. Our aim is to calculate the leading terms in the expansion of the thermodynamic quantities in powers of the ratio $r_0/l$, by means of quantum-mechanical perturbation theory. The difficulty is that, because of the rapid increase of the interaction energy at small distances between the particles, perturbation theory (the ``Born approximation'') is in fact not applicable to particle collisions. This difficulty can, however, be circumvented in the following way.
+
+In the limiting case of ``slow'' collisions (as for instance when the condition (6.1) holds), the mutual scattering amplitude of particles with mass $m$ tends to a constant limit $-a$, which in the Born approximation (see QM, (126.13)) is
+\[-a = -mU_0/4\pi\hbar^2, \quad U_0 = \int U(r) \dd^3x;\tag{6.2}\]
+this limit corresponds to the $s$ state of the pair of particles (with spin $\frac{1}{2}$). The constant $a$ is called the \emph{scattering length}.\fn{The expression (6.2) takes no account of the quantum-mechanical identity of the particles. In the limit of slow collisions of identical spin-$\frac{1}{2}$ particles, scattering occurs only for anti-parallel spins, and the differential cross-section for scattering into the solid angle $\dd o$ (in the centre-of-mass system) is $\dd \sigma = 4a^2 \dd o$; the total cross-section is obtained by integrating $\dd o$ over a hemisphere, and is $\sigma = 8\pi a^2$ (see QM, \S{}137).} Since this quantity entirely determines the properties of the collisions, it must also determine the thermodynamic properties of the gas.
+
+This leads to the possibility of applying a procedure known as \emph{renormalization}. We formally replace the true energy $U(r)$ by a different function having the same value of $a$ but such that perturbation theory can be used. So long as (i.e.~in an approximation such that) the final result of the calculations contains $U$ only in the scattering amplitude, it will be the same as the result that would be given by the actual interaction.
+
+% Source PDF 32
+\origpage{22}%
+The range of the actual interaction is in general the same in order of magnitude as the scattering length $a$. For the fictitious field $U(r)$ which serves an auxiliary purpose, the condition for the Born approximation to be valid is $a \ll r_0$. The actual small expansion parameter in this theory is, of course, $ap_F/\hbar$.
+
+We shall need the relation between $U_0$ and $a$ not only in the first approximation (6.2), but also in the second Born approximation. To find this, we recall that, if the transition probability of the system under the action of a constant perturbation $\mathcal{V}$ is given in the first approximation by the matrix element $V_{00}$, then in the second approximation $V_{00}$ is replaced by
+\[V_{00} + \sum' \frac{V_{0n}V_{n0}}{E_0 - E_n},\]
+where the summation is over the states (with $n \neq 0$) of the unperturbed system (see QM, \S{}43). In the present case we have a system of two colliding particles, and the perturbation is their interaction $U(r)$. The perturbation matrix elements for transitions in which the particle momenta $\mathbf{p}_1$ and $\mathbf{p}_2$ become $\mathbf{p}'_1$ and $\mathbf{p}'_2$ (with $\mathbf{p}_1 + \mathbf{p}_2 = \mathbf{p}'_1 + \mathbf{p}'_2$) are
+\[\langle \mathbf{p}'_1 \alpha_1, \mathbf{p}'_2 \alpha_2 | U | \mathbf{p}_1 \alpha_1, \mathbf{p}_2 \alpha_2 \rangle = \frac{1}{V} \int U(r) \e^{-\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \dd^3x,\tag{6.3}\]
+where $\mathbf{p} = \mathbf{p}'_2 - \mathbf{p}_2 = -(\mathbf{p}'_1 - \mathbf{p}_1)$; since the interaction is independent of the spins, the particle spin components $\alpha_1$ and $\alpha_2$ are unaltered by the collision. The matrix element for zero momenta $U_0/V$ plays the role of $V_{00}$. Thus, in changing from the first to the second approximation, we must replace $U_0$ by
+\[U_0 + \frac{1}{V} \sum_{\mathbf{p}'_i} \left[ \frac{p_1^2 + p_2^2 - p_1'^2 - p_2'^2}{2m} \right]^{-1} | \int U \e^{-\ii \mathbf{p} \cdot \mathbf{r}/\hbar} \dd^3x |^2;\]
+the summation is for given $\mathbf{p}_1$ and $\mathbf{p}_2$, over $\mathbf{p}'_i \neq \mathbf{p}_1, \mathbf{p}_2$. Since in our case the particle momenta are assumed small, in all the important terms in the sum we can replace the matrix elements by their values at $p = 0$. We then get the following expression for the scattering length:\fn{In all the intermediate formulae we write the sums over discrete values of the particle momenta with the particles in a finite volume $V$; in the final calculation the summation is replaced, as usual, by integration over $V \dd^3p/(2\pi\hbar)^3$.}
+\[a = \frac{m}{4\pi\hbar^2} \left[ U_0 + \frac{U_0^2}{V} \sum_{\mathbf{p}'_i} \frac{2m}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2} \right].\tag{6.4}\]
+Hence, with the same accuracy,
+\[U_0 = \frac{4\pi\hbar^2 a}{m} \left[ 1 - \frac{4\pi\hbar^2 a}{mV} \sum_{\mathbf{p}'_i} \frac{2m}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2} \right].\tag{6.5}\]
+% Source PDF 33
+\origpage{23}%
+The divergence of the sum in (6.4) for large $\mathbf{p}'_1$ and $\mathbf{p}'_2$ is due to the replacement of all matrix elements by constants and is not important, since, when this expression is later used to calculate the energy of the system, a convergent expression is still obtained, in which large momenta are not significant. We take $a$ to be the scattering length of slow particles, which is independent of their energy. Formula (6.4) seems at first sight to depend on the momenta $\mathbf{p}_1$ and $\mathbf{p}_2$, but in fact this dependence is restricted to the imaginary part of the scattering amplitude (which exists when the method of summation is appropriately defined; cf.~QM, (130.9)), which need not be considered, since we know that the final result will be real. This topic will be resumed in \S{}21.
+
+In the present section, we shall consider the model of a Fermi gas with a repulsive interaction between the particles; for such an interaction, $a > 0$. In this case, the gas has an energy spectrum of the Fermi type described in \S{}\S{}1 and 2.
+
+The Hamiltonian of a system of particles (with spin $\frac{1}{2}$) having a pair interaction is, in the second quantization method,
+\[H = \sum_{\mathbf{p}, \alpha} \frac{p^2}{2m} \hat{a}_{\mathbf{p}\alpha}^+ \hat{a}_{\mathbf{p}\alpha} + \frac{1}{2} \sum \langle \mathbf{p}'_1 \alpha_1, \mathbf{p}'_2 \alpha_2 | U | \mathbf{p}_1 \alpha_1, \mathbf{p}_2 \alpha_2 \rangle \hat{a}_{\mathbf{p}'_1 \alpha_1}^+ \hat{a}_{\mathbf{p}'_2 \alpha_2}^+ \hat{a}_{\mathbf{p}_2 \alpha_2} \hat{a}_{\mathbf{p}_1 \alpha_1};\tag{6.6}\]
+see QM, \S{}64. Here $\hat{a}_{\mathbf{p}\alpha}^+$ and $\hat{a}_{\mathbf{p}\alpha}$ are creation and annihilation operators for a free particle with momentum $\mathbf{p}$ and spin component $\alpha$ ($= \pm \frac{1}{2}$). The first term in (6.6) corresponds to the kinetic energy of the particles, and the second term to their potential energy; in the latter, the summation is over all values of the momenta and spin components, subject to the conservation of momentum in the collisions.
+
+In accordance with the assumption that the particle momenta are small, we again replace the matrix elements in (6.6) by their values for zero momenta: $\langle 0\alpha_1, 0\alpha_2 | U | 0\alpha_1, 0\alpha_2 \rangle = U_0 / V$. Next we note that, since the operators $\hat{a}_{\mathbf{p}_1 \alpha_1}$ and $\hat{a}_{\mathbf{p}_2 \alpha_2}$ anticommute in Fermi statistics, their product is antisymmetrical with respect to the interchange of suffixes; the same applies to the products $\hat{a}_{\mathbf{p}'_1 \alpha_1}^+ \hat{a}_{\mathbf{p}'_2 \alpha_2}^+$. In consequence, all terms cancel in the second sum in (6.6) that contain pairs of equal suffixes $\alpha_1, \alpha_2$ (physically, this occurs because of the fact already mentioned that, in the limit of slow collisions, only particles with opposite spins can scatter each other).
+
+The Hamiltonian of the system thus becomes
+\[H = \sum_{\mathbf{p}, \alpha} \frac{p^2}{2m} \hat{a}_{\mathbf{p}\alpha}^+ \hat{a}_{\mathbf{p}\alpha} + \frac{U_0}{V} \sum_{\mathbf{p}_1, \mathbf{p}_2, \mathbf{p}'_1} \hat{a}_{1+}^+ \hat{a}_{2-}^+ \hat{a}_{2-} \hat{a}_{1+},\tag{6.7}\]
+where $\hat{a}_{1+} \equiv \hat{a}_{\mathbf{p}_1+}$, $\hat{a}_{1+}^+ \equiv \hat{a}_{\mathbf{p}'_1+}$, etc., and the suffixes + and - here and henceforward replace + $\frac{1}{2}$ and - $\frac{1}{2}$.
+
+The eigenvalues of this Hamiltonian are calculated by ordinary perturbation theory; the second term in (6.6) is treated as a small correction to the first
+% Source PDF 34
+\origpage{24}%
+term. The first term is diagonal, and its eigenvalues are
+\[E^{(0)} = \sum_{\mathbf{p}, \alpha} (p^2/2m) n_{\mathbf{p}, \alpha},\tag{6.8}\]
+where $n_{\mathbf{p}, \alpha}$ are the occupation numbers of the states $\mathbf{p}, \alpha$.\fn{By assuming that the particles have definite values of the spin component, we assume that the statistical matrix $n_{\alpha\beta}(\mathbf{p})$ is also reduced to diagonal form; the functions $n_{\alpha}(\mathbf{p})$ with $\alpha = \pm \frac{1}{2}$ are then its diagonal elements.}
+
+The first-order correction is given by the diagonal matrix elements of the interaction energy:
+\[E_1^{(1)} = \frac{U_0}{V} \sum_{\mathbf{p}_1, \mathbf{p}_2} n_{1+n_{2-}},\tag{6.9}\]
+where $n_{1+} \equiv n_{\mathbf{p}_1+}$ etc.
+
+To find the second-order correction, we use the known formula of perturbation theory,
+\[E_n^{(2)} = \sum_m' \frac{|V_{nm}|^2}{E_n - E_m},\]
+where the suffixes $n$ and $m$ label the states of the unperturbed system. A simple calculation (with the known matrix elements of the operators $\hat{a}_{\mathbf{p}, \alpha}$ and $\hat{a}_{\mathbf{p}, \alpha}^\dagger$) gives
+\[\frac{U_0^2}{V^2} \sum_{\mathbf{p}_1, \mathbf{p}_2, \mathbf{p}'_1} \frac{n_{1+n_{2-}}(1-n'_{1+})(1-n'_{2-})}{(p_1^2 + p_2^2 - p_1'^2 - p_2'^2)/2m}.\tag{6.10}\]
+The structure of this expression is very clear: the squared matrix element of the transition $\mathbf{p}_1, \mathbf{p}_2 \rightarrow \mathbf{p}'_1, \mathbf{p}'_2$ is proportional to the occupation numbers of the states $\mathbf{p}_1, \mathbf{p}_2$, and to the numbers of unoccupied positions in the states $\mathbf{p}'_1, \mathbf{p}'_2$.
+
+The integral $U_0$ in (6.9) and (6.10) must be expressed in terms of a real physical quantity, the scattering amplitude $-a$. In the second-order terms this can be done from (6.2); in the first-order terms, the more exact formula (6.5) is needed. After these substitutions, we find as the correction of the first order in $a$
+\[E^{(1)} = \frac{g}{V} \sum_{\mathbf{p}_1, \mathbf{p}_2} n_{1+n_{2-}}\tag{6.11}\]
+and as the second-order correction
+\[E^{(2)} = \frac{2mg^2}{V^2} \sum_{\mathbf{p}_1, \mathbf{p}_2, \mathbf{p}'_1} \frac{n_{1+n_{2-}}[(1-n'_{1+})(1-n'_{2-})-1]}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2};\]
+for brevity, we use in the intermediate formulae the ``coupling constant'' of the gas particles\fn{After the renormalization of the scattering amplitude, this quantity is no longer equal to the constant $U_0$ in (6.2).} $g = 4\pi\hbar^2 a/m$. In expanding the expression in the numerator,
+% Source PDF 35
+\origpage{25}%
+we note that the terms with products of four $n$ cancel, because their numerators are symmetrical and their denominators antisymmetrical with respect to the interchange of $\mathbf{p}_1$, $\mathbf{p}_2$ and $\mathbf{p}'_1$, $\mathbf{p}'_2$; and the summation over these variables is symmetrical. The final result is
+\[E^{(2)} = -\frac{2mg^2}{V^2} \sum_{\mathbf{p}_1, \mathbf{p}_2, \mathbf{p}'_1} \frac{n_{1+n_2-}(n'_{1+}+n'_{2-})}{p_1^2+p_2^2-p_1'^2-p_2'^2}.\tag{6.12}\]
+This sum (in which all the $n_{\mathbf{p}_\alpha} \rightarrow 0$ as $\mathbf{p} \rightarrow \infty$) is convergent.
+
+From these formulae we can calculate, first of all, the energy of the ground state. To do so, we must put all the $n_{\mathbf{p}_\alpha}$ equal to unity within the Fermi sphere ($p < p_F = \hbar(3\pi^2 N/V)^{1/3}$) and zero outside. Here it should be noted that, although in the original Hamiltonian the eigenvalues of the operator products $\hat{a}_{\mathbf{p}_\alpha}^+ \hat{a}_{\mathbf{p}_\alpha}$ give the occupation numbers of the states of the gas particles themselves, after diagonalizing the Hamiltonian by means of perturbation theory we are concerned with the quasi-particle distribution function (denoted, as in previous sections, by $n_{\mathbf{p}_\alpha}$).
+
+Since $\sum n_{\mathbf{p}_+} = \sum n_{\mathbf{p}_-} = \frac{1}{2}N$, we find from (6.11) the first-order correction
+\[E_0^{(1)} = gN^2/4V.\]
+In (6.12) we replace the summation over three momenta, together with the condition $\mathbf{p}_1 + \mathbf{p}_2 = \mathbf{p}'_1 + \mathbf{p}'_2$, by integration over
+\[\frac{V^3}{(2\pi\hbar)^9} \delta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'_1 - \mathbf{p}'_2) \dd^3p_1 \dd^3p_2 \dd^3p'_1 \dd p'_2,\]
+so that
+\[E_0^{(2)} = -\frac{4mg^2V}{(2\pi\hbar)^9} \int \frac{\delta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'_1 - \mathbf{p}'_2)}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2} \dd^3p_1 \dd^3p_2 \dd^3p'_1 \dd^3p'_2,\]
+the integration being taken over the range $p_1, p_2, p'_1 \leq p_F$. The calculation of the integral\fn{In practice, it is simpler to proceed in a different order, beginning with the calculation of the function $f$ (see below).} gives the following final result for the energy of the ground state:
+\[E_0 = N \frac{3p_F^2}{10m} \left[ 1 + \frac{10}{9\pi} \frac{p_F a}{\hbar} + \frac{4(11-2\log 2)}{21\pi^2} \left( \frac{p_F a}{\hbar} \right)^2 \right],\tag{6.13}\]
+where the coefficient of the square bracket is the energy of an ideal Fermi gas (K. Huang and C. N. Yang 1957).
+
+The chemical potential of the gas at absolute zero is given by the derivative $\mu = (\partial E_0 / \partial N)_V$. Expressed in terms of the limiting momentum $p_F$, it is
+\[\mu = \frac{p_F^2}{2m} \left[ 1 + \frac{4}{3\pi} \frac{p_F a}{\hbar} + \frac{4(11-2\log 2)}{15\pi^2} \left( \frac{p_F a}{\hbar} \right)^2 \right].\tag{6.14}\]
+% Source PDF 36
+\origpage{26}%
+According to the general ideas of the Landau theory, the spectrum of elementary excitations $\epsilon(\mathbf{p})$ and the quasi-particle interaction function $f_{\alpha\alpha'}(\mathbf{p}, \mathbf{p}')$ are determined by the first and second variations of the total energy with respect to the quasi-particle distribution function.\fn{The matrix $f_{\alpha\alpha'}(\mathbf{p}, \mathbf{p}')$ in this section is made up of the elements of the matrix $f_{\alpha\gamma, \beta\delta}(\mathbf{p}, \mathbf{p}')$ that are diagonal in two pairs of suffixes $(\alpha, \beta$ and $\gamma, \delta)$.} If $E$ is written as a discrete sum over $\mathbf{p}$ and $\alpha$, we have by definition
+\[\delta E = \sum_{\mathbf{p}, \alpha} \epsilon_{\alpha}(\mathbf{p}) \delta n_{\mathbf{p}\alpha} + \frac{1}{2V} \sum_{\mathbf{p}, \alpha, \mathbf{p}', \alpha'} f_{\alpha\alpha'}(\mathbf{p}, \mathbf{p}') \delta n_{\mathbf{p}\alpha} \delta n_{\mathbf{p}'\alpha'},\tag{6.15}\]
+(after differentiation of the energy, $n_{\mathbf{p}\alpha}$ is to be replaced by unity within the Fermi sphere and zero outside). There is, however, no need to calculate in this way the effective mass $m^*$ of the quasi-particles, since it can be found more simply (see below).
+
+To calculate the function $f_{\alpha\alpha'}(\mathbf{p}, \mathbf{p}')$ (on the Fermi surface), we twice differentiate the sum of the expressions (6.11) and (6.12), and then put $p = p' = p_F$. After making this simple calculation and changing from summation to integration, we have
+\[\begin{aligned} f_{+-}(\mathbf{p}, \mathbf{p}') &= g - \frac{4mg^2}{(2\pi\hbar)^3} \int \left\{ \frac{\delta(\mathbf{p} + \mathbf{p}' - \mathbf{p}_1 - \mathbf{p}_2)}{2p_F^2 - p_1^2 - p_2^2} \right. \\ &\quad \left. + \frac{\delta(\mathbf{p} + \mathbf{p}_1 - \mathbf{p}' - \mathbf{p}_2) + \delta(\mathbf{p}' + \mathbf{p}_1 - \mathbf{p} - \mathbf{p}_2)}{2(p_1^2 - p_2^2)} \right\} \dd^3p_1 \dd^3p_2, \end{aligned}\]
+\[\begin{aligned} f_{++}(\mathbf{p}, \mathbf{p}') &= f_{--}(\mathbf{p}, \mathbf{p}') \\ &= \frac{2mg^2}{(2\pi\hbar)^3} \int \frac{\delta(\mathbf{p} + \mathbf{p}_1 - \mathbf{p}' - \mathbf{p}_2) + \delta(\mathbf{p}' + \mathbf{p}_1 - \mathbf{p} - \mathbf{p}_2)}{p_1^2 - p_2^2} \dd^3p_1 \dd^3p_2. \end{aligned}\]
+The integration in these formulae is comparatively simple, because of the lower multiplicity of the integrals.
+
+The final result is to be put in the form (2.4), which is independent of the choice of the spin quantization axis. In this form it is
+\[\begin{aligned} f_{\alpha\gamma, \beta\delta} &= \frac{2\pi\alpha\hbar^2}{m} \left\{ \left[ 1 + \frac{2ap_F}{\pi\hbar} \left( 2 + \frac{\cos \theta}{2 \sin \frac{1}{2} \theta} \log \frac{1 + \sin \frac{1}{2} \theta}{1 - \sin \frac{1}{2} \theta} \right) \right] \delta_{\alpha\beta} \delta_{\gamma\delta} \right. \\ &\quad \left. - \left[ 1 + \frac{2ap_F}{\pi\hbar^2} \left( 1 - \frac{1}{2} \sin \frac{1}{2} \theta \log \frac{1 + \sin \frac{1}{2} \theta}{1 - \sin \frac{1}{2} \theta} \right) \right] \sigma_{\alpha\beta} \cdot \sigma_{\gamma\delta} \right\}, \quad (6.16) \end{aligned}\]
+where $\theta$ is the angle between the vectors $\mathbf{p}_F$ and $\mathbf{p}'_F$ (A. A. Abrikosov and I. M. Khalatnikov 1957).\fn{The function (6.16) becomes logarithmically infinite at $\theta = \pi$. This is because of the approximations made. A more exact analysis shows that, although $\theta = \pi$ is indeed a singularity of the function, the latter is zero there, not infinite; see the third footnote to \S{}54. The invalidity of (6.16) near $\theta = \pi$ is unimportant in subsequent applications, which involve integrals convergent at this point.}
+
+% Source PDF 37
+\origpage{27}%
+The effective mass of the quasi-particles is found from this by integration as in (2.12):
+\[\frac{m^*}{m} = 1 + \frac{8}{15\pi^2} (7 \log 2 - 1) \left( \frac{ap_F}{\hbar} \right)^2.\tag{6.17}\]
+Formula (2.17) gives the velocity of sound in the gas:
+\[u^2 = \frac{p_F^2}{3m^2} \left[ 1 + \frac{2}{\pi} \frac{ap_F}{\hbar} + \frac{8(11 - 2 \log 2)}{15\pi^2} \left( \frac{ap_F}{\hbar} \right)^2 \right].\tag{6.18}\]
+Then, integrating $u^2 m/N$ (expressed in terms of $N/V$ instead of $p_F$) with respect to $N$, we find from (2.13) the chemical potential of the gas, and a further integration with respect to $N$ gives the expression (6.13) for the energy of the ground state.
+
+Formula (6.13) represents the first terms in an expansion of the gas energy in powers of the ``gaseousness parameter'' $\eta = p_F a/\hbar \sim a(N/V)^{1/3}$. By similar but considerably more laborious calculations, we could derive some further terms in the expansion. The reason is that, in a Fermi gas, triple collisions contribute to the energy only in a fairly high approximation. Of three colliding particles, at least two have the same spin component; the coordinate wave function of the system must then be antisymmetric with respect to these two particles. Thus the orbital angular momentum of the relative motion of these particles is at least 1 ($p$ state). The corresponding wave function contains an extra power of $p/\hbar$ in comparison with the $s$-state wave function (see QM, \S{}33), and therefore the probability of such a collision contains an extra factor $p^2$, i.e.~is reduced by a factor $\sim (pa/\hbar)^2 \sim \eta^2$ in comparison with that of a ``head-on'' collision of particles not obeying the Pauli principle. In consequence, triple collisions contribute to the energy only in terms containing the volume as $V^{-2}V^{-2/3}$. In other words, all terms in the expansion of the energy up to those of order $N(p_F^2/m)\eta^5$ inclusive, i.e.~three more beyond those shown in (6.13), are expressed in terms of the characteristics of pair collisions only. However, these characteristics will include not only the amplitude of $s$-wave scattering for slow collisions, as in (6.13), but also its derivatives with respect to the energy, and the amplitude of $p$-wave scattering.

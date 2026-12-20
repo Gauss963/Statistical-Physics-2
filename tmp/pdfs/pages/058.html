@@ -1,0 +1,62 @@
+<div data-bbox="78 16 110 32" data-label="Page-Header">48</div>
+<div data-bbox="266 16 764 34" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="78 50 753 69" data-label="Text">
+<p>For greater compactness in the formulae, we use the notation</p>
+</div>
+<div data-bbox="321 82 933 102" data-label="Equation-Block">
+<math display="block">U(X_1 - X_2) = U(\mathbf{r}_1 - \mathbf{r}_2) \delta(t_1 - t_2). \quad (13.4)</math>
+</div>
+<div data-bbox="78 108 146 127" data-label="Text">
+<p>Then<sup>†</sup></p>
+</div>
+<div data-bbox="229 125 777 150" data-label="Equation-Block">
+<math display="block">iG_{12}^{(1)} = -\frac{1}{2}i \int \langle T\hat{\Psi}_1\hat{\Psi}_2^+\hat{\Psi}_3^+\hat{\Psi}_4^+\hat{\Psi}_3^+ \rangle U_{34} d^4X_3 d^4X_4,</math>
+</div>
+<div data-bbox="78 165 298 183" data-label="Text">
+<p>where <math>d^4X = dt d^3x</math>.</p>
+</div>
+<div data-bbox="78 186 931 225" data-label="Text">
+<p>In order to average by Wick's theorem, we write out the operators separately and show all the relevant contractions:</p>
+</div>
+<div data-bbox="134 235 870 313" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle \Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_4 \Psi_3 \rangle &amp;\rightarrow \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} + \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_4}_{+} + \\ &amp;+ \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} + \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} \end{aligned}</math>
+</div>
+<div data-bbox="76 319 931 407" data-label="Text">
+<p>The terms containing contractions <math>\widehat{\Psi_1 \Psi_2^+}</math> have been omitted in accordance with the previous discussion. The operators contracted in pairs (joined by the loops) are to be interchanged so as to be adjacent. For instance, the first term written above denotes the product</p>
+</div>
+<div data-bbox="335 418 671 441" data-label="Equation-Block">
+<math display="block">\langle T\hat{\Psi}_1\hat{\Psi}_3^+ \rangle \langle T\hat{\Psi}_2^+\hat{\Psi}_4^+ \rangle \langle T\hat{\Psi}_4^+\hat{\Psi}_3^+ \rangle,</math>
+</div>
+<div data-bbox="76 448 278 466" data-label="Text">
+<p>and the last one is</p>
+</div>
+<div data-bbox="327 472 666 494" data-label="Equation-Block">
+<math display="block">-\langle T\hat{\Psi}_1\hat{\Psi}_4^+ \rangle \langle T\hat{\Psi}_2^+\hat{\Psi}_4^+ \rangle \langle \hat{\Psi}_3^+\hat{\Psi}_3^+ \rangle.</math>
+</div>
+<div data-bbox="74 514 930 555" data-label="Text">
+<p>The contractions of products of <math>\psi</math> operators with different arguments are replaced according to</p>
+</div>
+<div data-bbox="216 569 750 595" data-label="Equation-Block">
+<math display="block">\widehat{\Psi_1 \Psi_3^+} \equiv \langle T\hat{\Psi}_1\hat{\Psi}_3^+ \rangle = iG_{13}^0, \quad \widehat{\Psi_2^+ \Psi_4^+} = -iG_{24}^0, \text{ etc.}</math>
+</div>
+<div data-bbox="74 613 930 677" data-label="Text">
+<p>Those of <math>\psi</math> operators with the same argument represent the spatial number density of particles in an ideal gas (denoted by <math>n^{(0)}</math>), regarded as a function of the chemical potential:<sup>‡</sup></p>
+</div>
+<div data-bbox="321 691 927 714" data-label="Equation-Block">
+<math display="block">\langle \hat{\Psi}^+ \hat{\Psi} \rangle = n^{(0)}(\mu) = (2m\mu)^{3/2}/3\pi^2. \quad (13.5)</math>
+</div>
+<div data-bbox="98 725 259 742" data-label="Text">
+<p>Thus we have</p>
+</div>
+<div data-bbox="213 748 768 796" data-label="Equation-Block">
+<math display="block">\begin{aligned} iG_{12}^{(1)} &amp;= \frac{1}{2} \int d^4X_3 d^4X_4 U_{34} [-G_{13}^{(0)}G_{34}^{(0)}G_{42}^{(0)} - G_{14}^{(0)}G_{43}^{(0)}G_{32}^{(0)} \\ &amp;+ in^{(0)}G_{13}^{(0)}G_{32}^{(0)} + in^{(0)}G_{14}^{(0)}G_{42}^{(0)}]. \end{aligned}</math>
+</div>
+<div data-bbox="74 812 926 864" data-label="Footnote">
+<p><sup>†</sup> Here and below, to simplify some particularly cumbersome expressions, we omit the suffix in <math>\hat{\Psi}_0</math> and denote by numerals 1, 2, ... the set of values of the argument <math>X</math> and the spin index:</p>
+</div>
+<div data-bbox="290 870 704 913" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{\Psi}_1 &amp;\equiv \hat{\Psi}_\alpha(X_1), &amp; \hat{\Psi}_2 &amp;\equiv \hat{\Psi}_\beta(X_2), \\ G_{12} &amp;\equiv G_{\alpha\beta}(X_1, X_2), &amp; U_{12} &amp;\equiv U(X_1 - X_2), \dots \end{aligned}</math>
+</div>
+<div data-bbox="72 918 924 957" data-label="Footnote">
+<p><sup>‡</sup> Such contractions always arise from <math>\psi</math> operators that appear in the same interaction operator <math>\hat{\gamma}</math>. Hence <math>\hat{\Psi}^+</math> in such terms is always to the left of <math>\hat{\Psi}</math>.</p>
+</div>

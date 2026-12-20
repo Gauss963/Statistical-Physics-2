@@ -1,0 +1,54 @@
+<div data-bbox="68 13 107 32" data-label="Page-Header">§ 8</div>
+<div data-bbox="258 13 729 33" data-label="Page-Header">Energy Spectrum from the Green's Function</div>
+<div data-bbox="889 13 923 30" data-label="Page-Header">35</div>
+<div data-bbox="68 48 923 130" data-label="Text">
+<p>The spatial integration in (7.22), with <math>G(t, \mathbf{r})</math> from (8.5), gives the delta function <math>\delta(\mathbf{p} - \mathbf{P}_m)</math> in each term of the sum. In the integration over <math>t</math> (<math>&gt; 0</math>), to ensure convergence, we must add to <math>\omega</math> an infinitesimal positive imaginary part, i.e. replace <math>\omega</math> by <math>\omega + i0</math>.<sup>†</sup> Then</p>
+</div>
+<div data-bbox="113 149 845 211" data-label="Equation-Block">
+<math display="block">\iint_0^\infty G(t, \mathbf{r}) e^{i(\omega t - \mathbf{p} \cdot \mathbf{r})} d^3x dt = \frac{1}{2} (2\pi)^3 \sum_m |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2 \frac{\delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \omega_{0m} + i0}.</math>
+</div>
+<div data-bbox="68 230 923 271" data-label="Text">
+<p>The integral over <math>t</math> from <math>-\infty</math> to 0 is calculated similarly. For <math>t &lt; 0</math> we have instead of (8.5)</p>
+</div>
+<div data-bbox="260 275 920 307" data-label="Equation-Block">
+<math display="block">G(t, \mathbf{r}) = \frac{1}{2} i \sum_m |\langle m | \hat{\psi}_\alpha(0) | 0 \rangle|^2 e^{i(\omega_{m0} t - \mathbf{p}_m \cdot \mathbf{r})}, \quad (8.6)</math>
+</div>
+<div data-bbox="66 321 919 363" data-label="Text">
+<p>where <math>\omega_{m0} = E_m(N-1) - E_0(N) + \mu</math>. Now, calculating the integral from <math>-\infty</math> to 0 and adding it to the other, we obtain</p>
+</div>
+<div data-bbox="185 377 917 471" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_m \left\{ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \mu + E_0(N) - E_m(N+1) + i0} + \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega + \mu + E_m(N-1) - E_0(N) - i0} \right\}, \quad (8.7)</math>
+</div>
+<div data-bbox="66 478 258 496" data-label="Text">
+<p>with the notation</p>
+</div>
+<div data-bbox="227 514 920 536" data-label="Equation-Block">
+<math display="block">A_m = |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2, \quad B_m = |\langle m | \hat{\psi}_\alpha(0) | 0 \rangle|^2. \quad (8.8)</math>
+</div>
+<div data-bbox="66 552 413 573" data-label="Text">
+<p>This is the required expansion.<sup>‡</sup></p>
+</div>
+<div data-bbox="92 574 371 592" data-label="Text">
+<p>We shall use the notation</p>
+</div>
+<div data-bbox="196 606 917 631" data-label="Equation-Block">
+<math display="block">\varepsilon_m^{(+)} = E_m(N+1) - E_0(N), \quad \varepsilon_m^{(-)} = E_0(N) - E_m(N-1) \quad (8.9)</math>
+</div>
+<div data-bbox="63 647 923 733" data-label="Text">
+<p>for the excitation energies given by the differences between the excited level of the system with a particular number of particles and the ground state of the system with one particle more or fewer. The superscripts (+) and (-) indicate the inequalities</p>
+</div>
+<div data-bbox="371 731 917 752" data-label="Equation-Block">
+<math display="block">\varepsilon_m^{(+)} &gt; \mu, \quad \varepsilon_m^{(-)} &lt; \mu. \quad (8.10)</math>
+</div>
+<div data-bbox="63 769 918 811" data-label="Text">
+<p>For, since <math>E_0(N+1) - E_0(N) \approx \partial E_0 / \partial N = \mu</math>, the chemical potential at <math>T = 0</math>, we can write, for instance,</p>
+</div>
+<div data-bbox="229 827 747 873" data-label="Equation-Block">
+<math display="block">\begin{aligned} \varepsilon_m^{(+)} &amp;= E_m(N+1) - E_0(N+1) + E_0(N+1) - E_0(N) \\ &amp;\approx [E_m(N+1) - E_0(N+1)] + \mu. \end{aligned}</math>
+</div>
+<div data-bbox="63 892 918 926" data-label="Footnote">
+<p><sup>†</sup> This procedure is analogous to the method of calculating Green's functions in quantum electrodynamics (cf. <i>RQT</i>, §76).</p>
+</div>
+<div data-bbox="61 924 917 957" data-label="Footnote">
+<p><sup>‡</sup> The corresponding expansion in quantum field theory is the Källén-Lehmann expansion (cf. <i>RQT</i>, §§101 and 108).</p>
+</div>

@@ -1,0 +1,45 @@
+<div data-bbox="72 15 123 33" data-label="Page-Header">§ 13</div>
+<div data-bbox="274 15 736 33" data-label="Page-Header">The Diagram Technique for Fermi Systems</div>
+<div data-bbox="892 15 926 31" data-label="Page-Header">47</div>
+<div data-bbox="71 48 926 151" data-label="Text">
+<p>These calculations are made largely automatic by the rules of the <i>diagram technique</i>, which, however, essentially depend on the nature of the physical system considered. The technique described in this section relates to non-superfluid Fermi systems, the particles being assumed to have a spin-independent pair interaction. The corresponding interaction operator is</p>
+</div>
+<div data-bbox="72 154 924 181" data-label="Equation-Block">
+<math display="block">\mathcal{V}_0(t) = \frac{1}{2} \int \mathcal{U}_{0\gamma}^+(t, \mathbf{r}_1) \mathcal{U}_{0\delta}^+(t, \mathbf{r}_2) U(\mathbf{r}_1 - \mathbf{r}_2) \mathcal{U}_{0\delta}(t, \mathbf{r}_2) \mathcal{U}_{0\gamma}(t, \mathbf{r}_1) d^3x_1 d^3x_2, \quad (13.2)</math>
+</div>
+<div data-bbox="71 187 924 229" data-label="Text">
+<p>where <math>U(\mathbf{r}_1 - \mathbf{r}_2)</math> is the interaction energy of two particles; the superscripts (2) to <math>\mathcal{V}</math> and <math>U</math> are omitted.</p>
+</div>
+<div data-bbox="71 229 924 376" data-label="Text">
+<p>The mean value of products of <math>\psi</math> operators is calculated by <i>Wick's theorem</i>:<sup>†</sup> the average of the product of any (even) number of operators <math>\mathcal{U}</math> and <math>\mathcal{U}^+</math> is equal to the sum of products of all possible means (contractions) of pairs of these operators. In each pair, the operators are in the same order as the original product. The sign of each term in the sum is given by the factor <math>(-1)^P</math>, where <math>P</math> is the number of interchanges of operators needed to bring all the averaged operators together.</p>
+</div>
+<div data-bbox="71 376 924 482" data-label="Text">
+<p>Only those contractions are non-zero which contain one operator <math>\mathcal{U}</math> and one <math>\mathcal{U}^+</math>: in the diagonal matrix element, all particles annihilated by the operator <math>\mathcal{U}</math> must be created again by <math>\mathcal{U}^+</math>. It is therefore clear that the mean value of the product of several <math>\psi</math> operators can be non-zero only if it contains the same number of operators <math>\mathcal{U}</math> and <math>\mathcal{U}^+</math>.</p>
+</div>
+<div data-bbox="71 482 924 587" data-label="Text">
+<p>When applied to the average of the T product, Wick's theorem enables it to be expressed in terms of the means of paired T products, i.e., according to (12.15), in terms of the Green's functions of free particles. We shall do this for the first-order correction to the Green's function of a system of interacting particles.</p>
+</div>
+<div data-bbox="71 588 924 631" data-label="Text">
+<p>First of all, let us note that, in expanding the expression in the numerator of (12.14) by Wick's theorem, we get, in particular, terms of the form</p>
+</div>
+<div data-bbox="240 634 921 658" data-label="Equation-Block">
+<math display="block">\langle T \mathcal{U}_{0\alpha}(X_1) \mathcal{U}_{0\beta}^+(X_2) \rangle \langle \hat{S} \rangle = iG_{\alpha\beta}^{(0)}(X_1, X_2) \langle \hat{S} \rangle, \quad (13.3)</math>
+</div>
+<div data-bbox="69 665 924 773" data-label="Text">
+<p>in which the pair of <math>\psi</math> operators that are "outside" <math>\hat{S}</math> are contracted; the expression for <math>\langle \hat{S} \rangle</math> contains, in each term of its expansion, only contractions of "inside" operators. The factor <math>\langle \hat{S} \rangle</math> cancels entirely with the denominator in (12.14), and so all these terms give just the "unperturbed" Green's function <math>iG_{\alpha\beta}^{(0)}</math>.</p>
+</div>
+<div data-bbox="71 772 921 815" data-label="Text">
+<p>- Retaining the first two terms of the expansion in (13.1), substituting (13.2) and renaming the variables, we find</p>
+</div>
+<div data-bbox="335 820 632 843" data-label="Equation-Block">
+<math display="block">iG_{\alpha\beta}(X_1, X_2) \approx iG_{\alpha\beta}^{(0)} + iG_{\alpha\beta}^{(1)},</math>
+</div>
+<div data-bbox="69 841 139 859" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="134 864 886 935" data-label="Equation-Block">
+<math display="block">iG_{\alpha\beta}^{(1)} = -\frac{1}{2} i \langle T \mathcal{U}_{0\alpha}(X_1) \mathcal{U}_{0\beta}^+(X_2) \rangle \times \int_{-\infty}^{\infty} dt \int d^3x_3 d^3x_4 \mathcal{U}_{0\gamma}^+(t, \mathbf{r}_3) \mathcal{U}_{0\delta}^+(t, \mathbf{r}_4) U(\mathbf{r}_3 - \mathbf{r}_4) \mathcal{U}_{0\delta}(t, \mathbf{r}_4) \mathcal{U}_{0\gamma}(t, \mathbf{r}_3).</math>
+</div>
+<div data-bbox="96 938 866 958" data-label="Footnote">
+<p><sup>†</sup> The proof is given at the end of the section so as not to impede the discussion here.</p>
+</div>

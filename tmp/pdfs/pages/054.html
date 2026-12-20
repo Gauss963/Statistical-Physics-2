@@ -1,0 +1,53 @@
+<div data-bbox="71 15 104 33" data-label="Page-Header">44</div>
+<div data-bbox="242 15 746 34" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="69 49 929 153" data-label="Text">
+<p>is the interaction operator in that representation; for operators having the form (7.6), (7.7), the change to the new representation is obtained by simply substituting <math>\Psi_0</math> for <math>\Psi</math>. Equation (12.3) is easily derived, since the transformation of operators by (12.1) corresponds to transformation of the wave functions according to</p>
+</div>
+<div data-bbox="385 151 929 172" data-label="Equation-Block">
+<math display="block">\Phi_0 = \exp(i\hat{H}'^{(0)}t)\phi; \quad (12.5)</math>
+</div>
+<div data-bbox="69 187 777 211" data-label="Text">
+<p>see QM, §12. Differentiating this and using (12.2), we get (12.3).<sup>†</sup></p>
+</div>
+<div data-bbox="96 209 883 230" data-label="Text">
+<p>From (12.3), the values of <math>\Phi_0(t)</math> at two successive instants are related by</p>
+</div>
+<div data-bbox="324 242 707 288" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Phi_0(t + \delta t) &amp;= [1 - i\delta t. \mathcal{V}_0(t)] \Phi_0(t) \\ &amp;= \exp \{-i\delta t. \mathcal{V}_0(t)\} \Phi_0(t). \end{aligned}</math>
+</div>
+<div data-bbox="69 300 930 343" data-label="Text">
+<p>Accordingly, the value of <math>\Phi_0</math> at any instant <math>t</math> can be expressed in terms of its value at some initial instant <math>t_0</math> (<math>&lt; t</math>) by</p>
+</div>
+<div data-bbox="372 354 929 376" data-label="Equation-Block">
+<math display="block">\Phi_0(t) = \hat{S}(t, t_0) \Phi_0(t_0), \quad (12.6)</math>
+</div>
+<div data-bbox="71 377 142 395" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="317 396 927 439" data-label="Equation-Block">
+<math display="block">\hat{S}(t, t_0) = \prod_{t_i = t_0}^t \exp \{-i\delta t. \mathcal{V}_0(t_i)\}; \quad (12.7)</math>
+</div>
+<div data-bbox="71 451 932 536" data-label="Text">
+<p>the factors in this product are clearly arranged from right to left in order of increasing time <math>t_i</math>; it is understood that we take the limit of the product over all the infinitesimal intervals <math>\delta t</math> between <math>t_0</math> and <math>t</math>. If <math>\mathcal{V}_0(t)</math> were an ordinary function, this limit would reduce simply to</p>
+</div>
+<div data-bbox="376 550 617 595" data-label="Equation-Block">
+<math display="block">\exp \left\{ -i \int_{t_0}^t \mathcal{V}_0(t) dt \right\},</math>
+</div>
+<div data-bbox="71 606 930 713" data-label="Text">
+<p>but this result depends on the commutativity of the factors pertaining to different instants, which is assumed in changing from the product in (12.7) to the summation in the exponent. For the operator <math>\mathcal{V}_0(t)</math> there is no such commutativity, and the reduction to an ordinary integral is not possible. Instead, we can write (12.7) in the symbolic form</p>
+</div>
+<div data-bbox="311 727 929 770" data-label="Equation-Block">
+<math display="block">\hat{S}(t, t_0) = T \exp \left\{ -i \int_{t_0}^t \mathcal{V}_0(t) dt \right\}, \quad (12.8)</math>
+</div>
+<div data-bbox="71 784 930 826" data-label="Text">
+<p>where <math>T</math> denotes the chronological ordering of the factors in the same sequence as in (12.7), i. e. with the time increasing from right to left.</p>
+</div>
+<div data-bbox="96 825 864 848" data-label="Text">
+<p>The operator <math>\hat{S}</math> is unitary (<math>\hat{S}^{-1} = \hat{S}^+</math>), and has the obvious properties</p>
+</div>
+<div data-bbox="295 858 930 905" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{S}(t_3, t_2) \hat{S}(t_2, t_1) &amp;= \hat{S}(t_3, t_1), \\ \hat{S}^{-1}(t_2, t_1) \hat{S}^{-1}(t_3, t_2) &amp;= \hat{S}^{-1}(t_3, t_1). \end{aligned} \quad (12.9)</math>
+</div>
+<div data-bbox="71 922 930 957" data-label="Footnote">
+<p><sup>†</sup> Equation (12.3) is the same as RQT (73.5), and the following method of solution repeats that given in RQT §73.</p>
+</div>

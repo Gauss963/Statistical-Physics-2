@@ -1,0 +1,56 @@
+<div data-bbox="85 13 116 31" data-label="Page-Header">36</div>
+<div data-bbox="260 13 760 33" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="83 48 943 131" data-label="Text">
+<p>The difference in the square brackets (where both energies relate to systems with the same number of particles) is positive by the definition of the ground state; hence <math>\varepsilon_m^{(+)} &gt; \mu</math>. The significance of the definition (8.9) will be discussed again below.</p>
+</div>
+<div data-bbox="83 132 943 195" data-label="Text">
+<p>The displacement of the poles of the terms in the sum (as functions of <math>\omega</math>), expressed by the terms <math>\pm i0</math> in their denominators, is equivalent to the presence of delta-function imaginary parts according to<sup>†</sup></p>
+</div>
+<div data-bbox="375 212 943 250" data-label="Equation-Block">
+<math display="block">\frac{1}{x \pm i0} = P \frac{1}{x} \mp i\pi \delta(x). \quad (8.11)</math>
+</div>
+<div data-bbox="83 269 837 290" data-label="Text">
+<p>Applying this to (8.7), we find as the real part of the Green's function</p>
+</div>
+<div data-bbox="225 306 943 350" data-label="Equation-Block">
+<math display="block">\operatorname{re} G(\omega, \mathbf{p}) = 4\pi^3 \sum_m P \left[ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \mu - \varepsilon_m^{(+)}} + \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega + \mu - \varepsilon_m^{(-)}} \right], \quad (8.12)</math>
+</div>
+<div data-bbox="83 365 943 410" data-label="Text">
+<p>and its imaginary part (since each difference <math>\varepsilon_m^{(+)} - \mu &gt; 0</math>, and each difference <math>\varepsilon_m^{(-)} - \mu &lt; 0</math>)</p>
+</div>
+<div data-bbox="114 417 943 484" data-label="Equation-Block">
+<math display="block">\operatorname{im} G(\omega, \mathbf{p}) = \left\{ \begin{array}{ll} -4\pi^4 \sum_m A_m \delta(\mathbf{p} - \mathbf{P}_m) \delta(\omega + \mu - \varepsilon_m^{(+)}) &amp; \text{for } \omega &gt; 0, \\ 4\pi^4 \sum_m B_m \delta(\mathbf{p} + \mathbf{P}_m) \delta(\omega + \mu - \varepsilon_m^{(-)}) &amp; \text{for } \omega &lt; 0. \end{array} \right\} \quad (8.13)</math>
+</div>
+<div data-bbox="83 501 330 521" data-label="Text">
+<p>Hence we always have</p>
+</div>
+<div data-bbox="358 528 939 549" data-label="Equation-Block">
+<math display="block">\operatorname{sgn} \operatorname{im} G(\omega, \mathbf{p}) = -\operatorname{sgn} \omega. \quad (8.14)</math>
+</div>
+<div data-bbox="83 564 940 606" data-label="Text">
+<p>We may also notice the asymptotic behaviour of the function <math>G(\omega, \mathbf{p})</math> as <math>\omega \rightarrow \infty</math>. From (8.7),</p>
+</div>
+<div data-bbox="252 612 756 656" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) \approx \frac{4\pi^3}{\omega} \sum_m [A_m \delta(\mathbf{p} - \mathbf{P}_m) + B_m \delta(\mathbf{p} + \mathbf{P}_m)].</math>
+</div>
+<div data-bbox="83 673 943 714" data-label="Text">
+<p>The coefficient of <math>1/\omega</math> is easily seen to be the Fourier component with respect to <math>\mathbf{r}_1 - \mathbf{r}_2</math> of</p>
+</div>
+<div data-bbox="216 719 802 744" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \{ \hat{\Psi}_\alpha(t, \mathbf{r}_1) \hat{\Psi}_\alpha^+(t, \mathbf{r}_2) + \hat{\Psi}_\alpha^+(t, \mathbf{r}_2) \hat{\Psi}_\alpha(t, \mathbf{r}_1) \} = \delta(\mathbf{r}_1 - \mathbf{r}_2),</math>
+</div>
+<div data-bbox="83 758 253 778" data-label="Text">
+<p>i.e. unity. Thus</p>
+</div>
+<div data-bbox="338 779 943 800" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) \rightarrow 1/\omega \quad \text{as} \quad |\omega| \rightarrow \infty. \quad (8.15)</math>
+</div>
+<div data-bbox="80 815 943 853" data-label="Footnote">
+<p><sup>†</sup> See QM (43.10). The symbol <math>\mathbf{P}</math> denotes that in the integration of expressions of the form <math>f(x)/(x \pm i0)</math> the integral is to be taken as a principal value:</p>
+</div>
+<div data-bbox="310 859 700 910" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \frac{f(x)}{x \pm i0} dx = P \int_{-\infty}^{\infty} \frac{f(x)}{x} dx \mp i\pi f(0).</math>
+</div>
+<div data-bbox="83 919 943 954" data-label="Footnote">
+<p>The second term comes from the passage round the pole <math>x = -i0</math> or <math>x = i0</math> along a semicircle above or below it respectively.</p>
+</div>

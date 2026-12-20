@@ -1,0 +1,20 @@
+% Two maxima and one minimum of the cross-section.
+\begin{tikzpicture}[mechanics]
+\def\surface{(-3.4,0) .. controls (-3.4,1.27) and (-2.1,2.09) .. (-.97,1.32)
+ .. controls (-.22,.81) and (.22,.81) .. (.97,1.32)
+ .. controls (2.1,2.09) and (3.4,1.27) .. (3.4,0)
+ .. controls (3.4,-1.27) and (2.1,-2.09) .. (.97,-1.32)
+ .. controls (.22,-.81) and (-.22,-.81) .. (-.97,-1.32)
+ .. controls (-2.1,-2.09) and (-3.4,-1.27) .. (-3.4,0)--cycle}
+\fill[BodyBlue!4] \surface;
+\begin{scope}
+ \clip \surface;
+ \foreach \x/\r/\h in {-1.86/.52/1.736,0/.32/1.04,1.86/.52/1.736}{
+  \begin{scope}[shift={(\x,0)},rotate=-19]
+   \fill[FieldTeal!15] (0,0) ellipse (\r cm and \h cm);
+   \draw[FieldTeal,pattern=north west lines,pattern color=FieldTeal] (0,0) ellipse (\r cm and \h cm);
+  \end{scope}}
+\end{scope}
+\draw[profile] \surface;
+\draw[vec] (4.46,-1.62)--(3.18,-1.18);
+\end{tikzpicture}

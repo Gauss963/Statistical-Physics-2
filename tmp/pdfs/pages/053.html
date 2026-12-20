@@ -1,0 +1,51 @@
+<div data-bbox="75 17 129 36" data-label="Page-Header">§ 12</div>
+<div data-bbox="255 17 753 37" data-label="Page-Header"><math>\Psi</math> Operators in the Interaction Representation</div>
+<div data-bbox="898 16 936 32" data-label="Page-Header">43</div>
+<div data-bbox="75 49 936 113" data-label="Text">
+<p>The simplest method of expressing <math>\Omega</math> in terms of the Green's function is to use the relation (7.24) between <math>N/V</math> and <math>G</math>. Substituting <math>N</math> from (7.24) in (11.5) and integrating with respect to <math>\mu</math> (with <math>V</math> constant), we obtain</p>
+</div>
+<div data-bbox="244 125 936 185" data-label="Equation-Block">
+<math display="block">\Omega(\mu) = 2iV \int_0^\mu d\mu \cdot \lim_{t \rightarrow -\infty} \int G(\omega, \mathbf{p}) e^{-i\omega t} \frac{d^3 p \, d\omega}{(2\pi)^4}, \quad (11.6)</math>
+</div>
+<div data-bbox="75 198 425 218" data-label="Text">
+<p>since again <math>\Omega = 0</math> when <math>\mu = 0</math>.</p>
+</div>
+<div data-bbox="75 250 616 270" data-label="Section-Header">
+<h3>§ 12. <math>\Psi</math> operators in the interaction representation</h3>
+</div>
+<div data-bbox="75 281 938 408" data-label="Text">
+<p>The Green's function for a system of interacting particles cannot, of course, be calculated in a general form. There is, however, a mathematical technique (similar to the diagram technique in quantum field theory) whereby it can be calculated as a power series in the particle interaction energy, each term being expressed by means of the Green's functions of a system of free particles and the interaction operator.</p>
+</div>
+<div data-bbox="75 408 939 471" data-label="Text">
+<p>We shall use, as well as the Heisenberg representation, a representation of operators in which their time dependence is given not by the actual Hamiltonian of the system</p>
+</div>
+<div data-bbox="328 468 683 490" data-label="Equation-Block">
+<math display="block">\hat{H}' = \hat{H}^{(0)} + \hat{V} = \hat{H}^{(0)} - \mu \hat{N} + \hat{V}</math>
+</div>
+<div data-bbox="75 503 935 546" data-label="Text">
+<p>(where <math>\hat{V}</math> is the interaction operator) but by the free-particle Hamiltonian <math>\hat{H}'(0)</math>:</p>
+</div>
+<div data-bbox="273 543 936 564" data-label="Equation-Block">
+<math display="block">\hat{\Psi}_0(t, \mathbf{r}) = \exp(i\hat{H}'^{(0)}t) \hat{\psi}(\mathbf{r}) \exp(-i\hat{H}'^{(0)}t). \quad (12.1)</math>
+</div>
+<div data-bbox="75 578 936 662" data-label="Text">
+<p>The operators and wave functions in this <i>interaction representation</i> will be distinguished by the suffix 0. By expressing the Green's function in terms of the operators <math>\hat{\Psi}_0</math> (instead of the Heisenberg operators <math>\hat{\Psi}</math>) we take the first step towards the objective of expressing <math>G</math> in terms of <math>G^{(0)}</math> and <math>V</math>.</p>
+</div>
+<div data-bbox="75 662 936 748" data-label="Text">
+<p>In this section, <math>\Phi</math> or <math>\phi</math> will denote wave functions in "occupation number space" (in contrast to the coordinate wave functions <math>\Psi</math> or <math>\psi</math>); these functions are acted on by second-quantized operators. Let <math>\phi</math> be such a function in the Schrödinger representation; its time dependence is given by the wave equation</p>
+</div>
+<div data-bbox="380 756 934 777" data-label="Equation-Block">
+<math display="block">i\partial\phi/\partial t = (\hat{H}'^{(0)} + \hat{V})\phi. \quad (12.2)</math>
+</div>
+<div data-bbox="75 787 936 893" data-label="Text">
+<p>In the Heisenberg representation, where the whole of the time dependence is transferred to the operators, the wave function <math>\Phi</math> of the system is a constant, independent of time. In the interaction representation, however, the wave function <math>\Phi_0</math> is time-dependent, but only because of the interaction of the particles in the system, and is given by</p>
+</div>
+<div data-bbox="368 900 933 922" data-label="Equation-Block">
+<math display="block">i\partial\Phi_0(t)/\partial t = \hat{V}_0(t)\Phi_0(t), \quad (12.3)</math>
+</div>
+<div data-bbox="75 922 148 940" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="297 938 936 961" data-label="Equation-Block">
+<math display="block">\hat{V}_0(t) = \exp(i\hat{H}'^{(0)}t) \hat{V} \exp(-i\hat{H}'^{(0)}t) \quad (12.4)</math>
+</div>

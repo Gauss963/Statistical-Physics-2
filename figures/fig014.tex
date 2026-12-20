@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-2.68,0)--(2.68,0) node[below] {$k_x$}
+ (0,-2.68)--(0,2.68) node[right] {$k_y$};
+\foreach \s in {-1,1}{
+ \draw[guide] (-1.75,{-2*\s})--(1.75,{2*\s});
+ \draw[track,samples=61,domain=-2.04:2.04] plot ({\s*sqrt(.9+.766*\x*\x)},\x);}
+\draw[ForceRed,Stealth-Stealth] (-.949,0)--(.949,0);
+\node[above,fill=white,inner sep=1.6pt,text=ForceRed] at (0,.21) {$\delta k$};
+\end{tikzpicture}

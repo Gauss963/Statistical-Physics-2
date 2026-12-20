@@ -1087,8 +1087,15 @@ File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 
 )) [7]
-(figures/fig008) [8] (figures/fig009) [9] (test.aux)
+(figures/fig008) [8] (figures/fig009) [9] (figures/fig010) [10] (figures/fig011
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 18.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 18.
+) [11] (figures/fig012) [12] (figures/fig013) [13] (figures/fig014) [14]
+(figures/fig015) [15] (figures/fig016) [16] (figures/fig017) [17]
+(figures/fig018) [18] (test.aux)
 Package rerunfilecheck Info: File `test.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  )
-Output written on test.xdv (9 pages, 62024 bytes).
+Output written on test.xdv (18 pages, 154404 bytes).

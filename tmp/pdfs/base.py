@@ -83,3 +83,10 @@ def together(n,*ids):
 '''%(i,i)
  r1='\\begin{figure}[htbp]\n  \\centering\n'+'\\hfill%\n'.join(r'\begin{minipage}[b]{%.3f\linewidth}\centering\input{figures/fig%03d}\caption{}\label{fig:%d}\end{minipage}'%(.985/len(ids),i,i) for i in ids)+'\n\\end{figure}\n'
  edit(n,(t,r1))
+common5=common
+def common(s):
+ s=common5(s)
+ s=re.sub(r'(?<!\\emph\{)\b(QM|RQT|ECM|FM)(?=[ ,])',r'\\emph{\1}',s)
+ s=s.replace('= = ','= ').replace('+ + ','+ ')
+ s=re.sub(r'(?<![A-Za-z\\_])i(?= *(?:\\(?:langle|hat|frac|omega|varepsilon|delta|tau|partial|sigma|pi|mathbf|bm|hbar|psi|Psi|left|int|sum|gamma|nabla)\b|0\b))',r'\\ii ',s)
+ return s

@@ -24,4 +24,19 @@ edit(26,(r'\int f(',r'\int \hat f('),(r'\mathbf{m}',r'm'),(r'\sigma',r'\bm{\sigm
 for k in (26,27):
  page(k,lambda s:re.sub(r'(?<![\\a-zA-Z])v(?![_a-zA-Z])',r'\\nu ',s.replace(r'F(\theta)',r'F(\vartheta)').replace(r'\mathbf{v}',r'\vvec ')))
 edit(27,('+ +','+'),(r'{e^2} e^',r'{\e^2} \e^'))
+edit(28,(r'\approx \approx',r'\approx'),(r'm^*^2',r'(m^*)^2'),(r'F(\theta)',r'F(\vartheta)'),(r'when $\theta = 0',r'when $\vartheta = 0'),(r'e^{\pm im\phi}',r'\e^{\pm \ii m\phi}'),(r'F_1 \cos \theta$',r'F_1 \cos \vartheta$'))
+edit(29,(r'\delta\theta',r'\delta\hat n'),(r"\dd \theta' / 4",r"\dd o' / 4"),(r'\bar{G}(\theta)',r'\overline{G(\vartheta)}'))
+edit(30,(r'2i\sigma',r'2\ii\sigma'))
+for k in (29,30):
+ edit(k,(r'\sigma',r'\bm{\sigma}'),(r'\mu',r'\bm{\mu}'),(r'G(\theta)',r'G(\vartheta)'))
+edit(30,(r'\rho',r'\bm{\rho}'))
+edit(32,("p_1'^2",r"p_1^{\prime 2}"),("p_2'^2",r"p_2^{\prime 2}"))
+edit(32,(r'\mathcal{V}',r'\hat V'),(r"\sum' ",r"\sum_n' "),(r"\mathbf{p}'_i",r"\mathbf{p}'_1"))
+line(420,r"where $\hat a_{1+}\equiv\hat a_{\mathbf p_1+}$, $\hat a'_{1+}\equiv\hat a_{\mathbf p'_1+}$, etc., and the suffixes $+$ and $-$ here and henceforward replace $+\frac12$ and $-\frac12$.")
+edit(33,(r'\[H =',r'\[\hat H ='),(r'\hat{a}_{1+}^+ \hat{a}_{2-}^+',r'\hat a_{1+}^{\prime +}\hat a_{2-}^{\prime +}'))
+edit(34,('n_{1+n_{2-}}','n_{1+}n_{2-}'))
+
+edit(35,('n_{1+n_2-}','n_{1+}n_{2-}'),(r'\mathbf{p}_\alpha',r'\mathbf{p}\alpha'),(r'\mathbf{p}_+',r'\mathbf{p}+'),(r'\mathbf{p}_-',r'\mathbf{p}-'))
+edit(36,(r'\theta',r'\vartheta'),(r'2\pi\alpha\hbar',r'2\pi a\hbar'),(r'\sigma',r'\bm{\sigma}'),(r'\quad (6.16) \end{aligned}',r'\end{aligned}\tag{6.16}'))
+
 save()
