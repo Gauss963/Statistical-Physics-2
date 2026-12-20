@@ -51,3 +51,997 @@ The commutator of $\hat{H}'$ and $\hat{\Psi}_\alpha$ in (7.5) is calculated by m
 The concept of the \emph{Green's function} for a macroscopic system is fundamental in the method described here. This function is defined by\fn{This definition is analogous to that of the exact Green's functions (propagators) in quantum electrodynamics (cf.~RQT, \S{}\S{}100, 102).}
 \[G_{\alpha\beta}(X_1, X_2) = -i \langle T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle.\tag{7.9}\]
 Here and and below, $X$ denotes for brevity the time $t$ together with the position vector $\mathbf{r}$. The angle brackets $\langle \dots \rangle$ denote averaging with respect to the ground
+% Source PDF 41
+\origpage{31}%
+state of the system, instead of the more cumbersome notation $\langle 0| \dots |0\rangle$ for the diagonal matrix element. The symbol T denotes the chronological product: the operators following it are to be arranged from right to left in order of increasing times $t_1, t_2$. For fermions, the interchange of a pair of $\psi$ operators (as compared with their arrangement in the original writing of the product) must change the sign of the product. Explicitly,
+\[G_{\alpha\beta}(X_1, X_2) = \left\{ \begin{array}{ll} -i\langle \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle & \text{for } t_1 > t_2, \\ i\langle \hat{\Psi}_\beta^+(X_2) \hat{\Psi}_\alpha(X_1) \rangle & \text{for } t_1 < t_2. \end{array} \right\}\tag{7.10}\]
+There are some obvious properties of the Green's function. If the system is not ferromagnetic and not in an external field, the spin dependence of the Green's function reduces to a unit matrix:
+\[G_{\alpha\beta}(X_1, X_2) = \delta_{\alpha\beta} G(X_1, X_2);\tag{7.11}\]
+any other dependence would distinguish a particular direction in space, the $z$-axis of spin quantization.\fn{This statement needs elucidation. The spin components $\hat{\Psi}_\alpha$ form a contravariant spinor of rank one (and in this sense it would be more correct to raise the index: $\hat{\Psi}^\alpha$). The components $\hat{\Psi}_\beta^+$ form a covariant spinor. Thus $G_{\alpha\beta}$ is a mixed spinor of rank two, and $\delta_{\alpha\beta}$ is a unit spinor of this kind.} Since time is homogeneous, $t_1$ and $t_2$ appear in the Green's function only as the difference $t = t_1 - t_2$. If also the system is microscopically homogeneous in space, the coordinates of the two points appear only as the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. In other words, for this case we have
+\[G_{\alpha\beta}(X_1, X_2) = \delta_{\alpha\beta} G(X), \quad X = X_1 - X_2.\tag{7.12}\]
+It must be emphasized that microscopic homogeneity means that the body is assumed homogeneous not only as regards its mean (macroscopic) density but also as regards the probability density of various (microscopic) positions of its particles in space. Liquids and gases have this property (but solid crystals do not). Their isotropy has the result that $G(t, \mathbf{r}) = G(t, -\mathbf{r})$. In this connection, let us note once again that the function $G(t, \mathbf{r})$, by its definition, is certainly not an even function of $t$. The order of $t_1$ and $t_2$ in the difference $t = t_1 - t_2$ is for that reason significant.
+
+The coordinate density matrix of a particle in the system is defined as the mean value
+\[\rho_{\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = \frac{1}{N} \langle \hat{\Psi}_\beta^+(t, \mathbf{r}_2) \hat{\Psi}_\alpha(t, \mathbf{r}_1) \rangle.\tag{7.13}\]
+From a knowledge of this matrix we can find the mean value of any quantity pertaining to an individual particle. Let $\hat{F}_{\alpha\beta}$ be some ``one-particle'' operator, i.e., an operator of the form
+\[\hat{F}_{\alpha\beta} = \sum_a \hat{f}_{\alpha\beta}^{(a)},\tag{7.14}\]
+where $\hat{f}_{\alpha\beta}^{(a)}$ is an operator acting on the coordinates and spin of only one (the $a$th) particle, and the summation is over all particles in the system. In the
+% Source PDF 42
+\origpage{32}%
+second-quantization formalism, such an operator is written (in the Heisenberg representation) as
+\[F_{\alpha\beta}(t) = \int \hat{\Psi}_\alpha^+(t, \mathbf{r}) \hat{f}_{\beta\gamma} \hat{\Psi}_\gamma(t, \mathbf{r}) \dd^3x;\tag{7.15}\]
+cf.~QM, (64.23). Hence it is clear that the mean value of $F$ can be expressed in terms of the density matrix as
+\[\langle F \rangle = N \langle f \rangle = \int [\hat{f}_{\beta\alpha}^{(1)} \rho_{\beta\alpha}(\mathbf{r}_1, \mathbf{r}_2)]_{\mathbf{r}_1=\mathbf{r}_2} \dd^3x_1,\tag{7.16}\]
+where $\hat{f}_{\alpha\beta}^{(1)}$ is an operator acting on the coordinates $\mathbf{r}_1$ (we put $\mathbf{r}_2 = \mathbf{r}_1$ after applying this operator but before integrating).
+
+According to (7.10), the density matrix can be expressed in terms of the Green's function:
+\[\rho_{\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = -\frac{i}{N} G_{\alpha\beta}(t_1, \mathbf{r}_1; t_1+0, \mathbf{r}_2).\tag{7.17}\]
+Here, and everywhere henceforward, writing the argument of the function as $t_1+0$ signifies taking the limit as it tends to $t_1$ from above. This ensures the correct arrangement of the $\psi$ operators, as in the product (7.13).
+
+For a microscopically homogeneous system, the density matrix depends only on the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, and if there is no spin dependence, $\rho_{\alpha\beta} = \delta_{\alpha\beta} \rho$, with
+\[\rho(\mathbf{r}) = -\frac{i}{N} G(t = -0, \mathbf{r});\tag{7.18}\]
+here $G_{\alpha\beta}(X_1, X_2)$ has been replaced by $G(X_1 - X_2) \equiv G(X)$ in accordance with (7.12). With $\mathbf{r}_1 = \mathbf{r}_2$, after taking the trace with respect to the spin variables, the operator product in (7.13) becomes $\hat{\Psi}_\alpha^+ \hat{\Psi}_\alpha$, the operator of the particle number density in the system. The mean density of the body is therefore
+\[N/V = 2N\rho(0) = -2iG(t = -0, \mathbf{r} = 0),\tag{7.19}\]
+where $t$ tends to zero from below. This equation relates the chemical potential $\mu$ at $T = 0$ (on which $G$ depends as a parameter) to the particle number density $N/V$.
+
+The Fourier expansion of the function $\rho(\mathbf{r}_1, \mathbf{r}_2)$ determines the momentum distribution of the particles:\fn{The one-particle density matrix is (see QM,\S{}14) the integral
+\[\rho(\mathbf{r}_1, \mathbf{r}_2) = \int \Psi^*(\mathbf{r}_2, q) \Psi(\mathbf{r}_1, q) \dd q,\]
+where $\Psi(\mathbf{r}, q)$ is the wave function of the system as a whole, $\mathbf{r}$ denoting the position vector of one particle and $q$ the set of coordinates of all the other particles, with integration over these. The Fourier components of the density matrix are equal to
+\[\int | \int \Psi(\mathbf{r}, q) \e^{\ii \mathbf{p} \cdot \mathbf{r}} \dd^3x |^2 \dd q,\]
+and this gives its relation to the particle momentum distribution.}
+\[\begin{aligned} N(\mathbf{p}) &= N \int \rho(\mathbf{r}_1, \mathbf{r}_2) \e^{-\ii \mathbf{p} \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \dd^3(x_1 - x_2) \\ &= -i \int [G(t, \mathbf{r})]_{t=-0} \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \dd^3x. \end{aligned}\tag{7.20}\]
+% Source PDF 43
+\origpage{33}%
+This is the number of particles (per unit volume) with a specified value of the spin component and with momenta in the range $\dd^3p/(2\pi)^3$. Here we are referring to actual particles, not to quasi-particles (which have not yet made an appearance in the formalism being described). The notation $N(\mathbf{p})$ is used in contrast to the quasi-particle distribution function $n(\mathbf{p})$.
+
+We shall usually be concerned with the Green's function in the momentum representation, defined as the component of the Fourier expansion of $G(t, \mathbf{r})$ with respect to $t$ and $\mathbf{r}$:
+\[G(t, \mathbf{r}) = \int G(\omega, \mathbf{p}) \e^{i(\mathbf{p} \cdot \mathbf{r} - \omega t)} \dd \omega \dd^3p/(2\pi)^4,\tag{7.21}\]
+\[G(\omega, \mathbf{p}) = \int G(t, \mathbf{r}) \e^{-i(\mathbf{p} \cdot \mathbf{r} - \omega t)} \dd t \dd^3x.\tag{7.22}\]
+The particle momentum distribution is expressed in terms of this function by
+\[N(\mathbf{p}) = -i \lim_{t \rightarrow -\infty} \int_{-\infty}^{\infty} G(\omega, \mathbf{p}) \e^{-\ii \omega t} \frac{\dd \omega}{2\pi},\tag{7.23}\]
+which is found by substituting (7.21) in (7.20). It is normalized by
+\[-2i \lim_{t \rightarrow -\infty} \int G(\omega, \mathbf{p}) \e^{-\ii \omega t} \frac{\dd \omega \dd^3p}{(2\pi)^4} = \frac{N}{V},\tag{7.24}\]
+which is the condition (7.19) in the momentum representation. Thus the distribution $N(\mathbf{p})$ automatically has the correct normalization
+\[2 \int N(\mathbf{p}) \dd^3p/(2\pi)^3 = N/V.\]
+The limit in which the integrals (7.23) and (7.24) are taken is equivalent to a particular contour rule in the plane of the complex variable $\omega$. The presence of the factor $\e^{-\ii \omega t}$ with $t < 0$ allows the path of integration (the real axis) to be closed by an infinite semicircle in the upper half-plane of $\omega$, so that the integral is determined by the residues of $G(\omega, \mathbf{p})$ at its poles in that half-plane.
+
+\section{Determination of the energy spectrum from the Green's function}
+
+For a microscopically homogeneous system, it is easy to determine the time and coordinate dependence of the matrix elements of the Heisenberg $\psi$ operator with respect to stationary states having definite values of the energy and momentum.
+
+The time dependence is given by the usual exponential factor:
+\[\langle n | \hat{\Psi}_\alpha(t, \mathbf{r}) | m \rangle = \e^{\ii \omega_{nm}t} \langle n | \hat{\psi}_\alpha(\mathbf{r}) | m \rangle,\tag{8.1}\]
+but, since the Heisenberg $\psi$ operator is defined by means of the Hamiltonian $\hat{H}'$, we have
+\[\begin{aligned} \omega_{nm} &= E'_n - E'_m \\ &= E_n - E_m - \mu(N_n - N_m). \end{aligned}\]
+% Source PDF 44
+\origpage{34}%
+According to the general properties of $\psi$ operators, $\hat{\mathcal{U}}$ decreases (and $\hat{\mathcal{U}}^+$ increases) by one the number of particles in the system. Hence $N_n = N_m - 1$ in the matrix element (8.1), so that
+\[\omega_{nm} = E_n(N) - E_m(N+1) + \mu,\tag{8.2}\]
+where the arguments are the numbers of particles in the corresponding states.
+
+To determine the dependence on the coordinates, we note that, since the system is homogeneous, a displacement relative to the system through an arbitrary distance $\mathbf{r}$ cannot alter the matrix elements of its $\psi$ operators. This does not mean, however, that the matrix elements are independent of the coordinates. The reason is that the difference between $\psi_{nm}(\mathbf{r})$ and the value $\psi_{nm}(0)$ at some specified point $\mathbf{r} = 0$ is due to two causes: the displacement through $\mathbf{r}$ relative to the system itself, and the movement of the point of observation to a different position, which also changes the phases of the wave functions. In order to exclude this latter change, we shift the system through $-\mathbf{r}$, i.e.~apply to its wave functions the parallel-translation operator
+\[\hat{T}(-\mathbf{r}) = \e^{-\ii \mathbf{r} \cdot \hat{\mathbf{P}}},\]
+where $\hat{\mathbf{P}}$ is the operator of the total momentum of the system; see QM, (15.13). These operations return the point of observation to its original position, but it remains shifted by $\mathbf{r}$ relative to the system. The invariance of the matrix elements under this transformation is expressed by
+\[\langle n | \hat{\psi}_\alpha(0) | m \rangle = \langle n | \e^{\ii \mathbf{r} \cdot \hat{\mathbf{P}}} \hat{\psi}_\alpha(\mathbf{r}) \e^{-\ii \mathbf{r} \cdot \hat{\mathbf{P}}} | m \rangle.\tag{8.3}\]
+If the system has definite momenta $\mathbf{P}_n$ and $\mathbf{P}_m$ in the states $n$ and $m$, then
+\[\langle n | \hat{\psi}_\alpha(0) | m \rangle = \e^{\ii \mathbf{k}_{nm} \cdot \mathbf{r}} \langle n | \hat{\psi}_\alpha(\mathbf{r}) | m \rangle,\]
+whence
+\[\left. \begin{aligned} \langle n | \hat{\mathcal{U}}_\alpha(t, \mathbf{r}) | m \rangle &= \e^{\ii (\omega_{nm}t - \mathbf{k}_{nm} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha(0) | m \rangle, \\ \langle n | \hat{\mathcal{U}}_\alpha^+(t, \mathbf{r}) | m \rangle &= \langle m | \hat{\mathcal{U}}_\alpha(t, \mathbf{r}) | n \rangle^*, \end{aligned} \right\}\tag{8.4}\]
+where $\mathbf{k}_{nm} = \mathbf{P}_n - \mathbf{P}_m$.
+
+Using these formulae, we can deduce an important expansion of the Green's function in momentum space, which clarifies its physical significance.
+
+Because of the ``discontinuous'' definition of the function $G(t, \mathbf{r})$, in calculating $G(\omega, \mathbf{p})$ we must separate the integral over $t$ in (7.22) into two, from $-\infty$ to 0 and from 0 to $\infty$. In the second (i.e.~when $t = t_1 - t_2 > 0$), we expand the definition (7.10) by the matrix multiplication rule and find
+\[G(t, \mathbf{r}) = \frac{1}{2} i G_{\alpha\alpha} = -\frac{1}{2} i \sum_m \langle 0 | \hat{\mathcal{U}}_\alpha(X_1) | m \rangle \langle m | \hat{\mathcal{U}}_\alpha^+(X_2) | 0 \rangle,\]
+with summation over all quantum states of the system. Substituting (8.4) and noting that $\mathbf{P}_0 = 0$ in the ground state, we have
+\[G(t, \mathbf{r}) = -\frac{1}{2} i \sum_m |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2 \e^{\ii (\omega_{0m}t + \mathbf{P}_m \cdot \mathbf{r})},\tag{8.5}\]
+where $\omega_{0m} = E_0(N) - E_m(N+1) + \mu$.
+
+% Source PDF 45
+\origpage{35}%
+The spatial integration in (7.22), with $G(t, \mathbf{r})$ from (8.5), gives the delta function $\delta(\mathbf{p} - \mathbf{P}_m)$ in each term of the sum. In the integration over $t$ ($> 0$), to ensure convergence, we must add to $\omega$ an infinitesimal positive imaginary part, i.e.~replace $\omega$ by $\omega + i0$.\fn{This procedure is analogous to the method of calculating Green's functions in quantum electrodynamics (cf.~\emph{RQT}, \S{}76).} Then
+\[\iint_0^\infty G(t, \mathbf{r}) \e^{\ii (\omega t - \mathbf{p} \cdot \mathbf{r})} \dd^3x \dd t = \frac{1}{2} (2\pi)^3 \sum_m |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2 \frac{\delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \omega_{0m} + i0}.\]
+The integral over $t$ from $-\infty$ to 0 is calculated similarly. For $t < 0$ we have instead of (8.5)
+\[G(t, \mathbf{r}) = \frac{1}{2} i \sum_m |\langle m | \hat{\psi}_\alpha(0) | 0 \rangle|^2 \e^{\ii (\omega_{m0} t - \mathbf{p}_m \cdot \mathbf{r})},\tag{8.6}\]
+where $\omega_{m0} = E_m(N-1) - E_0(N) + \mu$. Now, calculating the integral from $-\infty$ to 0 and adding it to the other, we obtain
+\[G(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_m \left\{ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \mu + E_0(N) - E_m(N+1) + i0} + \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega + \mu + E_m(N-1) - E_0(N) - i0} \right\},\tag{8.7}\]
+with the notation
+\[A_m = |\langle 0 | \hat{\psi}_\alpha(0) | m \rangle|^2, \quad B_m = |\langle m | \hat{\psi}_\alpha(0) | 0 \rangle|^2.\tag{8.8}\]
+This is the required expansion.\fn{The corresponding expansion in quantum field theory is the Källén-Lehmann expansion (cf.~\emph{RQT}, \S{}\S{}101 and 108).}
+
+We shall use the notation
+\[\varepsilon_m^{(+)} = E_m(N+1) - E_0(N), \quad \varepsilon_m^{(-)} = E_0(N) - E_m(N-1)\tag{8.9}\]
+for the excitation energies given by the differences between the excited level of the system with a particular number of particles and the ground state of the system with one particle more or fewer. The superscripts (+) and (-) indicate the inequalities
+\[\varepsilon_m^{(+)} > \mu, \quad \varepsilon_m^{(-)} < \mu.\tag{8.10}\]
+For, since $E_0(N+1) - E_0(N) \approx \partial E_0 / \partial N = \mu$, the chemical potential at $T = 0$, we can write, for instance,
+\[\begin{aligned} \varepsilon_m^{(+)} &= E_m(N+1) - E_0(N+1) + E_0(N+1) - E_0(N) \\ &\approx [E_m(N+1) - E_0(N+1)] + \mu. \end{aligned}\]
+% Source PDF 46
+\origpage{36}%
+The difference in the square brackets (where both energies relate to systems with the same number of particles) is positive by the definition of the ground state; hence $\varepsilon_m^{(+)} > \mu$. The significance of the definition (8.9) will be discussed again below.
+
+The displacement of the poles of the terms in the sum (as functions of $\omega$), expressed by the terms $\pm i0$ in their denominators, is equivalent to the presence of delta-function imaginary parts according to\fn{See QM (43.10). The symbol $\mathbf{P}$ denotes that in the integration of expressions of the form $f(x)/(x \pm i0)$ the integral is to be taken as a principal value:
+\[\int_{-\infty}^{\infty} \frac{f(x)}{x \pm i0} \dd x = P \int_{-\infty}^{\infty} \frac{f(x)}{x} \dd x \mp \ii \pi f(0).\]
+The second term comes from the passage round the pole $x = -i0$ or $x = i0$ along a semicircle above or below it respectively.}
+\[\frac{1}{x \pm i0} = P \frac{1}{x} \mp \ii \pi \delta(x).\tag{8.11}\]
+Applying this to (8.7), we find as the real part of the Green's function
+\[\operatorname{re} G(\omega, \mathbf{p}) = 4\pi^3 \sum_m P \left[ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + \mu - \varepsilon_m^{(+)}} + \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega + \mu - \varepsilon_m^{(-)}} \right],\tag{8.12}\]
+and its imaginary part (since each difference $\varepsilon_m^{(+)} - \mu > 0$, and each difference $\varepsilon_m^{(-)} - \mu < 0$)
+\[\operatorname{im} G(\omega, \mathbf{p}) = \left\{ \begin{array}{ll} -4\pi^4 \sum_m A_m \delta(\mathbf{p} - \mathbf{P}_m) \delta(\omega + \mu - \varepsilon_m^{(+)}) & \text{for } \omega > 0, \\ 4\pi^4 \sum_m B_m \delta(\mathbf{p} + \mathbf{P}_m) \delta(\omega + \mu - \varepsilon_m^{(-)}) & \text{for } \omega < 0. \end{array} \right\}\tag{8.13}\]
+Hence we always have
+\[\operatorname{sgn} \operatorname{im} G(\omega, \mathbf{p}) = -\operatorname{sgn} \omega.\tag{8.14}\]
+We may also notice the asymptotic behaviour of the function $G(\omega, \mathbf{p})$ as $\omega \rightarrow \infty$. From (8.7),
+\[G(\omega, \mathbf{p}) \approx \frac{4\pi^3}{\omega} \sum_m [A_m \delta(\mathbf{p} - \mathbf{P}_m) + B_m \delta(\mathbf{p} + \mathbf{P}_m)].\]
+The coefficient of $1/\omega$ is easily seen to be the Fourier component with respect to $\mathbf{r}_1 - \mathbf{r}_2$ of
+\[\frac{1}{2} \{ \hat{\Psi}_\alpha(t, \mathbf{r}_1) \hat{\Psi}_\alpha^+(t, \mathbf{r}_2) + \hat{\Psi}_\alpha^+(t, \mathbf{r}_2) \hat{\Psi}_\alpha(t, \mathbf{r}_1) \} = \delta(\mathbf{r}_1 - \mathbf{r}_2),\]
+i.e.~unity. Thus
+\[G(\omega, \mathbf{p}) \rightarrow 1/\omega \quad \text{as} \quad |\omega| \rightarrow \infty.\tag{8.15}\]
+% Source PDF 47
+\origpage{37}%
+The chief property of the Green's function in the momentum representation is that its poles can only be at the points $\omega = \epsilon_m - \mu$, where $\epsilon_m$ are the discrete excitation energies of the system, defined as shown above. Each of these energies corresponds to a definite value of the momentum $\mathbf{P}_m$ of the system, as is evident from the presence of a corresponding delta function in each pole term of the Green's function.
+
+We are interested here, however, in the Green's function of a macroscopic body. This means that we are considering the limit in which the volume $V$ and the number of particles $N$ tend to infinity (for a fixed finite value of the ratio $N/V$). In this limit, the separations between the levels in the system tend to zero, the poles of the function $G(\omega, \mathbf{p})$ merge, and we can say only that this function has an imaginary part for values of $\omega + \mu$ in the continuous range of possible values of the excitation energy of the system. Excitations in which the whole momentum $\mathbf{p}$ of the macroscopic system can be ascribed to one quasi-particle with a definite dispersion relation $\epsilon(\mathbf{p})$ (in the ground state of the system, $\mathbf{p} = 0$) form an exception; such values correspond to isolated poles of the Green's function.
+
+If the momentum $\mathbf{p}$ is made up of the momenta of more than one quasi-particle, the energy of the system is not uniquely determined by the value of $\mathbf{p}$: a given momentum of the system can be composed in various ways of quasi-particle momenta, with the total energy of the quasi-particles covering a continuous range of values; the pole is removed by integration over all such states.
+
+Thus the quasi-particle dispersion relation is determined by the equation
+\[G^{-1}(\epsilon - \mu, \mathbf{p}) = 0\tag{8.16}\]
+(V. L. Bonch-Bruevich 1955).
+
+It should be emphasized that the definition of the excitation energy as in (8.9) in fact corresponds to the definition of the quasi-particle energy in the Landau theory: the difference $\epsilon_m^{(+)}$ is the change in the energy of the system when one particle is added to it, and if the whole of this change is ascribed to one quasi-particle we have $\epsilon$ defined in accordance with (1.3). Similarly, $-\epsilon_m^{(-)}$ is the change in energy when one particle is removed, and so $\epsilon_m^{(-)}$ is the energy of the quasi-particle removed. It is therefore natural that $\epsilon_m^{(-)} < \mu$, since in the Landau theory a quasi-particle can be removed only from within the Fermi sphere.\fn{It should be noted that the excited level $E_m$ of the system appears with the negative sign in the definition of the quasi-particle energy $\epsilon_m^{(-)}$. This is the reason why the momentum of these quasi-particles $\mathbf{p} = -\mathbf{P}_m$, as is seen from the delta function $\delta(\mathbf{p} + \mathbf{P}_m)$ in the corresponding terms of the expansion (8.7).}
+
+Since all the excited states that occur in the expansion (8.7) are obtained from the ground state by adding or removing one particle with spin $\frac{1}{2}$, it is clear that, for a system of fermions, the poles of the Green's function determine only the spectrum of Fermi-type elementary excitations. It will be shown in \S{}18 how the Bose branch is determined.
+
+% Source PDF 48
+\origpage{38}%
+The description of the spectrum of a macroscopic system by means of the concept of quasi-particles with a definite dependence of $\varepsilon$ on $\mathbf{p}$ is an approximate one, whose accuracy diminishes with increasing $|\varepsilon - \mu|$. The departure from the picture of independent quasi-particles is shown by the shift of the Green's function pole into the complex domain, $\varepsilon(\mathbf{p})$ becoming complex. According to the general principles of quantum mechanics (see QM, \S{}134), complex energy levels signify a finite lifetime $\tau$ of the excited state of the system: $\tau \sim 1/|\text{im } \varepsilon|$. The quantity $\text{im } \varepsilon$ itself represents the degree of ``broadening'' of the quasi-particle energy values (the level width). Of course, this treatment is meaningful only if the imaginary part is sufficiently small, $|\text{im } \varepsilon| \ll |\varepsilon - \mu|$. As explained in \S{}1, this condition is in fact satisfied for weakly excited states of the system, since $|\text{im } \varepsilon| \sim 1/\tau \propto (p - p_F)^2$, whereas $\text{re}(\varepsilon - \mu) \propto |p - p_F|$.
+
+The required sign of $\text{im } \varepsilon$ is ensured by the fixed sign of the imaginary part of the Green's function: near its pole, this function has the form
+\[G(\omega, \mathbf{p}) \approx Z/[\omega + \mu - \varepsilon(\mathbf{p})],\tag{8.17}\]
+and the constant $Z > 0$, as follows from the fact that the coefficients $A_m$ and $B_m$ in the expansion (8.7) are positive; $Z$ is often called the \emph{renormalization constant} (by analogy with quantum electrodynamics). The imaginary part of the Green's function is
+\[\text{im } G \approx Z \text{im } \varepsilon/|\omega + \mu - \varepsilon|^2.\]
+Since this expression relates to values of $\omega \approx \varepsilon - \mu$, we find, on comparing its sign with the rule (8.14), that
+\[\left. \begin{aligned} \text{im } \varepsilon < 0 & \text{ when } \text{re } \varepsilon > \mu, \\ \text{im } \varepsilon > 0 & \text{ when } \text{re } \varepsilon < \mu, \end{aligned} \right\}\tag{8.18}\]
+as it should be: this sign of $\text{im } \varepsilon$ corresponds in both cases ($\varepsilon_m^{(+)}$ and $\varepsilon_m^{(-)}$ in (8.9)) to the correct negative imaginary increment to the energy $E_m$ of the excited state.
+
+The analytical properties of the Green's function will be further discussed in \S{}36, where this question will be considered for the general case of arbitrary temperatures.
+
+\section{Green's function of an ideal Fermi gas}
+
+To illustrate the general relations given in \S{}8, let us calculate the Green's function of an ideal gas.
+
+The Schrödinger $\psi$ operators can always be written as an expansion
+\[\hat{\psi}_\alpha(\mathbf{r}) = \sum_{\mathbf{p}, \sigma} \hat{a}_{\mathbf{p}\sigma} \psi_{\mathbf{p}\alpha}(\mathbf{r}, \sigma)\tag{9.1}\]
+% Source PDF 49
+\origpage{39}%
+in terms of a complete set of functions $\psi_{p_\alpha}$, the spinor wave functions of a free particle with momentum $\mathbf{p}$ (and spin projection $\sigma$), i.e.~in plane waves
+\[\psi_{p_\alpha} = \frac{u_\alpha(\sigma)}{\sqrt{V}} \e^{\ii \mathbf{p}\cdot\mathbf{r}},\tag{9.2}\]
+where $u_\alpha$ is the spinor amplitude normalized by the condition $u_\alpha u_\alpha^* = 1$; this choice of the functions $\psi_{p_\alpha}$ has no connection with the actual interaction of the particles in the system.
+
+For a system of non-interacting particles, the Heisenberg $\psi$ operator can also be written in an explicit form. In this case, the change from the Schrödinger to the Heisenberg representation consists in placing in each term of the sum in (9.1) the corresponding time factor:
+\[\Psi_\alpha(t, \mathbf{r}) = \sum_{\mathbf{p}, \sigma} \hat{a}_{\mathbf{p}\sigma} \psi_{p_\alpha}(\mathbf{r}, \sigma) \exp \left[ -i \left( \frac{p^2}{2m} - \mu \right) t \right].\tag{9.3}\]
+This is easily seen if we note that the matrix elements of the Heisenberg operator for every transition $i \rightarrow f$ must contain factors $\exp [-i(E'_i - E'_f)t]$, where $E'_i$ and $E'_f$ are the energies of the initial and final states (in this case, eigenvalues of the Hamiltonian $\hat{H}' = \hat{H} - \mu \hat{N}$). For a transition with decrease in the number of particles in the state $\mathbf{p}$, $\alpha$ by one, the difference $E'_i - E'_f = p^2/2m - \mu$, so that the condition stated is satisfied.
+
+However, instead of directly calculating the Green's function by means of (9.3) from the definition (7.10), it is more convenient to begin by converting this definition into an equivalent differential equation. To do so, we differentiate $G_{\alpha\beta}(X_1 - X_2)$ with respect to $t_1$. It is necessary to take account of the discontinuity of this function at $t_1 = t_2$: according to the definition (7.10), the amount of the discontinuity is
+\[\begin{aligned} [G_{\alpha\beta}] &\equiv [G_{\alpha\beta}]_{t_1=t_2+0} - [G_{\alpha\beta}]_{t_1=t_2-0} \\ &= -i \langle \Psi_\alpha(t_1, \mathbf{r}_1) \Psi_{\beta}^+(t_1, \mathbf{r}_2) + \Psi_{\beta}^+(t_1, \mathbf{r}_2) \Psi_\alpha(t_1, \mathbf{r}_1) \rangle \end{aligned}\]
+or, from (7.3),\fn{It must be emphasized that the magnitude of the discontinuity does not depend on the interaction of the particles.}
+\[[G_{\alpha\beta}] = -i \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2).\tag{9.4}\]
+The presence of the discontinuity gives rise to a term $[G_{\alpha\beta}] \delta(t_1 - t_2)$ on differentiation. Hence
+\[\frac{\partial}{\partial t_1} G_{\alpha\beta} = -i \left\langle T \frac{\partial \Psi_\alpha(X_1)}{\partial t_1} \Psi_{\beta}^+(X_2) \right\rangle - i \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2) \delta(t_1 - t_2).\tag{9.5}\]
+For a system of free particles, the Heisenberg $\psi$ operator satisfies the equation
+\[i \frac{\partial \Psi_\alpha}{\partial t} = -\frac{1}{2m} \Delta \Psi_\alpha - \mu \Psi_\alpha;\]
+% Source PDF 50
+\origpage{40}%
+cf.~(7.8). Substituting this derivative in (9.5) and again using the definition (7.10), we get as the equation for the Green's function
+\[\left(i \frac{\partial}{\partial t} + \frac{\Delta}{2m} + \mu\right) G^{(0)}(t, \mathbf{r}) = \delta(t) \delta(\mathbf{r}),\tag{9.6}\]
+where we have put $G_{\alpha\beta}^{(0)} = \delta_{\alpha\beta} G^{(0)}$; the superscript (0) to $G$ indicates that there is no interaction between the particles.
+
+This equation has the Fourier transform
+\[\left(\omega - \frac{p^2}{2m} + \mu\right) G^{(0)}(\omega, \mathbf{p}) = 1.\]
+In determining the Green's function from this, we must add to $\omega$ an infinitesimal imaginary part in such a way that the imaginary part of $G$ has the correct sign in accordance with (8.14): .
+\[G^{(0)}(\omega, \mathbf{p}) = \left[ \omega - \frac{p^2}{2m} + \mu + i0. \operatorname{sgn} \omega \right]^{-1}.\tag{9.7}\]
+The pole of this expression is at $\omega + \mu = \varepsilon(\mathbf{p}) = p^2/2m$, in accordance with the fact that in an ideal gas the quasi-particles are the same as the actual particles. The chemical potential of an ideal Fermi gas is $\mu = p_F^2/2m$. For weakly excited states, $p$ is close to $p_F$, so that we can put $p^2/2m \approx \mu + v_F(p - p_F)$, where $v_F = p_F/m$, and write the Green's function for such states in the form
+\[G^{(0)}(\omega, \mathbf{p}) = [\omega - v_F(p - p_F) + i0. \operatorname{sgn} \omega]^{-1}.\tag{9.8}\]
+In all integrations involving the function $G^{(0)}$, the presence of the infinitesimal imaginary part in its denominator is important only near the pole, when $\omega \approx v_F(p - p_F)$. In this sense, $\operatorname{sgn} \omega$ in (9.7) may be replaced by $\operatorname{sgn}(p - p_F)$, and $G^{(0)}$ written as
+\[G^{(0)}(\omega, \mathbf{p}) = [\omega^2 - p^2/2m + \mu + i0. \operatorname{sgn}(p - p_F)]^{-1}.\tag{9.9}\]
+This change is important in that $G^{(0)}$ in the form (9.9) is a single function of the complex variable $\omega$, analytic throughout the plane, and the methods of the theory of analytic functions can be used to calculate the integrals.
+
+For instance, to calculate the integral (7.23) (the particle momentum distribution) for a non-zero negative $t$, we close the contour of integration (the real $\omega$-axis) by an infinite semicircle in the upper half-plane (and can then put $t = 0$). The integral
+\[N(\mathbf{p}) = -\frac{i}{2\pi} \int \frac{\dd \omega}{\omega - p^2/2m + \mu + i0. \operatorname{sgn}(p - p_F)}\]
+is now determined by the residue of the integrand at the pole in the upper half-plane. When $p > p_F$ there is no such pole, and $N(\mathbf{p}) = 0$. If $p < p_F$, however, we find $N(\mathbf{p}) = 1$, as it should be for the ground state of an ideal Fermi gas.
+
+% Source PDF 51
+\origpage{41}%
+\section{Particle momentum distribution in a Fermi liquid}
+
+The Green's function of a Fermi liquid cannot, of course, be calculated in a general form as was done for a Fermi gas. But the statement that a Fermi liquid has a spectrum of the type described in \S{}1 implies that its Green's function has a pole at
+\[\omega = \varepsilon(\mathbf{p}) - \mu \approx v_F(p - p_F), \quad v_F = p_F/m^*.\tag{10.1}\]
+It can therefore be written as
+\[G(\omega, \mathbf{p}) = \frac{Z}{\omega - v_F(p - p_F) + i0 \cdot \text{sgn } \omega} + g(\omega, \mathbf{p}),\tag{10.2}\]
+where $g(\omega, \mathbf{p})$ is a function finite at the point (10.1). As already noted in connection with (8.17), the coefficient $Z$ (the residue of $G$ at the pole) is positive.
+
+An interesting conclusion can be drawn from (10.2) about the nature of the particle (not quasi-particle) momentum distribution in the liquid. We calculate the difference between the values of the distribution function $N(\mathbf{p})$ (which in practice depends only on the magnitude $p$) on the two sides of the surface of the Fermi sphere, i.e.~the limit of the difference $N(p_F - q) - N(p_F + q)$ as $q \rightarrow +0$.
+
+The distribution $N(\mathbf{p})$ is expressed in terms of the Green's function by the integral (7.23). Since $g(\omega, \mathbf{p})$ is finite, it is evident that the difference between the integrals of $g$ tends to zero with $q$. It is therefore sufficient to consider the difference between the integrals of the pole terms in (10.2). Since, in this integration, the term $i0$ in the denominator is important only near the pole, we can, as already mentioned in \S{}9, replace $\text{sgn } \omega$ by $\text{sgn}(p - p_F)$. Then
+\[N(p_F - q) - N(p_F + q) = -i \int_{-\infty}^{\infty} \left\{ \frac{Z}{\omega + v_F q - i0} - \frac{Z}{\omega - v_F q + i0} \right\} \frac{\dd \omega}{2\pi};\]
+since this integral of the difference converges, the factor $\e^{-\ii \omega t}$ in it, with $t = -0$, may be omitted. Now, closing the contour of integration by an infinite semicircle in either half-plane, we find that the whole integral is equal to $Z$, and independent of $q$. Thus
+\[N(p_F - 0) - N(p_F + 0) = Z\tag{10.3}\]
+(A. B. Migdal 1957).
+
+It has been mentioned above that $Z > 0$. Since $N(\mathbf{p}) \leq 1$, it follows from (10.3) that
+\[0 < Z \leq 1;\tag{10.4}\]
+the value $Z = 1$ is reached only in the limit of an ideal gas.
+
+The particle momentum distribution in a Fermi liquid at $T = 0$ therefore has, as in a gas, a discontinuity on the surface of the Fermi sphere, decreasing
+% Source PDF 52
+\origpage{42}%
+towards the outside. Unlike the gas case, however, the magnitude of the discontinuity is less than unity, and $N(\mathbf{p})$ remains non-zero for $p > p_F$, as shown in Fig.~1 by the continuous curve; the broken curve corresponds to a gas.
+\begin{figure}[htbp]
+  \centering\input{figures/fig001}
+  \caption{}\label{fig:1}
+\end{figure}
+\section{Calculation of thermodynamic quantities from the Green's function}
+
+A knowledge of the Green's function of a system is sufficient to describe its thermodynamic properties. When $T = 0$, these properties are expressed by the dependence of the energy of the system (which is the ground-state energy $E_0$) on the density $N/V$.
+
+When the quasi-particle dispersion relation $\epsilon(p)$ has been determined (by solving equation (8.16)), this dependence can be found by using the fact that
+\[\epsilon(p_F) = \mu.\tag{11.1}\]
+Since the dependence of $p_F$ on $N/V$ is known, from (1.1):
+\[p_F = (3\pi^2)^{1/3}(N/V)^{1/3},\tag{11.2}\]
+equation (11.1) determines the function $\mu(N/V)$ (though in an implicit form, since the dispersion relation $\epsilon(p)$ in general contains $\mu$ as a parameter). At $T = 0$ (and therefore $S = 0$), the chemical potential $\mu = (\partial E_0/\partial N)_V$; integration of this gives the required energy
+\[E_0 = \int_0^N \mu(N/V) \dd N;\tag{11.3}\]
+when $N = 0$, $E_0 = 0$, of course.
+
+Another way of describing the thermodynamic properties at $T = 0$ is to calculate the thermodynamic potential $\Omega$. According to the general definition (see Part 1, \S{}24), this potential $\Omega = E - TS - \mu N = -PV$, and its differential $\dd \Omega = -S\,\dd T - Nd\mu$; when $T = 0$, $S = 0$ also and these expressions reduce to
+\[\Omega = E - \mu N,\tag{11.4}\]
+\[\dd \Omega = -Nd\mu.\tag{11.5}\]
+The significance of the potential $\Omega$ is that it describes the properties of the system at constant $V$.
+
+% Source PDF 53
+\origpage{43}%
+The simplest method of expressing $\Omega$ in terms of the Green's function is to use the relation (7.24) between $N/V$ and $G$. Substituting $N$ from (7.24) in (11.5) and integrating with respect to $\mu$ (with $V$ constant), we obtain
+\[\Omega(\mu) = 2iV \int_0^\mu \dd \mu \cdot \lim_{t \rightarrow -\infty} \int G(\omega, \mathbf{p}) \e^{-\ii \omega t} \frac{\dd^3 p \, \dd \omega}{(2\pi)^4},\tag{11.6}\]
+since again $\Omega = 0$ when $\mu = 0$.
+
+\section{\texorpdfstring{$\Psi$}{Psi} operators in the interaction representation}
+
+The Green's function for a system of interacting particles cannot, of course, be calculated in a general form. There is, however, a mathematical technique (similar to the diagram technique in quantum field theory) whereby it can be calculated as a power series in the particle interaction energy, each term being expressed by means of the Green's functions of a system of free particles and the interaction operator.
+
+We shall use, as well as the Heisenberg representation, a representation of operators in which their time dependence is given not by the actual Hamiltonian of the system
+\[\hat{H}' = \hat{H}^{(0)} + \hat{V} = \hat{H}^{(0)} - \mu \hat{N} + \hat{V}\]
+(where $\hat{V}$ is the interaction operator) but by the free-particle Hamiltonian $\hat{H}'(0)$:
+\[\hat{\Psi}_0(t, \mathbf{r}) = \exp(i\hat{H}'^{(0)}t) \hat{\psi}(\mathbf{r}) \exp(-i\hat{H}'^{(0)}t).\tag{12.1}\]
+The operators and wave functions in this \emph{interaction representation} will be distinguished by the suffix 0. By expressing the Green's function in terms of the operators $\hat{\Psi}_0$ (instead of the Heisenberg operators $\hat{\Psi}$) we take the first step towards the objective of expressing $G$ in terms of $G^{(0)}$ and $V$.
+
+In this section, $\Phi$ or $\phi$ will denote wave functions in ``occupation number space'' (in contrast to the coordinate wave functions $\Psi$ or $\psi$); these functions are acted on by second-quantized operators. Let $\phi$ be such a function in the Schrödinger representation; its time dependence is given by the wave equation
+\[i\partial\phi/\partial t = (\hat{H}'^{(0)} + \hat{V})\phi.\tag{12.2}\]
+In the Heisenberg representation, where the whole of the time dependence is transferred to the operators, the wave function $\Phi$ of the system is a constant, independent of time. In the interaction representation, however, the wave function $\Phi_0$ is time-dependent, but only because of the interaction of the particles in the system, and is given by
+\[i\partial\Phi_0(t)/\partial t = \hat{V}_0(t)\Phi_0(t),\tag{12.3}\]
+where
+\[\hat{V}_0(t) = \exp(i\hat{H}'^{(0)}t) \hat{V} \exp(-i\hat{H}'^{(0)}t)\tag{12.4}\]
+% Source PDF 54
+\origpage{44}%
+is the interaction operator in that representation; for operators having the form (7.6), (7.7), the change to the new representation is obtained by simply substituting $\Psi_0$ for $\Psi$. Equation (12.3) is easily derived, since the transformation of operators by (12.1) corresponds to transformation of the wave functions according to
+\[\Phi_0 = \exp(i\hat{H}'^{(0)}t)\phi;\tag{12.5}\]
+see QM, \S{}12. Differentiating this and using (12.2), we get (12.3).\fn{Equation (12.3) is the same as RQT (73.5), and the following method of solution repeats that given in RQT \S{}73.}
+
+From (12.3), the values of $\Phi_0(t)$ at two successive instants are related by
+\[\begin{aligned} \Phi_0(t + \delta t) &= [1 - i\delta t. \mathcal{V}_0(t)] \Phi_0(t) \\ &= \exp \{-i\delta t. \mathcal{V}_0(t)\} \Phi_0(t). \end{aligned}\]
+Accordingly, the value of $\Phi_0$ at any instant $t$ can be expressed in terms of its value at some initial instant $t_0$ ($< t$) by
+\[\Phi_0(t) = \hat{S}(t, t_0) \Phi_0(t_0),\tag{12.6}\]
+where
+\[\hat{S}(t, t_0) = \prod_{t_i = t_0}^t \exp \{-i\delta t. \mathcal{V}_0(t_i)\};\tag{12.7}\]
+the factors in this product are clearly arranged from right to left in order of increasing time $t_i$; it is understood that we take the limit of the product over all the infinitesimal intervals $\delta t$ between $t_0$ and $t$. If $\mathcal{V}_0(t)$ were an ordinary function, this limit would reduce simply to
+\[\exp \left\{ -i \int_{t_0}^t \mathcal{V}_0(t) \dd t \right\},\]
+but this result depends on the commutativity of the factors pertaining to different instants, which is assumed in changing from the product in (12.7) to the summation in the exponent. For the operator $\mathcal{V}_0(t)$ there is no such commutativity, and the reduction to an ordinary integral is not possible. Instead, we can write (12.7) in the symbolic form
+\[\hat{S}(t, t_0) = T \exp \left\{ -i \int_{t_0}^t \mathcal{V}_0(t) \dd t \right\},\tag{12.8}\]
+where $T$ denotes the chronological ordering of the factors in the same sequence as in (12.7), i. e. with the time increasing from right to left.
+
+The operator $\hat{S}$ is unitary ($\hat{S}^{-1} = \hat{S}^+$), and has the obvious properties
+\[\begin{aligned} \hat{S}(t_3, t_2) \hat{S}(t_2, t_1) &= \hat{S}(t_3, t_1), \\ \hat{S}^{-1}(t_2, t_1) \hat{S}^{-1}(t_3, t_2) &= \hat{S}^{-1}(t_3, t_1). \end{aligned}\tag{12.9}\]
+% Source PDF 55
+\origpage{45}%
+To simplify the subsequent analysis, we make the formal hypothesis (which does not affect the final results) that the interaction $\mathcal{V}_0(t)$ is adiabatically ``switched on'' between $t = -\infty$ and a finite time, and adiabatically ``switched off'' at $t = +\infty$. Then, as $t \rightarrow -\infty$, before the interaction begins, the wave function $\Phi_0(t)$ coincides with the Heisenberg function $\Phi$. Putting $t_0 = -\infty$ in (12.6), we get
+\[\Phi_0(t) = \hat{S}(t, -\infty)\Phi.\tag{12.10}\]
+Having thus established the relation between the wave functions in the two representations, we also have the transformation rule for operators, including $\psi$ operators:
+\[\Psi = \hat{S}^{-1}(t, -\infty) \Psi_0 \hat{S}(t, -\infty).\tag{12.11}\]
+Since $\hat{S}$ is unitary, the operators $\Psi^+$ are transformed in the same way.
+
+Let us now express the Green's function in terms of $\psi$ operators in the interaction representation.\fn{This derivation repeats the one given in RQT, \S{}100.} Let $t_1 > t_2$; then
+\[\begin{aligned} G_{\alpha\beta}(X_1, X_2) &= -i\langle \Psi_\alpha(t_1) \Psi_\beta^+(t_2) \rangle \\ &= -i\langle \hat{S}^{-1}(t_1, -\infty) \Psi_{0\alpha}(t_1) \hat{S}(t_1, -\infty) \times \\ &\quad \times \hat{S}^{-1}(t_2, -\infty) \Psi_{0\beta}^+(t_2) \hat{S}(t_2, -\infty) \rangle. \end{aligned}\]
+According to (12.9),
+\[\begin{aligned} \hat{S}(t_1, -\infty) \hat{S}^{-1}(t_2, -\infty) &= \hat{S}(t_1, t_2) \hat{S}(t_2, -\infty) \hat{S}^{-1}(t_2, -\infty) \\ &= \hat{S}(t_1, t_2), \\ \hat{S}^{-1}(t_1, -\infty) &= \hat{S}^{-1}(t_1, -\infty) \hat{S}^{-1}(\infty, t_1) \hat{S}(\infty, t_1) \\ &= \hat{S}^{-1}(\infty, -\infty) \hat{S}(\infty, t_1). \end{aligned}\]
+Substitution in the preceding expression gives
+\[G_{\alpha\beta}(X_1, X_2) = -i\langle \hat{S}^{-1}(\infty, -\infty) \hat{S}(\infty, t_1) \Psi_{0\alpha}(t_1) \hat{S}(t_1, t_2) \Psi_{0\beta}^+(t_2) \hat{S}(t_2, -\infty) \rangle.\]
+Taking the operators $\hat{S}$ as the products (12.7) we see that all factors from the second onwards in the averaged expression are in chronological order from right to left, $t = -\infty$ to $t = \infty$. We can therefore write
+\[G_{\alpha\beta}(X_1, X_2) = -i\langle \hat{S}^{-1} T[\Psi_{0\alpha}(t_1) \Psi_{0\beta}^+(t_2) \hat{S}] \rangle,\tag{12.12}\]
+with
+\[\hat{S} = \hat{S}(\infty, -\infty) = T \exp \left\{ -i \int_{-\infty}^{\infty} \mathcal{V}_0(t) \dd t \right\}.\tag{12.13}\]
+The calculation with $t_1 < t_2$ differs from the above only in the notation, and the final result (12.12), (12.13) is valid for any $t_1$ and $t_2$.
+
+The transformation made does not depend on the state of the system with respect to which the averaging is done. However, if the averaging is with
+% Source PDF 56
+\origpage{46}%
+respect to the ground state (as in (12.12)), the transformation can be carried further. To do so, we note that the adiabatic switching on or off of the interaction, like any adiabatic perturbation, cannot cause a transition with change of energy of the quantum system (see QM, \S{}41). Hence a system in a non-degenerate state (such as the ground state) will remain in that state. That is, the effect of the operator $\hat{S}$ on the wave function $\Phi = \Phi_0(-\infty)$ must reduce to multiplication by a phase factor (which does not affect the state), the mean value of $\hat{S}$ in the ground state: $\hat{S}\Phi = \langle \hat{S} \rangle \Phi$. Similarly, $\Phi^* \hat{S}^{-1} = \langle \hat{S} \rangle^{-1} \Phi^*$. Thus we have finally the following formula for the Green's function in terms of operators in the interaction representation:\fn{The notation in (12.14) is in a certain way conventional: although it contains the symbol T twice (once explicitly and once in the definition of $S$), all factors in the product must really be arranged in a single chronological sequence.}
+\[iG_{\alpha\beta}(X_1, X_2) = \frac{1}{\langle \hat{S} \rangle} \langle T[\hat{\Psi}_{0\alpha}(X_1) \hat{\Psi}_{0\beta}^+(X_2) \hat{S}] \rangle.\tag{12.14}\]
+According to the meaning of this representation, the averaging in (12.14) is with respect to the ground state of a system of free particles: the properties of the operators $\hat{\Psi}_0$ are the same as those of the Heisenberg operators $\hat{\Psi}$ in the absence of interactions, and the Heisenberg wave function $\Phi$ is independent of time, so that it is the same as its value at $t = -\infty$, when there is no interaction. Hence, in particular,
+\[\langle T \hat{\Psi}_{0\alpha}(X_1) \hat{\Psi}_{0\beta}^+(X_2) \rangle = iG_{\alpha\beta}^{(0)}(X_1, X_2)\tag{12.15}\]
+is the Green's function of a system of non-interacting particles.
+
+\section{The diagram technique for Fermi systems}
+
+The significance of symbolic expressions such as (12.14) is that they make it easily possible to write down the successive terms in expansions in powers of $\mathcal{V}$. For example,
+\[\langle T \hat{\Psi}_{0\alpha}(X) \hat{\Psi}_{0\beta}^+(X') \hat{S} \rangle = \sum_{n=0}^{\infty} \frac{(-i)^n}{n!} \int_{-\infty}^{\infty} \dd t_1 \dots \int_{-\infty}^{\infty} \dd t_n \langle T \hat{\Psi}_{0\alpha}(X) \hat{\Psi}_{0\beta}^+(X') \mathcal{V}_0(t_1) \dots \mathcal{V}_0(t_n) \rangle,\tag{13.1}\]
+and the expression for $\langle \hat{S} \rangle$ differs from the above only in that the factors $\hat{\Psi}_{0\alpha} \hat{\Psi}_{0\beta}^+$ do not appear in the T product. As already mentioned, the operator $\mathcal{V}_0(t)$ in the interaction representation is found from (7.7) by replacing all the $\hat{\Psi}$ by $\hat{\Psi}_0$. The calculation of successive terms in the expansion (13.1) thus reduces to the averaging, with respect to the ground state, of the T product of various numbers of $\psi$ operators of free particles.
+
+% Source PDF 57
+\origpage{47}%
+These calculations are made largely automatic by the rules of the \emph{diagram technique}, which, however, essentially depend on the nature of the physical system considered. The technique described in this section relates to non-superfluid Fermi systems, the particles being assumed to have a spin-independent pair interaction. The corresponding interaction operator is
+\[\mathcal{V}_0(t) = \frac{1}{2} \int \mathcal{U}_{0\gamma}^+(t, \mathbf{r}_1) \mathcal{U}_{0\delta}^+(t, \mathbf{r}_2) U(\mathbf{r}_1 - \mathbf{r}_2) \mathcal{U}_{0\delta}(t, \mathbf{r}_2) \mathcal{U}_{0\gamma}(t, \mathbf{r}_1) \dd^3x_1 \dd^3x_2,\tag{13.2}\]
+where $U(\mathbf{r}_1 - \mathbf{r}_2)$ is the interaction energy of two particles; the superscripts (2) to $\mathcal{V}$ and $U$ are omitted.
+
+The mean value of products of $\psi$ operators is calculated by \emph{Wick's theorem}:\fn{The proof is given at the end of the section so as not to impede the discussion here.} the average of the product of any (even) number of operators $\mathcal{U}$ and $\mathcal{U}^+$ is equal to the sum of products of all possible means (contractions) of pairs of these operators. In each pair, the operators are in the same order as the original product. The sign of each term in the sum is given by the factor $(-1)^P$, where $P$ is the number of interchanges of operators needed to bring all the averaged operators together.
+
+Only those contractions are non-zero which contain one operator $\mathcal{U}$ and one $\mathcal{U}^+$: in the diagonal matrix element, all particles annihilated by the operator $\mathcal{U}$ must be created again by $\mathcal{U}^+$. It is therefore clear that the mean value of the product of several $\psi$ operators can be non-zero only if it contains the same number of operators $\mathcal{U}$ and $\mathcal{U}^+$.
+
+When applied to the average of the T product, Wick's theorem enables it to be expressed in terms of the means of paired T products, i.e., according to (12.15), in terms of the Green's functions of free particles. We shall do this for the first-order correction to the Green's function of a system of interacting particles.
+
+First of all, let us note that, in expanding the expression in the numerator of (12.14) by Wick's theorem, we get, in particular, terms of the form
+\[\langle T \mathcal{U}_{0\alpha}(X_1) \mathcal{U}_{0\beta}^+(X_2) \rangle \langle \hat{S} \rangle = iG_{\alpha\beta}^{(0)}(X_1, X_2) \langle \hat{S} \rangle,\tag{13.3}\]
+in which the pair of $\psi$ operators that are ``outside'' $\hat{S}$ are contracted; the expression for $\langle \hat{S} \rangle$ contains, in each term of its expansion, only contractions of ``inside'' operators. The factor $\langle \hat{S} \rangle$ cancels entirely with the denominator in (12.14), and so all these terms give just the ``unperturbed'' Green's function $iG_{\alpha\beta}^{(0)}$.
+
+- Retaining the first two terms of the expansion in (13.1), substituting (13.2) and renaming the variables, we find
+\[iG_{\alpha\beta}(X_1, X_2) \approx iG_{\alpha\beta}^{(0)} + iG_{\alpha\beta}^{(1)},\]
+where
+\[iG_{\alpha\beta}^{(1)} = -\frac{1}{2} i \langle T \mathcal{U}_{0\alpha}(X_1) \mathcal{U}_{0\beta}^+(X_2) \rangle \times \int_{-\infty}^{\infty} \dd t \int \dd^3x_3 \dd^3x_4 \mathcal{U}_{0\gamma}^+(t, \mathbf{r}_3) \mathcal{U}_{0\delta}^+(t, \mathbf{r}_4) U(\mathbf{r}_3 - \mathbf{r}_4) \mathcal{U}_{0\delta}(t, \mathbf{r}_4) \mathcal{U}_{0\gamma}(t, \mathbf{r}_3).\]
+
+% Source PDF 58
+\origpage{48}%
+For greater compactness in the formulae, we use the notation
+\[U(X_1 - X_2) = U(\mathbf{r}_1 - \mathbf{r}_2) \delta(t_1 - t_2).\tag{13.4}\]
+Then\fn{Here and below, to simplify some particularly cumbersome expressions, we omit the suffix in $\hat{\Psi}_0$ and denote by numerals 1, 2, ... the set of values of the argument $X$ and the spin index:
+\[\begin{aligned} \hat{\Psi}_1 &\equiv \hat{\Psi}_\alpha(X_1), & \hat{\Psi}_2 &\equiv \hat{\Psi}_\beta(X_2), \\ G_{12} &\equiv G_{\alpha\beta}(X_1, X_2), & U_{12} &\equiv U(X_1 - X_2), \dots \end{aligned}\]}
+\[iG_{12}^{(1)} = -\frac{1}{2}i \int \langle T\hat{\Psi}_1\hat{\Psi}_2^+\hat{\Psi}_3^+\hat{\Psi}_4^+\hat{\Psi}_3^+ \rangle U_{34} \dd^4X_3 \dd^4X_4,\]
+where $\dd^4X = \dd t \dd^3x$.
+
+In order to average by Wick's theorem, we write out the operators separately and show all the relevant contractions:
+\[\begin{aligned} \langle \Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_4 \Psi_3 \rangle &\rightarrow \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} + \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_4}_{+} + \\ &+ \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} + \underbrace{\Psi_1 \Psi_2^+ \Psi_3^+ \Psi_4^+ \Psi_3}_{+} \end{aligned}\]
+The terms containing contractions $\widehat{\Psi_1 \Psi_2^+}$ have been omitted in accordance with the previous discussion. The operators contracted in pairs (joined by the loops) are to be interchanged so as to be adjacent. For instance, the first term written above denotes the product
+\[\langle T\hat{\Psi}_1\hat{\Psi}_3^+ \rangle \langle T\hat{\Psi}_2^+\hat{\Psi}_4^+ \rangle \langle T\hat{\Psi}_4^+\hat{\Psi}_3^+ \rangle,\]
+and the last one is
+\[-\langle T\hat{\Psi}_1\hat{\Psi}_4^+ \rangle \langle T\hat{\Psi}_2^+\hat{\Psi}_4^+ \rangle \langle \hat{\Psi}_3^+\hat{\Psi}_3^+ \rangle.\]
+The contractions of products of $\psi$ operators with different arguments are replaced according to
+\[\widehat{\Psi_1 \Psi_3^+} \equiv \langle T\hat{\Psi}_1\hat{\Psi}_3^+ \rangle = iG_{13}^0, \quad \widehat{\Psi_2^+ \Psi_4^+} = -iG_{24}^0, \text{ etc.}\]
+Those of $\psi$ operators with the same argument represent the spatial number density of particles in an ideal gas (denoted by $n^{(0)}$), regarded as a function of the chemical potential:\fn{Such contractions always arise from $\psi$ operators that appear in the same interaction operator $\hat{\gamma}$. Hence $\hat{\Psi}^+$ in such terms is always to the left of $\hat{\Psi}$.}
+\[\langle \hat{\Psi}^+ \hat{\Psi} \rangle = n^{(0)}(\mu) = (2m\mu)^{3/2}/3\pi^2.\tag{13.5}\]
+Thus we have
+\[\begin{aligned} iG_{12}^{(1)} &= \frac{1}{2} \int \dd^4X_3 \dd^4X_4 U_{34} [-G_{13}^{(0)}G_{34}^{(0)}G_{42}^{(0)} - G_{14}^{(0)}G_{43}^{(0)}G_{32}^{(0)} \\ &+ in^{(0)}G_{13}^{(0)}G_{32}^{(0)} + in^{(0)}G_{14}^{(0)}G_{42}^{(0)}]. \end{aligned}\]
+% Source PDF 59
+\origpage{49}%
+These four terms are equal in pairs, differing only in the naming of the variables of integration $X_3$ and $X_4$. Thus the factor $\frac{1}{2}$ disappears and the first-order correction to the Green's functions has two terms:
+\[iG_{12}^{(1)} = \int U_{34}[in^{(0)}G_{14}^{(0)}G_{42}^{(0)} - G_{13}^{(0)}G_{34}^{(0)}G_{42}^{(0)}] \dd^4X_3 \dd^4X_4.\tag{13.6}\]
+The structure of these terms is conveniently represented graphically by means of the \emph{Feynman diagrams}
+
+Here the continuous line 4 ← 2 denotes the contraction $\widehat{\Psi_4}\Psi_2^+$ (i.e.~the function $iG_{42}^{(0)}$); the numerals refer to the variables $X_4$ and $X_2$ on which the contracted operators depend, and the direction of the arrow corresponds to the direction from $\Psi^+$ to $\Psi$ in the contraction. The contraction $\widehat{\Psi^+}\Psi$ of two operators depending on the same variables (i.e.~the density $n^{(0)}$) is represented by a loop --- a closed continuous line. The broken line 3--4 denotes the factor $U_{34}$. Integration is implied over all variables shown at interior points in the diagram (points of intersection of lines). The variables ($X_1$ and $X_2$) shown at the external lines of the diagram remain free.
+
+The first-order terms arising from (13.3) would have diagrams in two separate parts: a straight segment ($iG_{\alpha\beta}^{(0)}$), and a diagram with closed loops of continuous lines, e.g.
+
+With an understanding of the method of operator contraction and the structure of the corresponding diagrams, we can see the origin of the general rule according to which, in all orders of perturbation theory, the role of the factor $\langle \hat{S} \rangle^{-1}$ in (12.14) is to take into account only ``connected'' diagrams with two external lines, which contain no detached loops without external lines that are unconnected to the rest of the diagram by either continuous or broken lines. Cf. \emph{RQT}, \S{}100, for a similar situation in quantum electrodynamics.
+
+The cancelling of the factor $\frac{1}{2}$ in (13.6) is an instance of a general rule: it is not necessary to include (in the $n$th-order terms) the factor $1/n!$ from the expansion (13.1) or the factor $2^{-n}$ from the coefficients $\frac{1}{2}$ in (13.2). The reason is that diagrams of order $n$ contain $n$ broken lines $i--k$. The factor $1/n!$ cancels from the combination of terms differing by interchanges of pairs of numbers $i, k$ among all $n$ broken lines. The factor $2^{-n}$ cancels from the interchanges of the numbers $i, k$ between the ends of each line.
+
+The rules of the diagram technique will be finally formulated for the calculation of the Green's function not in the coordinate representation but directly
+% Source PDF 60
+\origpage{50}%
+in the momentum representation, which is the most important in physical applications.
+
+The change to the momentum representation is made by means of the Fourier expansion (7.21), (7.22), which we write in the four-dimensional form\fn{Though using for convenience a four-dimensional terminology in the discussion and notation, we must reiterate that it is entirely unconnected with relativistic invariance.}
+\[\left. \begin{aligned} G(X) &= \int G(P) \e^{-iPX} \dd^4P/(2\pi)^4, \\ G(P) &= \int G(X) \e^{iPX} \dd^4X, \end{aligned} \right\}\tag{13.8}\]
+where the ``4-momentum'' $P = (\omega, \mathbf{p})$, and $PX = \omega t - \mathbf{p} \cdot \mathbf{r}$. We can similarly expand the interaction potential:
+\[U(X) = \delta(t) U(\mathbf{r}) = \int U(Q) \e^{-iQX} \dd^4Q/(2\pi)^4,\tag{13.9}\]
+where $Q = (q_0, \mathbf{q})$; $U(Q)$ is the same as the three-dimensional expansion component,
+\[U(Q) \equiv U(\mathbf{q}) = \int U(\mathbf{r}) \e^{-\ii \mathbf{q} \cdot \mathbf{r}} \dd^3x.\tag{13.10}\]
+Since $U(\mathbf{r})$ is even, it is clear that $U(-\mathbf{q}) = U(\mathbf{q})$.
+
+Let us make this expansion for the first-order correction $G_{12}^{(0)} \equiv G_{\alpha\beta}^{(0)}(X_1 - X_2)$. To do so, we multiply equation (13.6) by $\exp[iP(X_1 - X_2)]$ and integrate over $\dd^4(X_1 - X_2)$.
+
+In the first term we write
+\[\e^{iP(X_1 - X_2)} = \e^{iP(X_1 - X_3)} \e^{iP(X_3 - X_4)}\]
+and, changing the variables of integration, obtain
+\[in^{(0)} \int G_{\alpha\gamma}^{(0)}(X_1 - X_3) \e^{iP(X_1 - X_3)} \dd^4(X_1 - X_3) \times G_{\gamma\beta}^{(0)}(X_3 - X_2) \e^{iP(X_3 - X_4)} \dd^4(X_3 - X_2) \int U(X_3 - X_4) \dd^4(X_3 - X_4).\]
+The first two integrals give $G_{\alpha\gamma}^{(0)}(P) G_{\gamma\beta}^{(0)}(P)$, and the third is $U(0) = \int U(\mathbf{r}) \dd^3x$, the value of $U(\mathbf{q})$ for $\mathbf{q} = 0$.
+
+Similarly, in the second term we write
+\[\e^{iP(X_1 - X_2)} = \e^{iP(X_1 - X_3)} \e^{iP(X_3 - X_4)} \e^{iP(X_4 - X_2)}\]
+and, after changing to integration with respect to $X_1 - X_3$, $X_3 - X_4$, $X_4 - X_2$, obtain
+\[-G_{\alpha\gamma}^{(0)}(P) \int G_{\gamma\delta}^{(0)}(X) U(X) \e^{iPX} \dd^4X \cdot G_{\delta\beta}^{(0)}(P).\]
+The remaining integral is expressed in terms of the Fourier components of $G_{\gamma\delta}^{(0)}$ and $U$ by means of the formula for the Fourier components of the product of two functions\fn{To prove this formula, we must substitute on the left the functions $f(X)$ and $g(X)$ as Fourier expansions:
+\[\int f(X) g(X) \e^{iPX} \dd^4X = \int f(P_1) g(P_2) \e^{i(P - P_1 - P_2)} \dd^4X \dd^4P_1 \dd^4P_2/(2\pi)^4.\]}
+\[\int f(X) g(X) \e^{iPX} \dd^4X = \int f(P_1) g(P - P_1) \dd^4P_1/(2\pi)^4.\tag{13.11}\]
+% Source PDF 61
+\origpage{51}%
+Thus the first-order correction to the Green's functions in the momentum representation is finally
+\[iG_{\alpha\beta}^{(1)}(P) = in^{(0)} U(0) G_{\alpha\gamma}^{(0)}(P) G_{\gamma\beta}^{(0)}(P) - \int G_{\alpha\gamma}^{(0)}(P) G_{\gamma\beta}^{(0)}(P_1) G_{\beta\beta}^{(0)}(P) U(\mathbf{p} - \mathbf{p}_1) \dd^4P_1/(2\pi)^4.\tag{13.12}\]
+Each of the two terms in (13.12) corresponds to a particular Feynman diagram, and this equation may be written
+
+The points of intersection of lines are called \emph{vertices} of the diagram. Each diagram has $2n$ vertices, where $n$ is the order of the perturbation theory. At each vertex, two continuous lines and one broken line meet. To each continuous line is attached its ``4-momentum'' $P$ in the direction shown by the arrow (and the direction of the arrows is unchanged along each continuous sequence of such lines). To each broken line is attached a 4-momentum $Q$; for these lines, conventionally any direction of the arrow may be chosen.\fn{The ``time'' components of the 4-vectors $Q = (q_0, \mathbf{q})$ are in general non-zero, but the function $U(Q)$ is independent of $q_0$ by the definition (13.10). The arbitrariness of the direction of the broken line arises because the function $U(-Q) = U(Q)$ is even.} The ``conservation of 4-momentum'' holds at the vertices of the diagram: the sum of the 4-momentum for the ingoing lines is equal to that for the outgoing lines at each vertex. Each vertex also has a particular spin index $\alpha$. Each diagram has two \emph{external} lines (one ingoing and one outgoing), whose 4-momentum is the argument of the required Green's function $iG_{\alpha\beta}(P)$; these two lines also have the spin indices $\alpha$ and $\beta$ of that function. The remaining lines in the diagram are called \emph{internal} lines.
+
+The analytical form of the terms corresponding to each diagram is deduced from the following rules:
+
+\problem Each continuous line between vertices $\alpha$ and $\beta$ is associated with the factor $iG_{\alpha\beta}^{(0)}(P)$, and each broken line with the factor $-iU(Q)$. A closed loop with one vertex is associated with the factor $n^{(0)}(\mu)$.
+
+The integration over $\dd^4X$ is effected by the formula
+\[\e^{iPX} \dd^4X = (2\pi)^4 \delta^4(P),\]
+where the ``four-dimensional'' delta function $\delta^{(4)}$ is defined as the product of delta functions of the components of the ``4-vector'' $P$. The resulting factor $\delta^{(4)}(P - P_1 - P_2)$ is removed by integration over $\dd^4P_2$, and we have the right-hand side of (13.11).
+
+% Source PDF 62
+\origpage{52}%
+\problem At each vertex, the conservation of 4-momentum holds. There is integration over $\dd^4P/(2\pi)^4$ for the 4-momentum of internal lines that are left indeterminate. At each vertex there is summation over a pair of dummy spin indices, one from each of the adjacent $G^{(0)}$ factors.
+
+\problem The common factor of the diagram in $iG_{\alpha\beta}$ is $(-1)^L$, where $L$ is the number of closed loops of continuous lines with more than one vertex in the diagram.
+
+This last rule arises as follows. A closed loop with $k$ ($> 1$) vertices comes from the contraction of $\psi$ operators in the form
+\[\widehat{\Psi_1} \widehat{\Psi_1} \widehat{\Psi_2} \widehat{\Psi_2} \dots \widehat{\Psi_k} \widehat{\Psi_k}\]
+Here, the contractions equal $iG_{12}^{(0)}, \dots, iG_{k-1,k}^{(0)}$, and finally $-iG_{k1}^{(0)}$. For loops with one vertex, the correct sign is already obtained by the presence of $n^{(0)}$ from rule 1.
+
+As an example, here is a set of diagrams giving the second-order correction to the Green's functions:
+
+Lastly, let us return to Wick's theorem and prove it in the ``macroscopic limit'' (i.e.~as $V \rightarrow \infty$ or, equivalently for a given density of the system, as $N \rightarrow \infty$), which is the only important case in statistical applications.
+
+Let us consider, for example, the averaged product of four $\psi$ operators, of the type
+\[\langle \hat{\Psi}_{01} \hat{\Psi}_{02} \hat{\Psi}_{03}^+ \hat{\Psi}_{04}^+ \rangle = \frac{1}{V^2} \sum_{p_1 \dots p_4} \langle \hat{a}_{p_1} \hat{a}_{p_2} \hat{a}_{p_3}^+ \hat{a}_{p_4}^+ \rangle \exp(\dots);\tag{13.15}\]
+% Source PDF 63
+\origpage{53}%
+the $\psi$ operators are in the form (9.3), and the obvious but lengthy exponents are omitted. In this sum, the only non-zero terms are those containing equal numbers of operators $\hat{a}_p$ and $\hat{a}_p^+$ with the same values of the momenta. They include terms in which the momenta are equal in pairs, e.g.~$\mathbf{p}_1 = \mathbf{p}_4$ and $\mathbf{p}_2 = \mathbf{p}_3$. These correspond to the paired contraction
+\[\Psi_{01} \Psi_{02}^+ \Psi_{03}^+ \Psi_{04}^+\]
+and are expressed by a sum of the form
+\[\frac{1}{V^2} \sum_{\mathbf{p}_1, \mathbf{p}_2} \langle \hat{a}_{\mathbf{p}_1} \hat{a}_{\mathbf{p}_1}^+ \rangle \langle \hat{a}_{\mathbf{p}_2} \hat{a}_{\mathbf{p}_2}^+ \rangle \exp(\dots).\]
+In the limit $V \rightarrow \infty$, the summation over $\mathbf{p}_1$ and $\mathbf{p}_2$ is replaced by integration over $V^2 \dd^3p_1 \dd^3p_2 / (2\pi)^4$; the volume $V$ cancels, and the expression remains finite. In the sum (13.15), terms with $\mathbf{p}_1 = \mathbf{p}_2 = \mathbf{p}_3 = \mathbf{p}_4$ are also non-zero; they form a sum
+\[\frac{1}{V^2} \sum_{\mathbf{p}} \langle \hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}^+ \rangle \exp(\dots),\]
+but after the change to integration one factor $1/V$ remains, and this expression vanishes in the limit $V \rightarrow \infty$.
+
+This is clearly a general result: in the limit $V \rightarrow \infty$, only the results of paired contractions are non-zero in the mean value of a product of $\psi$ operators.
+
+In the proof given, no essential use has been made of the fact that the averaging is with respect to the ground state, and it therefore remains valid for averaging with respect to any quantum state of the system.
+
+\section{The self-energy function}
+
+The rules of the diagram technique formulated in \S{}13 have an important property: the common factor in the diagram is independent of its order. Consequently, each ``figure'' in the diagram has a definite analytical significance, whatever the diagram in which it appears, and can be calculated independently beforehand. In fact, we can calculate beforehand the sum of several figures having a definite number of external lines, and then substitute it as a ``block'' in more complex diagrams. This is one of the chief advantages of the diagram technique.
+
+One such block, which is also of considerable independent importance, is the \emph{self-energy function}.\fn{Compare the corresponding definition of the compact self-energy function in quantum electrodynamics (RQT, \S{}\S{}100, 102).} In order to arrive at this concept, let us consider all the Green's function diagrams that cannot be separated into two parts joined by only one continuous line. These include, for example, the two diagrams of
+% Source PDF 64
+\origpage{54}%
+first-order perturbation theory (13.13), and the second-order diagrams (13.14 a-f). All have the same type of structure: one factor $iG_{\alpha\beta}^{(0)}$ at each end, and an internal part (a function of $P$), called the self-energy function. The sum of all possible such parts is called the exact or complete self-energy function or the \emph{mass operator}; we shall denote it by $-i\Sigma_{\alpha\beta}(P)$.
+
+All diagrams of the self-energy type give a contribution to the Green's function
+\[iG_{\alpha\beta}^{(0)}(P)[-i\Sigma_{\beta'}(P)]iG_{\gamma\delta}^{(0)}(P) = iG^{(0)}(P)\Sigma(P)G^{(0)}(P)\delta_{\alpha\beta},\tag{14.1}\]
+where we have written $G_{\alpha\beta}^{(0)} = G^{(0)}\delta_{\alpha\beta}$ and also
+\[\Sigma_{\alpha\beta}(P) = \delta_{\alpha\beta}\Sigma(P).\tag{14.2}\]
+The complete Green's function (represented graphically by a thick continuous line) is given by the sum of an infinite series
+\[\text{---} = \text{---} + \text{---} \circ \text{---} + \text{---} \circ \text{---} \circ \text{---} + \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---} \circ \text{---\]
+% Source PDF 65
+\origpage{55}%
+external lines by one broken line, and denote their sum by $\Sigma_a$. All such diagrams are present in one \emph{skeleton diagram}\fn{As in quantum field theory, skeleton diagrams are those made up of thick lines and blocks; each such diagram is equivalent to a definite infinite set of ordinary diagrams of various orders.} of the form
+
+The remaining part of $\Sigma$ is denoted by $\Sigma_b$. For example, the following diagrams of the first and second orders belong to the first class:
+
+and to the second class:
+
+The thick loop in the diagram (14.8) corresponds to the exact density $n(\mu)$ of the system, just as the thin loop in (13.13a) corresponds to the ideal gas density $n^{(0)}(\mu)$. It therefore follows from the definition (14.8) that
+\[-i\Sigma_a = -in(\mu) U(0).\tag{14.11}\]
+Thus
+\[\Sigma = n(\mu) U(0) + \Sigma_b,\tag{14.12}\]
+and only the diagrams in $\Sigma_b$ need be specially calculated.
+
+The quasi-particle dispersion relation is given by (8.16). Expressing $G$ there in terms of $\Sigma$ by (14.6) and taking $G^{(0)}$ from (9.7), we obtain the equation
+\[\frac{1}{G^{(0)}(\varepsilon - \mu, \mathbf{p})} = \varepsilon(\mathbf{p}) - \frac{p^2}{2m} = \Sigma(\varepsilon - \mu, \mathbf{p}).\tag{14.13}\]
+On the boundary of the Fermi sphere, where $p = p_F$, the energy of the quasi-particle is equal to $\mu$. Hence we see that
+\[\mu - \Sigma(0, \mathbf{p}_F) = p_F^2/2m.\tag{14.14}\]
+% Source PDF 66
+\origpage{56}%
+The dispersion relation therefore has the form (for $p$ close to $p_F$)
+\[\epsilon(\mathbf{p}) - \mu = \frac{p_F}{m}(p - p_F) + \Sigma(\epsilon - \mu, \mathbf{p}_F) - \Sigma(0, \mathbf{p}_F).\tag{14.15}\]
+We emphasize that $p_F$ here is the \emph{exact} value of the limiting momentum for a system of interacting particles. It is related by $p_F^3/3\pi^2 = n$ to the exact density $n(\mu)$, not to the approximate density $n^{(0)}$, as in (13.5).
+
+\section{The two-particle Green's function}
+
+Other important concepts in the diagram technique are reached by considering the $T$ product of four Heisenberg $\psi$ operators, averaged with respect to the ground state:\fn{We are again using the simplified notation in which the suffixes 1, 2, ... denote the 4-coordinates together with the spin index: $X_1\alpha, X_2\beta, \dots$; cf.~the second footnote to \S{}13. The full notation is shown by
+\[K_{34, 12} \equiv K_{\gamma\delta, \alpha\beta}(X_3, X_4; X_1, X_2).\]}
+\[K_{34, 12} = \langle T \hat{\Psi}_3 \hat{\Psi}_4 \hat{\Psi}_1 \hat{\Psi}_2 \rangle.\tag{15.1}\]
+This is called the \emph{two-particle Green's function} (as distinct from the single-particle Green's function (7.9)).
+
+To apply perturbation theory and set up the diagram technique, we must again change to $\psi$ operators in the interaction representation. As with the function $G$, this leads to the appearance of the factor $\hat{S}$ in the $T$ product:
+\[K_{34, 12} = \frac{1}{\langle \hat{S} \rangle} \langle T \hat{\Psi}_{03} \hat{\Psi}_{04} \hat{\Psi}_{01}^+ \hat{\Psi}_{02}^+ \hat{S} \rangle.\tag{15.2}\]
+In the zero-order approximation (i.e.~when $\hat{S} = 1$) this expression becomes a sum of products of two contractions expressible in terms of $G^{(0)}$ functions:
+\[K_{34, 12}^{(0)} = G_{31}^{(0)} G_{42}^{(0)} - G_{32}^{(0)} G_{41}^{(0)}.\tag{15.3}\]
+The subsequent discussion of the properties of the two-particle Green's function thus defined will be given in the momentum representation.
+
+For a homogeneous system, $K_{34, 12}$ in fact depends only on three independent differences of the arguments, for example $X_3 - X_2$, $X_4 - X_2$, $X_1 - X_2$. In the momentum representation, this property has the consequence that the Fourier component with respect to all the variables $X_1, \dots, X_4$ contains a delta function:
+\[\begin{aligned} & \int K_{34, 12} \exp \{i(P_3 X_3 + P_4 X_4 - P_1 X_1 - P_2 X_2)\} \dd^4 X_1 \dots \dd^4 X_4 \\ &= (2\pi)^4 \delta^{(4)}(P_3 + P_4 - P_1 - P_2) K_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2). \end{aligned}\tag{15.4}\]
+This is easily seen by noting that
+\[\begin{aligned} & P_3 X_3 + P_4 X_4 - P_1 X_1 - P_2 X_2 \\ &= P_3(X_3 - X_2) + P_4(X_4 - X_2) - P_1(X_1 - X_2) - X_2(P_1 + P_2 - P_3 - P_4), \end{aligned}\]
+% Source PDF 67
+\origpage{57}%
+and changing to integration over $X_3 - X_4, X_4 - X_2, X_1 - X_2, X_2$. It may be noted in passing that the inverse Fourier transform may be written
+\[K_{34, 12} = \int K_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_3 + P_4 - P_1) \times \exp \{ -i[P_3(X_3 - X_2) + P_4(X_4 - X_2) - P_1(X_1 - X_2)] \} \frac{\dd^4 P_1 \dd^4 P_3 \dd^4 P_4}{(2\pi)^{12}}.\tag{15.5}\]
+The function $K_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2)$ defined in this way will be called the two-particle Green's function in the momentum representation: its arguments are related by
+\[P_1 + P_2 = P_3 + P_4.\]
+In the zero-order approximation, in agreement with (15.3), we have
+\[K_{\gamma\delta, \alpha\beta}^{(0)}(P_3, P_4; P_1, P_2) = (2\pi)^4 [\delta^{(4)}(P_1 - P_3) G_{\gamma\alpha}^{(0)}(P_1) G_{\beta\delta}^{(0)}(P_2) - \delta^{(4)}(P_1 - P_4) G_{\gamma\beta}^{(0)}(P_2) G_{\alpha}^{(0)}(P_1)],\tag{15.6}\]
+i.e.~$K$ reduces to a sum of two products of single-particle Green's functions.
+
+In higher approximations of perturbation theory, terms appear which amount to corrections to these single-particle functions, together with terms that do not form products of $G$ functions. This part of the two-particle Green's function is of independent interest. To derive it, we put $K$ in the form
+\[\begin{aligned} & K_{\alpha_3\alpha_4, \alpha_1\alpha_2}(P_3, P_4; P_1, P_2) \\ &= (2\pi)^4 [\delta^{(4)}(P_1 - P_3) G_{\alpha_3\alpha_1}(P_1) G_{\alpha_4\alpha_2}(P_2) - \\ & \quad - \delta^{(4)}(P_1 - P_4) G_{\alpha_3\alpha_2}(P_2) G_{\alpha_4\alpha_1}(P_1)] + \\ & \quad + G_{\alpha_3\beta_3}(P_3) G_{\alpha_4\beta_4}(P_4) i \Gamma_{\beta_3\beta_4, \beta_1\beta_2}(P_3, P_4; P_1, P_2) G_{\beta_1\alpha_1}(P_1) G_{\beta_2\alpha_2}(P_2). \end{aligned}\tag{15.7}\]
+The function $\Gamma$ thus defined is called a \emph{vertex function}.
+
+According to the definition (15.1), a two-particle Green's function in the space-time representation is antisymmetric with respect to interchanges of arguments (together with the spin suffixes) in the first or second pair: 1 and 2, or 3 and 4. Hence we have the analogous symmetry property for the Green's function and the vertex function in the momentum representation:
+\[\begin{aligned} \Gamma_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2) &= -\Gamma_{\delta\gamma, \alpha\beta}(P_4, P_3; P_1, P_2) \\ &= -\Gamma_{\gamma\delta, \beta\alpha}(P_3, P_4; P_2, P_1). \end{aligned}\tag{15.8}\]
+The reason for separating the four $G$ factors in the definition of $\Gamma$ (the last term in (15.7)) becomes clear if we trace back the nature of the diagrams that arise when the expression (15.2) for the two-particle Green's function is expanded. The analysis below again assumes a pair interaction between particles.
+
+In the zero-order approximation, the function $K$ is assigned diagrams
+\[\begin{array}{ccc} P_3 = P_1 & & P_4 = P_1 \\ \longleftrightarrow & & \longleftrightarrow \\ P_4 = P_2 & & P_3 = P_2 \end{array}\]
+% Source PDF 68
+\origpage{58}%
+corresponding to the terms in (15.6). In first-order perturbation theory, diagrams appear of the types\fn{As for the single-particle Green's function, the factor $\langle \delta \rangle^{-1}$ in the definition (15.2) leads to the vanishing of diagrams that contain detached closed loops of continuous lines.}
+
+representing corrections to each of the factors in (15.6). There also appear diagrams that do not separate into two parts:
+
+The four arrows $P_1, \dots, P_4$ correspond to the four $G$ factors in the last term in (15.7), and the internal part of the diagrams determines (in first order) the vertex function, the circle on the left of the diagram equation (15.9). Writing these diagrams in analytical form, we have
+\[I_{\gamma\delta,\alpha\beta}^{(1)}(P_3, P_4; P_1, P_2) = -\delta_{\alpha\gamma}\delta_{\beta\delta}U(P_1 - P_3) + \delta_{\alpha\delta}\delta_{\beta\gamma}U(P_1 - P_4).\]
+The diagrams of higher orders contain corrections of three types: (1) further corrections to two unconnected continuous lines, (2) corrections of self-energy type to external lines in the diagrams (15.9), (3) corrections forming a figure that replaces the broken line in the diagrams (15.9); the sum of all possible such figures gives the exact vertex function $i\Gamma$. In the graphical representation of the two-particle Green's function by a sum of skeleton diagrams,
+
+the thick lines represent exact $G$ functions, and the circle conventionally represents the vertex function.
+
+The calculation of the vertex function in various orders of perturbation theory must be made by means of the diagram technique rules formulated in \S{}13, and diagrams with four external lines are to be considered (rather than those with two as in the calculation of $G$). Rule (3), which gives the sign of the whole diagram, is to be supplemented by the following point; if external lines
+% Source PDF 69
+\origpage{59}%
+1 and 4, and 2 and 3, are joined by sequences of continuous lines (instead of 1 and 3, and 2 and 4), the sign of the diagram is reversed.
+
+As an example, the following are all the diagrams that determine the vertex function in second-order perturbation theory:
+
+The self-energy function $\Sigma$ and the vertex function $\Gamma$ are not independent; they are related by a certain integral equation called \emph{Dyson's equation}.\fn{It is analogous to Dyson's equation in quantum electrodynamics (see RQT, \S{}104).}
+
+To derive this, we use equation (9.5), which is valid (as mentioned in \S{}9) even when the interaction of the particles is taken into account. There is a difference from the derivation in \S{}9, however, in that the $\psi$ operator now satisfies equation (7.8). Omitting in the latter the term containing the external field, and substituting from it the derivative $\partial \hat{\Psi} / \partial t_1$ in (9.5), we obtain
+\[\begin{aligned} & \left( i \frac{\partial}{\partial t_1} + \frac{\Delta_1}{2m} + \mu \right) G_{\alpha\beta}(X_1 - X_2) - \delta_{\alpha\beta} \delta^{(4)}(X_1 - X_2) \\ &= -i \int \langle T \hat{\Psi}_\gamma^+(X_3) U(X_1 - X_2) \hat{\Psi}_\gamma(X_3) \dd^4 X_3 \cdot \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle \\ &= -i \int K_{\gamma\alpha, \gamma\beta}(X_3, X_1; X_3, X_2) U_{13} \dd^4 X_3. \end{aligned}\tag{15.12}\]
+This equation solves the problem in principle, since $K$ is expressed in terms of $\Gamma$ by (15.7). We have only to change to the momentum representation. To do so, we multiply (15.12) by $\exp [iP(X_1 - X_2)]$ and integrate over $\dd^4(X_1 - X_2)$, taking $K_{31,32}$ in the form (15.5) and $U_{13}$ in the form (13.9). Then the integration with respect to 4-coordinates gives delta functions, which are removed by the integration with respect to 4-momenta. The result is
+\[\begin{aligned} & [G^{(0)-1}(P) G(P) - 1] \delta_{\alpha\beta} \\ &= -i \int K_{\gamma\alpha, \gamma\beta}(P_3, P_4; P_3 + P_4 - P, P) U(P - P_4) \frac{\dd^4 P_3 \dd^4 P_4}{(2\pi)^8}, \end{aligned}\tag{15.13}\]
+with $G^{(0)}(P)$ from (9.7).
+
+% Source PDF 70
+\origpage{60}%
+It now remains to express $K$ in terms of $\Gamma$. Substituting (15.7) in (15.13), we finally obtain Dyson's equation in the form
+\[\begin{aligned} \delta_{\alpha\beta}[G^{(0)-1}(P) - G^{-1}(P)] &= \delta_{\alpha\beta}\Sigma(P) \\ &= U(0) n(\mu) \delta_{\alpha\beta} + i\delta_{\alpha\beta} \int U(P-P_1) G(P_1) \frac{\dd^4P_1}{(2\pi)^4} \\ &\quad + \int \Gamma_{\gamma\alpha,\gamma\beta}(P_3, P_4; P_3+P_4-P, P) G(P_3) G(P_4) G(P_3+P_4-P) \times \\ &\quad \times U(P-P_4) \frac{\dd^4P_3 \dd^4P_4}{(2\pi)^4}. \end{aligned}\tag{15.14}\]
+Here $n(\mu)$ is the exact density of the system as a function of its chemical potential; this factor comes from the integration of $G$ by formula (7.24), together with the fact that the $G$ function arose from a contraction in which $\Psi^+$ is to the left of $\Psi$. The first term on the right of (15.14) is $\Sigma_a$ (14.11).
+
+\section{The relation of the vertex function of the quasi-particle scattering amplitude}
+
+The mathematical formalism developed in the preceding sections makes possible a rigorous justification and fuller understanding of the significance of the fundamental relations in the Landau theory of the Fermi liquid, which have been introduced in Chapter I in a partly intuitive form. This topic will be the subject of \S{}\S{}16--20.\fn{The content of \S{}\S{}16--18 is due to L. D. Landau (1958), and that of \S{}\S{}19 and 20 to L. D. Landau and L. P. Pitaevskii (1959).}
+
+There is a close relation between the vertex function and the mutual scattering amplitude of quasi-particles. For a better elucidation of this relation, let us consider it first in terms of the purely quantum-mechanical problem of the scattering of two particles in a vacuum.
+
+In quantum mechanics, diagrams with four external lines (two ingoing and two outgoing) correspond to a collision of two particles; in the analytical form of the diagram, its external lines correspond to the wave function (plane wave) amplitudes of free particles (cf.~\emph{RQT}, \S{}103). Let us see how such diagrams of different orders in fact give successive terms in the ordinary (non-relativistic) Born expansion of the scattering amplitude.
+
+First of all, in a vacuum many of the diagrams are zero. This is most simply understood in the coordinate representation, since in a vacuum all contractions of the form $\langle\Psi^+\Psi\rangle$ are zero in which the annihilation operator is to the right and acts first on the vacuum state; only contractions of the form $\langle\Psi\Psi^+\rangle$ remain. Hence all diagrams with closed loops of continuous lines are zero, since they always contain a contraction of the form $\langle\Psi^+\Psi\rangle$. For the same reason, all corrections to the Green's function, i.e.~to the internal continuous
+% Source PDF 71
+\origpage{61}%
+lines in the diagrams, are zero.\fn{The vanishing of all corrections to the Green's function in the vacuum simply expresses the fact that a single particle cannot interact with anything. Here it may be recalled that the existence of vacuum corrections to the Green's function of a particle in the relativistic theory is due to the possible occurrence of virtual electron pairs or photons in intermediate states.} Lastly, diagrams with intersecting broken lines are zero; for example, in the diagram
+
+(where 1 and 2 denote the arguments $t_1$ and $t_2$) the upper internal line corresponds to the contraction $\langle \Psi_2^+ \Psi_1 \rangle = 0$ if $t_2 > t_1$, and the lower line to $\langle \Psi_1^+ \Psi_2 \rangle = 0$ if $t_2 < t_1$.
+
+Thus, for two particles in a vacuum, there remain only the following diagrams forming a ``ladder series'':
+
+The internal continuous lines here correspond to the vacuum Green's functions
+\[G^{(\text{vac})}(\omega, \mathbf{p}) = \left[ \omega - \frac{\mathbf{p}^2}{2m} + i0 \right]^{-1}\tag{16.2}\]
+(formula (9.7) with $\mu = 0$). It should be noted that (because $\mu$ is absent from the denominator) the pole of this function is always in a particular (the lower) complex $\omega$ half-plane. The vanishing of the diagrams listed above occurs, from the mathematical point of view, precisely because all the poles of the integrands lie in one half-plane; the vanishing of the integrals is obvious if the path of integration is closed in the other half-plane.
+
+The ladder series (16.1) can be summed by reducing it to an integral equation (cf.~the summation of the similar series (17.3) below). If the diagrams with interchanged external lines 3 and 4 are at first omitted, this equation is equivalent to Schrödinger's equation for two particles, ignoring their identity, written in the momentum representation; see QM (130.9). Accordingly the vertex function is expressed in terms of the scattering amplitude $f$ of the two particles by
+\[\Gamma_{\gamma\beta, \alpha\beta}(P_3, P_4; P_1, P_2) = \delta_{\alpha\gamma} \delta_{\beta\beta} (4\pi/m) f.\tag{16.3}\]
+The addition of the diagrams with interchanged external lines 3 and 4 brings about the antisymmetrization of the amplitude, as is correct for fermions.
+
+% Source PDF 72
+\origpage{62}%
+In the first approximation of perturbation theory, only the first diagram (16.1) and the one with interchanged external lines remain; these do not involve $G^{(\text{vac})}$. The expression for the scattering amplitude is then the usual one in the first Born approximation. The subsequent diagrams, after the integration over intermediate frequencies, give the familiar expressions for the corrections to the amplitude in the subsequent Born approximations.
+
+In a Fermi liquid, the interaction of the colliding particles with the particles of the medium causes them to be effectively replaced by quasi-particles. All the corrections to the internal lines of the diagram resulting from this interaction are automatically taken into account by the definition of the function $\Gamma$. A further allowance must, however, be made for the corrections to the external lines. In quantum field theory (by virtue of the general requirements of a unitary scattering matrix), these corrections are shown to cause a factor $\sqrt{Z}$ to appear in the scattering amplitude for each free external line, where $Z$ is the renormalization constant of the Green's function (see \emph{RQT}, \S{}107); for diagrams with four external lines, this means multiplication by $Z^2$. Although the proof given in \emph{RQT} is valid also for quasi-particles in a Fermi liquid, we shall here explain the origin of this factor by simpler (but not rigorous) arguments.
+
+The Green's function of a liquid, near its pole (the first term in (10.2)) differs from that for an ideal gas only by the factor $Z$. If $\Psi$ and $\Psi^+$ are replaced by the operators $\Psi_{qu} = \Psi/\sqrt{Z}$, $\Psi_{qu}^+ = \Psi^+/\sqrt{Z}$, the Green's function $G_{qu} = G/Z$ formed from them will look exactly like that for an ideal gas, near the pole. In this sense such operators may be regarded as $\psi$ operators of an ideal gas of quasi-particles. The two-particle Green's function determined from them is $K_{qu} = K/Z^2$, and therefore, by the definition (15.7), the vertex part $\Gamma_{qu} = \Gamma Z^2$, as required.
+
+In the application to quasi-particles, what is of interest is the number of collisions (per unit time and liquid volume) rather than the collision cross-section. For collisions with a given change in the momenta and spin components of the particles ($\mathbf{p}_1\alpha, \mathbf{p}_2\beta \rightarrow \mathbf{p}_3\gamma, \mathbf{p}_4\delta$), this number is
+\[\dd W = 2\pi |Z^2 \Gamma_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2)|^2 \delta(\epsilon_3 + \epsilon_4 - \epsilon_1 - \epsilon_2) \times n_{\mathbf{p}_1} n_{\mathbf{p}_2} (1 - n_{\mathbf{p}_3}) (1 - n_{\mathbf{p}_4}) \dd^3p_1 \dd^3p_2 \dd^3p_3 / (2\pi)^9,\tag{16.4}\]
+where $\mathbf{p}_1 + \mathbf{p}_2 = \mathbf{p}_3 + \mathbf{p}_4$, and $n_{\mathbf{p}_i}$ is the quasi-particle distribution function. The factors $n_{\mathbf{p}_i}$ and $n_{\mathbf{p}_2}$ simply express the fact that the number of collisions of quasi-particles with given initial momenta (and spin components) is proportional to the numbers of such quasi-particles per unit volume. The factors $(1 - n_{\mathbf{p}_3})$ and $(1 - n_{\mathbf{p}_4})$ are due to the fact that, in accordance with the Pauli principle, a collision can occur only if the final states are unoccupied.
+
+% Source PDF 73
+\origpage{63}%
+\section{The vertex function for small momentum transfers}
+
+An important role in the theory of Fermi liquids is played by the vertex function with almost equal values of the pairs of variables $P_1, P_3$ and $P_2, P_4$ (we shall see, in particular, that it is closely related to the quasi-particle interaction function). Using the relation $P_1 + P_2 = P_3 + P_4$, we put $P_3 = P_1 + K$, $P_4 = P_2 - K$, and write in simplified notation
+\[\Gamma_{\gamma\delta, \alpha\beta}(P_1 + K, P_2 - K; P_1, P_2) = \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2);\tag{17.1}\]
+this function will be considered for small $K$. In terms of quasi-particle scattering processes, this means that we consider collisions with a small transfer of 4-momentum, which are close to ``forward scattering''.
+
+When $K = 0$, as we shall see, the function $\Gamma$ has a singularity; we shall be interested in the part of the function that contains this singularity. The origin of the singularity is easily understood from the skeleton diagram
+
+which includes the set of diagrams of the two-particle Green's function that can be cut between the pairs of external lines $P_1, P_3$ and $P_2, P_4$ into two parts joined by two continuous lines.\fn{For example, in second-order perturbation theory (with respect to the pair interaction), (17.2) contains the diagrams (15.11a, b, c), and (15.11e) with interchanged external lines 3 and 4.} The two thick joining lines correspond to the exact one-particle Green's functions $G(Q)$ and $G(Q + K)$, with integration over the 4-momentum $Q$ in the diagram. As $K \rightarrow 0$, the arguments of these two functions become closer, and therefore so do their poles. These may ``pinch'' between them the contour of integration (see below), which is the source of the singularity in the function $\Gamma$.
+
+To calculate the exact function $\Gamma$, we must sum the whole perturbation-theory series. Since our aim is to separate the part that has a singularity when $K = 0$, we must first distinguish the contribution from all diagrams that cannot be cut through pairs of continuous lines having almost equal (differing by $K$) values of the 4-momentum. This part of the function $\Gamma$, which has no singularity at $K = 0$, is denoted by $\tilde{\Gamma}$; in it we can put $K = 0$, since it is a function only of the variables $P_1$ and $P_2$: $\tilde{\Gamma}_{\gamma\delta, \alpha\beta}(P_1, P_2)$. The ``dangerous'' diagrams can be classified by the numbers of pairs of lines with almost equal arguments
+% Source PDF 74
+\origpage{64}%
+which they contain. Thus the total vertex part $\Gamma$ is represented by the following infinite ladder series of diagrams:
+
+Here the white circle corresponds to the required $i\Gamma$, and the shaded circles represent $i\Gamma$. The external lines in these diagrams do not enter into the determination of $\Gamma$, and serve only to indicate the number and values of the ingoing and outgoing 4-momenta.
+
+All the internal lines in the diagrams (17.3) are thick, i.e.~they correspond to exact $G$ functions. Here it should be emphasized that the possibility of representing $\Gamma$ in the form of these skeleton diagrams (and therefore all the conclusions drawn from them) does not presuppose a pair interaction between particles, since there are no explicit broken lines, and the nature of the interaction actually affects only the internal structure of the blocks represented by circles, which is of no interest in this connection.\fn{Only such general properties as the conservation of particle number are assumed. This latter is shown by the constant difference between the number of lines going right and left at each cross-section of the diagram (equal to zero for cross-sections of the type shown in (17.3)).}
+
+The problem of summing the series (17.3) amounts to the solution of the integral equation; to derive this, we ``multiply'' the whole series by a further $\tilde{\Gamma}$:
+
+Comparison with the original series (17.3) gives the equation
+
+This diagram equation, when written in analytical form, gives the required integral equation
+\[\Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) = \tilde{\Gamma}_{\gamma\delta, \alpha\beta}(P_1, P_2) - i \int \tilde{\Gamma}_{\gamma\zeta, \alpha\kappa}(P_1, Q) G(Q+K) G(Q) \times \Gamma_{\kappa\delta, \zeta\beta}(K; Q, P_2) \dd^4Q / (2\pi)^4.\tag{17.5}\]
+In accordance with the above discussion, we have put $K = 0$ in the functions $\tilde{\Gamma}$, used the abbreviated notation for $\Gamma$ and $\tilde{\Gamma}$ previously described, and also put $G_{\alpha\beta} = G_{\alpha\beta}$.
+
+% Source PDF 75
+\origpage{65}%
+To investigate this equation, let us first consider the product $G(Q+K)G(Q)$ in its kernel. As already mentioned, for small $K$ the poles of the two factors are close together. Near these poles, the $G$ functions are represented by the pole terms in (10.2). Denoting the components of the 4-vectors $K$ and $Q$ by
+\[K = (\varphi, \mathbf{k}), \quad Q = (q_0, \mathbf{q}),\tag{17.6}\]
+we can write in this region
+\[G(Q)G(Q+K) \approx Z^2[q_0 - v_F(q - p_F) + i\delta_1]^{-1}[q_0 + \omega - v_F(|\mathbf{q} + \mathbf{k}| - p_F) + i\delta_2]^{-1},\tag{17.7}\]
+where $\delta_1$ and $\delta_2$ are infinitesimal increments whose signs near the poles are given by
+\[\left. \begin{aligned} \text{sgn } \delta_1 &= \text{sgn}(q - p_F), \\ \text{sgn } \delta_2 &= \text{sgn}(|\mathbf{q} + \mathbf{k}| - p). \end{aligned} \right\}\tag{17.8}\]
+The signs of $\delta_1$ and $\delta_2$ determine the position of the poles in the upper or lower half-plane of the complex variable $q_0$. The singularity in the kernel of the integral equation, and therefore in the solution of the equation, arises from the pinching of the contour of integration with respect to $q_0$ (the real axis) between the poles, for which the latter must be on opposite sides of the contour, i.e.~in opposite half-planes.
+
+Let us first suppose that $\mathbf{q} \cdot \mathbf{k} > 0$, i.e.~$\cos \theta > 0$, where $\theta$ is the angle between $\mathbf{q}$ and $\mathbf{k}$. Then $|\mathbf{q} + \mathbf{k}| > q$, and $\delta_1$ and $\delta_2$ have opposite signs ($\delta_1 < 0$, $\delta_2 > 0$) if $q < p_F$, $|\mathbf{q} + \mathbf{k}| > p_F$, which, in view of the smallness of $k$, is equivalent to the conditions
+\[p_F - k \cos \theta < q < p_F.\tag{17.9}\]
+In the subsequent integration with respect to $q_0$ in (17.5), the contour of integration may be replaced by an infinite semicircle in either the upper or the lower half-plane; the integral is then given by the residue of the integrand at the corresponding pole. Because of the narrowness of the range (17.9) when $k$ is small, we can take $k = 0$ in the factors $\Gamma$ and $\tilde{\Gamma}$ in the integrand, and similarly $q_0 \approx 0$ for the position of the poles when $k$ and $\omega$ are small.
+
+In other words, as regards its role in the kernel of the integral equation (17.5), the product of pole factors (17.7) is equivalent to the delta functions $A\delta(q_0)\delta(q - p_F)$, with a coefficient $A$ given by
+\[A = \int \frac{Z^2 \dd q_0 \dd q}{[q_0 - v_F(q - p_F) + i\delta_1][q_0 + \omega - v_F(|\mathbf{q} + \mathbf{k}| - p_F) + i\delta_2]}.\]
+When $q$ is outside the range (17.9), both poles lie in the same half-plane of complex $q_0$; when the contour of integration with respect to $q_0$ is completed in the other half-plane, we see that the integral is zero. In the range (17.9),
+% Source PDF 76
+\origpage{66}%
+completing the contour in one half-plane and calculating the integral from the residue at the pole in that half-plane, we find
+\[A = \int \frac{2\pi i Z^2 \dd q}{\omega - v_F(|\mathbf{q} + \mathbf{k}| - q) + i0},\]
+where we have used the fact that $\delta_1 < 0$ and $\delta_2 > 0$ in the range (17.9). Since, by (17.9), $q \approx p_F \gg k$, we can put $|\mathbf{q} + \mathbf{k}| - q \approx k \cos \theta$, and then, with the limits given by (17.9),
+\[A = 2\pi i Z^2 k \cos \theta / (\omega - k v_F \cos \theta).\]
+It is easy to prove by the same method that a similar expression for $A$ (but with the opposite sign of $i0$) is obtained when $\cos \theta < 0$ (when the integration is to be taken over the range $q > p_F, |\mathbf{q} + \mathbf{k}| < p_F$). Thus we have in the kernel of (17.5)
+\[G(Q) G(Q + K) = \frac{2\pi i Z^2 \mathbf{l} \cdot \mathbf{k} \delta(q_0) \delta(q - p_F)}{\omega - v_F \mathbf{l} \cdot \mathbf{k} + i0 \cdot \text{sgn } \omega} + \phi(Q),\tag{17.10}\]
+where $\mathbf{l} \cdot \mathbf{k}$ is written in place of $k \cos \theta$ ($\mathbf{l} = \mathbf{q}/q$), and the function $\phi$ has (when $K$ is small) no delta-function part, and we can therefore put in it $K = 0$.
+
+Substituting (17.10) in (17.5), we get the basic integral equation in the form
+\[\begin{aligned} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) &= \Gamma_{\gamma\delta, \alpha\beta}(P_1, P_2) \\ &- i \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q) \phi(Q) \Gamma_{\kappa\delta, \zeta\beta}(K; Q, P_2) \dd^4Q / (2\pi)^4 \\ &+ \frac{Z^2 p_F^2}{(2\pi)^3} \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q_F) \Gamma_{\kappa\delta, \zeta\beta}(K; Q_F, P_2) \frac{\mathbf{l} \cdot \mathbf{k} \dd o_l}{\omega - v_F \mathbf{l} \cdot \mathbf{k}}. \end{aligned}\tag{17.11}\]
+In the last term we have written $\dd^4Q = q^2 \dd q \dd o_l \dd q_0$ (where $\dd o_l$ is the element of solid angle in the direction of $\mathbf{l}$) and have removed the delta functions by integration over $\dd q \dd q_0$. In this term the argument $Q$ in the functions $\Gamma$ and $\Gamma^*$ is taken on the Fermi surface: $Q_F = (0, p_F \mathbf{l})$.
+
+The factor $\mathbf{l} \cdot \mathbf{k} / (\omega - v_F \mathbf{l} \cdot \mathbf{k})$ in the kernel of (17.11) has a specific property: its limit as $\mathbf{k} \rightarrow 0$ and $\omega \rightarrow 0$ depends on the limit of the ratio $\omega/k$. The solution of the equation must therefore have the same property: the limit of the function $\Gamma(K; P_1, P_2)$ as $K \rightarrow 0$ depends on the way in which $\omega$ and $\mathbf{k}$ tend to zero.
+
+Let $\Gamma^\omega(P_1, P_2)$ denote the limit
+\[\Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) = \lim_{K \rightarrow 0} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) \quad \text{for } k/\omega \rightarrow 0;\tag{17.12}\]
+we shall see in \S{}18 that the quasi-particle interaction function is related to this quantity. With that method of taking the limit, the kernel of the last integral term in (17.11) is zero, and so $\Gamma^\omega$ satisfies the equation
+\[\Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) = \Gamma_{\gamma\delta, \alpha\beta}(P_1, P_2) - i \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q) \phi(Q) \Gamma_{\kappa\delta, \zeta\beta}(Q, P_2) \dd^4Q / (2\pi)^4.\tag{17.13}\]
+% Source PDF 77
+\origpage{67}%
+Because of (15.8),
+\[\Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) = \Gamma_{\delta\gamma, \beta\alpha}^\omega(P_2, P_1).\tag{17.14}\]
+We can eliminate $\tilde{\Gamma}$ from the two equations (17.11) and (17.13). The result is
+\[\begin{aligned} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) &= \Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) \\ &+ \frac{Z^2 p_F^2}{(2\pi)^3} \int \Gamma_{\gamma\zeta, \alpha\kappa}^\omega(P_1, Q_F) \Gamma_{\kappa\delta, \zeta\beta}(K; Q_F, P_2) \frac{\mathbf{l}.\mathbf{k}\dd o_l}{\omega - v_F \mathbf{l}.\mathbf{k}}, \end{aligned}\tag{17.15}\]
+since, if we formally write (17.13) as $\tilde{\Gamma} = \hat{L}\Gamma^\omega$, (17.11) becomes
+\[\hat{L}\Gamma = \tilde{\Gamma} + \frac{Z^2 p_F^2}{(2\pi)^3} \int \tilde{\Gamma} \Gamma \frac{\mathbf{l}.\mathbf{k}\dd o_l}{\omega - v_F \mathbf{l}.\mathbf{k}}.\]
+Substituting here $\tilde{\Gamma} = \hat{L}\Gamma^\omega$ and applying the operator $\hat{L}^{-1}$ to both sides of the equation, we get (17.15).
+
+We now define the function $\Gamma^k$ by
+\[\Gamma_{\gamma\delta, \alpha\beta}^k(P_1, P_2) = \lim_{K \rightarrow 0} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) \quad \text{with } \omega/k \rightarrow 0.\tag{17.16}\]
+This function (multiplied by $Z^2$) is the forward scattering amplitude (i.e.~that of the transition $P_1, P_2 \rightarrow P_1, P_2$), corresponding to actual physical processes undergone by quasi-particles at the Fermi surface: collisions that leave the quasi-particles on that surface are accompanied by a change of momentum without change of energy, and therefore the passage to the limit of zero momentum transfer ($\mathbf{k} \rightarrow 0$) must be made with exactly zero energy transfer ($\omega = 0$). The function $\Gamma^\omega$ defined above corresponds to the non-physical limit of ``scattering'' with a small energy transfer and exactly zero momentum transfer ($\mathbf{k} = 0$).
+
+Putting $\omega = 0$ in (17.15), taking the limit $\mathbf{k} \rightarrow 0$ and multiplying both sides by $Z^2$, we get
+\[\begin{aligned} Z^2 \Gamma_{\gamma\delta, \alpha\beta}^k(P_1, P_2) &= Z^2 \Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) \\ &- \frac{p_F^2}{v_F(2\pi)^3} \int Z^2 \Gamma_{\gamma\zeta, \alpha\kappa}^\omega(P_1, Q_F) Z^2 \Gamma_{\kappa\delta, \zeta\beta}^k(Q_F, P_2) \dd o_l. \end{aligned}\tag{17.17}\]
+Thus there is a general relation between the two limiting forms of the forward scattering amplitude.
+
+The antisymmetry properties (15.8) for $\Gamma$ give some information about the behaviour of $\Gamma^k$ and $\Gamma^\omega$ when $P_1 \rightarrow P_2$. Putting $P_1 = P_2$ and $\alpha = \beta$ in this equation, we get
+\[\Gamma_{\gamma\delta, \alpha\alpha}(P_1 + K, P_1 - K; P_1, P_1) = 0;\tag{17.18}\]
+there is \emph{no} summation with respect to $\alpha$ here.\fn{When only the exchange interaction between the quasi-particle spins is taken into account, the only non-zero $\Gamma_{\gamma\delta, \alpha\alpha}$ are the $\Gamma_{\alpha\alpha, \alpha\alpha}$. This expresses the constancy of the spin vector in scattering, and may be verified directly from an expression of the type (2.4).} The transition to $\Gamma^\omega$ or $\Gamma^k$
+% Source PDF 78
+\origpage{68}%
+in this equation is to be made with caution, since in the latter functions we first put $K = 0$, but in (17.18) we first put $P_1 = P_2$.
+
+Let $K$ and $P_1 - P_2 \equiv S = (s_0, \mathbf{s})$ be simultaneously small. Then, as well as the diagrams (17.2), the diagrams
+
+are dangerous. When $K$ and $S \rightarrow 0$, the function $\Gamma_{\gamma\delta, \alpha\alpha}$ will therefore depend on the two ``singular'' arguments
+\[x = \omega/k, \quad y = (s_0 + \omega)/|\mathbf{s} + \mathbf{k}|,\]
+and (17.18) shows that this function is zero when $x = y$. We shall consider the values of $\Gamma$ on the Fermi surface; then $\omega = s_0 = 0$, and so $y = 0$. Hence, in this limit, (17.18) is valid only if also $x = 0$. Thus, on the Fermi surface it is valid for $\Gamma^k$:
+\[\Gamma_{\gamma\delta, \alpha\alpha}^k(P_1, P_1) = 0 \tag{17.19}\]
+(N. D. Mermin 1967).
+
+\section{The relation of the vertex function to the quasi-particle interaction function}
+
+Just as intermediate states with particle numbers $N \pm 1$ are involved in the matrix element (7.9), which determines the one-particle Green's function, so intermediate states with $N$, $N \pm 1$ and $N \pm 2$ particles are involved in the matrix element (15.1) of the two-particle Green's function.\fn{States with $N$ particles arise with such a sequence of operators in the $T$ product as, for example, $\hat{P}_3 \hat{P}_1^+ \hat{P}_4 \hat{P}_2^+$. States with $N + 2$ particles correspond to such sequences as $\hat{P}_3 \hat{P}_4 \hat{P}_1^+ \hat{P}_2^+$.}
+
+Because of the presence of intermediate states with $N \pm 1$ particles, the two-particle Green's function has poles which coincide with those of the function $G$, i.e.~with the quasi-particle energy. The corresponding factors are, however, shown explicitly in (15.7). Hence the vertex function $\Gamma$ defined by this formula only has poles corresponding to states with $N$ or $N \pm 2$ particles. The angular momentum of these states differs by 0 or 1 from that of the ground state, and so the elementary excitations corresponding to these poles have integral spin (0 or 1) and hence obey Bose statistics. Thus the poles of the vertex function determine the Bose branches of the energy spectrum of a Fermi liquid.
+
+% Source PDF 79
+\origpage{69}%
+The poles arising from the intermediate states without change of particle number correspond to elementary excitations that represent zero sound quanta. In the diagram technique, intermediate states correspond to different cross-sections that divide the diagrams into two parts between various external lines. In the present case, intermediate states without change of particle number correspond to cross-sections of the diagrams (17.3) at one of the pairs of continuous lines joining adjacent blocks $\bar{\Gamma}$; the constancy of particle number in these states is expressed by the equal numbers of lines passing in each direction through the cross-section. The 4-momentum transfer through such a cross-section is $(Q+K)-Q = K$; accordingly, the elementary excitations without change of particle number correspond to poles of the vertex function $\Gamma(K; P_1, P_2)$ with respect to the variable $K$.
+
+We have seen previously, in the derivation of (17.10), that one of the two momenta $\mathbf{q}$ and $\mathbf{q}+\mathbf{k}$ (which appear in the 4-vectors $Q$ and $Q+K$) must be greater than the limiting momentum $p_F$, and the other must be less. On the other hand, in excitation from the ground state, only ``particles'' can be outside the Fermi sphere, and only ``holes'' within it. In this sense, we can say that the zero-point excitations in a Fermi liquid may be regarded as particle-hole bound states.\fn{In this formulation, the problem is formally very similar to that of determining the electron-positron bound state levels in quantum electrodynamics (see RQT,\S{}122). In particular, equations (17.4) and (17.5) are analogous to the Bethe-Salpeter equation, RQT (122.10), (122.11).}
+
+Elementary excitations corresponding to intermediate states with $N\pm 2$ particles (and to the poles of the function $\Gamma(K; P_1, P_2)$ with respect to the variable $P_1+P_2$) could be regarded as bound states of two particles or two holes. The presence of such states would, however, lead (as will be shown in Chapter V) to superfluidity of the Fermi liquid, and this in turn necessitates a considerable change in the whole mathematical formalism of the diagram technique.
+
+Thus, to determine the Bose branch of the energy spectrum of a non-superfluid Fermi liquid, we must examine the poles of the vertex function $\Gamma(K; P_1, P_2)$ with respect to the variable $K = (\omega, \mathbf{k})$. For each value of $\mathbf{k}$, a particular energy $\omega(\mathbf{k})$ corresponds to the pole, and the dispersion relation for these excitations is thereby determined. For weakly excited states, $\omega$ and $\mathbf{k}$ are small, so that we can use the equations derived for the function $\Gamma(K; P_1, P_2)$ in the range of small $K$.
+
+Near a pole of $\Gamma$, the left-hand side and the integral on the right-hand side of (17.15) become arbitrarily large; the term $\Gamma^\omega(P_1, P_2)$ remains finite, and may therefore be omitted. Moreover, the variable $P_2$ and the suffixes $\beta$ and $\delta$ are unaffected by the operations on $\Gamma$ in (17.15), and so they act as unimportant parameters in that equation. Lastly, we shall consider the function $\Gamma$ on the surface of the Fermi sphere, i.e.~we shall put $P_1 = (0, p_F \mathbf{n})$, where $\mathbf{n}$ is a variable unit vector. From all these facts we conclude that the determination of
+% Source PDF 80
+\origpage{70}%
+the acoustic excitations in a Fermi liquid reduces to the problem of finding the eigenvalues of the integral equation
+\[\chi_{\gamma\alpha}(\mathbf{n}) = \frac{Z^2 p_F^2}{(2\pi)^3} \int \Gamma_{\gamma\zeta}^\omega, \alpha_\alpha(\mathbf{n}, \mathbf{l}) \chi_{\alpha\zeta}(\mathbf{l}) \frac{\mathbf{l} \cdot \mathbf{k} \dd o_l}{\omega - v_F \mathbf{l} \cdot \mathbf{k}},\tag{18.1}\]
+where $\chi_{\gamma\alpha}(\mathbf{n})$ is an auxiliary function.
+
+This equation may be transformed by replacing $\chi$ by another function
+\[v_{\gamma\alpha}(\mathbf{n}) = \frac{\mathbf{n} \cdot \mathbf{k}}{\omega - v_F \mathbf{n} \cdot \mathbf{k}} \chi_{\gamma\alpha}(\mathbf{n}).\tag{18.2}\]
+Equation (18.1) then becomes
+\[(\omega - v_F \mathbf{n} \cdot \mathbf{k}) v_{\gamma\alpha}(\mathbf{n}) = \mathbf{k} \cdot \mathbf{n} \frac{p_F^2 Z^2}{(2\pi)^3} \int \Gamma_{\gamma\zeta}^\omega, \alpha_\alpha(\mathbf{n}, \mathbf{n}') v_{\alpha\zeta}(\mathbf{n}') \dd o',\tag{18.3}\]
+with $\mathbf{n}'$ in place of $\mathbf{l}$.
+
+This equation has exactly the same form as the transport equation (4.10) for the vibrations of a Fermi liquid. Comparison of the two equations gives the following correlation between the quasi-particle interaction function and the function $\Gamma^\omega$:
+\[f_{\gamma\delta, \alpha\beta}(p_F \mathbf{n}, p_F \mathbf{n}') = Z^2 \Gamma_{\gamma\delta, \alpha\beta}^\omega(\mathbf{n}, \mathbf{n}').\tag{18.4}\]
+This shows the relation between the function $f$ and the properties of quasi-particle scattering.\fn{The above general proof is due to L. D. Landau (1958). For a slightly non-ideal Fermi gas, the derivation of the transport equation by summation of specific diagrams of the type (17.3) was earlier given by A. B. Migdal and V. M. Galitskii (1958). For a gas, the $G$ functions (in the zero-order approximation) contain only pole terms, and so the exclusion of non-pole terms does not arise.}
+
+Equation (18.4) relates $f$ to the non-physical scattering amplitude. We now use (17.17) to obtain an explicit relation between $f$ and the ``physical'' forward scattering amplitude for quasi-particles on the Fermi surface, which we denote by
+\[A_{\gamma\delta, \alpha\beta}(\mathbf{n}_1, \mathbf{n}_2) = Z^2 \Gamma_{\gamma\delta, \alpha\beta}^k(\mathbf{n}_1, \mathbf{n}_2).\tag{18.5}\]
+The relation (17.17) on the Fermi surface is
+\[\begin{aligned} A_{\gamma\delta, \alpha\beta}(\mathbf{n}_1, \mathbf{n}_2) \\ = f_{\gamma\delta, \alpha\beta}(\mathbf{n}_1, \mathbf{n}_2) - \frac{p_F^2}{2\pi^2 v_F} \int f_{\gamma\zeta, \alpha\alpha}(\mathbf{n}_1, \mathbf{n}') A_{\alpha\delta, \zeta\beta}(\mathbf{n}', \mathbf{n}_2) \frac{\dd o'}{4\pi}. \end{aligned}\tag{18.6}\]
+The spin dependence of the functions $A$ and $f$ can be expressed by means of the Pauli matrices $\sigma$. In the general case, these functions may contain any scalar combinations of the four vectors $\mathbf{n}_1, \mathbf{n}_2, \sigma_1, \sigma_2$. If there is an exchange
+% Source PDF 81
+\origpage{71}%
+interaction between the particles, the only permissible scalar products are $\mathbf{n}_1 \cdot \mathbf{n}_2$ and $\sigma_1 \cdot \sigma_2$. The functions $A$ and $f$ can then be written (as with $f$ in (2.4)) as
+\[\left. \begin{aligned} \frac{P_F^2}{\pi^2 v_F} f_{\gamma\delta, \alpha\beta}(\mathbf{n}_1, \mathbf{n}_2) &= F(\vartheta) \delta_{\alpha\gamma} \delta_{\beta\delta} + G(\vartheta) \sigma_{\gamma\alpha} \cdot \sigma_{\delta\beta}, \\ \frac{P_F^2}{\pi^2 v_F} A_{\gamma\delta, \alpha\beta}(\mathbf{n}_1, \mathbf{n}_2) &= B(\vartheta) \delta_{\alpha\gamma} \delta_{\beta\delta} + C(\vartheta) \sigma_{\gamma\alpha} \cdot \sigma_{\delta\beta}, \end{aligned} \right\}\tag{18.7}\]
+where the coefficients $F$, $G$, $B$, $C$, are functions only of the angle $\vartheta$ between $\mathbf{n}_1$ and $\mathbf{n}_2$. They may be expanded in series of Legendre polynomials:
+\[B(\vartheta) = \sum_{l=0}^{\infty} (2l+1) B_l P_l(\cos \vartheta), \dots\tag{18.8}\]
+Substituting (18.7) and (18.8) in (18.6), and calculating the integral with the addition theorem for Legendre polynomials, we get
+\[B_l = F_l(1-B_l), \quad C_l = G_l(1-C_l).\tag{18.9}\]
+These formulae establish a simple algebraic relation between the expansion coefficients of $f$ and $A$.
+
+The stability conditions (2.19) and (2.20) give similar inequalities for the coefficients $B_l$ and $C_l$:
+\[B_l < 1, \quad C_l < 1.\tag{18.10}\]
+Moreover, these coefficients satisfy a relation that follows from (17.19): $B(0) + C(0) = 0$, or
+\[\sum_{l=0}^{\infty} (2l+1) (B_l + C_l) = 0.\tag{18.11}\]
+Equations (18.9) and (18.11) together with the conditions (18.10) are sufficient to prove an interesting theorem: in every stable Fermi liquid, there is at least one branch (ordinary or spin) of axially symmetric zero sound.\fn{See N. D. Mermin, \emph{Physical Review} 159, 161, 1967.}
+
+\section{Identities for derivatives of the Green's function}
+
+In the mathematical formalism of Green's functions, an important part is played by certain identical relations between the derivatives of these functions and the quasi-particle scattering amplitude. These relations are all derived in the same way by calculating the change in the Green's functions caused by some fictitious ``external field'' for which the result of its action on the system is already known.
+
+% Source PDF 82
+\origpage{72}%
+First of all, then, let us calculate the change $\delta G$ in the Green's function caused by an arbitrary ``external field'', for which the corresponding term in the Hamiltonian is
+\[\delta \mathcal{P}^{(1)} = \int \Psi_\alpha^+(t, \mathbf{r}) \delta \hat{U} \Psi_\alpha(t, \mathbf{r}) \dd^3x,\tag{19.1}\]
+where $\delta \hat{U}$ is some operator acting on functions of $\mathbf{r}$ (and possibly depending on the time $t$).
+
+When the external field is present, the Green's function depends on the two 4-momenta $P_1$ and $P_2$. In the diagram technique, such a field is represented by a new graphical feature, an external broken line:
+
+and this line is associated with a factor
+\[-i\delta U(P_2, P_1) = -i \int \e^{iP_2 X} \delta \hat{U} \e^{-iP_1 X} \dd^4X.\tag{19.2}\]
+In the first order with respect to the external field, the correction to the exact Green's function is represented by a sum of two skeleton diagrams:
+
+where all the continuous lines are thick (exact $G$ functions) and the circle is an exact vertex function ($i\Gamma$). In analytical form, this equation is
+\[\begin{aligned} \delta G_{\beta\alpha}(P_2, P_1) &= G_{\beta\gamma}(P_2) \delta U(P_2, P_1) G_{\gamma\alpha}(P_1) - \\ &\quad -i G_{\beta\gamma}(P_2) G_{e\alpha}(P_1) \int \Gamma_{\gamma\delta, e\zeta}(P_2, Q_1; P_1, Q_2) \times \\ &\quad \times \delta U(Q_2, Q_1) G_{\zeta\alpha}(Q_2) G_{\alpha\delta}(Q_1) \dd^4Q_1/(2\pi)^4, \end{aligned}\tag{19.4}\]
+with $Q_2 + P_1 = P_2 + Q_1$.
+
+The first two identities to be considered are due to the conservation of the number of particles in the system. In the Hamiltonian of the system, this property is expressed by the appearance of the $\psi$ operators in pairs: one $\Psi^+(X)$ and one $\Psi(X)$ for each argument $X$.
+
+We apply a gauge transformation to the $\psi$ operators:
+\[\Psi_\alpha(X) = \Psi'_\alpha(X) \e^{-ix(X)}, \quad \Psi'_\alpha = \Psi'_\alpha + \e^{ix(X)},\tag{19.5}\]
+where $x(X)$ is a real function.\fn{This is analogous to the gauge transformation in quantum electrodynamics; cf.~QM (111.2)--(111.9).} From the above-mentioned property of the
+% Source PDF 83
+\origpage{73}%
+Hamiltonian, if $\Psi$ satisfies the ``Schrödinger equation'' (7.8), $\Psi'$ satisfies a similar equation with the changes
+\[\Delta \rightarrow (\nabla - i\nabla\chi)^2, \quad \frac{\partial}{\partial t} \rightarrow \frac{\partial}{\partial t} - i \frac{\partial \chi}{\partial t}.\]
+For an infinitesimal $\chi = \delta\chi$, this change in the equation is equivalent to adding to the Hamiltonian an ``external field''
+\[\delta U = - \frac{\partial \delta\chi}{\partial t} + \frac{i}{2m} (\Delta \delta\chi + 2\nabla \delta\chi \cdot \nabla).\]
+In particular, if
+\[\delta\chi(X) = \text{re } \chi_0 \e^{-iKX}, \quad K = (\omega, \mathbf{k}),\]
+where the symbol $\text{re}$ can in fact be omitted, since the subsequent operations are linear, we have
+\[\delta U(P_2, P_1) = i(2\pi)^4 \chi_0 \delta^{(4)}(P_2 - P_1 - K) \left\{ \omega - \frac{1}{2m} \mathbf{k} \cdot (\mathbf{p}_1 + \mathbf{p}_2) \right\}.\tag{19.6}\]
+On the other hand, the Green's function constructed from the $\psi$ operators
+\[\Psi'_\alpha = \Psi_\alpha(1 + i\delta\chi), \quad \Psi'_{\alpha^+} = \Psi_{\alpha^+}(1 - i\delta\chi)\]
+differs from that constructed from $\Psi$ and $\Psi^+$ by
+\[\delta G_{\alpha\beta}(X_1, X_2) = iG_{\alpha\beta}(X_1 - X_2)[\delta\chi(X_1) - \delta\chi(X_2)]\]
+or, in Fourier components,
+\[\begin{aligned} \delta G_{\alpha\beta}(P_2, P_1) &= \int \delta G_{\alpha\beta}(X_1, X_2) \e^{i(P_2X_1 - P_1X_2)} \dd^4X_1 \dd^4X_2 \\ &= i[G_{\alpha\beta}(P_1) - G_{\alpha\beta}(P_2)] \delta\chi(P_2 - P_1), \end{aligned}\tag{19.7}\]
+where
+\[\delta\chi(P) = \int \delta\chi(X) \e^{iPX} \dd^4X = (2\pi)^4 \chi_0 \delta^{(4)}(P - K).\]
+Thus the same change $\delta G_{\alpha\beta}$ has been expressed in the two forms (19.7) and (19.4), where $\delta U$ is to be substituted from (19.6). Equating these two expressions, we get, after putting $G_{\alpha\beta} = G\delta_{\alpha\beta}$ and renaming some of the variables,
+\[\begin{aligned} \delta_{\alpha\beta}[G(P+K) - G(P)] &= G(P+K) G(P) \left\{ \left[ -\omega + \frac{\mathbf{k} \cdot (2\mathbf{p} + \mathbf{k})}{2m} \right] \delta_{\alpha\beta} + \right. \\ &\quad \left. + i \int \Gamma_{\beta\beta, \alpha\beta}(K; P, Q) G(Q) G(Q - K) \left[ \omega - \frac{\mathbf{k} \cdot (2\mathbf{q} - \mathbf{k})}{2m} \right] \frac{\dd^4Q}{(2\pi)^4} \right\}. \end{aligned}\]
+The required identities are obtained by taking the limit of this equation as $\omega \rightarrow 0, \mathbf{k} \rightarrow 0$; then
+\[G(P+K) - G(P) \rightarrow \omega \frac{\partial G}{\partial p_0} + \mathbf{k} \cdot \frac{\partial G}{\partial \mathbf{p}},\tag{19.8}\]
+% Source PDF 84
+\origpage{74}%
+where $P = (p_0, \mathbf{p})$. Taking the limit with the condition $k/\omega \rightarrow 0$, we get the first identity:
+\[\delta_{\alpha\beta} \frac{\partial G(P)}{\partial p_0} = -\{G^2(P)\}_\omega \left[ \delta_{\alpha\beta} - i \int \Gamma_{\beta 0, \alpha 0}^\omega(P, Q) \{G^2(Q)\}_\omega \frac{\dd^4 Q}{(2\pi)^4} \right],\tag{19.9}\]
+with the notation
+\[\{G^2(P)\}_\omega = \lim_{\omega, \mathbf{k} \rightarrow 0} G(P) G(P+K), \quad k/\omega \rightarrow 0.\tag{19.10}\]
+Similarly, taking the limit with the condition $\omega/k \rightarrow 0$, we get a second identity:
+\[\delta_{\alpha\beta} \frac{\partial G}{\partial \mathbf{p}} = \{G^2(P)\}_k \left[ \frac{\mathbf{p}}{m} \delta_{\alpha\beta} - i \int \Gamma_{\beta 0, \alpha 0}^k(P, Q) \frac{\mathbf{q}}{m} \{G^2(Q)\}_k \frac{\dd^4 Q}{(2\pi)^4} \right]\tag{19.11}\]
+with the corresponding notation $\{G^2(P)\}_k$.
+
+Next, let us consider the change in the Green's function when a constant field
+\[\delta \hat{U} = \delta U(\mathbf{r}) = U_0 \e^{\ii \mathbf{k} \cdot \mathbf{r}}\tag{19.12}\]
+is applied to the system. When $\mathbf{k} \rightarrow 0$, this field varies slowly in space, and so its influence on the system can be treated macroscopically. According to the thermodynamic condition of equilibrium in an external field, we must have $\mu + \delta U = \text{constant}$ (see Part 1, \S{}25); when $\mathbf{k} \rightarrow 0$, this means that the chemical potential $\mu$ changes by the small amount $-U_0$. The corresponding change in the Green's function is
+\[\delta G_{\alpha\beta}(X_1, X_2) = -U_0 \delta_{\alpha\beta} \partial G(X_1 - X_2) / \partial \mu,\]
+and its Fourier component, defined as in (19.7), is
+\[\delta G_{\alpha\beta}(P_2, P_1) = -(2\pi)^{(4)} \delta^{(4)}(P_2 - P_1) U_0 \delta_{\alpha\beta} \partial G(P_1) / \partial \mu.\]
+The same change in the Green's function can also be calculated from equation (19.4), this time with
+\[\delta U(P_2, P_1) = (2\pi)^4 U_0 \delta^{(4)}(P_2 - P_1 - K) \quad (K = 0, \mathbf{k}).\]
+The passage to the limit $\mathbf{k} \rightarrow 0$ in this case (constant field, $\omega \equiv 0$) corresponds to the case $\omega/k \rightarrow 0$. This gives the identity
+\[\delta_{\alpha\beta} \frac{\partial G(P)}{\partial \mu} = -\{G^2(P)\}_k \left[ \delta_{\alpha\beta} - i \int \Gamma_{\beta 0, \alpha 0}^k(P, Q) \{G^2(Q)\}_k \frac{\dd^4 Q}{(2\pi)^4} \right].\tag{19.13}\]
+Lastly, one more identity results from the Galilean invariance of the system. To derive it, let us consider the liquid in a system of coordinates moving with a small velocity $\delta \mathbf{w}(t) = \mathbf{w}_0 \e^{-\ii \omega t}$ that varies slowly with time. The change to
+% Source PDF 85
+\origpage{75}%
+such coordinates is equivalent to the imposition of an external field whose operator is\fn{In the classical Lagrangian of a free particle, $L = \frac{1}{2}mv^2$, the change to moving coordinates is effected by substituting $\mathbf{v} \rightarrow \mathbf{v} + \delta \mathbf{w}$, and gives an increment $\delta L = m\mathbf{v} \cdot \delta \mathbf{w}$ which is small if $\delta \mathbf{w}$ is small. Accordingly (cf.~\emph{Mechanics} (40.7)) the increment of the Hamilton's function is $\delta H = -\mathbf{p} \cdot \delta \mathbf{w}$, and in quantum mechanics this corresponds to the operator (19.14).}
+\[\delta \mathcal{U} = -\delta \mathbf{w} \cdot \hat{\mathbf{p}} = i\delta \mathbf{w} \cdot \nabla\tag{19.14}\]
+or, in the momentum representation,
+\[\delta U(P_2, P_1) = -\mathbf{p}_1 \cdot \mathbf{w}_0 (2\pi)^4 \delta^{(4)}(P_2 - P_1 - K), \quad K = (\omega, 0).\]
+This expression is to be substituted in (19.4), and then the limit $\omega \rightarrow 0$ is to be taken.
+
+When $\omega \rightarrow 0$, we have a Galilean transformation from one inertial frame of reference to another moving with constant velocity $\delta \mathbf{w}$. If there is in the liquid an elementary excitation with energy $\epsilon(\mathbf{p})$, its energy in the frame moving relative to the liquid with velocity $\delta \mathbf{w}$ is $\epsilon - \mathbf{p} \cdot \delta \mathbf{w}$.\fn{See the more detailed discussion in \S{}23.} Hence, in the new frame, the frequency $p_0$ must appear in the function $G(P)$ as $p_0 + \mathbf{p} \cdot \delta \mathbf{w}$ (so that the pole of the function is shifted by $-\mathbf{p} \cdot \delta \mathbf{w}$). Then
+\[\delta G = \mathbf{p} \cdot \delta \mathbf{w} \partial G / \partial p_0,\]
+and we arrive at the identity
+\[\delta_{\alpha\beta} \mathbf{p} \frac{\partial G(P)}{\partial p_0} = -\{G^2(P)\}_\omega \left\{ \delta_{\alpha\beta} \mathbf{p} - i \int \Gamma_{\beta\alpha}^\omega(P, Q) \mathbf{q} \{G^2(Q)\}_\omega \frac{\dd^4 Q}{(2\pi)^4} \right\}.\tag{19.15}\]
+We shall need to use these identities, in particular, for values of the free variable $P = (p_0, \mathbf{p})$ on the Fermi surface: $P_F = (0, \mathbf{p}_F)$. Transferring the factor $G^2(P)$ from the right-hand to the left-hand sides, we replace the derivatives of $G(P)$ there by those of $G^{-1}(P)$; the way in which the limit $K \rightarrow 0$ is taken in $G(P)G(P+K)$ is unimportant.
+
+Near the Fermi surface, the Green's function is determined by the pole term, so that
+\[G^{-1}(P) = \frac{1}{Z} [p_0 - v_F(p - p_F)].\]
+Hence, on the surface itself,
+\[\frac{\partial G^{-1}}{\partial p_0} = \frac{1}{Z}, \quad \frac{\partial G^{-1}}{\partial \mu} = \frac{v_F}{Z} \frac{\dd p_F}{\dd \mu}.\]
+
+% Source PDF 86
+\origpage{76}%
+Consequently, for example, the identities (19.9) and (19.13), on the Fermi surface, take the form
+\[i \int \Gamma_{\beta\beta}^\omega, \alpha\beta(P_F, Q) \{G^2(Q)\}_\omega \frac{\dd^4Q}{(2\pi)^4} = \left(1 - \frac{1}{Z}\right) \delta_{\alpha\beta},\tag{19.16}\]
+\[i \int \Gamma_{\beta\beta}^k, \alpha\beta(P_F, Q) \{G^2(Q)\}_k \frac{\dd^4Q}{(2\pi)^4} = \left(1 - \frac{v_F}{Z} \frac{\dd p_F}{\dd \mu}\right) \delta_{\alpha\beta}.\tag{19.17}\]
+\section{Derivation of the relation between the limiting momentum and the density}
+
+The relations derived in the preceding sections provide a consistent proof of the fundamental proposition in the Landau theory of the Fermi liquid: the relation between the limiting momentum $p_F$ and the density $N/V$ of the liquid is given by the same formula (1.1) as for an ideal gas.
+
+The idea of the proof is to calculate independently the changes in $N$ and $p_F$ due to an infinitesimal change in the chemical potential $\mu$, and then to compare them.
+
+According to (7.24), the total number of particles in a given volume $V$, as a function of the chemical potential, is given by the integral
+\[N = -2iV \lim_t \int_{t \rightarrow -\infty} G(P) \e^{-ip_0 t} \frac{\dd^4P}{(2\pi)^4}, \quad P = (p_0, \mathbf{p}).\tag{20.1}\]
+Hence the derivative
+\[\frac{1}{V} \frac{\dd N}{\dd \mu} = -2i \int \frac{\partial G(P)}{\partial \mu} \frac{\dd^4P}{(2\pi)^4}.\tag{20.2}\]
+Since this integral converges for large $p_0$ ($\partial G / \partial \mu \propto 1/p_0^2$ when $|p_0| \rightarrow \infty$), the factor $\e^{-ip_0 t}$ may be omitted from the integrand. After substitution of $\partial G / \partial \mu$ from the identity (19.13) summed over $\alpha = \beta$, we find
+\[\frac{1}{V} \frac{\dd N}{\dd \mu} = -2i \int \{G^2(P)\}_k \frac{\dd^4P}{(2\pi)^4} + \int \{G^2(P)\}_k \Gamma^k(P, Q) \{G^2(Q)\}_k \frac{\dd^4P \dd^4Q}{(2\pi)^8},\]
+where we have put $\Gamma = \Gamma_{\alpha\gamma, \alpha\gamma}$ for brevity. The object of the calculation is now to express the right-hand side of this equation in terms of an integral over the Fermi surface only.
+
+First, we replace $\Gamma^k$ in the second integral from (17.17), with $S_F$ in place of $Q_F$:
+\[\frac{1}{V} \frac{\dd N}{\dd \mu} = 2i \int \{G^2(P)\}_k \frac{\dd^4P}{(2\pi)^4} + \int \{G^2(P)\}_k \Gamma^\omega(P, Q) \{G^2(Q)\}_k \frac{\dd^4P \dd^4Q}{(2\pi)^8} - \frac{p_F^2 Z^2}{v_F (2\pi)^3} \int \{G^2(P)\}_k \Gamma_{\alpha\alpha}^\omega(P, S_F) \Gamma_{\alpha\gamma}^k(S_F, Q) \{G^2(Q)\}_k \frac{\dd^4P \dd^4Q \dd o_S}{(2\pi)^8}.\tag{20.3}\]
+% Source PDF 87
+\origpage{77}%
+We begin by transforming the last term. In the integrand, only the last two factors depend on $Q$; the integral of these over $\dd^4Q$ is given (on the Fermi surface, $S = S_F$) by (19.17), and this term therefore becomes
+\[i \frac{p_F^2 Z^2}{v_F(2\pi)^3} \int \{G^2(P)\}_k \Gamma_\omega(P, S_F) \frac{\dd^4P \dd o_S}{(2\pi)^4} \left(1 - \frac{v_F}{Z} \frac{\dd p_F}{\dd \mu}\right).\]
+Next, we note that in the integration over $\dd^4P$ the limiting values of $G(P)G(P+K)$ are to be taken in the form (17.10); hence $\{G^2(P)\}_\omega = \phi(P)$, and
+\[\{G^2(P)\}_k = \{G^2(P)\}_\omega - \frac{2\pi i Z^2}{v_F} \delta(p_0) \delta(p - p_F).\tag{20.4}\]
+This gives
+\[i \frac{p_F^2 Z^2}{v_F(2\pi)^3} \left(1 - \frac{v_F}{Z} \frac{\dd p_F}{\dd \mu}\right) \left\{ \int \{G^2(P)\}_\omega \Gamma_\omega(P, S_F) \frac{\dd^4P \dd o_S}{(2\pi)^4} - 8\pi i F \right\},\]
+where, in accordance with (18.4), we have used the quasi-particle interaction function and expressed $f_{a\xi, a\xi}$ in terms of $F(\theta)$ by (2.6), (2.7); the bar over $F$ denotes integration over $\dd o/4\pi$. The remaining integral over $\dd^4P$ is given by (19.16), and the integration over $\dd o_S$ gives a further factor of $4\pi$. Thus the third term in (20.3) is equal to
+\[- \frac{p_F^2 Z^2}{v_F \pi^2} \left( \frac{v_F}{Z} \frac{\dd p_F}{\dd \mu} - 1 \right) \left\{ 1 - \frac{1}{Z} + F \right\}.\tag{20.5}\]
+The second term in (20.3) is transformed similarly: the quantities $\{G^2(P)\}_k$ and $\{G^2(Q)\}_k$ are expressed in terms of $\{G^2(P)\}_\omega$ and $\{G^2(Q)\}_\omega$ by (20.4), and the identities (19.9) and (19.16) are then used. This term is then found to be equal to
+\[-2i \int \frac{\partial G}{\partial p_0} \frac{\dd^4P}{(2\pi)^4} - 2i \int \{G^2(P)\}_\omega \frac{\dd^4P}{(2\pi)^4} + \frac{p_F^2 Z^2}{v_F \pi^2} \left\{ 2 \left( \frac{1}{Z} - 1 \right) - F \right\}.\tag{20.6}\]
+The first integral gives zero on integration with respect to $p_0$, since $G \rightarrow 0$ when $p_0 \rightarrow \pm \infty$.
+
+Lastly, the first term in (20.3), with the substitution of (20.4), becomes
+\[2i \int \{G^2(p)\}_\omega \frac{\dd^4P}{(2\pi)^4} + \frac{p_F^2 Z^2}{v_F \pi^2}.\tag{20.7}\]
+Adding the contributions (20.5)--(20.7), we get
+\[\frac{1}{V} \frac{\dd N}{\dd \mu} = \frac{p_F^2}{\pi^2} \frac{\dd p_F}{\dd \mu} + \frac{p_F^2 Z}{\pi^2 v_F} \left\{ 1 - \frac{\dd p_F}{\dd \mu} v_F(1+F) \right\}.\tag{20.8}\]
+On the other hand, by putting
+\[\delta n' = (\partial n' / \partial p_F) \delta p_F = \delta(p' - p_F) \delta p_F\]
+% Source PDF 88
+\origpage{78}%
+in (2.14), we easily find
+\[\dd \mu/\dd p_F = v_F(1 + \bar{F}).\tag{20.9}\]
+It should be emphasized that, in the derivation of (2.14), no specific dependence of $p_F$ on $N/V$ has been assumed, and we can therefore use this relation to find that dependence; equation (20.9) can, of course, also be obtained with the aid of the same relations for the vertex functions as were used in deriving (20.8).\fn{Formula (2.11) for the effective mass can be deduced from the relation (17.17) and the identities (19.11) and (19.15).}
+
+From this equation we see that the quantity in the braces in (20.8) is zero, and so
+\[\frac{\dd }{\dd \mu} \left( \frac{N}{V} \right) = \frac{p_F^2}{\pi^2} \frac{\dd p_F}{\dd \mu} = \frac{\dd }{\dd \mu} \left[ \frac{8\pi p_F^3}{3(2\pi)^3} \right].\tag{20.10}\]
+When $N/V \rightarrow 0$ we have a gas, and in this limit the dependence of $p_F$ on $N/V$ must therefore be the same as for a gas. This determines the constant in the integration of (20.10), and we have finally the required relation (1.1):
+\[N/V = 8\pi p_F^3/3(2\pi)^3.\]
+\section{Green's function of an almost ideal Fermi gas}
+
+To illustrate the application of the diagram technique, we shall calculate in this section the Green's function of an almost ideal Fermi gas in the model discussed in \S{}6 by means of ordinary perturbation theory (V. M. Galitskii 1958). The gas, it will be recalled, has repulsion between the particles, and the device described in \S{}6 allows us to apply perturbation theory to this interaction, provided that the final result involves only the scattering amplitude.
+
+As shown in \S{}14, the determination of the Green's function reduces to the calculation of the self-energy function $\Sigma_{ep}(P)$. In first- and second-order perturbation theory, it is given by the set of diagrams (14.9) and (14.10). These may be put in the form
+% Source PDF 89
+\origpage{79}%
+The diagrams (21.1a, b) include the first-order diagrams (14.10a) and (14.9a) and the second-order diagrams (14.10b, c) and (14.9b, c); the latter differ from the former only by corrections to the internal continuous line. These lines are shown thick in (21.1a, b) and must therefore be correlated not with the ideal-gas Green's functions $G^{(0)}$ but with the functions $G$ corrected as far as first-order terms. The diagrams (21.1c, d) are the second-order diagrams (14.10d, e). All the diagrams have been subjected to a deformation in order to clarify their structure; they are the first terms in a ``ladder'' series of diagrams with four external lines, in each of which a pair of external lines have been ``short-circuited'' in two different ways.
+
+We first calculate the diagram (21.1a). Its analytical expression is
+\[\left. \begin{aligned} [-i\Sigma(\mathbf{P})]_a &= \int U(\mathbf{Q}) G(\mathbf{P} - \mathbf{Q}) \dd^4\mathbf{Q}/(2\pi)^4, \\ \mathbf{Q} &= (q_0, \mathbf{q}), \quad \mathbf{P} = (\omega, \mathbf{p}); \end{aligned} \right\}\tag{21.2}\]
+the common factor $\delta_{a\beta}$ is omitted. We first integrate over $q_0$. Since the factor $U(\mathbf{Q}) \equiv U(\mathbf{q})$ does not depend on $q_0$, and $G \propto 1/q_0$ when $|q_0| \rightarrow \infty$, the manner of integration has to be more precisely described. For this, we must go back to the origin of the diagram (21.1a), and note that the continuous line there corresponds to the contraction of a pair of $\psi$ operators arising from one operator $\mathcal{P}$. This means that $\mathcal{P}$ and $\mathcal{P}^+$ are taken at the same instant, and $\mathcal{P}^-$ is to the left of $\mathcal{P}$ in the contraction. That is to say, in the coordinate representation the $G$ function occurring is taken for $t = t_1 - t_2 \rightarrow -0$. In the momentum representation, this means including a factor $\exp(-iq_0t)$ in the integrand of (21.2) and taking the limit as $t \rightarrow -0$. Now using (7.23), we find
+\[[-i\Sigma]_a = i \int U(\mathbf{q}) N(\mathbf{p} - \mathbf{q}) \dd^3\mathbf{q}/(2\pi)^3,\tag{21.3}\]
+where $N(\mathbf{p})$ is the particle distribution function.
+
+The Fourier component $U(\mathbf{q})$ depends markedly on $\mathbf{q}$ only when $q \gtrsim 1/r_0$, where $r_0$ is the range of action of the field $U(r)$; these values are certainly large (for a rarefied gas) in comparison with $p_F$. If we consider only values $|p - p_F| \ll 1/r_0$, then for these values of $\mathbf{q}$ we have $N(\mathbf{p} - \mathbf{q}) \approx 0$. Hence $U(\mathbf{q})$ in (21.3) may be replaced by $U(0)$ and taken outside the integral.\fn{The resulting error is easily seen to be of the relative order of magnitude $\sim (p_F r_0)^2$, and therefore has no effect even on the terms of the next order in $p_F r_0$.} The remaining integral is half (because of the specified value of the spin component) the gas density $n(\mu)$:
+\[[\Sigma]_a = -\frac{1}{2} n(\mu) U(0).\]
+The diagram (21.1b), with the closed continuous line, gives $[\Sigma]_b = n(\mu) U(0)$. Thus the contribution to $\Sigma$ from the two diagrams is
+\[[\Sigma]_{a,b} = \frac{1}{2} n(\mu) U(0) = (2\pi/m) n(\mu) a,\tag{21.4}\]
+where $a$ is the scattering length defined by (6.2).
+
+% Source PDF 90
+\origpage{80}%
+The expression (21.4) includes, in particular, the whole of the first-order effect. In this approximation, $n(\mu)$ is to be understood as the ideal gas density $n^{(0)}(\mu)$, so that
+\[\Sigma^{(1)} \equiv [\Sigma]_{a,b}^{(1)} = (2\pi/m) n^{(0)}(\mu) a.\tag{21.5}\]
+For the subsequent calculation we define an auxiliary function $F$ given by the ladder diagrams
+
+(as usual, $P_1 + P_2 = P_3 + P_4$). In analytical form,
+\[iF_{\gamma\delta,\alpha\beta}(P_3, P_4; P_1, P_2) = i\delta_{\alpha\gamma}\delta_{\beta\delta}(F^{(1)} + F^{(2)}),\tag{21.7}\]
+where
+\[iF^{(1)} = -iU(P_3 - P_1),\tag{21.8}\]
+\[iF^{(2)} = \int G^{(0)}(P') U(P_1 - P') G^{(0)}(P_1 + P_2 - P') U(P' - P_3) \dd^4P' / (2\pi)^4.\tag{21.9}\]
+Expanding both diagrams (21.1c), (21.1d) and expressing them in terms of $F^{(2)}$, we obtain
+\[\begin{aligned} [-i\Sigma(P)]_{c,d} &= -\int G^{(0)}(Q) F^{(2)}(P, Q; Q, P) \dd^4Q / (2\pi)^4 \\ &\quad + 2 \int G^{(0)}(Q) F^{(2)}(P, Q; P, Q) \dd^4Q / (2\pi)^4; \end{aligned}\tag{21.10}\]
+the same integrals with $F^{(1)}$ in place of $F^{(2)}$ give (21.5). The difference in sign between the two integrals is due to the presence of the closed loop in the diagram (21.1d); the delta factors in the first diagram give $\delta_{\alpha\gamma}\delta_{\gamma\beta} = \delta_{\alpha\beta}$, and those in the second diagram $\delta_{\alpha\beta}\delta_{\gamma\gamma} = 2\delta_{\alpha\beta}$.
+
+Let us now calculate $F^{(2)}$. Since $U(Q)$ is independent of $q_0$, the integration with respect to $p'_0$ reduces to
+\[\int_{-\infty}^{\infty} G^{(0)}(P') G^{(0)}(P_1 + P_2 - P') \dd p'_0 / 2\pi.\]
+Substituting here $G^{(0)}$ from (9.9) and using the convergence of the integral for $|p'_0| \rightarrow \infty$, we close the contour of integration by an infinite semicircle in one half-plane of the complex variable $p'_0$; the integral is zero unless the poles of the two functions $G^{(0)}$ lie in different half-planes, i.e.
+\[\text{sgn}(p' - p_F) = \text{sgn}(|\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'| - p_F).\tag{21.11}\]
+The result is
+
+$F^{(2)}(P_3, P_4; P_1, P_2)$
+\[= - \int \frac{U(\mathbf{p}_1 - \mathbf{p}') U(\mathbf{p}' - \mathbf{p}_3) \text{sgn}(p' - p_F)}{\omega_1 + \omega_2 + 2\mu - \frac{1}{2m} [\mathbf{p}'^2 + (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \frac{\dd^3p'}{(2\pi)^3},\tag{21.12}\]
+% Source PDF 91
+\origpage{81}%
+where $\omega_1 \equiv p_{10}$, $\omega_2 \equiv p_{20}$. In order to satisfy the condition (21.11) automatically, we must substitute in the numerator of the integrand
+\[\text{sgn}(p' - p_F) \rightarrow 1 - \theta(\mathbf{p}') - \theta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'),\]
+where $\theta(\mathbf{p})$ is the step function (1.10).
+
+We have seen in \S{}16 that a sequence of ladder diagrams determines (in a vacuum) the mutual scattering amplitude of two particles. Hence the expression (21.12) contains the correction to the first-order terms in the scattering amplitude. This correction can be taken into account by substituting in $F^{(1)}$ (21.8)
+\[U(\mathbf{p}_3 - \mathbf{p}_1) \rightarrow -(4\pi/m) \text{re} f(\mathbf{p}_3, \mathbf{p}_1).\]
+where $f$ is the scattering amplitude\fn{Not to be confused with the quasi-particle interaction function.} in a vacuum, correct to the second order, and at the same time subtracting from the expression $F^{(2)}$ (21.12) the real part of its value in a vacuum, i.e.~for $p_F = 0$, $\mu = 0$, and the values $\omega_1 = p_1^2/2m$, $\omega_2 = p_2^2/2m$ corresponding to the energies of two real colliding particles (the ``physical'' external lines of the diagrams). We can then replace $-\text{re} f$ by the value for zero energy, i.e.~the scattering length $a$.\fn{This replacement could not be made in (21.12), since it would cause the integral to diverge for large $\mathbf{p}'$. After the subtraction mentioned, the integral converges (for $p' \sim p_F$) even with this replacement, which is therefore feasible. The subtraction of only the real part of the integral (and accordingly the replacement of $U$ by $\text{re} f$) is done in order to avoid a difficulty concerning the imaginary part of the scattering amplitude. The reason is that, for small momenta, $\text{re} f$ is expanded in even powers of the momentum and $\text{im} f$ in odd powers (see QM, \S{}132). Hence the inclusion of the momentum dependence of $f$ would lead to corrections of relative order $(p_F a)^3$, which are negligible. The substitution $U \rightarrow -4\pi f/m$, however, would mean taking into account the imaginary part of $f$, which brings in corrections of relative order $p_F a$.} We thus have
+\[\begin{aligned} & F^{(2)}(P_3, P_4; P_1, P_2) \\ &= -\left(\frac{4\pi a}{m}\right)^2 \int \left\{ \frac{1 - \theta(\mathbf{p}') - \theta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')}{\omega_1 + \omega_2 + 2\mu - \frac{1}{2m} [p'^2 + (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \right. \\ & \left. - \mathbf{P} \frac{2m}{p_1^2 + p_2^2 - p'^2 - (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2} \right\} \frac{\dd^3 p'}{(2\pi)^3}. \end{aligned}\tag{21.13}\]
+The symbol $\mathbf{P}$ in the second term means that the integral is taken as a principal value; this is the result of separating the real part of the integral by means of the rule (8.11).
+
+Since the expression (21.13) is symmetrical in $P_1$ and $P_2$, the two integrals in (21.10) are the same, and
+\[[-i\Sigma(P)]_{c,d} = \int G^{(0)}(Q) F^{(2)}(P, Q; P, Q) \dd^4 Q / (2\pi)^4.\]
+When the first term from (21.13) is substituted, the integral with respect to $q_0$ is non-zero if
+\[\text{sgn}(p' - p_F) = -\text{sgn}(q - p_F),\tag{21.14}\]
+% Source PDF 92
+\origpage{82}%
+so that the two poles of the integrand are again in different half-planes of $q_0$. When the second term from (21.13) is substituted, only the factor $G_0(Q)$ depends on $q_0$; the integration with respect to $q_0$ is carried out by means of formula (7.23) and gives $N^{(0)}(\mathbf{q})$, the particle distribution function in an ideal gas, i.e.~the step function $\theta(\mathbf{q})$. The result, when the contributions from all diagrams (21.1a)--(21.1d) are collected, is
+\[\Sigma(\omega, \mathbf{p}) = (2\pi/m) n(\mu) a + \Sigma^{(2)}(\omega, \mathbf{p}),\tag{21.15}\]
+where
+\[\begin{aligned} \Sigma^{(2)}(\omega, \mathbf{p}) &= \left( \frac{4\pi a}{m} \right)^2 \int \left\{ \frac{[1 - \theta(\mathbf{p}') - \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}')][\theta(\mathbf{q}) - \theta(\mathbf{p}')]}{\omega + \mu + \frac{1}{2m} [q^2 - p'^2 - (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \right. \\ &\quad \left. - P \frac{2m\theta(\mathbf{q})}{p^2 + q^2 - p'^2 + (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2} \right\} \frac{\dd^3q \dd^3p'}{(2\pi)^6}; \end{aligned}\tag{21.16}\]
+the factor $\theta(\mathbf{q}) - \theta(\mathbf{p}')$ in the numerator of the first term in the integrand replaces $-\text{sgn}(q - p_F)$ with the condition (21.14).
+
+First, we note that $\Sigma$ has an imaginary part. It is separated from (21.16) by means of the rule (8.11), and is
+\[\begin{aligned} \text{im } \Sigma(\omega, \mathbf{p}) &= - \left( \frac{4\pi a}{m} \right)^2 \pi \int \{ \theta(\mathbf{q})[1 - \theta(\mathbf{p}')][1 - \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}')] \\ &\quad + [1 - \theta(\mathbf{q})] \theta(\mathbf{p}') \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}') \} \delta \left[ \omega + \mu + \frac{1}{2m} (q^2 - p'^2 - (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2) \right] \frac{\dd^3q \dd^3p'}{(2\pi)^6}; \end{aligned}\tag{21.17}\]
+the expression in the braces is transformed using the fact that $\theta^2(\mathbf{p}) \equiv \theta(\mathbf{p})$.
+
+The quasi-particle energy spectrum is calculated, according to (14.13), as
+\[\varepsilon(\mathbf{p}) = \frac{p^2}{2m} + \frac{2\pi}{m} n(\mu) a + \Sigma^{(2)} \left( \frac{p^2}{2m} - \mu, \mathbf{p} \right);\tag{21.18}\]
+in $\Sigma^{(2)}$ we can put $\varepsilon \approx p^2/2m$ with the necessary accuracy. The fact that $\Sigma$ is complex means that the excitations are damped ($\text{im } \varepsilon \neq 0$).
+
+The presence of this damping expresses the instability of quasi-particles due to the possibility of their actual decay. A quasi-particle may lose part of its energy and so give rise to a pair of quasi-particles (particle and hole). Let us consider, for example, the first term in the braces in the integrand of (21.17). From the properties of the step function, this term is non-zero if
+\[p' > p_F, \quad |\mathbf{q} + \mathbf{p} - \mathbf{p}'| > p_F, \quad q < p_F.\]
+
+% Source PDF 93
+\origpage{83}%
+These inequalities correspond to a process in which a quasi-particle with initial momentum $\mathbf{p}$ ($p > p_F$) enters a state $\mathbf{p}'$ ($p > p' > p_F$), and the momentum $\mathbf{p} - \mathbf{p}'$ is transmitted to a particle within the Fermi sphere (momentum $\mathbf{q} < p_F$), which is excited to a state with momentum $\mathbf{q} + \mathbf{p} - \mathbf{p}'$ outside the Fermi sphere; such a transition is equivalent to the appearance of two new elementary excitations, with momenta $-\mathbf{q}$ (hole) and $\mathbf{q} + \mathbf{p} - \mathbf{p}'$. The law of conservation of energy in this process is expressed by the delta function in (21.17), in which $\omega + \mu$ acts as the initial energy of the quasi-particle $\epsilon(\mathbf{p})$:
+\[\epsilon(\mathbf{p}) = \epsilon(\mathbf{p}') + [\epsilon(\mathbf{q} + \mathbf{p} - \mathbf{p}') - \epsilon(\mathbf{q})];\]
+here it is sufficient to put $\epsilon(\mathbf{p}) = p^2/2m$ in the first approximation. In accordance with the significance mentioned, the energy $\epsilon(\mathbf{p})$ determined by this equation in fact corresponds to a quasi-particle outside the Fermi sphere ($\epsilon > \mu$).
+
+Similarly, the second term in the braces in (21.17) results from processes in which a pair is generated by a hole. This term gives the damping of elementary excitations with $\epsilon < \mu$. In the language of the diagram technique, the possibility of creation of a pair by a quasi-particle is indicated by the possibility of dividing the $G$ function diagram into two parts by cutting through three continuous lines, one of which is in the opposite direction to the other two. In the diagrams (21.1c) and (21.1d), such cuts are to be made between the two broken lines.
+
+The case of a slightly non-ideal gas is special (in comparison with the general case of any Fermi liquid) in that the quasi-particle spectrum in it is meaningful for all values of the momenta, and not only near the Fermi surface: the decay of the quasi-particles (im $\epsilon$) is relatively small, because the ``gaseousness parameter'' $ap_F$ is relatively small. Here, however, we shall give the final result of the calculations only for two limiting cases.
+
+Near the Fermi surface ($|p - p_F| \ll p_F$), we find
+\[r\epsilon \epsilon = \mu + (p - p_F)p_F/m^*,\]
+with $\mu$ from (6.14) and $m^*$ from (6.17). For the decay of the quasi-particles, we have
+\[\text{im } \epsilon = -\frac{1}{\pi m} (p_F a)^2 (p - p_F)^2 \text{sgn}(p - p_F).\tag{21.19}\]
+The proportionality of this expression to $(p - p_F)^2$ has an obvious origin: one factor $p - p_F$ is the width of the region in momentum space (a thin spherical shell) which contains the momentum of the quasi-particle after it has created a pair, and the other factor $p - p_F$ is the width of the layer in which the pair is created. These considerations, it may be noted, apply to any Fermi liquid, so that we always have $\text{im } \epsilon \propto (p - p_F)^2$ near the Fermi surface.\fn{At non-zero temperatures, the averaging of this quantity over the thermal distribution makes the decay proportional to $T^2$, as discussed in \S{}1.}
+
+% Source PDF 94
+\origpage{84}%
+For large momenta $p \gg p_F$ (but still $pa \ll 1$), we have
+\[\varepsilon = \left( \frac{p^2}{2m} + \frac{2p_F^2}{3\pi m} p_F a \right) - i \frac{p_F p}{3\pi m} (p_F a)^2.\tag{21.20}\]
+In both cases the ratio $\text{im } \varepsilon/\text{re } \varepsilon$ is small. The maximum value of this ratio is reached when $p \sim p_F$, but even then it is $\sim (p_F a)^2 \ll 1$.
+
+Lastly, the value of the renormalization constant for the Green's function of a slightly non-ideal gas, calculated as
+\[\frac{1}{Z} = 1 - \left[ \frac{\partial \Sigma(\omega, \mathbf{p})}{\partial \omega} \right]_{\omega=0, \mathbf{p}=p_F}\]
+is
+\[Z = 1 - \frac{8 \log 2}{\pi^2} (p_F a)^2.\tag{21.21}\]

@@ -90,3 +90,12 @@ def common(s):
  s=s.replace('= = ','= ').replace('+ + ','+ ')
  s=re.sub(r'(?<![A-Za-z\\_])i(?= *(?:\\(?:langle|hat|frac|omega|varepsilon|delta|tau|partial|sigma|pi|mathbf|bm|hbar|psi|Psi|left|int|sum|gamma|nabla)\b|0\b))',r'\\ii ',s)
  return s
+def addgraph(n,name,tag='',replace=False):
+ t=r'\[\qedgraph{'+name+'}'+(r'\tag{'+tag+'}' if tag else '')+r'\]'
+ line(n,lambda s:(s+'\n' if not replace else '')+t)
+def splitmath(n,sep,where=1):
+ def f(s):
+  a=s.split(sep)
+  s=sep.join(a[:where])+r'\\ \quad{}'+sep+sep.join(a[where:])
+  return s.replace(r'\[',r'\[\begin{gathered}').replace(r'\tag',r'\end{gathered}\tag') if r'\tag' in s else s.replace(r'\[',r'\[\begin{gathered}').replace(r'\]',r'\end{gathered}\]')
+ line(n,f)

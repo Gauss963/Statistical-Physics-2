@@ -1,0 +1,481 @@
+% Source PDF 370
+\chapter{Hydrodynamic Fluctuations}
+\origpage{360}%
+\section{Dynamic form factor of a liquid}
+
+\lead{The} correlation function of density fluctuations, discussed in Part 1, \S{}116, is a particular case of a more general function which relates the density fluctuations not only at different points in space but also at different times. In the classical theory, this function is defined as the mean value
+\[\bar{n}\sigma(t; \mathbf{r}_1, \mathbf{r}_2) = \langle \delta n(t_1, \mathbf{r}_1) \delta n(t_2, \mathbf{r}_2) \rangle,\tag{86.1}\]
+where $t = t_1 - t_2$; the factor $\bar{n} = N/V$, the mean number density of particles, is taken outside the definition of $\sigma$. For a homogeneous isotropic medium (a liquid or a gas) the function (86.1) depends on $\mathbf{r}_1$ and $\mathbf{r}_2$ only through the distance $r = |\mathbf{r}_1 - \mathbf{r}_2|$ between the two points, and this will be assumed in what follows.
+
+In the quantum theory, the corresponding function is defined by means of the symmetrized product of time-dependent (Heisenberg) density operators as
+\[\bar{n}\bar{\sigma}(t, r) = \frac{1}{2} \langle \delta \hat{n}(t_1, \mathbf{r}_1) \delta \hat{n}(t_2, \mathbf{r}_2) + \delta \hat{n}(t_2, \mathbf{r}_2) \delta \hat{n}(t_1, \mathbf{r}_1) \rangle,\tag{86.2}\]
+in accordance with the general definition as in Part 1, (118.4). There are certain advantages in the present case, however, in using the asymmetric definition
+\[\bar{n}\sigma(t, r) = \langle \delta \hat{n}(t_1, \mathbf{r}_1) \delta \hat{n}(t_2, \mathbf{r}_2) \rangle\tag{86.3}\]
+for which we retain the notation $\sigma(t, r)$.\fn{It is this function which is a directly observable quantity, for example, in inelastic scattering of neutrons in a liquid (see Problem).} Unlike $\bar{\sigma}(t, r)$, $\sigma(t, r)$ is not an even function of $t$; it is evident that
+\[\bar{\sigma}(t, r) = \frac{1}{2} [\sigma(t, r) + \sigma(-t, r)].\tag{86.4}\]
+The Fourier transform of the function $\sigma(t, r)$ with respect to time and coordinates,
+\[\sigma(\omega, \mathbf{k}) \equiv \sigma(\omega, k) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \sigma(t, r) \dd t \dd^3x\tag{86.5}\]
+% Source PDF 371
+\origpage{361}%
+is called the \emph{dynamic form factor} of the medium. Since $\sigma(t, r)$ is isotropic, the form factor depends only on the magnitude of the wave vector. It follows from (86.4) that the Fourier transform of $\tilde{\sigma}(t, r)$ is
+\[\tilde{\sigma}(\omega, k) = \frac{1}{2} [\sigma(\omega, k) + \sigma(-\omega, k)].\tag{86.6}\]
+The purely spatial correlation of the liquid density fluctuations is determined by (86.1) with $t = 0$: $\sigma(r) = \sigma(t = 0, r) = \tilde{\sigma}(t = 0, r)$. This function is related to $\nu(r)$, defined in Part 1 (\S{}116) and used in \S{}83, by $\sigma(r) = \nu(r) + \delta(r)$; the Fourier transforms are such that $\sigma(k) = \nu(k) + 1$. The function $\sigma(k)$ or $\nu(k)$ is called the \emph{static form factor} of the liquid. The functions $\sigma(\omega, k)$ and $\sigma(k)$ are related by the integral formula
+\[\sigma(k) = \left[ \int_{-\infty}^{\infty} \sigma(\omega, k) \e^{-\ii \omega t} \frac{\dd \omega}{2\pi} \right]_{t=0} = \int_{-\infty}^{\infty} \sigma(\omega, k) \frac{\dd \omega}{2\pi}.\tag{86.7}\]
+The Schrödinger (time-independent) density operator is given by the sum
+\[\hat{n}(\mathbf{r}) = \sum_a \delta(\mathbf{r} - \mathbf{r}_a),\tag{86.8}\]
+taken over all the particles in the medium; the coordinates $\mathbf{r}_a$ of the particles act as parameters; cf.~(24.4). We shall need the components of the Fourier expansion of this operator with respect to the coordinates:
+\[\begin{aligned} \hat{n}_{\mathbf{k}} &= \int \hat{n}(\mathbf{r}) \e^{-\ii \mathbf{k} \cdot \mathbf{r}} \dd^3x \\ &= \sum_a \e^{-\ii \mathbf{k} \cdot \mathbf{r}_a}. \end{aligned}\tag{86.9}\]
+The change to the time-dependent (Heisenberg) operator is made by the general rule
+\[\hat{n}(t, \mathbf{r}) = \exp(i\hat{H}t/\hbar) \hat{n}(\mathbf{r}) \exp(-i\hat{H}t/\hbar),\tag{86.10}\]
+where $\hat{H}$ is the Hamiltonian of the system. This operator may be represented by the expressions (86.8) and (86.9) with $\mathbf{r}_a$ replaced by $\hat{\mathbf{r}}_a(t)$, the Heisenberg operators of the particle coordinates.
+
+According to the basic principles of statistical physics, the averaging $\langle \dots \rangle$ can be variously interpreted, according to the thermodynamic variables in terms of which the result is to be expressed. For example, if the function $\sigma$ is defined for given total energy and number of particles in the system, the averaging is taken with respect to a definite ($m$th) stationary state, i.e.~from the appropriate diagonal matrix element. For a homogeneous system (a liquid), the dependence of the matrix elements of the operator $\delta\hat{n}(t, \mathbf{r})$ on the time and coordinates is given by
+\[\langle m | \delta\hat{n}(t, \mathbf{r}) | l \rangle = \langle m | \delta\hat{n}(0) | l \rangle \exp[\ii (\omega_{ml} t - \mathbf{k}_{ml} \cdot \mathbf{r})],\tag{86.11}\]
+% Source PDF 372
+\origpage{362}%
+which is exactly analogous to (8.4); the right-hand side contains the matrix element of the Schrödinger operator $\delta\hat{n}(\mathbf{r})$ taken at $\mathbf{r} = 0$. Using this formula, we write
+\[\begin{aligned}\bar{n}\sigma(t, \mathbf{r}) &= \sum_l \langle m | \delta\hat{n}(t_1, \mathbf{r}_1) | l \rangle \langle l | \delta\hat{n}(t_2, \mathbf{r}_2) | m \rangle \\ &= \sum_l |\langle m | \delta\hat{n}(0) | l \rangle|^2 \exp[\ii (\omega_{ml}t - \mathbf{k}_{ml} \cdot \mathbf{r})].\end{aligned}\]
+The Fourier transform of this function is
+\[\bar{n}\sigma(\omega, k) = (2\pi)^4 \sum_l |\langle m | \delta\hat{n}(0) | l \rangle|^2 \delta(\omega - \omega_{lm}) \delta(\mathbf{k} - \mathbf{k}_{lm}).\tag{86.12}\]
+The summation in these formulae is over all states of the system with a given number $N_m$ of particles, since the operator $\delta\hat{n}$ does not affect this number.
+
+If, however, we wish to express the form factor in terms of the temperature and chemical potential of the liquid, the expression (86.12) must also be averaged over the Gibbs distribution:
+\[\bar{n}\sigma(\omega, k) = (2\pi)^4 \sum_{l, m} \exp\left(\frac{\Omega - E_m - \mu N_m}{T}\right) |\langle m | \delta\hat{n}(0) | l \rangle|^2 \delta(\omega - \omega_{lm}) \delta(\mathbf{k} - \mathbf{k}_{lm});\tag{86.13}\]
+$N_l = N_m$ in each term of the sum. With a similar formula for $\sigma(-\omega, -\mathbf{k}) \equiv \sigma(-\omega, k)$, interchanging the summation indices $l$ and $m$ and putting in the exponential factor $E_l = E_m + \hbar\omega_{lm} = E_m + \hbar\omega$ (because of the delta function), we find
+\[\sigma(-\omega, k) = \sigma(\omega, k) e^{-\hbar\omega/T}\tag{86.14}\]
+and then, by (86.6),
+\[\bar{\sigma}(\omega, k) = \frac{1}{2} (1 + e^{-\hbar\omega/T}) \sigma(\omega, k).\tag{86.15}\]
+It follows from (86.13) or (86.12) that $\sigma(\omega, k) \geq 0$ for all values of the arguments. From (86.14) we have at zero temperature
+\[\sigma(\omega, k) = 0 \quad \text{for } \omega < 0, \quad T = 0.\tag{86.16}\]
+In the macroscopic limit ($N$ and $V \rightarrow \infty$ for a fixed ratio $N/V$), the ``palisade'' of delta functions in (86.13) is smoothed into a continuous function, but the delta-function peaks in $\sigma(\omega, k)$ remain for values $\omega = \omega(k)$ corresponding to non-decaying elementary excitations, as follows from arguments similar to those in \S{}8. Such peaks occur, however, only for excitations without change in the number of particles.\fn{For example, in a Fermi liquid $\sigma(\omega, k)$ has a delta-function singularity at $\omega = ku_0$ ($u_0$ being the velocity of zero sound), but does not have such singularities corresponding to the fermion branch of the spectrum; see \S{}91.}
+
+% Source PDF 373
+\origpage{363}%
+We shall show how the form factor of a liquid may be related to quantities occurring in the general formulation of the fluctuation-dissipation theorem (D. Pines and P. Nozières 1958).
+
+Let each particle in the liquid be subject to an external field which gives it the potential energy $U(t, \mathbf{r})$. Then the perturbation operator acting on the whole liquid is
+\[\mathcal{V}(t) = \int \hat{n}(t, \mathbf{r}) U(t, \mathbf{r}) \dd^3x.\tag{86.17}\]
+Taking a Fourier expansion of all the quantities here with respect to time, we can represent the response of the system, i.e.~the mean value of the density change caused by the perturbation, as
+\[\delta\bar{n}(\omega, \mathbf{r}_1) = - \int \alpha(\omega, |\mathbf{r}_1 - \mathbf{r}_2|) U(\omega, \mathbf{r}_2) \dd^3x_2,\tag{86.18}\]
+where the function $\alpha(\omega, \mathbf{r})$ acts as a generalized susceptibility. The time Fourier component of the correlation function $\tilde{\sigma}(t, \mathbf{r})$ is, in the notation of the fluctuation-dissipation theorem,
+\[\bar{n}\tilde{\sigma}(\omega, \mathbf{r}) = (\delta n(\mathbf{r}_1) \delta n(\mathbf{r}_2))_\omega, \quad \mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2.\]
+According to that theorem, this function is expressed in terms of the generalized susceptibility by
+\[\bar{n}\tilde{\sigma}(\omega, \mathbf{r}) = \hbar \coth(\hbar\omega/2T) \operatorname{im} \alpha(\omega, \mathbf{r}).\tag{86.19}\]
+A similar formula gives the coordinate Fourier component $\tilde{\sigma}(\omega, k)$ in terms of $\alpha(\omega, k)$, and then from (86.15) we find the dynamic form factor
+\[\bar{n}\sigma(\omega, k) = \frac{2\hbar}{1 - e^{-\hbar\omega/T}} \operatorname{im} \alpha(\omega, k).\tag{86.20}\]
+The importance of these formulae is due mainly to the fact that they establish a relation between the dynamic form factor and a function with known general analytical properties (as regards the variable $\omega$); for the function $\alpha(\omega, k)$ these properties are described in Part 1, \S{}123. They also allow the use, in calculating the form factor, of the general formula (cf.~(75.11)) whereby
+\[\alpha(\omega, k) = \frac{i}{\hbar} \int_0^\infty \int \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{n}(t, \mathbf{r}) \hat{n}(0, 0) - \hat{n}(0, 0) \hat{n}(t, \mathbf{r}) \rangle \dd t \dd^3x.\tag{86.21}\]
+Expressing the density operators in terms of the $\psi$ operators ($n = \Psi^+ \Psi^-$), we can write this as a two-particle Green's function, which may be calculated by means of the diagram technique.
+
+% Source PDF 374
+\origpage{364}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Express in terms of the dynamic form factor the probability of inelastic scattering of slow neutrons in a liquid consisting of identical atoms (G. Placzek 1952).
+
+\solution According to the pseudo-potential method (see QM, \S{}151), the scattering of slow neutrons may be described as the result of interaction with a potential energy
+\[U(\mathbf{r}) = (2\pi^2\hbar/M) a\hbar(\mathbf{r}),\tag{1}\]
+where $\hbar(\mathbf{r})$ is the density operator (86.8), $M$ the reduced mass of the atom and the neutron, and $a$ the slow neutron scattering length for a single atom, i.e.~minus the limit of the scattering amplitude. The transition probability from an initial state $i$ of the liquid + neutron system to a final state $f$ in a range $\dd v_f$ is
+\[\dd w_{fi} = \left| \frac{1}{\hbar} \int_{-\infty}^{\infty} U_{fi}(t) \dd t \right|^2 \dd v_f;\tag{2}\]
+see QM, (40.5). For non-diagonal matrix elements $U_{fi}$ in (1), $\delta\hbar$ may be written in place of $\hbar$. The wave function of the initial state of the neutron (with momentum $\mathbf{p}$ and energy $\epsilon$) is normalized to one particle in the volume $V$, and that of the final state (momentum $\mathbf{p}'$ and energy $\epsilon'$) by the delta function of $\mathbf{p}/2\pi$. Then $\dd v_f = \dd^3p'/(2\pi\hbar)^3$, and the perturbation matrix element is
+\[U_{fi}(t) = \frac{2\pi\hbar^2 a}{M\sqrt{V}} \int \delta n_{fi}(t, \mathbf{r}) \e^{i(\mathbf{k}\cdot\mathbf{r}-\omega t)} \dd^3x,\]
+where $\hbar\mathbf{k} = \mathbf{p} - \mathbf{p}'$, $\hbar\omega = \epsilon - \epsilon'$, and $\delta n_{fi}(t, \mathbf{r})$ is the matrix element with respect to the wave functions of the liquid. We substitute this expression in $\dd w_{fi}$ and sum the transition probability over all possible final states of the liquid. The squared modulus of the integral is written as a double integral (over $\dd t \dd t' \dd^3x \dd^3x'$), and we use the fact that
+\[\begin{aligned} \sum_{\mathbf{r}'} \delta n_{fi}(t, \mathbf{r}) \delta n_{fi}(t', \mathbf{r}')^* &= \sum_{\mathbf{r}'} \delta n_{fi}(t', \mathbf{r}') \delta n_{fi}(t, \mathbf{r}) \\ &= \langle i | \delta \hbar(t', \mathbf{r}') \delta \hbar(t, \mathbf{r}) | i \rangle \\ &= \bar{n} \sigma(t' - t, \mathbf{r}' - \mathbf{r}); \end{aligned}\]
+$\sigma$ is expressed as a function of the total energy of the liquid in the state $i$. The integration over $\dd (t' - t) \dd^3(x' - x)$ gives $\sigma(\omega, k)$, and a further integration (say, over $\dd t \dd^3x$) gives just the volume $V$ and the total time interval $t$. Omitting the factor $t$, we obtain as the scattering probability per unit time
+\[w = \frac{4\pi^2\hbar^2}{M^2} \bar{n} a^2 \sigma'(\omega, k) \frac{\dd^3p'}{(2\pi\hbar)^3}.\tag{3}\]
+This expression remains valid, of course, after being averaged over the Gibbs distribution, i.e.~when the form factor is expressed in terms of the temperature.
+
+The property (86.16) of the form factor, as applied to the scattering of neutrons, expresses the fact that at $T = 0$ a liquid can only gain energy, not lose it. The relation (86.14) expresses the principle of detailed balancing, since scattering processes with energy and momentum transfer ($\omega, \mathbf{k}$) and $(-\omega, -\mathbf{k})$ are inverse to each other.
+
+\section{Summation rules for the form factor}
+
+The dynamic form factor satisfies certain integral (with respect to the frequencies $\omega$) relations called \emph{summation rules}.
+
+The derivation of one of these is based on the commutation rule between the operators $\hat{n}_{\mathbf{k}}(t)$ and $\hat{n}_{\mathbf{k}}(t)$. The commutator of Heisenberg operators taken at the
+% Source PDF 375
+\origpage{365}%
+same instant is the same as that of the Schrödinger operators $\hat{n}_k$ and $\hat{n}_k$. The operator $\hat{n}_k$ is determined by (86.9), and the required commutator is
+\[\hat{n}_k \hat{n}_k^\dagger - \hat{n}_k^\dagger \hat{n}_k = -(i\hbar/m) k^2 N,\tag{87.1}\]
+where $m$ is the mass of a liquid particle.\fn{The calculation of this commutator is the same as the calculation used in QM \S{}149 in deriving the summation rule (149.5); the number of electrons $Z$ is here replaced by the total number of liquid particles $N$.}
+
+We start from the expression for the component of the Fourier expansion of the function $\sigma(t, r)$ with respect to the coordinates only:
+\[\bar{n}\sigma(t, k) = \int \e^{-ik \cdot (r_1 - r_2)} \langle \delta \hat{n}(t_1, r_1) \delta \hat{n}(t_2, r_2) \rangle \dd^3(x_1 - x_2).\]
+Since the integrand depends only on $r_1 - r_2$, we replace the integration over $\dd^3(x_1 - x_2)$ by one over $\dd^3 x_1 \dd^3 x_2 / V$; carrying out this integration within the averaging, we obtain
+\[\sigma(t, k) = (1/N) \langle \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) \rangle.\tag{87.2}\]
+We calculate the derivative $\partial\sigma(t, k)/\partial t$ at $t = 0$. Since $\sigma(t, k)$ depends only on the difference $t = t_1 - t_2$,
+\[\frac{\partial\sigma(t, k)}{\partial t} = \frac{1}{2} \left( \frac{\partial\sigma}{\partial t_1} - \frac{\partial\sigma}{\partial t_2} \right)\]
+and, after substitution of (87.2),
+\[\partial\sigma(t, k)/\partial t = (1/2N) \langle \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) - \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) \rangle.\]
+Each of the two terms here depends only on the absolute value of the vector $k$, and we therefore replace $k$ by $-k$ in the second term. Then, putting $t_1 = t_2$, and noting that $\hat{n}_{-k} = \hat{n}_k^\dagger$, we find that the difference in the angle brackets is equal to the commutator (87.1). Hence
+\[[\partial\sigma(t, k)/\partial t]_{t=0} = -(i\hbar/2m)k^2.\]
+On the other hand, expressing $\sigma(t, k)$ as a Fourier integral with respect to frequencies, we have
+\[[\partial\sigma(t, k)/\partial t]_{t=0} = \left[ \frac{\partial}{\partial t} \int_{-\infty}^{\infty} \e^{-\ii \omega t} \sigma(\omega, k) \frac{\dd \omega}{2\pi} \right]_{t=0} = -i \int_{-\infty}^{\infty} \omega \sigma(\omega, k) \frac{\dd \omega}{2\pi}.\]
+Comparison of the two expressions for the derivative gives the required relation
+\[\int_{-\infty}^{\infty} \omega \sigma(\omega, k) \frac{\dd \omega}{2\pi} = \frac{\hbar k^2}{2m}\tag{87.3}\]
+% Source PDF 376
+\origpage{366}%
+(G. Placzek 1952). It must be emphasized that this is valid for all $k$. When the classical limit ($\hbar \rightarrow 0$) of this expression is taken, the integral on the left must be written as
+\[\int_0^\infty \omega [\sigma(\omega, k) - \sigma(-\omega, k)] \frac{\dd \omega}{2\pi}\]
+and we must put, in accordance with (86.14),
+\[\sigma(\omega, k) - \sigma(-\omega, k) \approx (\hbar\omega/T) \sigma(\omega, k).\]
+The factor $\hbar$ then cancels on each side, leaving
+\[\int_0^\infty \omega^2 \sigma(\omega, k) \frac{\dd \omega}{2\pi} = Tk^2/2m.\]
+We can apply formula (87.3) to a Bose liquid at $T = 0$, and consider the range of small $k$. As $k \rightarrow 0$, the principal contribution to the integral comes from the delta-function peak in the form factor $\sigma(\omega, k)$, which arises in (86.13) from transitions creating one phonon; since there are no phonons in the ground state of the liquid, there are no transitions annihilating a phonon at $T = 0$. This term has the form $A\delta(\omega - uk)$, where $\hbar uk$ is the phonon energy ($u$ is the velocity of sound). Substituting it as $\sigma(\omega, k)$ in (87.3), we find the coefficient $A$, and the result is
+\[\sigma(\omega, k) = (\pi\hbar k/mu) \delta(\omega - uk).\tag{87.4}\]
+Integration of this according to formula (86.7) gives the static form factor
+\[\sigma(k) = \hbar k/2mu\tag{87.5}\]
+(R. P. Feynman 1954).\fn{Formula (87.5), written in the form $\sigma(k) = \hbar^2 k^2/2m e(k)$, where $e(k)$ is the quasi-particle energy, is strictly valid only as $k \rightarrow 0$. As $k$ increases, there are increasingly important contributions to $\sigma(k)$ from transitions creating several quasi-particles. If this contribution is nevertheless neglected, we may suppose that the formula gives the relation between the form factor and the energy of the quasi-particles in a Bose liquid. The maximum of $\sigma$ at $k \sim 1/a$ (where $a$ is the interatomic distance in the liquid) corresponds to the ``roton'' minimum on the curve of $e(k)$.} Since this formula relates to the range of small $k$, its Fourier transformation gives the asymptotic expression for the correlation function at large $r$:
+\[v(r) = -\hbar/2\pi^2 m u r^4;\tag{87.6}\]
+this may be verified by means of the integral given in the last footnote to \S{}83. At $T = 0$, formula (87.6) is valid at arbitrarily large distances. At low but finite temperatures, it is valid up to distances $r \sim \hbar u/T$, where the fluctuations cease to be purely quantum ones. At still greater distances, formula (87.6) is replaced
+% Source PDF 377
+\origpage{367}%
+by an exponential decrease (if the contribution of the van der Waals forces is neglected; see \S{}83).\fn{The correlation function (87.6) is negative (corresponding to repulsion between particles), unlike that of an ideal Bose gas, which is positive (see Part 1, \S{}117). In this connection it may be recalled (\S{}25) that in a slightly non-ideal Bose gas the energy spectrum has the phonon form only at $k \ll mu/\hbar$ (with $\hbar/mu \gg a$). The corresponding distances $r \sim 1/k \gg \hbar/mu$, so that in the transition to an ideal gas ($u \rightarrow 0$) the range of applicability of (87.6) moves away to infinity.}
+
+Another summation rule can be obtained from the relation established in \S{}86 between the form factor and a generalized susceptibility $\alpha(\omega, k)$. This relation is given by (86.20), which for $T = 0$ (and $\omega > 0$) becomes
+\[\bar{n}\sigma(\omega, k) = 2\hbar \operatorname{im} \alpha(\omega, k).\tag{87.7}\]
+According to the Kramers-Kronig formulae (see Part 1, (123.15)),
+\[\operatorname{re} \alpha(\omega, k) = \frac{1}{\pi} P \int_{-\infty}^{\infty} \frac{\operatorname{im} \alpha(\omega', k)}{\omega' - \omega} \dd \omega'.\]
+Putting here $\omega = 0$, and noting that $\alpha(0, k)$ is real,\fn{The quantity $\alpha(\omega = 0, \mathbf{r})$ is real because of the general properties of the generalized susceptibility. Then the Fourier component $\alpha(\omega = 0, \mathbf{k})$ is real because $\alpha(\omega, \mathbf{r})$ is an even function of $\mathbf{r}$.} we get
+\[\alpha(0, k) = \frac{2}{\pi} \int_0^{\infty} \frac{1}{\omega} \operatorname{im} \alpha(\omega, k) \frac{\dd \omega}{2\pi}.\tag{87.8}\]
+In the limit $k \rightarrow 0$,
+\[\begin{aligned} \alpha(0, k \rightarrow 0) &= (\partial\bar{n}/\partial\mu)_{T=0} \\ &= \bar{n}(\partial\bar{n}/\partial P)_{T=0}. \end{aligned}\tag{87.9}\]
+This follows because, in a static weak field $U$ varying slowly in space, the equilibrium condition is $\mu + U = \text{constant}$, so that the switching-on of the external field is equivalent to changing the chemical potential by $-U$. In the limit $k \rightarrow 0$, we therefore have from (86.18)
+\[\begin{aligned} \delta\bar{n} &= -(\partial\bar{n}/\partial\mu) U \\ &\approx -U \int \alpha(0, \mathbf{r}_1 - \mathbf{r}_2) \dd^3(x_1 - x_2) \\ &= -U\alpha(0, k = 0), \end{aligned}\]
+whence (87.9) follows.
+
+Thus, combining the formulae (87.7)--(87.9), we find the following summation rule for the form factor of a liquid at $T = 0$:
+\[\frac{1}{\pi\hbar} \int_0^{\infty} \sigma(\omega, k \rightarrow 0) \frac{\dd \omega}{\omega} = \frac{\partial\bar{n}}{\partial P}\tag{87.10}\]
+(D. Pines and P. Nozières 1958).
+
+% Source PDF 378
+\origpage{368}%
+\problems
+
+\problem Find the correlation function $\nu(r)$ in a Bose liquid at distances $r \gtrsim \hbar u/T$ and temperatures $T \ll T_\lambda$.
+
+\solution The required correlation function is determined by the form factor for $k \sim 1/r \lesssim T/\hbar u \ll 1/a$, for which the liquid has a phonon energy spectrum. When $T \neq 0$, $\sigma(\omega, k)$ contains a term in $\delta(\omega + ku)$ corresponding to phonon absorption, as well as one in $\delta(\omega - ku)$ corresponding to phonon emission. The coefficients in these terms can be found from (86.14) and (87.3):
+\[\sigma(\omega, k) = \frac{\pi \hbar k}{mu} [1 - e^{-\hbar k u/T}]^{-1} \{ \delta(\omega - ku) + e^{-\hbar k u/T} \delta(\omega + ku) \}.\tag{1}\]
+Integration of this expression gives
+\[\sigma(k) = \frac{\hbar k}{2mu} \coth \frac{\hbar k u}{2T}\tag{2}\]
+and hence
+\[\begin{aligned} \nu(r) &= \int \e^{ik \cdot r} \sigma(k) \frac{\dd^3 k}{(2\pi)^3} \\ &= \frac{\hbar}{8\pi^2 imur} \int_{-\infty}^{\infty} e^{\ii kr} k^2 \coth \frac{\hbar k u}{2T} \dd k. \end{aligned}\]
+By completing the contour of integration with respect to $k$ by an infinite semicircle in the upper half-plane of complex $k$, we reduce the integral to a sum of residues at the poles (which lie on the imaginary axis). For $r \gg \hbar u/T$, the main contribution to the integral comes from the residue at the pole $\hbar k u/2T = \ii \pi$:
+\[\nu(r) = -\frac{2\pi T^3}{mu^4 \hbar^2 r} \exp \left( -\frac{2\pi T r}{\hbar u} \right).\tag{3}\]
+With the condition $aT/\hbar u \ll 1$, the characteristic decay length for the function $\nu(r)$ is much greater than the interatomic distances over which effects decay that are due to the direct interaction between atoms. In formula (3), $\hbar$ is essentially involved, and the correlation described by this formula is therefore a quantum effect. In the derivation, the contribution from the van der Waals forces has been neglected. It follows from the results of \S{}83 that this contribution has a power-law form and predominates at sufficiently large distances. The distances at which (3) is replaced by (83.16) depend on the specific relation between the coefficients, but a range of applicability of formula (3) always exists at sufficiently low temperatures, since at the limit of this range with $r \sim \hbar u/T$, according to (3) $\nu \propto T^4$, and according to (83.16) $\nu \propto T^7$.
+
+\problem Find the limiting form (at large distances) of the correlation function for the fluctuations of the condensate wave function in a Bose superfluid (P. C. Hohenberg and P. C. Martin 1965).
+
+\solution In the long-wave limit, the strongest fluctuations are those of the condensate wave function $\Phi$, since they involve only the relatively small energy of the macroscopic superfluid motion. The corresponding contribution to the total thermodynamic potential $\Omega$ of the liquid (in a volume $V$ with given $T$ and $\mu$) is
+\[\delta\Omega = \int \frac{1}{2} \rho_s \mathbf{v}_s^* \dd V = \frac{\hbar^2 \rho_s}{2m^2} \int (\nabla \Phi)^2 \dd V.\]
+Expressing $\delta\Phi$ as a Fourier series,
+\[\delta\Phi = \sum_k \delta\Phi_k \e^{ik \cdot r}, \quad \delta\Phi_{-k} = \delta\Phi_k^*,\]
+% Source PDF 379
+\origpage{369}%
+we obtain
+\[\delta\Omega = \frac{\hbar^2}{2m^2} \rho_* V \sum_{\mathbf{k}} k^2 |\delta\Phi_{\mathbf{k}}|^2\]
+and hence the mean square fluctuations
+\[\langle |\delta\Phi_{\mathbf{k}}|^2 \rangle = Tm^2/V\hbar^2 \rho_* k^2;\tag{4}\]
+the calculations are exactly similar to those in Part 1, \S{}146. The contribution of these fluctuations to the one-time correlation function
+\[G(r) = \langle \delta E(0) \delta E(\mathbf{r}) \rangle\]
+is
+\[G(r) \approx n_0 \langle \delta\Phi(0) \delta\Phi(\mathbf{r}) \rangle = Tn_0 m^2 / 4\pi\hbar^2 \rho_* r.\]
+Thus $G(r)$ decreases by a power law at large distances. The contribution from fluctuations of the condensate density $n_0$ decreases exponentially there. The two contributions are comparable at $r \sim r_c$; at distances $r \ll r_c$, they jointly follow (at temperatures near the $\lambda$-point) the law
+\[G(r) \propto r^{-(1+\zeta)},\tag{6}\]
+where $\zeta$ is the appropriate critical index. The correlation radius $r_c$ may be defined as the distance at which the asymptotic form (5) is replaced by (6):
+\[r_c^* \propto \rho_* / n_0.\]
+With the critical indices $\beta$ and $\nu$, which describe the temperature dependence of $n_0$ and $r_c$ according to (28.1) and (28.3), we find that
+\[\rho_* \propto (T_\lambda - T)^{2\beta - \nu \zeta}.\]
+With the known relations between the critical indices $\alpha$, $\beta$, $\nu$, $\zeta$ (see Part 1, \S{}\S{}148, 149), we can easily see that this result agrees with (28.4).
+
+\section{Hydrodynamic fluctuations}
+
+In the preceding sections, we have considered density fluctuations in a liquid for any frequencies $\omega$ and wave vectors $\mathbf{k}$. Here, of course, the actual form of the correlation function could not be found in the general case. However, this can be done in the hydrodynamic limit, where the wavelength of the fluctuations is large compared with the characteristic microscopic dimensions (interatomic distances in a liquid, mean free path in a gas).
+
+The calculation of the one-time correlation functions of fluctuations of density, temperature, velocity etc. in a liquid at rest calls for no special study: these fluctuations (in the classical or non-quantum limit) are described by the usual thermodynamic formulae, which are valid for any medium in thermal equilibrium. The correlations between fluctuations at the same time at different points in space are propagated to distances of the order of interatomic distances (here we neglect the weak long-range van der Waals forces). But, in hydrodynamics,
+% Source PDF 380
+\origpage{370}%
+such distances are regarded as infinitesimal. In the hydrodynamic limit, therefore, the fluctuations at the same time at different points are uncorrelated. This statement follows formally from the additivity of a thermodynamic quantity, the minimum work $R_{\min}$ needed to cause the fluctuation. Since the probability of the fluctuation is proportional to $\exp(-R_{\min}/T)$, by representing $R_{\min}$ as a sum of terms pertaining to various physically infinitesimal volumes we find that the probabilities of fluctuations in these volumes are independent of one another.
+
+Using this independence, we can immediately rewrite the known formulae (see Part 1, \S{}112) for the mean square fluctuations of the thermodynamic quantities at a given point in space as formulae for the correlation functions. For example, from the formula $\langle(\delta T)^2\rangle = T^2/\rho c_v V$ for the temperature fluctuations in the volume $V$ (where $\rho$ is the density, and $c_v$ the specific heat per unit mass of the medium), we first write
+\[\langle\delta T(\mathbf{r}_a)\delta T(\mathbf{r}_b)\rangle = (T^2/\rho c_v V_a) \delta_{ab},\]
+where the fluctuations relate to two small volumes $V_a$ and $V_b$. Then, as the volumes tend to zero, we obtain\fn{This and subsequent formulae for one-time correlations in gases are valid for fluctuations with wavelengths large only in comparison with intermolecular distances but not necessarily with the mean free path. The latter condition is, however, required for different-time correlation functions in the hydrodynamic approximation (since the microscopic mechanism of propagation of perturbations in gases is determined by the mean free path of the particles).}
+\[\langle\delta T(\mathbf{r}_1)\delta T(\mathbf{r}_2)\rangle = (T^2/\rho c_v) \delta(\mathbf{r}_1 - \mathbf{r}_2).\tag{88.1}\]
+Similarly, we have the following formulae for the fluctuations of other thermodynamic quantities:
+\[\langle\delta\rho(\mathbf{r}_1)\delta\rho(\mathbf{r}_2)\rangle = \rho T(\partial\rho/\partial P)_T \delta(\mathbf{r}_1 - \mathbf{r}_2),\tag{88.2}\]
+\[\begin{aligned} \langle\delta P(\mathbf{r}_1)\delta P(\mathbf{r}_2)\rangle &= \rho T(\partial P/\partial \rho)_S \delta(\mathbf{r}_1 - \mathbf{r}_2) \\ &= \rho T u^2 \delta(\mathbf{r}_1 - \mathbf{r}_2), \end{aligned}\tag{88.3}\]
+\[\langle\delta s(\mathbf{r}_1)\delta s(\mathbf{r}_2)\rangle = (c_p/\rho) \delta(\mathbf{r}_1 - \mathbf{r}_2),\tag{88.4}\]
+where $P$ is the pressure and $s$ the entropy per unit mass of the medium; the fluctuations of the pairs $\rho$, $T$ and $P$, $s$ are independent. We can also write a formula for the fluctuations of the macroscopic velocity $\mathbf{v}$ of the liquid (which is zero in equilibrium):
+\[\langle\delta v_i(\mathbf{r}_1)\delta v_k(\mathbf{r}_2)\rangle = (T/\rho) \delta_{ik} \delta(\mathbf{r}_1 - \mathbf{r}_2).\tag{88.5}\]
+A problem specific to hydrodynamics is that of the time correlations of the fluctuations, as is that of fluctuations in a moving liquid. The solution of these
+% Source PDF 381
+\origpage{371}%
+problems calls for the consideration of dissipative processes (viscosity and thermal conduction) in the liquid.
+
+The construction of a general theory of fluctuation phenomena in hydrodynamics amounts to setting up the ``equations of motion'' for the fluctuating quantities. This can be done by adding the appropriate terms to the hydrodynamic equations (L. D. Landau and E. M. Lifshitz 1957).
+
+The equations of hydrodynamics, written in the form
+\[\partial \rho / \partial t + \nabla\cdot (\rho \mathbf{v}) = 0,\tag{88.6}\]
+\[\rho \frac{\partial v_i}{\partial t} + \rho v_k \frac{\partial v_i}{\partial x_k} = -\frac{\partial P}{\partial x_i} + \frac{\partial \sigma'_{ik}}{\partial x_k},\tag{88.7}\]
+\[\rho T \left( \frac{\partial s}{\partial t} + \mathbf{v} \cdot \nabla s \right) = \frac{1}{2} \sigma'_{ik} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) - \nabla\cdot \mathbf{q},\tag{88.8}\]
+with no specific form of the stress tensor $\sigma'_{ik}$ and the heat flux vector $\mathbf{q}$, simply express the conservation of mass, momentum and energy. In this form they are therefore valid for any motion, including fluctuational changes in the state of a liquid. Then $\rho$, $P$, $\mathbf{v}$, ... are to be interpreted as the sum of the values of $\rho_0$, $P_0$, $\mathbf{v}_0$, ... in the basic motion and their fluctuations $\delta \rho$, $\delta P$, $\delta \mathbf{v}$, ... (the equations can, of course, always be linearized with respect to the latter).
+
+The usual expressions for the stress tensor and the heat flux relate them respectively to the velocity gradients and the temperature gradient. When there are fluctuations in a liquid, there are also spontaneous local stresses and heat fluxes unconnected with these gradients; we denote these ``random'' quantities by $s_{ik}$ and $\mathbf{g}$. Then
+\[\sigma'_{ik} = \eta \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} - \frac{2}{3} \delta_{ik} \nabla\cdot \mathbf{v} \right) + \zeta \delta_{ik} \nabla\cdot \mathbf{v} + s_{ik},\tag{88.9}\]
+\[\mathbf{q} = -\kappa \nabla T + \mathbf{g},\tag{88.10}\]
+where $\eta$ and $\zeta$ are the viscosity coefficients, and $\kappa$ the thermal conductivity.
+
+The problem now is to establish the properties of $s_{ik}$ and $\mathbf{g}$ as regards their correlation functions. For simplicity, the arguments will be given for the normal case in hydrodynamics, that of non-quantum fluctuations; this means that the frequencies of the fluctuations are assumed to satisfy the condition $\hbar\omega \ll T$. The viscosities and the thermal conductivity are assumed non-dispersive, i.e.~independent of the fluctuation frequency.
+
+In the general theory of fluctuations given in Part 1, \S{}\S{}119--122, a discrete sequence of fluctuating quantities $x_1, x_2, \dots$, is considered, whereas here we have a continuous sequence, the values of $\rho, P, \dots$ at each point in the liquid. This unimportant difficulty is avoided by dividing the volume of the body into small but finite portions $\Delta V$ and considering certain mean values of the quan%
+% Source PDF 382
+\origpage{372}%
+tities in each portion; the change to infinitesimal volume elements is made in the final formulae.
+
+We shall take formulae (88.9) and (88.10) as the equations
+\[\dot{x}_a = -\sum_b \gamma_{ab} X_b + y_b\tag{88.11}\]
+of the general theory of quasi-stationary fluctuations; see Part 1, (122.20). The quantities $\dot{x}_a$ are taken to be the components of the tensor $\sigma'_{ik}$ and the vector $\mathbf{q}$ in each portion $\Delta V$. Then the quantities $y_a$ are $s_{ik}$ and $\mathbf{g}$:
+\[\left. \begin{aligned} \dot{x}_a &\rightarrow \sigma'_{ik}, \quad q_i, \\ y_a &\rightarrow s_{ik}, \quad g_i. \end{aligned} \right\}\tag{88.12}\]
+The significance of the thermodynamically conjugate quantities $X_a$ is determined by means of the formula for the rate of change of the total entropy $S$ of the liquid. We find in the usual way (cf.~FM, \S{}49) from (88.8)--(88.10)
+\[S = \int \left\{ \frac{\sigma'_{ik}}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) - \frac{\mathbf{q} \cdot \nabla T}{T^2} \right\} \dd V.\tag{88.13}\]
+Replacing this integral by a sum over the portions $\Delta V$ and then comparing with the expression
+\[S = -\sum_a \dot{x}_a X_a,\]
+we find that
+\[X_a \rightarrow -\frac{1}{2T} \left( \frac{\partial v_i}{\partial x_k} + \frac{\partial v_k}{\partial x_i} \right) \Delta V, \quad \frac{1}{T^2} \frac{\partial T}{\partial x_i} \Delta V.\tag{88.14}\]
+It is now easy to find the coefficients $\gamma_{ab}$, which immediately give the required correlations by
+\[\langle y_a(t_1) y_b(t_2) \rangle = (\gamma_{ab} + \gamma_{ba}) \delta(t_1 - t_2);\tag{88.15}\]
+see Part 1, (122.21a).
+
+First of all, we note that in formulae (88.9) and (88.10) there are no terms which would relate $\sigma'_{ik}$ to the temperature gradient, or $\mathbf{q}$ to the velocity gradients. This means that the corresponding coefficients $\gamma_{ab} = 0$, and from (88.15)
+\[\langle s_{ik}(t_1, \mathbf{r}_1) g_i(t_2, \mathbf{r}_2) \rangle = 0,\tag{88.16}\]
+i.e.~the values of $s_{ik}$ and $\mathbf{g}$ are uncorrelated.
+
+Next, the coefficients relating the values of $q_i$ to those of $(\Delta V/T^2) \partial T / \partial x_i$ are zero, if these quantities are taken in different portions $\Delta V$, and are $\gamma_{ik} = = \kappa T^2 \delta_{ik} / \Delta V$ if taken in the same $\Delta V$. With these values of $\gamma_{ab}$, we obtain from (88.15), after taking the limit $\Delta V \rightarrow 0$,
+\[\langle g_i(t_1, \mathbf{r}_1) g_k(t_2, \mathbf{r}_2) \rangle = 2\kappa T^2 \delta_{ik} \delta(\mathbf{r}_1 - \mathbf{r}_2) \delta(t_1 - t_2).\tag{88.17}\]
+% Source PDF 383
+\origpage{373}%
+Similarly we obtain formulae for the correlation functions of the random stress tensor:
+\[\langle s_{ik}(t_1, \mathbf{r}_1) s_{lm}(t_2, \mathbf{r}_2) \rangle = 2T[\eta(\delta_{il}\delta_{km} + \delta_{lm}\delta_{kl}) + (\zeta - \frac{2}{3}\eta)\delta_{ik}\delta_{lm}]\delta(\mathbf{r}_1 - \mathbf{r}_2)\delta(t_1 - t_2).\tag{88.18}\]
+Formulae (88.16)--(88.18) in principle solve this problem of calculating the hydrodynamic fluctuations in any particular case. The solution procedure is as follows. Regarding $s_{ik}$ and $\mathbf{g}$ as given functions of coordinates and time, we formally solve the linearized equations (88.6)--(88.8) for $\delta\rho$, $\delta\mathbf{v}$, ..., with the necessary hydrodynamic boundary conditions. This gives the quantities expressed as linear functionals of $s_{ik}$ and $\mathbf{g}$. Correspondingly, any quantity quadratic in $\delta\rho$, $\delta\mathbf{v}$, ... is expressed in terms of quadratic functionals of $s_{ik}$ and $\mathbf{g}$, and the mean value is calculated from (88.16)--(88.18); the auxiliary quantities $s_{ik}$ and $\mathbf{g}$ do not appear in the result.
+
+We can also write out formulae (88.16)--(88.18) in Fourier components with respect to frequency, and we shall do this in a form which generalizes them to the case of quantum fluctuations. According to the general rules of the fluctuation--dissipation theorem, such a generalization is obtained by including an extra factor $(\hbar\omega/2T)\coth(\hbar\omega/2T)$ (which is unity in the classical limit $\hbar\omega \ll T$). In the presence of dispersion of the viscosity and thermal conductivity, the quantities $\eta$, $\zeta$ and $\kappa$ are complex functions of the frequency; in the formulae for the fluctuations, they are replaced by the real parts of those functions:
+\[(s_{ik}^{(1)}g_l^{(2)})_\omega = 0,\tag{88.19}\]
+\[(g_l^{(1)}g_k^{(2)})_\omega = \delta_{ik}\delta(\mathbf{r}_1 - \mathbf{r}_2)\hbar\omega T \coth(\hbar\omega/2T) \operatorname{re} \kappa(\omega),\tag{88.20}\]
+\[\begin{aligned} (s_{ik}^{(1)}s_{lm}^{(2)})_\omega &= \hbar\omega\delta(\mathbf{r}_1 - \mathbf{r}_2) \coth(\hbar\omega/2T) \times \\ &\times [(\delta_{il}\delta_{km} + \delta_{lm}\delta_{kl} - \frac{2}{3}\delta_{ik}\delta_{lm}) \operatorname{re} \eta(\omega) + \delta_{ik}\delta_{lm} \operatorname{re} \zeta(\omega)]. \end{aligned}\tag{88.21}\]
+\section{Hydrodynamic fluctuations in an infinite medium}
+
+In this section we shall consider hydrodynamic fluctuations in an infinite liquid at rest. This problem can, of course, be solved by the method given in \S{}88. Here, however, we shall use a different method, and thus exemplify an alternative way of solving problems of hydrodynamic fluctuations.
+
+This other way employs the general theory of quasi-stationary fluctuations in its earlier stage, before the introduction of the random forces. The relevant general formulae are as follows (see Part 1, \S{}122).
+
+Let
+\[\dot{x}_a = - \sum_q \lambda_{ab} x_b\tag{89.1}\]
+be the macroscopic ``equations of motion'' for the set of quantities $x_a(t)$ which describe the non-equilibrium state of the system (in equilibrium, all the $x_a = 0$). These equations are valid if the $x_a$ are large compared with their mean fluc%
+% Source PDF 384
+\origpage{374}%
+tuations (but also so small that the equations of motion may be linearized). We can then say that similar equations are satisfied (when $t > 0$) by the correlation functions of the fluctuations:
+\[\frac{\dd }{\dd t} \langle x_a(t) x_c(0) \rangle = - \sum_b \lambda_{ab} \langle x_b(t) x_c(0) \rangle, \quad t > 0.\tag{89.2}\]
+The initial condition for these is formed by the equations
+\[[\langle x_a(t) x_c(0) \rangle]_{t=+0} = \langle x_a x_c \rangle,\tag{89.3}\]
+where $\langle x_a x_c \rangle$ is the one-time correlation function, assumed known. In the range $t < 0$, the correlation functions are continued by the rule
+\[\langle x_a(t) x_c(0) \rangle = \pm \langle x_a(-t) x_c(0) \rangle,\tag{89.4}\]
+the upper sign relating to the case where $x_a$ and $x_c$ are both even or both odd under time reversal, and the lower sign to the case where one is even and the other odd. The solution of equation (89.2) with the condition (89.3) is obtained by means of a one-sided Fourier transformation: multiplying the equation by $\e^{\ii \omega t}$ and integrating with respect to $t$ from 0 to $\infty$ (with integration by parts on the left-hand side), we obtain the equations
+\[-\ii \omega(x_a x_c)_\omega^{(+)} = - \sum_b \lambda_{ab} (x_b x_c)_\omega^{(+)} + \langle x_a x_c \rangle\tag{89.5}\]
+for the quantities (functions of frequency)
+\[(x_a x_b)_\omega^{(+)} = \int_0^\infty \e^{\ii \omega t} \langle x_a(t) x_b(0) \rangle \dd t.\tag{89.6}\]
+The ordinary Fourier components of the correlation function are expressed in terms of the quantities (89.6) by
+\[\begin{aligned} (x_a x_b)_\omega &= \int_{-\infty}^{\infty} \e^{\ii \omega t} \langle x_a(t) x_b(0) \rangle \dd t \\ &= (x_a x_b)_\omega^{(+)} \pm [(x_a x_b)_\omega^{(+)}]^* \\ &= (x_a x_b)_\omega^{(+)} + (x_b x_a)_\omega^{(-)}, \end{aligned}\tag{89.7}\]
+where the signs $\pm$ correspond to those in (89.4).
+
+Proceeding to the stated problem of fluctuations in a liquid at rest, we first linearize the hydrodynamic equations (88.6)--(88.8) with $\sigma'_{ik}$ and $\mathbf{q}$ from (88.9) and (88.10) (without the final terms). Putting $\rho = \rho_0 + \delta\rho$, $\mathbf{v} = \delta\mathbf{v}$, ..., and omitting the non-linear terms we find
+\[\frac{\partial \delta\rho}{\partial t} + \rho \nabla\cdot \mathbf{v} = 0,\tag{89.8}\]
+\[\rho \frac{\partial \mathbf{v}}{\partial t} = - \nabla \delta P + \eta \Delta \mathbf{v} + (\zeta + \frac{1}{3}\eta) \nabla \nabla\cdot \mathbf{v},\tag{89.9}\]
+\[\frac{\partial \delta s}{\partial t} = \frac{\kappa}{\rho T} \Delta \delta T;\tag{89.10}\]
+% Source PDF 385
+\origpage{375}%
+the suffix 0 to the constant quantities $\rho_0$ etc. is omitted after the linearization. In equations (89.8)--(89.10) it will be convenient to divide the velocity at once into the potential (``longitudinal'') and rotational (``transverse'') parts $\mathbf{v}^{(l)}$ and $\mathbf{v}^{(r)}$ defined by
+\[\mathbf{v} = \mathbf{v}^{(l)} + \mathbf{v}^{(r)},\tag{89.11}\]
+\[\nabla\cdot \mathbf{v}^{(l)} = 0, \quad \nabla\times  \mathbf{v}^{(l)} = 0.\]
+In (89.8) only the longitudinal velocity occurs:
+\[\frac{\partial \delta \rho}{\partial t} + \rho \nabla\cdot \mathbf{v}^{(l)} = 0,\tag{89.12}\]
+and (89.9) separates into the two equations
+\[\frac{\partial \mathbf{v}^{(l)}}{\partial t} = \frac{\eta}{\rho} \Delta \mathbf{v}^{(l)},\tag{89.13}\]
+\[\rho \frac{\partial \mathbf{v}^{(l)}}{\partial t} = - \nabla \delta P + \left( \zeta + \frac{4}{3} \eta \right) \nabla \nabla\cdot \mathbf{v}^{(l)}.\tag{89.14}\]
+The equation for the transverse velocities is independent of the other equations. Accordingly, we also have one equation for the correlation function of its fluctuations:
+\[\frac{\partial}{\partial t} \langle v_i^{(l)}(t, \mathbf{r}) v_k^{(l)}(0, 0) \rangle - \nu \Delta \langle v_i^{(l)}(t, \mathbf{r}) v_k^{(l)}(0, 0) \rangle = 0,\tag{89.15}\]
+where $\nu = \eta/\rho$ is the kinematic viscosity. Taking the one-sided Fourier transform, we obtain
+\[-\ii \omega(v_i^{(l)}(\mathbf{r}) v_k^{(l)}(0))_\omega^{(+)} - \nu \Delta(v_i^{(l)}(\mathbf{r}) v_k^{(l)}(0))_\omega^{(+)} = \langle v_i^{(l)}(\mathbf{r}) v_k^{(l)}(0) \rangle,\]
+where the right-hand side is the one-time correlation function; or, with the Fourier components with respect to the coordinates,
+\[(v_i^{(l)} v_k^{(l)})_{\omega \mathbf{k}} = (v_i^{(l)} v_k^{(l)})_{\mathbf{k}}/(\nu k^2 - \ii \omega).\]
+The one-time correlation function of the velocity fluctuations is given by (88.5); changing to Fourier components and separating the transverse part, we have
+\[(v_i^{(l)} v_k^{(l)})_{\mathbf{k}} = (T/\rho)(\delta_{ik} - k_i k_k / k^2).\tag{89.16}\]
+Substituting in the preceding formula, we have finally\fn{It is easy to see that, on integrating (89.17) with respect to $\omega/2\pi$, we return to the one-time correlation function, as is to be expected.}
+\[(v_i^{(l)} v_k^{(l)})_{\omega \mathbf{k}} = 2 \operatorname{re} (v_i^{(l)} v_k^{(l)})_{\omega \mathbf{k}}^{(+)} = \frac{2T}{\rho} \left( \delta_{ik} - \frac{k_i k_k}{k^2} \right) \frac{\nu k^2}{\omega^2 + \nu^2 k^4}.\tag{89.17}\]
+For the other variables we have a system of coupled equations (89.10), (89.12), (89.14). This becomes simpler, however, in the limiting cases of high
+% Source PDF 386
+\origpage{376}%
+or low frequencies. The reason is that the perturbations of longitudinal velocity and pressure are propagated in the liquid with the velocity of sound $u$, and those of entropy according to the equation of thermal conduction. The latter mechanism requires a time $\sim 1/\chi k^2$ for propagation of the perturbation to a distance $\sim 1/k$ (where $\chi = \kappa/\rho c_p$ is the thermometric conductivity of the medium). Hence, for frequencies that satisfy (with a given value of the wave number) the condition
+\[\chi k^2 \ll \omega \sim ku,\tag{89.18}\]
+we may suppose that only $\mathbf{v}^{(l)}$ and $P$ fluctuate at constant entropy. On the other hand, if
+\[\chi k^2 \sim \omega \ll ku,\tag{89.19}\]
+there are isobaric fluctuations of entropy.\fn{The inequality $\chi k^2 \ll ku$ is always satisfied in the hydrodynamic region. For example, in gases $u \sim v_T$ and $\chi \sim v_T l$, where $v_T$ is the mean thermal velocity of the particles and $l$ their mean free path. Hence the inequality $\chi k \ll u$ is equivalent to the necessary condition $kl \ll 1$.}
+
+Let us first consider the high-frequency range (89.18) and determine the fluctuations of pressure, for example.
+
+Equation (89.14), written for the correlation functions, has the form
+\[\begin{aligned} \frac{\partial}{\partial t} \langle \mathbf{v}^{(l)}(t, \mathbf{r}) \delta P(0, 0) \rangle = & - \nabla  \langle \delta P(t, \mathbf{r}) \delta P(0, 0) \rangle + \\ & + \left( \zeta + \frac{4}{3} \eta \right) \nabla  \nabla\cdot \langle \mathbf{v}^{(l)}(t, \mathbf{r}) \delta P(0, 0) \rangle, \end{aligned}\]
+and the initial condition for it is the vanishing of the one-time correlation of $\mathbf{v}^{(l)}$ and $\delta P$. With a one-sided Fourier transformation with respect to time and a complete transformation with respect to coordinates, we hence have
+\[-\ii \omega\rho(\mathbf{v}^{(l)} \delta P)_{\omega\mathbf{k}}^{(+)} = -\ii \mathbf{k}(\delta P^2)_{\omega\mathbf{k}}^{(+)} - (\zeta + \frac{4}{3}\eta) \mathbf{k}(\mathbf{k} \cdot \mathbf{v}^{(l)} \delta P)_{\omega\mathbf{k}}^{(+)}.\tag{89.20}\]
+Next, in equation (89.12) we write
+\[\delta\rho = \left( \frac{\partial\rho}{\partial P} \right)_s \delta P + \left( \frac{\partial\rho}{\partial s} \right)_P \delta s = \frac{1}{u^2} \delta P - \rho^2 \left( \frac{\partial T}{\partial P} \right)_s \delta s,\]
+and $\partial\delta s/\partial t$ is expressed by means of (89.10) in the form
+\[\frac{\partial\delta s}{\partial t} = \frac{\kappa}{\rho T} \left( \frac{\partial T}{\partial P} \right)_s \Delta \delta P;\]
+the term in $\Delta\delta s$ on the right is neglected in comparison with $\partial\delta s/\partial t$, since $\chi k^2 \ll \omega$. This leads to the equation
+\[\frac{1}{u^2} \frac{\partial\delta P}{\partial t} - \frac{\kappa\rho}{T} \left( \frac{\partial T}{\partial P} \right)_s^2 \Delta \delta P + \rho \nabla\cdot \mathbf{v}^{(l)} = 0.\]
+
+% Source PDF 387
+\origpage{377}%
+The corresponding equation for the correlation functions is again obtained by replacing $\delta P$ and $\mathbf{v}^{(l)}$ by $\langle \delta P(t, \mathbf{r}) \delta P(0, 0) \rangle$ and $\langle \mathbf{v}^{(l)}(t, \mathbf{r}) \delta P(0, 0) \rangle$ respectively; the initial condition is (88.3). After the Fourier transformations, this equation becomes
+\[\left[ -\frac{\ii \omega}{u^2} + \frac{k^2 \kappa \rho}{T} \left( \frac{\partial T}{\partial P} \right)_s^2 \right] (\delta P^2)_{\omega \mathbf{k}}^{(+)} + i\rho(\mathbf{k} \cdot \mathbf{v}^{(l)} \delta P)_{\omega \mathbf{k}}^{(+)} = \rho T.\tag{89.21}\]
+From the two equations (89.20) and (89.21) we can find
+\[(\delta P^2)_{\omega \mathbf{k}} = 2 \operatorname{re} (\delta P^2)_{\omega \mathbf{k}}^{(+)} = 2 \operatorname{re} \frac{k^2 \rho T u^4 (i + 2\gamma_T \omega/uk^2)}{\omega(\omega^2 - k^2 u^2 + 2\ii \omega u\gamma)},\tag{89.22}\]
+where
+\[\gamma = \frac{k^2}{2\rho u} \left[ \zeta + \frac{4}{3} \eta + \frac{\kappa u^2 \rho^2}{T} \left( \frac{\partial T}{\partial P} \right)_s^2 \right]\tag{89.23}\]
+is the coefficient of absorption of sound in the medium (see \emph{FM}, \S{}77), and $\gamma_T$ is the part of this due to thermal conduction. The final result for frequencies near the values $\omega = \pm ku$, where the fluctuations are especially great, is
+\[(\delta P^2)_{\omega \mathbf{k}} = \rho T u^3 \gamma / [(\omega \mp ku)^2 + u^2 \gamma^2].\tag{89.24}\]
+This formula is valid when $|\omega \mp ku| < u\gamma$.\fn{It may be recalled (see \emph{FM}, \S{}77) that the hydrodynamic sound-absorption coefficient is always small in gases (the inequality $\gamma \ll k$ necessarily follows from the condition $kl \ll 1$), and is small in liquids where there is no significant dispersion of sound.}
+
+In the low-frequency range (89.19) it is sufficient, as already mentioned, to consider the fluctuations of entropy, neglecting those of pressure. This means that in (89.10) we can put
+\[\delta T \approx (\partial T / \partial s)_P \delta s = (T/c_p) \delta s,\]
+the specific heat $c_p$ being taken per unit mass. The required correlation function therefore satisfies an equation of the same type as (89.15), and the initial condition is (88.4). The result is
+\[(\delta s^2)_{\omega \mathbf{k}} = \frac{2c_p}{\rho} \frac{\chi k^2}{\omega^2 + \chi^2 k^4}.\tag{89.25}\]
+\problems
+
+\problem Find the correlation function of the fluctuations of the number of solute particles in a weak solution.
+
+\solution The number density $n$ of solute particles satisfies the diffusion equation
+\[\partial n / \partial t = D \Delta n,\]
+% Source PDF 388
+\origpage{378}%
+where $D$ is the diffusion coefficient. In a weak solution, the simultaneous values of the density at different points are uncorrelated (just as there is no one-time correlation for the density of an ideal gas); the one-time correlation function is therefore
+\[\langle \delta n(\mathbf{r}_1) \delta n(\mathbf{r}_2) \rangle = \bar{n} \delta(\mathbf{r}_1 - \mathbf{r}_2).\]
+Similarly to (89.25), we find
+\[(\delta n^2)_{\omega \mathbf{k}} = 2\bar{n} k^2 D / (\omega^2 + k^4 D^2).\]
+Here, thermal diffusion is neglected, and the fluctuations of $n$ may therefore be treated independently of those of temperature.
+
+\problem Find the correlation function of pressure fluctuations in a liquid having a large and dispersive second viscosity $\zeta(\omega)$ (due to slow relaxation of some parameter).
+
+\solution The presence of slow relaxation processes causes a second viscosity of the form
+\[\zeta(\omega) = \frac{\tau \rho}{1 - \ii \omega\tau} (u_\infty^2 - u_0^2),\]
+where $\tau$ is the relaxation time, $u_0$ the equilibrium velocity of sound, and $u_\infty$ the velocity of sound for a constant value of the relaxation parameter; see FM, \S{}78. Equations (89.20) and (89.21), and therefore (89.22), are valid also in the presence of dispersion. Putting $\zeta = \zeta(\omega)$ and neglecting the terms arising from $\eta$ and $\kappa$, we obtain after some calculation
+\[(\delta P^2)_{\omega \mathbf{k}} = \frac{2T\tau \rho u^4 (u_\infty^2 - u_0^2)}{(u_0^2 - \omega^2/k^2)^2 + \omega^2 \tau^2 (u_\infty^2 - \omega^2/k^2)^2}.\]
+\section{Operator expressions for the transport coefficients}
+
+The formulae (88.20) and (88.21) may be viewed differently by reading them ``from right to left'', i.e.~by regarding them as expressions for the thermal conductivity and the viscosity. The correlation functions on the left may then be expressed, in accordance with their definition, in terms of the operators of certain quantities having microscopic significance; we thereby obtain the transport coefficients of the liquid, expressed in terms of these operators.
+
+First of all, we must note that the absence of any correlation between the fluctuations of the ``random'' energy and momentum fluxes at different points in space (the delta function $\delta(\mathbf{r}_1 - \mathbf{r}_2)$ in (88.20) and (88.21)) is a consequence of the hydrodynamic approximation, which is valid only for small values of the wave vector. In order to express this condition explicitly, we write the formulae in Fourier components with respect to the spatial coordinates (which amounts to substituting unity for the factors $\delta(\mathbf{r}_1 - \mathbf{r}_2)$) and take the limit $\mathbf{k} \rightarrow 0$. For example, formula (88.20) contracted with respect to the suffixes $i$ and $k$,
+\[(\mathbf{g}^{(1)} \cdot \mathbf{g}^{(2)})_\omega = 3\delta(\mathbf{r}_1 - \mathbf{r}_2) \hbar\omega T \coth(\hbar\omega/2T) \cdot \text{re } \kappa(\omega),\]
+is written as
+\[\text{re } \kappa(\omega) = \frac{1}{3\hbar\omega T} \tanh \frac{\hbar\omega}{2T} \lim_{\mathbf{k} \rightarrow 0} (g^2)_{\omega \mathbf{k}}.\tag{90.1}\]
+It is easy to see that in this formula we can replace the ``random'' heat flux $\mathbf{g}$ by the total energy flux, which we shall denote by $\mathbf{Q}$. The latter, as we know from
+% Source PDF 389
+\origpage{379}%
+hydrodynamics, consists of the convective energy flux and the heat flux $\mathbf{q}$:
+\[\mathbf{Q} = (\frac{1}{2}v^2 + w) \rho \mathbf{v} + \mathbf{q} \approx \rho w \mathbf{v} - \kappa \nabla T + \mathbf{g},\tag{90.2}\]
+where $w$ is the heat function per unit mass of the liquid; in the last expression, we omit the term containing a higher power of the fluctuation velocity $\mathbf{v}$. For small $\mathbf{k}$, however, the fluctuations of the actual physical quantities $\mathbf{v}$, $T$, $\rho$, etc., contain an extra power of $\mathbf{k}$ in comparison with those of the random fluxes, and therefore the fluctuations of $\mathbf{g}$ are the same as those of $\mathbf{Q}$ in the limit $\mathbf{k} \rightarrow 0$. This is immediately evident from the fact that the fluxes $\mathbf{g}$ and $s_{ik}$ appear in the equation of motion (88.6)--(88.8) of the hydrodynamic fluctuations only as spatial derivatives, but the physical quantities mentioned occur also as time derivatives; when the Fourier components are taken, the latter quantities are therefore of order $k/\omega$ relative to the former.
+
+Unlike $\mathbf{g}$, the total energy flux $\mathbf{Q}$ has a direct mechanical significance and corresponds to a definite quantum-mechanical operator $\hat{\mathbf{Q}}(t, \mathbf{r})$ expressible in terms of the operators of dynamic variables of particles in the medium. With the definition of the correlation functions in terms of the (Heisenberg) operators of the corresponding quantities, we thus arrive at the formula
+\[re \kappa(\omega) = \frac{1}{6\hbar\omega T} \tanh \frac{\hbar\omega}{2T} \times \lim_{\mathbf{k} \rightarrow 0} \int \int_{-\infty}^{\infty} \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{\mathbf{Q}}(t, \mathbf{r}) \hat{\mathbf{Q}}(0, 0) + \hat{\mathbf{Q}}(0, 0) \hat{\mathbf{Q}}(t, \mathbf{r}) \rangle \dd t \dd^3x\tag{90.3}\]
+(M. S. Green 1954).
+
+A more useful representation of the function $\kappa(\omega)$ is, however, obtained by means of a formula expressing the correlation function in terms of the commutator of the corresponding operators.
+
+If $x_a(\mathbf{r})$ and $x_b(\mathbf{r})$ are two fluctuating quantities (equal to zero in equilibrium and behaving in the same way under time reversal), their correlation function may be written, according to (76.1) and (75.11), as
+\[(x_a^{(1)} x_b^{(2)})_\omega = \coth \frac{\hbar\omega}{2T} \cdot re \int_0^\infty \e^{\ii \omega t} \langle [\hat{x}_a(t, \mathbf{r}_1), \hat{x}_b(0, \mathbf{r}_2)] \rangle \dd t,\]
+where [...] denotes the commutator. Changing to a Fourier expansion with respect to the coordinates $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$, we obtain
+\[(x_a x_b)_{\omega \mathbf{k}} = \coth \frac{\hbar\omega}{2T} \cdot re \int_0^\infty \int_0^\infty \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{x}_a(t, \mathbf{r}), \hat{x}_b(0, 0)] \rangle \dd t \dd^3x.\tag{90.4}\]
+% Source PDF 390
+\origpage{380}%
+Applying this formula to the correlation function $(\mathbf{Q}^2)_{\omega \mathbf{k}}$ and substituting in (90.1), we have
+\[\operatorname{re} \varkappa(\omega) = \frac{1}{3\omega T} \lim_{\mathbf{k} \rightarrow 0} \operatorname{re} \int \int_0^\infty \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\mathbf{Q}}(t, \mathbf{r}), \hat{\mathbf{Q}}(0, 0)] \rangle \dd t \dd^3x.\]
+The two sides of this equation contain the real parts of functions of $\omega$ that tend to zero as $\omega \rightarrow \infty$ and have no singularity in the upper half-plane of the complex variable $\omega$. If the real parts of such functions are equal on the real axis of $\omega$, it follows that the functions themselves are equal, and we arrive at the final formula
+\[\varkappa(\omega) = \frac{1}{3\omega T} \lim_{\mathbf{k} \rightarrow 0} \int \int_0^\infty \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\mathbf{Q}}(t, \mathbf{r}), \hat{\mathbf{Q}}(0, 0)] \rangle \dd t \dd^3x.\tag{90.5}\]
+In order to derive the static value of the thermal conductivity, we must then also take the limit $\omega \rightarrow 0$.
+
+Similarly, formula (88.21) may be transformed into an operator expression for the viscosity coefficients.
+
+If we use the total momentum flux $\sigma_{ik} = -P\delta_{ik} + \sigma'_{ik}$ (with $\sigma'_{ik}$ from (88.9)) then in the limit $\mathbf{k} \rightarrow 0$ the fluctuations of all terms except $s_{ik}$ become zero, and so in this limit we can replace the correlation function $(s_{ik} s_{lm})_{\omega \mathbf{k}}$ by $(\sigma_{ik} \sigma_{lm})_{\omega \mathbf{k}}$. The result is
+\[\begin{aligned} & \eta(\omega) \left( \delta_{il} \delta_{km} + \delta_{im} \delta_{kl} - \frac{2}{3} \delta_{ik} \delta_{lm} \right) + \zeta(\omega) \delta_{ik} \delta_{lm} \\ &= \frac{1}{\omega} \lim_{\mathbf{k} \rightarrow 0} \int \int_0^\infty \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle [\hat{\sigma}_{ik}(t, \mathbf{r}), \hat{\sigma}_{lm}(0, 0)] \rangle \dd t \dd^3x, \end{aligned}\tag{90.6}\]
+where $\hat{\sigma}_{ik}(t, \mathbf{r})$ is the momentum flux density operator (H. Mori 1958). Contracting this equation with respect to the pairs of suffixes $i, k$ and $l, m$ or $i, l$ and $k, m$, we obtain separate expressions for $9\zeta$ or for $10\eta + 3\zeta$ respectively.
+
+\section{Dynamic form factor of a Fermi liquid}
+
+Formulae (87.4)--(87.6) for the form factor at $T = 0$ are not applicable to a Fermi liquid, since their derivation assumes the existence (for small $\omega$ and $\mathbf{k}$) of only the phonon branch of the spectrum of elementary excitations. The hydrodynamic theory of fluctuations developed in \S{}\S{}88 and 89 is also inapplicable to a Fermi liquid. It requires the fulfilment of the condition $kl \ll 1$ (where $l$ is the quasi-particle mean free path), which is certainly not satisfied in a Fermi liquid, since $l \propto T^{-2}$ and tends to infinity as $T \rightarrow 0$. Hence the transport equation must be used to calculate the form factor of a Fermi liquid.
+
+% Source PDF 391
+\origpage{381}%
+Here it is convenient to start from equations (86.17)--(86.20), which give the relation between the form factor and the generalized susceptibility with respect to the action of a field $U(t, \mathbf{r})$ on the liquid. In Fourier components also with respect to the coordinates, the definition (86.18) becomes
+\[\delta\bar{n}(\omega, \mathbf{k}) = -\alpha(\omega, \mathbf{k}) U_{\omega\mathbf{k}}.\tag{91.1}\]
+We shall consider only the case $T = 0$. Then the dynamic form factor is expressed in terms of $\alpha(\omega, \mathbf{k})$ by
+\[\bar{n}\sigma(\omega, \mathbf{k}) = \begin{cases} 2\hbar \operatorname{im} \alpha(\omega, \mathbf{k}), & \omega > 0, \\ 0, & \omega < 0. \end{cases}\tag{91.2}\]
+The density perturbation $\delta\bar{n}(\omega, \mathbf{k})$ is calculated by means of the transport equation, in which the collision integral may be neglected (as $T \rightarrow 0$). These calculations only differ from those for zero sound in \S{}4 by the addition of the term
+\[U(t, \mathbf{r}) = U_{\omega\mathbf{k}} \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}\]
+in the quasi-particle energy. Correspondingly, the derivative $\partial \varepsilon / \partial \mathbf{r}$ (4.3) contains an added term $\partial U / \partial \mathbf{r} = \ii \mathbf{k}U$, and on the left of the transport equation (4.8) there is a term
+\[-\ii \mathbf{k}U \cdot \partial n_0 / \partial \mathbf{p} = \ii \mathbf{k} \cdot \mathbf{v}U \delta(\varepsilon - \varepsilon_F).\]
+The solution of the transport equation is sought in the form
+\[\left. \begin{aligned} \delta n(\mathbf{p}) &= \delta n_{\omega\mathbf{k}}(\mathbf{p}) \e^{i(\mathbf{k} \cdot \mathbf{r} - \omega t)}, \\ \delta n_{\omega\mathbf{k}}(\mathbf{p}) &= -\delta(\varepsilon - \varepsilon_F) \frac{\pi^2 \hbar^2}{2m^* p_F} \chi(\mathbf{n}), \quad \mathbf{n} = \mathbf{p}/p. \end{aligned} \right\}\tag{91.3}\]
+This is the Fourier component of the perturbation of the quasi-particle momentum distribution. The required change in the density of the total number of quasi-particles (the number density of actual particles) is given by the integral
+\[\delta\bar{n}(\omega, \mathbf{k}) = \int \delta n_{\omega\mathbf{k}}(\mathbf{p}) \cdot 2 \dd^3 p / (2\pi\hbar)^3 = -\frac{1}{2\hbar} \int \chi(\mathbf{n}) \frac{\dd o}{4\pi} \cdot U_{\omega\mathbf{k}}.\]
+The definition of the function $\chi(\mathbf{n})$ in (91.3) differs from that of $\mathbf{v}(\mathbf{n})$ in (4.9) as regards normalization: here, it is chosen so that formula (91.2) becomes
+\[\bar{n}\sigma(\omega, \mathbf{k}) = \operatorname{im} \int \chi(\mathbf{n}) \dd o / 4\pi, \quad \omega > 0.\tag{91.4}\]
+For $\chi(\mathbf{n})$ itself, we get the equation
+\[(\omega - v_F \mathbf{k} \cdot \mathbf{n}) \chi(\mathbf{n}) - v_F \mathbf{k} \cdot \mathbf{n} \int F(\vartheta) \chi(\mathbf{n}') \dd o' / 4\pi = -\mathbf{k} \cdot \mathbf{n} \cdot 2p_F^2 / \pi^2 \hbar^2,\tag{91.5}\]
+which differs on the right-hand side from (4.11).
+
+Equation (91.5) does not explicitly contain imaginary quantities. The presence of an imaginary part of its solution $\chi(\mathbf{n})$ is therefore due only to the pas%
+% Source PDF 392
+\origpage{382}%
+sages round poles in the integrals that arise during the process of solution. The rule for these passages depends on the requirement that the field $U \propto \e^{-\ii \omega t}$ applied to the system is applied adiabatically from $t = -\infty$ onwards; for this purpose, its frequency $\omega$ must be replaced by $\omega + i0$.
+
+The specific form of the solution depends on the form of the quasi-particle interaction function $F(\theta)$. We shall illustrate the process of solution and the resulting properties for the simplest example, in which $F \equiv F_0$, a constant.
+
+In this case, the solution of equation (91.5) has the form
+\[\chi(\mathbf{n}) = C v_F \mathbf{k} \cdot \mathbf{n} / (v_F \mathbf{k} \cdot \mathbf{n} - \omega - i0),\tag{91.6}\]
+where $C$ is a constant. This constant is determined by substituting (91.6) back into (91.5), which gives
+\[C(1+I) = 2m^* p_F / \pi^2 \hbar^2,\tag{91.7}\]
+where
+\[I = \int \frac{\mathbf{k} \cdot \mathbf{n}' v_F}{\mathbf{k} \cdot \mathbf{n}' v_F - \omega - i0} \cdot \frac{\dd o'}{4\pi}.\]
+The integrand depends only on the angle between $\mathbf{n}'$ and $\mathbf{k}$, and an obvious substitution gives
+\[I(s) = \frac{1}{2} \int_{-1}^1 \frac{x \dd x}{x - s - i0} = 1 - \frac{1}{2} s \log \left| \frac{s+1}{s-1} \right| + \begin{cases} \frac{1}{2} is\pi, & s < 1, \\ 0, & s > 1, \end{cases}\tag{91.8}\]
+where $s = \omega/kv_F$; the imaginary part of the integral is determined by the rule (8.11).
+
+Substituting the function $\chi(\mathbf{n})$ from (91.6)--(91.8) in (91.4), we get the dynamic form factor
+\[\bar{n}\sigma(\omega, k) = \frac{2m^* p_F}{\pi^2 \hbar^2} \operatorname{im} \frac{I(s)}{1 + F_0 I(s)}\tag{91.9}\]
+(A. A. Abrikosov and I. M. Khalatnikov 1958). According to (91.8), this is non-zero for $s < 1$, i.e.~for all $\omega < kv_F$.
+
+If $F_0 > 0$, zero sound can be propagated in a Fermi liquid with a velocity $u_0$ determined by (4.15):
+\[1 + F_0 I(s_0) = 0, \quad s_0 = u_0/v_F.\]
+For values of $s$ close to $s_0$, the expression (91.9) becomes
+\[\text{constant} \times \operatorname{im} 1/(s - s_0);\]
+according to the comment made above, $s = \omega/kv_F$ is to be taken as $s + i0$. This means that $\sigma(\omega, k)$ contains also a delta-function term having the form $\text{constant} \times \delta(s - s_0)$, or
+\[\sigma(\omega, k) = \text{constant} \times k\delta(\omega - ku_0).\tag{91.10}\]
+% Source PDF 393
+\origpage{383}%
+This term is the contribution to the form factor from the zero-sound branch of the energy spectrum of the Fermi liquid; it is exactly analogous to the phonon contribution (87.4) to the form factor of a Bose liquid.
+
+The existence of such a term does not, of course, depend on the assumption that $F$ is constant; it is a general property of a Fermi liquid in which zero sound can be propagated. Only the value of the constant coefficient in (91.10) depends on the law of interaction of quasi-particles. Equation (91.5), with zero on the right-hand side, is the equation of zero sound; the solution of the inhomogeneous equation therefore has a pole at $\omega/k = u_0$.
+
+It is clear from the form of (91.5) that its solution depends on the parameters $\omega$ and $k$ only through the ratio $\omega/k$. The dynamic form factor will therefore also be a function of this ratio. The static form factor
+\[\sigma(k) = \int_{-\infty}^{\infty} \sigma(\omega, k) \frac{\dd \omega}{2\pi}\]
+will consequently have the form
+\[\sigma(k) = \text{constant} \times k.\tag{91.11}\]
+This means that the one-time spatial correlation function of the density fluctuations at $T = 0$ in a Fermi liquid obeys the law $\nu(r) \propto r^{-4}$, as in a Bose liquid.
+
+Lastly, we may note that the dynamic form factor of an ideal Fermi gas is obtained from (91.9) by taking the limit $F_0 \rightarrow 0$:
+\[\sigma(\omega, k) = m^2 \omega / \pi \hbar^2 \bar{n} k, \quad 0 < \omega < k v_F.\]
+The static form factor is then
+\[\sigma(k) = \int_0^{k v_F} \sigma(\omega, k) \frac{\dd \omega}{2\pi} = \frac{p_F^2 k}{(2\pi\hbar)^2 \bar{n}},\]
+in agreement with the result in Part 1, \S{}117, Problem 1.
+
+% Source PDF 394
+\origpage{384}%
+

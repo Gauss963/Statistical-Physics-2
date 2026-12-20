@@ -1,0 +1,47 @@
+y (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter3
+Chapter III.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] (figures/fig002) [2] [3] [4] [5] [6]
+[7] [8] [9]
+! Missing control sequence inserted.
+<inserted text> 
+                \inaccessible 
+<to be read again> 
+                   }
+<template> }
+            $\hfil \endtemplate 
+\prim@s ->\prime \futurelet \@let@token 
+                                        \pr@m@s 
+l.221 ...-\ii \hbar\delta(\mathbf{r} - \mathbf{r}'
+                                                  ).\end{aligned}\]
+Output written on ch3.xdv (9 pages, 271956 bytes).
+Transcript written on ch3.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+4 9 pages 3 sections 12 anchors
+Overfull \hbox (22.69658pt too wide) detected at line 58
+x.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] (figures/fig005) [4] [5] [6]
+[7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] (ueuf.fd) (mt-euf.cfg)
+[18] [19] [20] [21] [22] [23] [24] [25] [26] (figures/fig006) [27] [28]
+[29] (figures/fig007) [30] (figures/fig008) [31] [32] [33] (figures/fig009)
+[34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44]
+! Extra \right.
+\rbrace ->\delimiter "5267309 
+                              
+\}->\ifmmode \rbrace 
+                     \else \textbraceright \fi 
+l.1092 ...{A}(\mathbf{r}) \right]^2 + \mu \right\}
+                                                   Q(\zeta_s; \mathbf{r}, \m...
+Output written on ch5.xdv (44 pages, 1234032 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+

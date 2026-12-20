@@ -1,0 +1,27 @@
+\begin{tikzpicture}[graph]
+\def\rowops#1#2{\begin{scope}[shift={(#1,#2)}]
+ \foreach \op [count=\n from 0] in {1,2^+,3^+,4^+,4,3}
+    \node[inner sep=0pt] at (.54*\n,0) {$\Psi_\op$};
+ \end{scope}}
+\def\join#1#2#3#4{\draw[#4,rounded corners=2.7pt]
+ (.54*#1,{.242*sign(#3)}) -- (.54*#1,#3) -- (.54*#2,#3) -- (.54*#2,{.242*sign(#3)});}
+\rowops{-4.13}{0}
+\node at (-4.47,0) {$\langle$};
+\node at (-.79,0) {$\rangle\ \to$};
+\foreach \x in {0,3.87}{
+ \rowops{\x}{0}\rowops{\x}{-1.42}}
+\node at (3.29,0) {$+$};
+\node at (3.29,-1.42) {$+$};
+\node at (-.58,-1.42) {$+$};
+\node at (7,-1.42) {$.$};
+\join{0}{2}{.52}{BodyBlue}\join{1}{4}{-.47}{ForceRed}\join{3}{5}{.52}{FieldTeal}
+\begin{scope}[shift={(3.87,0)}]
+ \join{0}{3}{-.46}{BodyBlue}\join{1}{5}{.66}{ForceRed}\join{2}{4}{.44}{FieldTeal}
+\end{scope}
+\begin{scope}[shift={(0,-1.42)}]
+ \join{0}{2}{-.48}{BodyBlue}\join{1}{5}{.48}{ForceRed}\join{3}{4}{-.48}{FieldTeal}
+\end{scope}
+\begin{scope}[shift={(3.87,-1.42)}]
+ \join{0}{3}{-.44}{BodyBlue}\join{1}{4}{.48}{ForceRed}\join{2}{5}{-.66}{FieldTeal}
+\end{scope}
+\end{tikzpicture}%

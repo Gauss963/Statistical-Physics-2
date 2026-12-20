@@ -1,0 +1,91 @@
+OML/lm
+m/m/it/10.95 X[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 X[]\OT1/lmr/m/n/10
+.95 )e[][][](\OML/lmm/m/it/10.95 X[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.9
+5 X[]\OT1/lmr/m/n/10.95 ) [] \OML/lmm/m/it/10.95 U\OT1/lmr/m/n/10.95 (\OML/lmm/
+m/it/10.95 X[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 X[]\OT1/lmr/m/n/10.9
+5 )[][](\OML/lmm/m/it/10.95 X[] \OMS/lmsy/m/n/10.95 ^^@ \OML/lmm/m/it/10.95 X[]
+\OT1/lmr/m/n/10.95 )\OML/lmm/m/it/10.95 :
+[18] [19] [20]
+Runaway argument?
+{---\] \origpage {55}external lines by one broken line, and denote th\ETC.
+! Paragraph ended before \text@ was complete.
+<to be read again> 
+                   \par 
+l.524 
+      
+Output written on ch2.xdv (20 pages, 529544 bytes).
+Transcript written on ch2.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+fplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+(ltcaption.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter3
+Chapter III.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] (figures/fig002) [2] [3] [4] [5] [6]
+[7] [8] [9]
+! Missing control sequence inserted.
+<inserted text> 
+                \inaccessible 
+l.221 ...-\ii \hbar\delta(\mathbf{r} - \mathbf{r}'
+                                                  ).\end{aligned}\]
+Output written on ch3.xdv (9 pages, 271956 bytes).
+Transcript written on ch3.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+ wide) detected at line 58
+\OML/lmm/m/it/10.95 G\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 !; \OT1/lmr/bx/n/1
+0.95 p\OT1/lmr/m/n/10.95 ) = \OMS/lmsy/m/n/10.95 ^^@[]\OT1/lmr/m/n/10.95 (2\OML
+/lmm/m/it/10.95 ^^Y\OT1/lmr/m/n/10.95 )[] [] \OML/lmm/m/it/10.95 w[]A[]^^N\OT1/
+lmr/m/n/10.95 (\OT1/lmr/bx/n/10.95 p \OMS/lmsy/m/n/10.95 ^^@ \OT1/lmr/bx/n/10.9
+5 k[]\OT1/lmr/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^B [] \OML/lmm/m/it/10.95 :
+[3]
+! Extra alignment tab has been changed to \cr.
+<recently read> \endtemplate 
+                             
+l.78 ...^+(X_2) - \Psi^+(X_2) \Psi(X_1) \rangle, &
+                                                   t_1 > t_2, \\ 0, & t_1 < ...
+Output written on ch4.xdv (3 pages, 72080 bytes).
+Transcript written on ch4.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+.sty) (nameref.sty (refcount.sty) (gettitlestring.sty))
+
+Package hyperref Warning: Rerun to get /PageLabels entry.
+
+(chapter5
+Chapter V.
+(ot1lmr.fd) (omllmm.fd) (omslmsy.fd) (omxlmex.fd) (umsa.fd) (mt-msa.cfg)
+(umsb.fd) (mt-msb.cfg) (ursfs.fd) [1] [2] [3] (figures/fig005) [4] [5] [6]
+[7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] (ueuf.fd) (mt-euf.cfg)
+[18] [19] [20] [21] [22] [23] [24] [25] [26] (figures/fig006) [27] [28]
+[29] (figures/fig007
+! Missing number, treated as zero.
+<to be read again> 
+                   \vbox 
+l.6 \draw[Guide] (0,6.5) node[left] {$\mathfrak
+                                                H$} --(0,0)--(4.37,0) node[b...
+Output written on ch5.xdv (29 pages, 780940 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
+6 48 pages 14 sections 61 anchors
+7 24 pages 6 sections 30 anchors
+8 34 pages 11 sections 46 anchors
+Overfull \hbox (21.696pt too wide) detected at line 444
+Overfull \hbox (102.58583pt too wide) detected at line 500
+Overfull \hbox (3.40381pt too wide) detected at line 538
+9 19 pages 6 sections 25 anchors

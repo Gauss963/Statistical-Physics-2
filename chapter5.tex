@@ -1,0 +1,1295 @@
+% Source PDF 163
+\chapter{Superconductivity}
+\origpage{153}%
+\section{A superfluid Fermi gas. The energy spectrum}
+
+\lead{The} whole of the Landau theory given in Chapter I applies only to one class of Fermi liquids---those whose energy spectrum is not such as to lead to superfluidity. This is not the only possible type of spectrum for a quantum Fermi liquid, and we shall now go on to consider Fermi systems with spectra of a different kind. The origin of such spectra and their basic properties can be most clearly perceived from a simple model which allows a complete theoretical analysis: a degenerate almost ideal Fermi gas with attraction between the particles.\fn{This problem is the basis of the theory of superconductivity due to J. Bardeen, L. N. Cooper and J. R. Schrieffer (1957). The method of solution given below is by N. N. Bogolyubov (1958).}
+
+A slightly non-ideal Fermi gas with repulsion between the particles has been discussed in \S{}6. At first sight, the calculations given there are equally valid whether there is repulsion or attraction, i.e.~whether the scattering length $a$ is positive or negative. In fact, however, for the case of attraction ($a < 0$) the ground state of the system thus found is unstable with respect to a certain rearrangement that alters its character and lowers its energy.
+
+The physical nature of this instability consists in a tendency of the particles to ``pair'' by forming bound states of pairs of particles lying near the Fermi surface in $\mathbf{p}$-space and having equal and opposite momenta and antiparallel spins---the \emph{Cooper effect} (L. N. Cooper 1957). It is noteworthy that this effect occurs in a Fermi gas, however weak the attraction between the particles.
+
+Because of this effect, the set of operators $\hat{a}_{\mathbf{p},\mathbf{e}}^+$ used in the problem of a Fermi gas with repulsion, corresponding to free states of individual particles of the gas, cannot now serve as a correct initial approximation in perturbation theory.\fn{An indication of the inapplicability of perturbation theory (in the form used in \S{}6) to pairs of particles with spin components $\pm \frac{1}{2}$ and momenta $\mathbf{p}_2 \approx -\mathbf{p}_1$ is already given by the presence of the singularity at $\theta = \pi$ of the expression given by this theory for the quasi-particle interaction function (6.16); this singularity exists only with antiparallel spins, corresponding to the eigenvalue $-3$ of the operator $\sigma_1 \cdot \sigma_2$.} Instead, we must use from the start new operators, which we shall seek in the form of linear combinations
+\[\left. \begin{aligned} \hat{b}_{\mathbf{p}-} &= u_p \hat{a}_{\mathbf{p}-} + v_p \hat{a}_{-\mathbf{p},+}^+ \\ \hat{b}_{\mathbf{p}+} &= u_p \hat{a}_{\mathbf{p}+} - v_p \hat{a}_{-\mathbf{p},-}^+ \end{aligned} \right\}\tag{39.1}\]
+of the operators of particles with opposite momenta and spins; the suffixes $+$
+% Source PDF 164
+\origpage{154}%
+and --- refer to the two values of the spin component. Because of the isotropy of the gas, the coefficients $u_p$ and $v_p$ can depend only on the absolute magnitude of the momentum $\mathbf{p}$. In order that these new operators should correspond to the creation and annihilation of quasi-particles, they must obey similar Fermi commutation rules to those of the old operators:
+\[b_{\mathbf{p}\alpha} b_{\mathbf{p}\alpha}^+ b_{\mathbf{p}\alpha}^+ b_{\mathbf{p}\alpha} = 1,\tag{39.2}\]
+and all other pairs of operators anticommute (the suffix $\alpha$ labels the two values of the spin components). For this to be so, the transformation coefficients must be such that
+\[u_p^2 + v_p^2 = 1;\tag{39.3}\]
+$u_p$ and $v_p$ may be made real by a suitable choice of the phase factor. The inverse transformation to (39.1) is
+\[\left. \begin{aligned} \hat{a}_{\mathbf{p}+} &= u_p b_{\mathbf{p}+} + v_p b_{-\mathbf{p},-}^+ \\ \hat{a}_{-\mathbf{p}} &= u_p b_{-\mathbf{p}} - v_p b_{-\mathbf{p},+}^+ \end{aligned} \right\}\tag{39.4}\]
+For the same reasons (the predominant role of the interaction between pairs of particles with opposite momenta and spins), we shall retain in the second sum in the Hamiltonian (6.7) only terms in which $\mathbf{p}_1 = -\mathbf{p}_2 \equiv \mathbf{p}$, $\mathbf{p}_1' = -\mathbf{p}_2' \equiv \mathbf{p}'$:
+\[\hat{H} = \sum_{\mathbf{p}, \alpha} \frac{p^2}{2m} \hat{a}_{\mathbf{p}\alpha}^+ \hat{a}_{\mathbf{p}\alpha} - \frac{g}{V} \sum_{\mathbf{p}, \mathbf{p}'} \hat{a}_{\mathbf{p}'+}^+ \hat{a}_{-\mathbf{p}',-}^+ - \hat{a}_{-\mathbf{p},-} - \hat{a}_{\mathbf{p}+},\tag{39.5}\]
+again with the ``coupling constant'' $g = 4\pi\hbar^2 |a|/m$ (the scattering length $a < 0$).
+
+In subsequent calculations, it will again be convenient to use the customary procedure for avoiding the need to take explicit account of the constancy of the number of particles in the system: as a new Hamiltonian, we use the difference $\hat{H}' = \hat{H} - \mu \hat{N}$, where
+\[\hat{N} = \sum_{\mathbf{p}, \alpha} \hat{a}_{\mathbf{p}\alpha}^+ \hat{a}_{\mathbf{p}\alpha}\]
+is the particle number operator; the chemical potential is then determined, in principle, by the condition that the mean value $\bar{N}$ is equal to the given number of particles in the system.
+
+We shall also use the notation
+\[\eta_p = p^2/2m - \mu.\tag{39.6}\]
+Since $\mu \approx p_F^2/2m$, we have near the Fermi surface
+\[\eta_F = v_F(p - p_F),\tag{39.7}\]
+where $v_F = p_F/m$. Subtracting $\mu \hat{N}$ from (39.5), we can thus write the initial Hamiltonian as
+\[\hat{H}' = \sum_{\mathbf{p}, \alpha} \eta_p \hat{a}_{\mathbf{p}\alpha}^+ \hat{a}_{\mathbf{p}\alpha} - \frac{g}{V} \sum_{\mathbf{p}, \mathbf{p}'} \hat{a}_{\mathbf{p}'+}^+ \hat{a}_{-\mathbf{p}',-}^+ - \hat{a}_{-\mathbf{p},-} - \hat{a}_{\mathbf{p}+}.\tag{39.8}\]
+% Source PDF 165
+\origpage{155}%
+Here we make the transformation (39.4). Using the relations (39.2) and (39.3) and the possibility of replacing the summation suffix $\mathbf{p}$ by $-\mathbf{p}$, we obtain
+\[\begin{aligned} \dot{H}' = & 2 \sum_{\mathbf{p}} \eta_p v_p^2 + \sum_{\mathbf{p}} \eta_p (u_p^2 - v_p^2) (b_{\mathbf{p}+}^+ b_{\mathbf{p}+} + b_{\mathbf{p}-}^+ b_{\mathbf{p}-}) \\ & + 2 \sum_{\mathbf{p}} \eta_p u_p v_p (b_{\mathbf{p}+}^+ b_{-\mathbf{p}-}^+ - b_{-\mathbf{p}-}^+ b_{\mathbf{p}+}) - \frac{g}{V} \sum_{\mathbf{p}, \mathbf{p}'} B_{\mathbf{p}'}^+ B_{\mathbf{p}}, \end{aligned}\tag{39.9}\]
+\[\dot{B}_{\mathbf{p}} = u_p^2 b_{-\mathbf{p}-} - b_{\mathbf{p}+} - v_p^2 b_{\mathbf{p}+}^+ b_{-\mathbf{p}-}^+ v_p u_p (b_{-\mathbf{p}-} - b_{-\mathbf{p}+}^+ - b_{\mathbf{p}+}^+ b_{\mathbf{p}-}).\]
+The coefficients $u_p$ and $v_p$ are now chosen from the condition that the energy $E$ of the system be a minimum for a given entropy. The entropy is given by the combinatorial expression
+\[S = - \sum_{\mathbf{p}, \alpha} [n_{\mathbf{p}\alpha} \log n_{\mathbf{p}\alpha} + (1 - n_{\mathbf{p}\alpha}) \log (1 - n_{\mathbf{p}\alpha})].\]
+The condition stated is therefore equivalent to minimizing the energy for given quasi-particle occupation numbers $n_{\mathbf{p}\alpha}$.
+
+In the Hamiltonian (39.9) the diagonal matrix elements are zero except for terms containing the products
+\[b_{\mathbf{p}\alpha}^+ b_{\mathbf{p}\alpha} = n_{\mathbf{p}\alpha}, \quad b_{\mathbf{p}\alpha} b_{\mathbf{p}\alpha}^+ = 1 - n_{\mathbf{p}\alpha}.\]
+Hence
+\[E = 2 \sum_{\mathbf{p}} \eta_p v_p^2 + \sum_{\mathbf{p}} \eta_p (u_p^2 - v_p^2) (n_{\mathbf{p}+} + n_{\mathbf{p}-}) - \frac{g}{V} \left[ \sum_{\mathbf{p}} u_p v_p (1 - n_{\mathbf{p}+} - n_{\mathbf{p}-}) \right]^2.\tag{39.10}\]
+Varying this expression with respect to the parameters $u_p$ and using the relation (39.3), we find as the condition for a minimum
+\[\frac{\delta E}{\delta u_p} = - \frac{2}{v_p} (1 - n_{\mathbf{p}+} - n_{\mathbf{p}-}) \left[ 2 \eta_p u_p v_p - \frac{g}{V} (u_p^2 - v_p^2) \sum_{\mathbf{p}'} u_{\mathbf{p}'} v_{\mathbf{p}'} (1 - n_{\mathbf{p}'+} - n_{\mathbf{p}'-}) \right] = 0.\]
+Hence
+\[2 \eta_p u_p v_p = \Delta (u_p^2 - v_p^2),\tag{39.11}\]
+where $\Delta$ denotes the sum
+\[\Delta = \frac{g}{V} \sum_{\mathbf{p}} u_p v_p (1 - n_{\mathbf{p}+} - n_{\mathbf{p}-}).\tag{39.12}\]
+From (39.11) and (39.3) we can express $u_p$ and $v_p$ in terms of $\eta_p$ and $\Delta$:
+\[\left. \begin{array}{l} u_p^2 \\ v_p^2 \end{array} \right\} = \frac{1}{2} \left( 1 \pm \frac{\eta_p}{\sqrt{(\Delta^2 + \eta_p^2)}} \right).\tag{39.13}\]
+Substituting these values in (39.12), we obtain an equation for $\Delta$:
+\[\frac{g}{2V} \sum_{\mathbf{p}} \frac{1 - n_{\mathbf{p}+} - n_{\mathbf{p}-}}{\sqrt{(\Delta^2 + \eta_p^2)}} = 1.\]
+
+% Source PDF 166
+\origpage{156}%
+In equilibrium, the quasi-particle occupation numbers are independent of the spin direction and are given by the Fermi distribution formula (with zero chemical potential; cf.~the last footnote to \S{}1):
+\[n_{p+} = n_{p-} \equiv n_p = [e^{s/T} + 1]^{-1}.\tag{39.14}\]
+Changing also from summation to integration over $p$-space, we can write this equation in the form
+\[\frac{1}{2} g \int \frac{1 - 2n_p}{\sqrt{(\Delta^2 + \eta_p^2)}} \frac{\dd^3p}{(2\pi\hbar)^3} = 1.\tag{39.15}\]
+Let us now analyse the relations obtained above. We shall see that $\Delta$ plays a basic role in the theory of spectra of the type under consideration. We shall first calculate its value $\Delta_0$ for $T = 0$.
+
+When $T = 0$ there are no quasi-particles, so that $n_p = 0$ and equation (39.15) becomes
+\[\frac{g}{2(2\pi\hbar)^3} \int \frac{4\pi p^2 \dd p}{\sqrt{(\Delta_0^2 + \eta_p^2)}} = 1.\tag{39.16}\]
+We may note immediately that this equation certainly could not have a solution for $\Delta_0$ if $g < 0$, i.e.~in the case of repulsion, since the two sides would then have opposite signs.
+
+The main contribution to the integral in (39.16) comes from the range of momenta where $\Delta_0 \ll |v_F| |p_F - p| \ll v_F p_F \sim \mu$, and the integral is logarithmic; the smallness of $\Delta_0$ relative to $\mu$ is confirmed by the result. Cutting off the logarithmic integral at some $\eta = \bar{\varepsilon} \sim \mu$, we have\fn{When $p \gg p_F$, $\eta_p \propto p^2$, and the integral (39.16) as written diverges as $p$. In reality, however, this divergence is spurious, and is eliminated by renormalizing the relation between the constant $g$ (i.e.~the scattering length $a$) and the interaction potential, as in \S{}\S{}6 and 25. A consistent performance of this quite complicated calculation allows us to determine also the proportionality factor between the cut-off parameter $\bar{\varepsilon}$ and the chemical potential $\mu$: $\bar{\varepsilon} = (2/e)^{1/3} \mu = 0.49\mu$ (L. P. Gor'kov and T. K. Melik-Barkhudarov, \emph{Soviet Physics JETP} 13, 1018, 1961).}
+\[\int \frac{p^2 \dd p}{[\Delta_0^2 + v_F^2(p_F - p)^2]^{1/2}} \approx \frac{p_F^2}{v_F} \int \frac{\dd \eta}{(\Delta_0^2 + \eta^2)^{1/2}} \approx \frac{2p_F^2}{v_F} \cdot \log \frac{\bar{\varepsilon}}{\Delta_0}.\]
+Hence
+\[(gmp_F/2\pi^2\hbar^3) \log(\bar{\varepsilon}/\Delta_0) = 1,\tag{39.17}\]
+or
+\[\Delta_0 = \bar{\varepsilon} \exp(-2\pi^2\hbar^3/gmp_F) = \bar{\varepsilon} \exp(-\pi\hbar/2p_F |a|).\tag{39.18}\]
+This expression may also be written
+\[\Delta_0 = \bar{\varepsilon} \exp(-2/gv_F),\tag{39.19}\]
+% Source PDF 167
+\origpage{157}%
+where $v_F = mp_F/\pi^2\hbar^3$ is the energy density of the number of states of a particle on the Fermi surface ($v \dd \varepsilon$ is the number of states in the range $\dd \varepsilon$).
+
+The most interesting feature is the form of the energy spectrum of the system, i.e.~the energy of the elementary excitations $\varepsilon_{p_+} = \varepsilon_{p_-} \equiv \varepsilon(\mathbf{p})$. We can find this from the change of energy of the whole system when the quasi-particle occupation numbers change, i.e.~by varying $E$ from (39.10) with respect to $n_{p_z}$. Since the values of $u_p$ and $v_p$ have already been taken from the condition that the derivatives of $E$ with respect to them are zero, the variation of $E$ with respect to $n_{p_z}$ can be carried out with constant $u_p$ and $v_p$. Then
+\[\varepsilon = (\delta E/\delta n_{p_z})_{u_p, v_p}.\]
+The calculation of the derivative, using (39.11)--(39.13), leads to the simple result
+\[\varepsilon(p) = \sqrt{(\Delta^2 + \eta_p^2)}.\tag{39.20}\]
+We see that the quasi-particle energy cannot be less than the value $\Delta$, which is reached when $p = p_F$. In other words, the excited states of the system are separated from the ground state by an energy gap. The quasi-particles, having half-integral spin, must appear in pairs. In this sense we may say that the gap is $2\Delta$. Since $p_F | a | / \hbar \ll 1$, $\Delta_0$ is exponentially small with regard to $\mu$. Moreover, the expression (39.18) cannot be expanded in powers of the small parameter, the coupling constant $g$; the latter occurs in the denominator of the exponent, and so $g = 0$ is an essential singularity of $\Delta_0(g)$.
+
+The spectrum (39.20) satisfies the superfluidity condition established in \S{}23: the minimum value of $\varepsilon/p$ is not zero. Thus a Fermi gas with attraction between the particles must have the property of superfluidity.\fn{Note, however, that the Landau condition has different meanings for the Bose and Fermi spectra. For the Bose spectrum, violation of the condition would lead to unlimited growth of excitations and there could not be an equilibrium motion of the normal part relative to the superfluid part. (This is shown by the fact that the Bose distribution function is negative; see the first footnote to \S{}23.) An unlimited growth of Fermi excitations is prevented by the Pauli principle, and the presence of a Fermi branch not satisfying the Landau condition need not imply the absence of superfluidity, only that the normal part is present at $T=0$.}
+
+Figure 5 compares the dispersion relations of quasi-particles in a superfluid Fermi system (upper curve) and in a normal one. In the latter, the dispersion
+\begin{figure}[htbp]
+  \centering\input{figures/fig005}
+  \caption{}\label{fig:5}
+\end{figure}
+
+% Source PDF 168
+\origpage{158}%
+relation is represented by the two straight lines $\varepsilon = v_F|p - p_F|$, in accordance with the treatment mentioned at the end of \S{}1.
+
+The magnitude of the gap $\Delta$ depends on the temperature, i.e.~the form of the spectrum itself depends on the statistical distribution of quasi-particles---a situation analogous to that of a normal Fermi liquid. Since the quasi-particle occupation numbers increase (tending to unity) with increasing temperature, it is evident from (39.15) that $\Delta$ decreases, and becomes zero at some finite temperature $T_e$, at which the system passes from the superfluid to the normal state. This point is a phase transition of the second kind, like the $\lambda$-transition in a Bose superfluid.
+
+The presence of the energy gap in the spectrum of a degenerate Fermi gas is a manifestation of the ``pairing'' effect mentioned at the beginning of this section. The quantity $2\Delta$ may be regarded as the binding energy of the Cooper pair, which would have to be expended in order to break it up.
+
+The Hamiltonian (39.5) takes account (as already noted in \S{}6) of the interaction only between pairs of particles in the singlet $s$-state: the orbital angular momentum of the relative motion of the particles is zero, and their spins are antiparallel. The pairs, having zero total spin, behave as Bose objects and may accumulate in any numbers at the level (of their motion as a whole) with the least energy, namely that for which the total momentum is zero. In this intuitive treatment, the phenomenon is entirely analogous to the accumulation of particles in a state with zero energy (Bose--Einstein condensation) in a Bose gas; in this case the condensate is the ensemble of paired particles.
+
+The concept of bound pairs must not, of course, be taken very literally. It would be more precise to speak of a correlation between the states of a pair of particles in $\mathbf{p}$-space, leading to a finite probability of the particles' having zero total momentum. The spread $\delta p$ of the momentum values in the correlation range corresponds to an energy of the order of $\Delta$, i.e.~$\delta p \sim \Delta/v_F$. The corresponding length $\xi \sim \hbar/\delta p \sim \hbar v_F/\Delta$ determines the order of magnitude of the distances between particles with correlated momenta. When $T = 0$ this length, called the \emph{coherence length}, is
+\[\begin{gathered} \xi_0 \sim \hbar v_F/\Delta_0 \\ \sim (\hbar/p_F) \exp(\pi\hbar/2p_F|a|). \end{gathered}\tag{39.21}\]
+Since, in a degenerate Fermi gas, $\hbar/p_F$ is equal in order of magnitude to the interatomic distances, we see that $\xi_0$ is very large in comparison with these. This shows particularly clearly the conventionality of the concept of bound pairs.
+
+The origin of the Cooper effect is closely connected with the existence of the Fermi surface which bounds (in $\mathbf{p}$-space) a finite region of occupied states at $T = 0$; an important point is that the energy density of the number of states on this surface is not zero. The relationship is evident in formula (39.19) for the gap $\Delta_0$, which becomes zero as $v_F \rightarrow 0$.
+
+% Source PDF 169
+\origpage{159}%
+\section{A superfluid Fermi gas. Thermodynamic properties}
+
+We shall begin the study of the thermodynamic properties of a superfluid Fermi gas by calculating the temperature dependence of the energy gap. Rewriting (39.15) as
+\[-1 + \frac{1}{2} g \int \frac{\dd^3p}{\varepsilon(2\pi\hbar)^3} = g \int \frac{n_p \dd^3p}{\varepsilon(2\pi\hbar)^3},\]
+we note that the integral on the left differs from that for $T = 0$ only in that $\Delta_0$ is replaced by $\Delta$. Hence, using (39.17), we see that the left-hand side is $(gp_F m/2\pi^2\hbar^3) \log(\Delta_0/\Delta)$. On the right we substitute $n_p$ from (39.14) and change to integration over $\dd p = \dd \eta/v_F$:
+\[\log \frac{\Delta_0}{\Delta} = \int_{-\infty}^{\infty} \frac{\dd \eta}{\varepsilon(e^{\varepsilon/T} + 1)} \equiv 2I(\Delta/T),\tag{40.1}\]
+where
+\[I(u) = \int_0^{\infty} \frac{\dd x}{\sqrt{(x^2 + u^2)[\exp\sqrt{(x^2 + u^2)} + 1]}};\]
+on account of the rapid convergence of the integral, the limits of integration can be extended to $\pm \infty$.
+
+At low temperatures ($T \ll \Delta_0$) the integral is easily\fn{To expand the integral $I(u)$ when $u \rightarrow 0$, we add to and subtract from it the integral
+\[I_1 = \frac{1}{2} \int_0^{\infty} \left( \frac{1}{\sqrt{(x^2 + u^2)}} - \frac{1}{x} \tanh \frac{1}{2} x \right) \dd x.\]
+Then $I = I_1 + I_2$, where
+\[I_2 = \frac{1}{2} \int_0^{\infty} \left( \frac{1}{x} \tanh \frac{1}{2} x - \frac{1}{\sqrt{(x^2 + u^2)}} \tanh \frac{1}{2} \sqrt{(x^2 + u^2)} \right) \dd x.\]
+In $I_1$, the first term in the integrand is integrated by elementary means, and the second is} calculated to give
+\[\Delta = \Delta_0[1 - \sqrt{(2\pi T/\Delta_0)} e^{-\Delta_0/T}].\tag{40.2}\]
+Near the transition point, $\Delta$ is small, and the leading terms in the expansion of the integral $I(\Delta/T)$ give
+\[\log(\Delta_0/\Delta) = \log(\pi T/\gamma\Delta) + 7\zeta(3) \Delta^2/8\pi^2 T^2.\tag{40.3}\]
+Hence, first of all, we see that $\Delta$ is zero at a temperature
+
+ For large $u$, the first term in the expansion of $I(u)$ in powers of $1/u$ is
+\[\begin{gathered} I(u) \approx \int_0^{\infty} \frac{\dd x}{u} \exp \left[ -u \left( 1 + \frac{x^2}{2u^2} \right) \right] \\ = (\pi/2u)^{1/2} e^{-u}. \end{gathered}\]
+% Source PDF 170
+\origpage{160}%
+\[T_c = \gamma \Delta_0 / \pi = 0.57 \Delta_0\tag{40.4}\]
+which is small in comparison with the degeneracy temperature $T_0 \sim \mu$. Then, in the first order in $T_c - T$, we obtain
+\[\Delta = T_c \left[ \frac{8\pi^2}{7\zeta(3)} \left(1 - \frac{T}{T_c}\right) \right]^{1/2} = 3.06 T_c \sqrt{\left(1 - \frac{T}{T_c}\right)}.\tag{40.5}\]
+It remains to calculate the thermodynamic quantities for the gas. Let us first consider the region of low temperatures.
+
+To find the specific heat in this region, it is simplest to start from the formula
+\[\delta E = \sum_{\mathbf{p}} \varepsilon(\delta n_{\mathbf{p}+} + \delta n_{\mathbf{p}-}) = 2 \sum_{\mathbf{p}} \varepsilon \delta n_{\mathbf{p}}\]
+for the change in the total energy when the quasi-particle occupation numbers vary. Dividing by $\delta T$ and changing from summation to integration, we obtain the specific heat
+\[C = V \frac{mp_F}{\pi^2 \hbar^3} \int_{-\infty}^{\infty} \varepsilon \frac{\partial n}{\partial T} \dd \eta.\]
+When $T \ll \Delta$, the quasi-particle distribution function $n \approx e^{-\varepsilon/T}$, and the quasi-particle energy $\varepsilon \approx \Delta_0 + \eta^2/2\Delta_0$; a simple integration gives
+\[C = V \frac{\sqrt{2mp_F \Delta_0^{5/2}}}{\pi^{3/2} \hbar^3 T^{3/2}} e^{-\Delta_0/T}.\tag{40.6}\]
+integrated by parts, giving
+\[2I_1 = -\log \frac{1}{2} u + \frac{1}{2} \int_0^{\infty} \frac{\log x}{\cosh^2 \frac{1}{2} x} \dd x.\]
+The integral is equal to $2 \log(\pi/2\gamma)$, where $\log \gamma = C = 0.577$ is Euler's constant; thus $2I_1 = \log(\pi/\gamma u)$.
+
+The integral $I_2$ is zero when $u = 0$. The first term of its expansion in powers of $u^2$ is
+\[I_2 = -\frac{1}{4} u^2 \int_0^{\infty} \frac{\dd x}{x} \left( \frac{1}{x} \tanh \frac{1}{2} x \right).\]
+Substituting the expansion
+\[\tanh \frac{1}{2} x = 4x \sum_{n=0}^{\infty} [\pi^2(2n+1)^2 + x^2]^{-1},\]
+derived as in the second footnote to \S{}42, we obtain
+\[2I_2 = 4u^2 \sum_{n=0}^{\infty} \int_0^{\infty} \frac{\dd x}{[(2n+1)^2 \pi^2 + x^2]^2} = \frac{u^2}{\pi^2} \sum_{n=0}^{\infty} (2n+1)^{-3} = u^2 \frac{7\zeta(3)}{8\pi^2}.\]
+
+% Source PDF 171
+\origpage{161}%
+Thus, as $T \rightarrow 0$, the specific heat decreases exponentially---a direct consequence of the presence of the gap in the energy spectrum.
+
+In subsequent calculations it is convenient to start from the thermodynamic potential $\Omega$, since the whole analysis is for a given chemical potential of the system, not for a given number of particles in it.\fn{The chemical potential of the gas itself is not to be confused with the zero chemical potential of the quasi-particle gas.} We use the formula
+\[(\partial \Omega / \partial \lambda)_{T, V, \mu} = \langle \partial \hat{H} / \partial \lambda \rangle,\tag{40.7}\]
+where $\lambda$ is any parameter characterizing the system (cf.~Part 1, (11.4), (15.11)); in this case we take as the parameter the coupling constant $g$, which appears in the second term in the Hamiltonian (39.8). The mean value of this term is given by the last term in (39.10), which by (39.12) is $-V \Delta^2 g \propto g$. Hence
+\[\partial \Omega / \partial g = -V \Delta^2 / g^2.\]
+As $g \rightarrow 0$, the energy gap $\Delta$ tends to zero. Hence, integrating this equation with respect to $g$ from 0 to $g$, we find the difference between the thermodynamic potential $\Omega$ in the superfluid state and the value it would have in the normal state ($\Delta = 0$) at the same temperature:\fn{A comment is necessary here in connection with the approximations made throughout. When $g = 0$, no interaction between particles remains in the Hamiltonian (39.8), and one might suppose that we then have an ideal Fermi gas, not a ``normal'' non-ideal gas. In reality, however, approximations have already been made in the Hamiltonian (39.8), after which one cannot speak of calculating the absolute value of the energy. Interaction terms (which are not important in finding the form of the spectrum and the difference $\Omega_s - \Omega_n$) have been omitted whose contribution to the energy is large compared with the exponentially small quantity (40.8); this is the contribution proportional to $Ng$ given by (6.13).}
+\[\Omega_s - \Omega_n = -V \int_0^g \frac{\Delta^2}{g^2} \dd g.\tag{40.8}\]
+According to the general theorem of small increments (Part 1, (24.16)), the correction (40.8), when expressed in terms of the appropriate variables, is the same for all the thermodynamic potentials.
+
+At absolute zero $\Delta = \Delta_0$, and from (39.18)
+\[\dd \Delta_0/\dd g = 2\pi^2 \hbar^3 \Delta_0 / m p_F g^2.\]
+Changing in (40.8) from integration over $\dd g$ to that over $\dd \Delta_0$, we find the following expression for the difference between the ground-state energies of the superfluid and normal systems:
+\[E_s - E_n = -V \frac{m p_F}{4\pi^2 \hbar^3} \Delta_0^2.\tag{40.9}\]
+% Source PDF 172
+\origpage{162}%
+The negative sign indicates that, as mentioned at the beginning of this section, the ``normal'' ground state is unstable when there is attraction between the gas particles. The difference (40.9) per particle is $\sim \Delta^2/\mu$.
+
+Let us now take the opposite case, $T \rightarrow T_c$. Differentiating (40.3) with respect to $g$, we find
+\[\frac{7\zeta(3)}{4\pi^2 T^2} \Delta \dd \Delta = \frac{\dd \Delta_0}{\Delta_0} = \frac{2\pi^2 \hbar^3}{mp_F} \frac{\dd g}{g^2}.\]
+From here we substitute $\dd g/g^2$ in (40.8), regarding it as the difference of free energies:
+\[F_s - F_n = -V \frac{7\zeta(3)mp_F}{8\pi^4 \hbar^3 T^2} \int_0^A \Delta^3 \dd \Delta\]
+and finally obtain, using (40.5),
+\[F_s - F_n = -V \frac{2mp_F T_c^2}{7\zeta(3) \hbar^3} \left(1 - \frac{T}{T_c}\right)^2.\tag{40.10}\]
+The difference of entropies is therefore
+\[S_s - S_n = -V \frac{4mp_F T_c}{7\zeta(3) \hbar^3} \left(1 - \frac{T}{T_c}\right).\]
+As $T \rightarrow T_c$, the difference of specific heats tends to a finite limit,
+\[C_s - C_n = V \frac{4mp_F T_c}{7\zeta(3) \hbar^3},\tag{40.11}\]
+i.e.~there is a discontinuity at the transition point, with $C_s > C_n$. The specific heat of the normal state is given (in the first approximation) by the ideal-gas formula (see Part 1, (58.6)); expressed in terms of $p_F$, it is $C_n = Vmp_F T/3\hbar^3$. The ratio of specific heats at the transition point is therefore
+\[\frac{C_s(T_c)}{C_n(T_c)} = \frac{12}{7\zeta(3)} + 1 = 2.43.\tag{40.12}\]
+As regards its superfluidity, the gas is characterized by the division of its density $\rho$ into normal and superfluid parts. According to (23.6), the normal part of the density is
+\[\begin{aligned} \rho_n &= -\frac{8\pi}{3(2\pi\hbar)^3} p^4 \frac{\dd n}{\dd e} \dd p \\ &\approx -\frac{p_F^4}{3\pi^2 \hbar^3 v_F} \int_{-\infty}^{\infty} \frac{\dd n}{\dd e} \dd \eta. \end{aligned}\]
+% Source PDF 173
+\origpage{163}%
+The total density of the gas is related to $p_F$ by
+\[\rho = mN/V = 8\pi p_F^3 m/3(2\pi\hbar)^3.\]
+Hence
+\[\frac{\rho_n}{\rho} = -2 \int_0^\infty \frac{\dd n}{\dd \varepsilon} \dd \eta.\tag{40.13}\]
+This integral does not need to be calculated specially, since it can be reduced to the known function $\Delta(T)$. Differentiating (40.1) with respect to $T$ and comparing the resulting integral with (40.13), we see that
+\[\frac{\rho}{\rho_n} = 1 - \frac{\Delta}{T\Delta'}.\tag{40.14}\]
+Substituting here the limiting expressions (40.2) and (40.5), we obtain
+\[T \rightarrow 0: \quad \frac{\rho_n}{\rho} = \left(\frac{2\pi\Delta_0}{T}\right)^{1/2} e^{-\Delta_0/T},\tag{40.15}\]
+\[T \rightarrow T_c: \quad \frac{\rho_s}{\rho} = 2 \left(1 - \frac{T}{T_c}\right).\tag{40.16}\]
+Lastly, two comments are needed concerning the range of temperature in which the above formulae are valid.
+
+As the transition point $T_c$ is approached, processes of interaction of quasi-particles (not taken into account in the above theory) become important; they are responsible in this case for the occurrence of the singularities of the thermodynamic quantities that are characteristic of phase transitions of the second kind. Sufficiently close to such a point, the formulae derived above must become invalid. However, because of the presence of a small parameter (the coupling constant $g$) in the model considered, this happens only for extremely small values of $T_c - T$; we shall discuss this in more detail in \S{}45.
+
+As in a superfluid Bose liquid, sound can be propagated in the Fermi gas under consideration (unlike one with repulsion; cf.~\S{}4), with a velocity $u \sim p_F/m$ determined in the usual manner by the compressibility of the medium. This means that, as well as the Fermi-type excitation spectrum dealt with here, the spectrum of such a gas also contains a phonon (Bose) branch. The specific heat due to phonons is proportional to $T^3$ with a small coefficient, but as $T \rightarrow 0$ it must ultimately predominate over the exponentially decreasing specific heat (40.6).
+
+% Source PDF 174
+\origpage{164}%
+\section{Green's functions in a superfluid Fermi gas}
+
+Let us now set up the mathematical formalism of Green's functions for application to superfluid Fermi systems.\fn{The technique described in this section is due to L. P. Gor'kov (1958).}
+
+We have seen in \S{}26 that, in terms of $\psi$ operators, the Bose-Einstein condensation in a Bose system is expressed by the existence of non-zero limiting values (as the particle number $N \rightarrow \infty$) of the matrix elements between states that differ only in that $N$ changes by unity. The physical significance of this statement is that the removal or addition of one condensate particle does not alter the state of a macroscopic system.
+
+For a superfluid Fermi system, the same must be true of the condensate of Cooper pairs: the state of the system cannot be altered when the number of pairs in the condensate changes by unity. This is expressed mathematically by the presence of non-zero limiting values ($N \rightarrow \infty$) of the matrix elements for the product $\hat{\Psi}_\beta(X_2) \hat{\Psi}_\alpha(X_1)$, the two-particle annihilation operator, and its Hermitian conjugate, the pair creation operator $\hat{\Psi}_\alpha^+(X_1) \hat{\Psi}_\beta^+(X_2)$. These matrix elements relate the ``like'' states of systems, differing only by the removal or addition of one pair of particles:
+\[\begin{aligned} & \lim_{N \rightarrow \infty} \langle m, N | \hat{\Psi}_\beta(X_2) \hat{\Psi}_\alpha(X_1) | m, N+2 \rangle \\ &= \lim_{N \rightarrow \infty} \langle m, N+2 | \hat{\Psi}_\alpha^+(X_1) \hat{\Psi}_\beta^+(X_2) | m, N \rangle^* \neq 0. \end{aligned}\tag{41.1}\]
+We shall henceforward omit the symbol for taking the limit, and for brevity also the diagonal matrix suffix $m$ which labels the ``like'' states of systems with different numbers of particles.
+
+As with Bose systems (\S{}31), the mathematical formalism of Green's functions for superfluid Fermi systems involves several different functions. Together with the ordinary Green's functions
+\[iG_{\alpha\beta}(X_1, X_2) = \langle N | T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) | N \rangle\tag{41.2}\]
+we need also the ``anomalous'' functions defined by
+\[\begin{aligned} iF_{\alpha\beta}(X_1, X_2) &= \langle N | T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta(X_2) | N+2 \rangle, \\ iF_{\alpha\beta}^+(X_1, X_2) &= \langle N+2 | T \hat{\Psi}_\alpha^+(X_1) \hat{\Psi}_\beta^+(X_2) | N \rangle. \end{aligned}\tag{41.3}\]
+Since each of the functions $F_{\alpha\beta}$ and $F_{\alpha\beta}^+$ is composed of two equal operators,
+\[F_{\alpha\beta}(X_1, X_2) = -F_{\beta\alpha}(X_2, X_1), \quad F_{\alpha\beta}^+(X_1, X_2) = -F_{\beta\alpha}^+(X_2, X_1).\tag{41.4}\]
+The interchange of Fermi $\psi$ operators with the factors in chronological order causes a change in the sign of the product.
+
+% Source PDF 175
+\origpage{165}%
+According to the fundamental principles of statistical physics, the result of statistical averaging does not depend on whether it is with respect to the exact wave function of a stationary state of a closed system or by means of the Gibbs distribution. The only difference is that in the first case the result of the averaging is expressed in terms of $E$ and $N$, the energy and number of particles in the body; in the second case, in terms of $T$ and $\mu$, the temperature and the chemical potential. The first method is the more convenient for the discussion that follows in this section.
+
+In the model of a Fermi gas considered in \S{}39, the bound pairs are in a singlet state. The spin dependence of the matrix elements of the creation and annihilation operators of such a pair reduces to a unit antisymmetric spinor:
+\[g_{\alpha\beta} = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.\tag{41.5}\]
+The functions (41.3) may be written\fn{Cf. the fifth footnote to \S{}7. Whereas $G_{\alpha\beta}$ in its spin structure is a mixed spinor of rank two, $F_{\alpha\beta}$ and $F_{\alpha\beta}^+$ are contravariant and covariant spinors respectively.}
+\[F_{\alpha\beta} = g_{\alpha\beta} F(X_1, X_2), \quad F_{\alpha\beta}^+ = g_{\alpha\beta} F^+(X_1, X_2);\tag{41.6}\]
+from (41.4), $F$ and $F^+$ are symmetrical in $X_1$ and $X_2$. The spin dependence of the Green's function $G_{\alpha\beta}$ for a non-ferromagnetic system reduces to a unit matrix $\delta_{\alpha\beta}$:
+\[G_{\alpha\beta} = \delta_{\alpha\beta} G.\]
+In a homogeneous system macroscopically at rest, the Green's functions $G$, $F$ and $F^+$ depend only on the differences of the coordinates of the points and the difference of times (see the sixth footnote to \S{}31).
+
+Just as the function $\mathcal{E}(X)$ defined in \S{}26 had the sense of a wave function for particles in the condensate, so the function $iF(t, \mathbf{r}_1; t, \mathbf{r}_2)$ may be regarded as the wave function of particles bound in Cooper pairs in the condensate. Then the function
+\[\mathcal{E}(X) = iF(X, X)\tag{41.7}\]
+will be the wave function for the motion of these pairs as a whole. From the definitions (41.3) and (41.5) it is easily seen that then $F^+(X, X) = i\mathcal{E}^*(X)$. In a stationary system macroscopically at rest, the function $\mathcal{E}(X)$ reduces to a constant, which may be made real by a suitable choice of the phases of the $\psi$ operators.
+
+Let us now calculate the Green's functions thus defined for the model of a Fermi gas with weak attraction between the particles.
+
+The Heisenberg $\psi$ operator satisfies the equation (7.8). Because the range of the forces between particles in the gas considered is small, in the integral term
+% Source PDF 176
+\origpage{166}%
+in this equation we can take the factors $\Psi(t, \mathbf{r}')$ at the point $\mathbf{r}' = \mathbf{r}$ and bring them outside the integral. The equation then becomes\fn{As in \S{}39, we use the notation $g$ for the coupling constant, equal to $-U_0 = -\int U \dd^3x$. In \S{}41 and 42, we have put $\hbar = 1$.}
+\[\ii  \frac{\partial \Psi_\alpha}{\partial t} = - \left( \frac{\Delta}{2m} + \mu \right) \Psi_\alpha - g \Psi_\gamma^+ \Psi_\gamma \Psi_\alpha.\tag{41.8}\]
+By taking the Hermitian conjugate of each term in this equation, we get a corresponding equation for the operator $\Psi^+$:
+\[\ii  \frac{\partial \Psi_\alpha^+}{\partial t} = \left( \frac{\Delta}{2m} + \mu \right) \Psi_\alpha^+ g \Psi_\alpha^+ \Psi_\gamma^+ \Psi_\gamma.\tag{41.9}\]
+Substituting (41.8) in the derivative $\partial G_{\alpha\beta}/\partial t$ (9.5), we obtain the equation
+\[\begin{aligned} & \left( \ii  \frac{\partial}{\partial t} + \frac{\Delta}{2m} + \mu \right) G_{\alpha\beta}(X - X') \\ & - ig \langle N | T \Psi_\gamma^+(X) \Psi_\gamma(X) \Psi_\alpha(X) \Psi_\beta^+(X') | N \rangle = \delta_{\alpha\beta} \delta^{(4)}(X - X'); \end{aligned}\tag{41.10}\]
+cf.~(15.12). The diagonal matrix element of the product of four $\psi$ operators can be written out, by the matrix multiplication rule, as a sum of products of matrix elements of two pairs of operators. Of all such products, we keep only those containing matrix elements for transitions in which the change in the number of particles is $N \leftrightarrow N+2$, and omit all other terms:
+\[\begin{aligned} \langle N | T \Psi_\gamma^+ \Psi_\gamma \Psi_\alpha \Psi_\beta^+ | N \rangle & \rightarrow \langle N | T \Psi_\gamma \Psi_\alpha | N+2 \rangle \langle N+2 | T \Psi_\gamma^+ \Psi_\beta^+ | N \rangle \\ & = -F_{\gamma\alpha}(X, X) F_{\gamma\beta}^+(X, X') = -\delta_{\alpha\beta} F(0) F^+(X - X'); \end{aligned}\tag{41.11}\]
+the expressions (41.5) are used to derive the last formula. This term corresponds physically to the pairing of particles, and it has the same order of magnitude as the condensate density.
+
+We must emphasize, however, that there is a fundamental difference from the approximations used for a slightly non-ideal Bose gas. In the latter, almost all particles are in the condensate at $T = 0$, and the number of above-condensate particles, which occur only because of the weak interaction of the particles, is relatively small. In the present case, on the other hand, the condensate itself is due to the weak interaction, and therefore contains only a small fraction of the particles. In other words, the terms omitted in making the substitution (41.11) are large, not small, compared with those retained. The latter, however, give rise to a qualitatively new effect, a change in the nature of the spectrum, whereas the former would be needed only to calculate the corrections (which are of no interest here) to the ground state of the system; cf.~the last footnote to \S{}40.
+
+% Source PDF 177
+\origpage{167}%
+After the substitution (41.11), equation (41.10) becomes
+\[\left( \ii  \frac{\partial}{\partial t} + \frac{\Delta}{2m} + \mu \right) G(X) + g \mathcal{E} F^+(X) = \delta^{(4)}(X);\tag{41.12}\]
+the argument $X - X'$ is replaced by $X$, and the constant $iF(0)$ is denoted by $\mathcal{E}$, in accordance with the definition (41.7). Here there are two unknown functions, $G(X)$ and $F^+(X)$, and another equation is therefore needed to calculate them.
+
+It may be found by calculating the derivative
+\[\ii  \frac{\partial F_{\alpha\beta}^+(X - X')}{\partial t} = \left\langle N + 2 \left| T \frac{\partial \hat{\Psi}_\alpha^+(X)}{\partial t} \hat{\Psi}_\beta^+(X') \right| N \right\rangle;\]
+a delta-function term (similar to the second term in (9.5)) does not arise here, since the function $F_{\alpha\beta}^+(X - X')$, unlike $G_{\alpha\beta}(X - X')$, is continuous at $t = t'$.\fn{This is easily seen by calculating the discontinuity of $F_{\alpha\beta}^+$ in the same way as for $G_{\alpha\beta}$ in \S{}9, and noting that the operators $\hat{\Psi}_\alpha^+(t, \mathbf{r})$ and $\hat{\Psi}_\beta^+(t, \mathbf{r}')$ anticommute.} Substituting (41.9) and again separating the condensate term as in (41.11), we obtain the equation
+\[\left( \ii  \frac{\partial}{\partial t} - \frac{\Delta}{2m} - \mu \right) F^+(X) + g \mathcal{E}^* G(X) = 0.\tag{41.13}\]
+It contains the same two functions $G$ and $F^+$ as (41.12); the two equations are therefore sufficient to calculate these functions. To calculate $F$, a further equation would have to be derived in a similar way.
+
+In these equations we can change to the momentum representation by using the Fourier components $G(P)$ and $F^+(P)$ in the customary way:
+\[\left. \begin{aligned} (\omega - \eta_p) G(P) + g \mathcal{E} F^+(P) &= 1, \\ (\omega + \eta_p) F^+(P) + g \mathcal{E}^* G(P) &= 0, \end{aligned} \right\}\tag{41.14}\]
+where $P = (\omega, \mathbf{p})$ and $\eta_p = p^2/2m - \mu$. Since $F^+(X)$ is an even function, so are its Fourier components: $F^+(P) = F^+(-P)$.
+
+Eliminating $F^+$ from the two equations, we find the equation for $G$
+\[(\omega^2 - \eta_p^2 - \Delta^2) G(P) = \omega + \eta_p,\tag{41.15}\]
+with the notation
+\[\Delta = g |\mathcal{E}|.\tag{41.16}\]
+The formal solution of (41.15) is
+\[G(P) = \frac{\omega + \eta_p}{\omega^2 - \varepsilon^2(p)} = \frac{u_p^2}{\omega - \varepsilon(p)} + \frac{v_p^2}{\omega + \varepsilon(p)},\tag{41.17}\]
+where $\varepsilon(p) = \sqrt{(\Delta^2 + \eta_p^2)}$ and $u_p$ and $v_p$ are given by (39.13). It is evident from this that the spectrum of elementary excitations, determined by the positive
+% Source PDF 178
+\origpage{168}%
+pole of the Green's function, is given by $\varepsilon(p)$, and we recover the result (39.20). We also see that the energy gap $\Delta$ and the modulus of the condensate wave function for the motion of pairs as a whole are proportional to each other.
+
+The expression (41.17) for $G(P)$ is, however, not yet complete, since the manner of passing round the poles has not been defined. That is, the imaginary part of $G$ is not yet determined; it contains the delta function $\delta(\omega \pm \varepsilon)$, and therefore disappears on multiplication by $\omega^2 - \varepsilon^2$ in (41.15).
+
+When $T = 0$, the rule for passing round the poles is established by direct comparison of (41.17) with the expansion (8.7): in terms with positive and negative poles, the variable is to be replaced by $\omega + \ii 0$ and $\omega - \ii 0$ respectively; then (41.17) becomes
+\[\begin{aligned} G(\omega, \mathbf{p}) &= \frac{u_p^2}{\omega - \varepsilon(p) + \ii 0} + \frac{v_p^2}{\omega + \varepsilon(p) - \ii 0} \\ &= \frac{\omega + \eta_p}{(\omega - \varepsilon + \ii 0)(\omega + \varepsilon - \ii 0)}. \end{aligned}\tag{41.18}\]
+Now expressing $F^+$ by means of the second equation (41.14), we find
+\[F^+(\omega, \mathbf{p}) = \frac{-g\mathcal{E}^*}{(\omega - \varepsilon + \ii 0)(\omega + \varepsilon - \ii 0)}.\tag{41.19}\]
+But, by definition,
+\[i\mathcal{E}^* \equiv F^+(X = 0) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} F^+(P) \frac{\dd \omega \dd^3p}{(2\pi)^4}.\tag{41.20}\]
+Substituting (41.19), we integrate with respect to $\omega$ by closing the contour with an infinite semicircle in the upper half-plane, and so express the integral in terms of the residue at the pole $\omega = \varepsilon$. Then, after cancelling $\mathcal{E}^*$, we find equation (39.16) for $\Delta_0$.
+
+When $T \neq 0$, it is somewhat more complicated to determine the imaginary part of the Green's functions. To construct $G(\omega, \mathbf{p})$ with the correct analytical properties with respect to the variable $\omega$, we first write down the retarded function $G^R(\omega, \mathbf{p})$; it must be analytic in the upper half-plane, and is therefore obtained from (41.17) by the substitution $\omega \rightarrow \omega + \ii 0$. The imaginary part of this function is
+\[\operatorname{im} G^R = -\pi[u_p^2\delta(\omega - \varepsilon) + v_p^2\delta(\omega + \varepsilon)].\]
+The imaginary part of the required function $G$ is found from this by means of (36.14), which gives
+\[\begin{aligned} \operatorname{im} G(\omega, \mathbf{p}) &= \tanh(\omega/2T) \operatorname{im} G^R(\omega, \mathbf{p}) \\ &= -(1 - 2n_p)\pi[u_p^2\delta(\omega - \varepsilon) - v_p^2\delta(\omega + \varepsilon)], \end{aligned}\]
+where $n_p$ is the Fermi distribution function (39.14); by using this formula, we change from averaging with respect to a given stationary state of the system
+% Source PDF 179
+\origpage{169}%
+to averaging over the Gibbs distribution. The function $G$ with this imaginary part may be written
+\[G(\omega, \mathbf{p}) = \frac{u_p^2}{\omega - \varepsilon + \ii 0} + \frac{v_p^2}{\omega + \varepsilon - \ii 0} + 2\pi i n_p [u_p^2 \delta(\omega - \varepsilon) - v_p^2 \delta(\omega + \varepsilon)].\tag{41.21}\]
+We now find for the function $F^+(\omega, \mathbf{p})$
+\[F^+(\omega, \mathbf{p}) = [F^+(\omega, \mathbf{p})]_{T=0} - \frac{\ii \pi g \Xi n_p}{\varepsilon} [\delta(\omega - \varepsilon) + \delta(\omega + \varepsilon)],\tag{41.22}\]
+where the first term is the function (41.19), relating to $T = 0$. Substituting this expression in (41.20) and carrying out the integration, we return to equation (39.15) for $\Delta(T)$.
+
+Equations (41.14) can be put in diagram form, similarly to the representation of equations (33.7) for a superfluid Bose system. The functions $G$, $F$ and $F^+$ are represented by the same graphical elements (33.6)---one-way and two-way arrows. The two equations (41.14) are written
+
+A thin arrow corresponds to a factor $iG^{(0)}(P)$, where $G^{(0)}(P)$ is the Green's function of an ideal Fermi gas. The wavy lines entering and leaving a vertex correspond to factors $ig\Xi$ and $-ig\Xi^*$ respectively. Comparing (41.23) and (33.7), we see that these latter factors correspond to the self-energy functions $i\Sigma_{02}$ and $i\Sigma_{20}$ respectively, i.e.~are first approximations to these quantities. The new elements (two-way arrows, wavy lines) are the only special features of the diagram technique for superfluid Fermi systems; unlike the case of Bose systems, ``triple'' vertices do not appear. The diagram technique is therefore much simpler here and closer to the ``ordinary'' kind than for superfluid Bose systems.
+
+\section{Temperature Green's functions in a superfluid Fermi gas}
+
+In \S{}41 we have determined the energy spectrum of a superfluid Fermi gas by using the ordinary time Green functions. However, in order to solve more complex problems (in particular, to investigate the properties of the system in external fields), it is more convenient to use the mathematical formalism of temperature Green's functions (A. A. Abrikosov and L. P. Gor'kov 1958).
+
+The temperature function $\mathcal{Q}_{\alpha\beta}$ is defined by the same formula (37.3) as for a normal Fermi gas. The temperature functions $\mathcal{F}_{\alpha\beta}$ and $\overline{\mathcal{F}}_{\alpha\beta}$ (corresponding
+% Source PDF 180
+\origpage{170}%
+to the time functions $F_{\alpha\beta}$ and $F_{\alpha\beta}^+$) will be defined by the analogous formulae
+\[\left. \begin{aligned} \mathcal{F}_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) &= \sum_m \langle m, N | \hat{w} T_\tau \hat{\Psi}_{\alpha 1}^M \hat{\Psi}_{\beta 2}^M | m, N+2 \rangle, \\ \bar{\mathcal{F}}_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) &= \sum_m \langle m, N+2 | \hat{w} T_\tau \hat{\Psi}_{\alpha 1}^M \hat{\Psi}_{\beta 2}^M | m, N \rangle. \end{aligned} \right\}\tag{42.1}\]
+The spin dependence of these functions is separated (as in (41.6)) in the form of factors $g_{\alpha\beta}$:\fn{The different signs in the definitions of $\mathcal{F}$ and $\bar{\mathcal{F}}$ (in contrast to the same signs in (41.5)) are appropriate because the factor $i$ in (41.3) does not appear in (42.1).}
+\[\mathcal{F}_{\alpha\beta} = g_{\alpha\beta} \mathcal{F}, \quad \bar{\mathcal{F}}_{\alpha\beta} = -g_{\alpha\beta} \bar{\mathcal{F}}.\tag{42.2}\]
+Like $\mathcal{Q}$, the functions $\mathcal{F}$ and $\bar{\mathcal{F}}$ depend only on the difference $\tau = \tau_1 - \tau_2$, and satisfy the relations (37.6) with the upper sign:
+\[\mathcal{F}(\tau) = -\mathcal{F}(\tau + 1/T), \quad \bar{\mathcal{F}}(\tau) = -\bar{\mathcal{F}}(\tau + 1/T).\tag{42.3}\]
+The Fourier series in $\tau$ for these functions therefore contain only odd ``frequencies'' (37.8a): $\zeta_s = (2s+1)\pi T$.
+
+The Matsubara $\psi$ operators for $\tau = 0$ are the same as the Heisenberg operators for $t = 0$:
+\[\hat{\Psi}^M(\tau = 0, \mathbf{r}) = \hat{\Psi}(t = 0, \mathbf{r}).\]
+Comparing the definitions of $\mathcal{F}$, $\bar{\mathcal{F}}$ with those of $F$, $F^+$, we thus find that
+\[\mathcal{F}(0, \mathbf{r}; 0, \mathbf{r}) = \mathcal{E}(\mathbf{r}), \quad \bar{\mathcal{F}}(0, \mathbf{r}; 0, \mathbf{r}) = \mathcal{E}^*(\mathbf{r}),\tag{42.4}\]
+where $\mathcal{E}$ is to be understood as the condensate wave function averaged over the Gibbs distribution, i.e.~expressed in terms of the temperature of the system.
+
+We shall show how the temperature Green's functions may be used to obtain again the energy spectrum of a superfluid Fermi gas at non-zero temperatures.
+
+The equations for the temperature functions $\mathcal{Q}$, $\mathcal{F}$, $\bar{\mathcal{F}}$ are derived in an exactly analogous way to equations (41.12) and (41.13); differentiation with respect to $\tau$ replaces that with respect to $t$, and equations (41.8) and (41.9) are replaced by others which differ by the substitution of $\tau$ for $it$. As in (41.11), we separate from the mean value of the product of four Matsubara $\psi$ operators the terms containing matrix elements for transitions in which the number of particles changes by 2. The resulting equations are
+\[\left. \begin{aligned} \left( -\frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right) \mathcal{Q}(\tau, \mathbf{r}; \tau', \mathbf{r}') + g \mathcal{E} \bar{\mathcal{F}}(\tau, \mathbf{r}; \tau', \mathbf{r}') &= \delta(\tau - \tau') \delta(\mathbf{r} - \mathbf{r}'), \\ \left( \frac{\partial}{\partial \tau} + \frac{\Delta}{2m} + \mu \right) \bar{\mathcal{F}}(\tau, \mathbf{r}; \tau', \mathbf{r}') - g \mathcal{E}^* \mathcal{Q}(\tau, \mathbf{r}; \tau', \mathbf{r}') &= 0. \end{aligned} \right\}\tag{42.5}\]
+After the change to Fourier components, these equations become
+\[\left. \begin{aligned} (i\zeta_s - \eta_p) \mathcal{Q}(\zeta_s, \mathbf{p}) + g \mathcal{E} \bar{\mathcal{F}}(\zeta_s, \mathbf{p}) &= 1, \\ -(i\zeta_s + \eta_p) \bar{\mathcal{F}}(\zeta_s, \mathbf{p}) - g \mathcal{E}^* \mathcal{Q}(\zeta_s, \mathbf{p}) &= 0. \end{aligned} \right\}\tag{42.6}\]
+% Source PDF 181
+\origpage{171}%
+The solutions are
+\[Q(\zeta_s, \mathbf{p}) = -\frac{i\zeta_s + \eta_p}{\zeta_s^2 + \varepsilon^2},\tag{42.7}\]
+\[\bar{\mathcal{F}}(\zeta_s, \mathbf{p}) = g\mathcal{E}^*/(\zeta_s^2 + \varepsilon^2) = F^+(i\zeta_s, \mathbf{p}),\tag{42.8}\]
+where again $\varepsilon^2 = \Delta^2 + \eta_p^2$, $\Delta = g\mathcal{E}$; this solution is uniquely defined, and contains no delta functions, unlike $G$ and $F^+$.
+
+The condition which determines the energy gap in the spectrum is now obtained from the equation
+\[\mathcal{E}^* = \mathcal{F}(\tau = 0, \mathbf{r} = 0) = T \sum_{s=-\infty}^{\infty} \int \bar{\mathcal{F}}(\zeta_s, \mathbf{p}) \frac{\dd^3p}{(2\pi)^3},\]
+or, after the substitution of (42.8),
+\[\frac{gT}{(2\pi)^3} \sum_{s=-\infty}^{\infty} \int \frac{\dd^3p}{\zeta_s^2 + \varepsilon^2(p)} = 1.\tag{42.9}\]
+The summation with respect to $s$ is given by the formula\fn{This may be derived by writing
+\[\begin{aligned} \frac{1}{(2s+1)^2 \pi^2 + a^2} &= \frac{1}{2a} \left[ \frac{1}{a + \ii \pi(2s+1)} + \frac{1}{a - \ii \pi(2s+1)} \right] \\ &= \frac{1}{2a} \int_0^{\infty} e^{-as} [\e^{-\ii \pi(2s+1)x} + \e^{\ii \pi(2s+1)x}] \dd x \end{aligned}\]
+and summing the geometrical progression before integrating.}
+\[\sum_{s=-\infty}^{\infty} [(2s+1)^2 \pi^2 + a^2]^{-1} = \frac{1}{2a} \tanh \frac{1}{2} a\tag{42.10}\]
+and leads to
+\[\frac{1}{2} g \int \frac{1}{\varepsilon} \tanh \frac{\varepsilon}{2T} \frac{\dd^3p}{(2\pi)^3} = 1,\tag{42.11}\]
+in agreement with (39.15).
+
+\section{Superconductivity in metals}
+
+The phenomenon of superconductivity in metals is a superfluidity of the electron Fermi liquid in them, similar to that of the degenerate Fermi gas considered in the preceding sections. Of course, in many important respects the electron liquid and the Fermi gas are quite different physical systems. The basic physical aspects of the energy spectrum are, however, the same for both. Let us examine qualitatively which features of the above model can be applied to electrons in metals, and to what extent.
+
+% Source PDF 182
+\origpage{172}%
+An important property of a metal is the anisotropy of its electron energy spectrum, in contrast to the isotropy of the spectrum for the Fermi gas considered above. This does not, however, prevent the occurrence of the Cooper effect, which depends only on the existence of a sharply defined Fermi surface (of whatever shape) and a finite density for the number of states on that surface. It is also necessary that electrons with opposite momenta and spins should have the same energy, i.e.~should both be on the Fermi surface. This condition automatically follows from symmetry under time reversal. We may say that the electrons are paired in states that are obtained from each other by time reversal.
+
+Next, there is the question of the sign of the interaction of the electrons in a metal. In a very simplified way, we may say that this interaction is made up of the Coulomb repulsion, screened at interatomic distances, and the interaction via the lattice. The latter is describable as resulting from the exchange of virtual phonons, and is attractive (\S{}64). If this interaction preponderates, the metal will be a superconductor at sufficiently low temperatures.
+
+It is important to note that the interaction by phonon exchange involves only electrons in a comparatively thin shell of $\mathbf{p}$-space near the Fermi surface, whose thickness ($\sim \hbar\omega_D$, where $\omega_D$ is the Debye frequency of the crystal) is small in comparison with the electron chemical potential $\mu$. Hence, if we describe the superconductivity by a model of a slightly non-ideal Fermi gas, the cut-off parameter $\bar{\varepsilon}$ in (39.19) is to be taken as
+\[\bar{\varepsilon} \sim \hbar\omega_D\tag{43.1}\]
+instead of $\bar{\varepsilon} \sim \mu$.
+
+As to the assumption regarding the weakness of the interaction, we in fact have for all actual superconductors
+\[T_c \ll \hbar\omega_D \ll \mu.\tag{43.2}\]
+The assumption made in \S{}39, however, embodies something further, namely that the coupling constant $g$ is small, and therefore that the dimensionless exponent in (39.19) is large. In the present case, this condition is expressed as
+\[\log(\hbar\omega_D/T_c) \gg 1;\tag{43.3}\]
+not only the ratio $\hbar\omega_D/T_c$ but also its logarithm must be large. In practice, this condition is considerably less well satisfied.\fn{This, incidentally, eliminates the problem of the divergence of the integral (39.16) for large momenta (cf.~the last footnote to \S{}39).}
+
+When all the actual differences between the electron liquid in a metal and the model of a slightly non-ideal Fermi gas are taken into account, the theory of superconductivity becomes very complicated. It is, however, found that even a simple theory based on this model gives in many respects a good description\fn{The ratio $\hbar\omega_D/T_c$ varies between about 10 for lead and 300 for aluminium and cadmium.}
+
+% Source PDF 183
+\origpage{173}%
+of the properties of superconductors, both qualitatively and quantitatively. As already mentioned, this theory is due to Bardeen, Cooper and Schrieffer; the model of a Fermi gas with weak attraction between the particles is therefore known as the \emph{BCS model}.
+
+\section{The superconductivity current}
+
+The two types of motion in an electrically neutral superfluid (liquid helium) correspond, in a superconducting metal, to two types of electric current that can simultaneously flow in it. The \emph{superconductivity current} transfers no heat and involves no dissipation of energy; it can exist in a system in thermodynamic equilibrium. The \emph{normal current} is associated with the evolution of Joule heat. We shall denote the two current densities by $\mathbf{j}_s$ and $\mathbf{j}_n$; the total current density $\mathbf{j} = \mathbf{j}_s + \mathbf{j}_n$.
+
+Several important conclusions about the properties of the superconductivity current can be drawn regardless of any particular model, simply from the existence of a new macroscopic quantity, the condensate wave function $\mathcal{E}(t, \mathbf{r})$.
+
+As in \S{}26, we use the phase $\Phi$ of this function:
+\[\mathcal{E}(t, \mathbf{r}) = |\mathcal{E}| \e^{\ii \Phi}.\tag{44.1}\]
+Just as, in liquid helium, the gradient of $\Phi$ determines the velocity $\mathbf{v}_s$ of the superfluid flow by (26.12), so in a superconductor the gradient of the phase determines the observable quantity, the superconductivity current density. Because of the anisotropy of the metal, the direction of $\mathbf{j}_s$ does not in general coincide with that of $\nabla\Phi$, and the components of these vectors are related by a tensor of rank two. To avoid inessential complications, however, we shall here consider only a metal crystal having cubic symmetry.
+
+The tensor then reduces to a scalar, and there is simple proportionality between $\mathbf{j}_s$ and $\nabla\Phi$, which may be written
+\[\mathbf{j}_s = (e\hbar/2m)n_s \nabla\Phi.\tag{44.2}\]
+Here, by definition, $e = -|e|$ is the electron charge and $m$ its (actual) mass. The quantity $n_s$ thus defined, a function of temperature, is called the \emph{number density of superconducting electrons}, and acts here as an analogue of the density of the superfluid component in liquid helium. It must be emphasized that this is not the same as the density of the condensate of Cooper pairs, just as in liquid helium $\rho_s$ is not the density of condensate atoms.\fn{The coefficient in (44.2) is written in such a way that in a free superfluid Fermi gas (BCS model) $mn_s$ is equal to $\rho_s$ as calculated in \S{}40. The latter is defined so that the current $\mathbf{j}_s$ must be expressed as $en_s \mathbf{v}_s$, where $\mathbf{v}_s$ is the velocity of superfluid motion. In turn, $\mathbf{v}_s$ is related to the phase gradient by $\mathbf{v}_s = (\hbar/2m) \nabla\Phi$; twice the mass occurs here (instead of $m$ as in (26.12)) because the condensate consists of paired particles.}
+
+% Source PDF 184
+\origpage{174}%
+Formula (44.2), like (26.12) for liquid helium, presupposes that the phase varies sufficiently slowly in space. However, in a Bose liquid $\Phi$ had to vary only slightly over interatomic distances, but the condition here is considerably stronger. The characteristic dimension for a superfluid Fermi liquid is the coherence length $\xi_0 \sim \hbar v_F/\Delta_0$, and the phase $\Phi$ must vary only slightly over this distance, which is large in comparison with interatomic distances. We must emphasize that this is a constant (not temperature-dependent) length parameter $\xi_0$. A rigorous justification of the above condition will be given later (see the end of \S{}51).
+
+The relation between $\mathbf{j}_s$ and $\Phi$ becomes more complicated if the superconductor is in an external magnetic field. We shall consider here the case of a field constant in time. The necessary changes in formula (44.2) can be ascertained from the condition that the theory is gauge-invariant.
+
+This condition states that all observable physical quantities must remain unchanged by a gauge transformation of the vector potential of the magnetic field:
+\[\mathbf{A} \rightarrow \mathbf{A} + \nabla \chi(\mathbf{r}),\tag{44.3}\]
+where $\chi(\mathbf{r})$ is an arbitrary function of the coordinates. The $\psi$ operators are transformed in the same way as the wave functions:
+\[\hat{\Psi} \rightarrow \hat{\Psi} \exp(ie\chi/\hbar c), \quad \hat{\Psi}^+ \rightarrow \hat{\Psi}^+ \exp(-ie\chi/\hbar c),\tag{44.4}\]
+where $e$ is the charge of the particles described by the $\psi$ operator; see \emph{QM}, (111.9).\fn{Since the $\psi$ operators appear in the second-quantized Hamiltonian (7.7) as pairs $\hat{\Psi}(X)$ and $\hat{\Psi}^+(X)$, it is transformed by the changes (44.3), (44.4) in the same way as the ordinary Hamiltonian for a similar transformation of ordinary (not operator) wave functions. A transformation in the form (44.3), (44.4) has in fact already been used in \S{}19.} The Green's functions $G(X, X')$ and $F(X, X')$, as matrix elements of the products $\hat{\Psi}\hat{\Psi}^+$ or $\hat{\Psi}\hat{\Psi}'$, are transformed according to
+\[\begin{aligned} G(X, X') &\rightarrow \exp \left\{ \frac{ie}{\hbar c} [\chi(\mathbf{r}) - \chi(\mathbf{r}')] \right\} G(X, X'), \\ F(X, X') &\rightarrow \exp \left\{ \frac{ie}{\hbar c} [\chi(\mathbf{r}) + \chi(\mathbf{r}')] \right\} F(X, X'). \end{aligned}\tag{44.5}\]
+Here
+\[\Xi = iF(X, X) \rightarrow \exp(2ie\chi/\hbar c) \Xi,\]
+i.e.~the phase of the condensate wave function
+\[\Phi \rightarrow \Phi + (2e/\hbar c) \chi(\mathbf{r}).\tag{44.6}\]
+The relation (44.2) is not invariant under such a phase transformation. To obtain the required invariance, this relation must include a further term containing the vector potential of the magnetic field:
+\[\mathbf{j}_s = \frac{e\hbar}{2m} n_s \left( \nabla \Phi - \frac{2e}{\hbar c} \mathbf{A} \right).\tag{44.7}\]
+% Source PDF 185
+\origpage{175}%
+The doubling of the charge in this term corresponds to the pairing of electrons in the superconductor.
+
+This expression is now sufficient to account for the fundamental macroscopic property of a superconductor; the displacement away from it of a magnetic field (the \emph{Meissner effect}).\fn{See \emph{ECM}, Chapter VI, for the phenomenological electrodynamics of superconductors.}
+
+Let us consider a homogeneous superconductor in a magnetic field that is weak compared with the critical field $H_c$ at which the superconductivity is lost. This condition excludes any significant influence of the magnetic field on the value of $n_s$. Let the body be in a state of thermodynamic equilibrium, so that there is no normal current and $\mathbf{j}_s = \mathbf{j}$.\fn{This will be assumed throughout the rest of Chapter V, and $\mathbf{j}$ will therefore everywhere denote the superconductivity current density.} Taking the curl of both sides of (44.7) and noting that curl $\mathbf{A} = \mathbf{B}$, the magnetic induction in the body, we get the \emph{London equation}
+\[\nabla\times  \mathbf{j} = -(e^2 n_s / mc) \mathbf{B}\tag{44.8}\]
+(F. and H. London 1935).\fn{The derivation of (44.8) given here is due to L. D. Landau (1941).}
+
+This equation is specific to superconductors. We shall also make use of the general Maxwell's equations
+\[\nabla\times  \mathbf{B} = (4\pi/c) \mathbf{j},\tag{44.9}\]
+\[\nabla\cdot \mathbf{B} = 0.\tag{44.10}\]
+Substituting $\mathbf{j}$ from (44.9) in (44.8) and noting that, from (44.10), curl curl $\mathbf{B} = -\Delta \mathbf{B}$, we obtain an equation for the magnetic field in a superconductor:
+\[\Delta \mathbf{B} = \mathbf{B}/\delta^2,\tag{44.11}\]
+where
+\[\delta^2 = mc^2/4\pi e^2 n_s.\tag{44.12}\]
+We can use (44.11) to find the field distribution near the surface (assumed plane) of a superconductor. The surface is taken as the $yz$-plane, with the $x$-axis into the body. In these conditions, the field distribution depends only on one coordinate, $x$, and (44.10) gives $\dd B_x/\dd x = 0$; then, from (44.11), we necessarily have $B_x = 0$. Equation (44.11) now becomes $\dd^2 \mathbf{B}/\dd x^2 = \mathbf{B}/\delta^2$, whence
+\[\mathbf{B}(x) = \mathfrak{H} e^{-x/\delta},\tag{44.13}\]
+where the vector $\mathfrak{H}$ is parallel to the surface.
+
+We see that the magnetic field decreases exponentially into the superconductor, penetrating only to distances $\sim \delta$. This distance is macroscopic, but small compared with the usual dimensions of solid objects ($\delta \sim 10^{-6}$--$10^{-5}$ cm), and
+% Source PDF 186
+\origpage{176}%
+so the field actually penetrates only into a thin surface layer. The distance $\delta$ is called the \emph{London penetration depth} of the field. We must emphasize that it is directly measurable and has an entirely definite meaning, unlike the conventional significance of the parameter $n_s$.
+
+The above derivation requires an important proviso, however. The original formula (44.7) is valid only if all quantities vary sufficiently slowly in space: the characteristic distances over which they vary considerably must be large compared with the coherence length $\xi_0$.\fn{The induction $\mathbf{B}$ itself is the true microscopic strength of the magnetic field, averaged over physically infinitesimal volume elements that are large only in comparison with the lattice constant.} In the present case, this means that we must have
+\[\delta \gg \xi_0.\tag{44.14}\]
+This requirement, of course, does not affect the proof that the field is displaced from the superconductor: to suppose that the field is not displaced would lead to a logical contradiction, since it would then certainly vary slowly and equation (44.11) would be valid, but the specific equation (44.11) and the resulting law of field decay (44.13) are valid only if (44.14) is satisfied.
+
+A superconductor in which the inequality $\delta \gg \xi_0$ is satisfied is called a \emph{London superconductor}; the opposite case, with $\delta \ll \xi_0$, is called the \emph{Pippard case} (the field decay in the superconductor is then of the kind to be discussed in \S{}52). As $T \rightarrow T_c$, the superconducting electron density $n_s \rightarrow 0$, so that $\delta \rightarrow \infty$. Thus we always have the London case sufficiently close to the transition point. As $T \rightarrow 0$, however, the relation between $\delta$ and $\xi_0$ depends on the specific properties of the metal.\fn{The London case occurs at all temperatures, for example, in pure transition metals and in some intermetallic compounds. The Pippard case occurs (far from $T_0$) in pure non-transition metals.}
+
+Lastly, let us consider a further consequence of equation (44.7) that is independent of the relation between $\delta$ and $\xi_0$. As we know from the macroscopic electrodynamics of superconductors, if there is a magnetic flux linking a superconducting torus, it remains constant regardless of any changes in state of the body (if these do not destroy its superconductivity). Here we assume that the torus has a diameter and thickness large compared with the coherence length and the field penetration depth. We shall show that the magnetic flux ``frozen'' in the aperture of the torus can only be an integral multiple of a certain ``flux quantum'' (F. London 1954).
+
+Within the body (beyond the range of penetration of the field) the current density $\mathbf{j} = 0$; the vector potential, however, is not zero, but only its curl, i.e.~the magnetic induction $\mathbf{B}$. We take any closed contour $C$ embracing the aperture of the torus and passing through the torus far from the surface, so that the condition for equation (44.7) is satisfied, namely the slowness of the spatial variation of the phase $\Phi$ and the potential $\mathbf{A}$. The circulation of the vector $\mathbf{A}$
+% Source PDF 187
+\origpage{177}%
+along the contour $C$ is equal to the flux of the magnetic induction through a surface spanning the contour, i.e.~the flux $\phi$ through the aperture of the torus:
+\[\oint \mathbf{A} \cdot \dd \mathbf{l} = \int \nabla\times  \mathbf{A} \cdot \dd \mathbf{f} = \int \mathbf{B} \cdot \dd \mathbf{f} = \phi.\]
+On the other hand, equating (44.7) to zero and integrating it along the contour, we have
+\[\oint \mathbf{A} \cdot \dd \mathbf{l} = \frac{\hbar c}{2e} \oint \nabla \Phi \cdot \dd \mathbf{l} = \frac{\hbar c}{2e} \delta \Phi,\]
+where $\delta \Phi$ is the change of phase of the wave function on passing round the contour. Since this function must be one-valued, it follows that the phase change can only be an integral multiple of $2\pi$. Thus we have the result
+\[\phi = n\phi_0, \quad \phi_0 = \pi\hbar c/|e| = 2 \times 10^{-7} \text{ G} \cdot \text{cm}^2,\tag{44.15}\]
+where $n$ is an integer. The quantity $\phi_0$ is the \emph{quantum of magnetic flux}.
+
+The quantization of the magnetic flux has another aspect: it causes the values of the total current $J$ that can flow along a superconducting ring (in the absence of an external magnetic field) to be discrete. This current $J$ creates a magnetic flux through the ring equal to $LJ/c$, where $L$ is the self-inductance. Equating this to $n\phi_0$, we find as the possible values of the current
+\[J = c\phi_0 n/L = \pi\hbar c^2 n/|e| L.\tag{44.16}\]
+In contrast to the magnetic flux quantum, the ``quantum of total current'', like the self-inductance $L$, depends on the shape and size of the ring.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the magnetic moment of a superconducting sphere with radius $R \ll \delta$ in a magnetic field, in the London case.
+
+\solution When $R \ll \delta$, the magnetic field within the sphere may be regarded as constant and equal to the external field $\Phi$. If the vector potential is taken in the form $\mathbf{A} = \frac{1}{2}\Phi \times \mathbf{r}$, we can put simply
+\[\mathbf{j} = -(n_s e^2/mc) \mathbf{A},\]
+i.e.~take $\Phi = 0$ in (44.7): the boundary condition for the normal component of the current to be zero on the surface of the sphere ($\mathbf{n} \cdot \mathbf{j} = 0$) is then automatically satisfied. The magnetic moment is calculated as the integral
+\[\mathbf{M} = \frac{1}{2c} \int \mathbf{r} \times \mathbf{j} \dd V\]
+over the volume of the sphere, and is
+\[\mathbf{M} = -R^5 \Phi/30\delta^3.\]
+
+% Source PDF 188
+\origpage{178}%
+\section{The Ginzburg--Landau equations}
+
+The complete theory of the behaviour of a superconductor in a magnetic field is very complex. However, the position is considerably simpler in the temperature range near the transition point. Here it is possible to set up a system of relatively simple equations, valid in both weak and strong fields.\fn{The theory given below is due to V. L. Ginzburg and L. D. Landau (1950). It is noteworthy that this theory was constructed phenomenologically, before the microscopic theory of superconductivity.}
+
+In the general Landau theory of phase transitions of the second kind, the difference between the ``unsymmetrical'' and the ``symmetrical'' phase is described by the order parameter, which is zero at the transition point (see Part 1, \S{}142). For a superconducting phase, the natural order parameter is the condensate wave function $\Xi$. To avoid complications that are in principle unnecessary, we shall assume that the metal crystal has cubic symmetry; as already mentioned in \S{}44, the superconducting state is then characterized by a scalar quantity $n_s$, the superconducting electron density. A more convenient choice as the order parameter in this case is a quantity $\psi$ that is proportional to $\Xi$ but is normalized by the condition $|\psi|^2 = \frac{1}{2}n_s$. The phase of $\psi$ is the same as that of $\Xi$:
+\[\psi = \sqrt{(\frac{1}{2}n_s)} \e^{\ii \phi}.\tag{45.1}\]
+The superconductivity current density (44.2), expressed in terms of $\psi$, is
+\[j_s = \frac{e\hbar}{m} |\psi|^2 \nabla \Phi = -\frac{ie\hbar}{2m} (\psi^* \nabla \psi - \psi \nabla \psi^*).\tag{45.2}\]
+The starting-point of the theory is the expression for the free energy of the superconductor as a functional of $\psi(\mathbf{r})$. In accordance with the general ideas of the Landau theory, this is found by expanding the free energy density in powers of the small (near the transition point) order parameter $\psi$ and its derivatives with respect to the coordinates. As a first step, let us consider a superconductor in the absence of a magnetic field.
+
+In accordance with its significance as a quantity proportional to the Green's function $F(X, X) \equiv -i\Xi(X)$, the order parameter $\psi$ is not unique: since $F(X, X)$ is constructed from two operators $\hat{\mathcal{U}}$, an arbitrary change of phase of these operators, $\hat{\mathcal{U}} \rightarrow \hat{\mathcal{U}}\e^{\ii \alpha/2}$, causes a change of phase of the function $F$ by $\alpha$. Physical quantities, of course, must not be affected by this arbitrariness, i.e.~must be invariant under a transformation of the complex order parameter $\psi \rightarrow \psi \e^{\ii \alpha}$. This excludes odd powers of $\psi$ in the expansion of the free energy.
+
+The specific form of this expansion is established by the same considerations as in the general theory of phase transitions of the second kind (see Part 1, \S{}146). Without repeating the arguments, we can write down the following ex%
+% Source PDF 189
+\origpage{179}%
+pansion of the total free energy of a superconducting body:\fn{We shall only mention again that this form of the gradient term depends on the assumption that the crystal has cubic symmetry. With lower symmetry, it would have a more general quadratic dependence on the derivatives $\partial\psi/\partial x_i$.}
+\[F = F_n + \int \left\{ \frac{\hbar^2}{4m} |\nabla \psi|^2 + a |\psi|^2 + \frac{1}{2} b |\psi|^4 \right\} \dd V.\tag{45.3}\]
+Here $F_n$ is the free energy in the normal state (i.e.~for $\psi = 0$); $b$ is a positive coefficient depending only on the density of the substance (not on the temperature); $a$ is a function of the temperature given by
+\[a = \alpha(T - T_c),\tag{45.4}\]
+and is zero at the transition point; the coefficient $\alpha > 0$, in accordance with the fact that the superconducting phase corresponds to the range $T < T_c$; the coefficient of $|\nabla \psi|^2$ in (45.3) is chosen so that the expression (45.2) is obtained for the current (see below).\fn{This choice (including the identification of $m$ with the actual mass of the electron) has, of course, no deep significance, and is conventional to the same extent as the definition of $n$, in (44.2).} The fact that (45.3) contains only the first derivatives of $\psi$ is the result of assuming sufficient slowness of spatial variation of $\psi$.
+
+In a homogeneous superconductor, with no external field, the parameter $\psi$ is independent of the coordinates. Then the expression (45.3) reduces to
+\[F = F_n + aV |\psi|^2 + \frac{1}{2} bV |\psi|^4.\tag{45.5}\]
+The equilibrium value of $|\psi|^2$ (for $T < T_c$) is determined by the condition for this expression to be a minimum:
+\[|\psi|^2 = -a/b = \alpha(T_c - T) b;\tag{45.6}\]
+the superconducting electron density, as a function of temperature, decreases linearly to zero at the transition point.
+
+Substituting (45.6) back into (45.5), we find the difference in the free energies of the superconducting and normal states:
+\[F_s - F_n = -V(\alpha^2/2b)(T_c - T)^2.\tag{45.7}\]
+From this, by differentiating with respect to the temperature, we can find the difference in the entropies, and then the discontinuity in the specific heat at the transition point:\fn{Comparison of (45.6) and (45.8) for $|\psi|^2 = \rho_s/2m$ and for the discontinuity in the specific heat with (40.16) and (40.11) for the same quantities in the BCS model gives the values of the coefficients $\alpha$ and $b$ in that model (L. P. Gor'kov 1959):
+\[\alpha = 6\pi^2 T_c / 7\zeta(3) \mu = 7.04 T_c / \mu, \quad b = \alpha T_c / n;\]
+here we have used the relation between the particle number density $n = \rho/m$, the chemical potential $\mu$ (at $T = 0$) and the limiting momentum for an ideal gas:
+\[n = p_p^3 / 3\pi^2 \hbar^3, \quad \mu = p_p^2 / 2m.\]}
+\[C_s - C_n = V\alpha^2 T_c / b.\tag{45.8}\]
+% Source PDF 190
+\origpage{180}%
+Near the transition point, the difference (45.7) is a small addition to the free energy. According to the theorem of small increments (Part 1, \S{}15), the same quantity, expressed as a function of temperature and pressure, instead of temperature and volume, gives the difference in the thermodynamic potentials, $\Phi_s - \Phi_n$. On the other hand, according to a general formula in the thermodynamics of superconductors (see \emph{ECM}, (43.7)), this difference is $-VH_c^2/8\pi$, where $H_c$ is the critical field which destroys the superconductivity. Thus we find for this field the following temperature dependence near the transition point:\fn{In the BCS model,
+\[H_c = 2.44 (mp_F/\hbar^3)^{1/2} (T_c - T) \quad \text{as} \quad T \rightarrow T_c.\]
+In the same model at $T = 0$,
+\[H_c = 0.99T_c (mp_F/\hbar^3)^{1/2},\]
+as is found by equating $-VH_c^2/8\pi$ to the energy difference (40.9).}
+\[H_c = (4\pi a^2/b)^{1/2} = (4\pi\alpha^2/b)^{1/2}(T_c - T).\tag{45.9}\]
+When a magnetic field is present, the expression (45.3) for the free energy has to be modified in two ways. Firstly, the magnetic field energy density $B^2/8\pi$ (where $\mathbf{B} = \nabla\times  \mathbf{A}$ is the magnetic induction in the body) has to be added to the integrand. Secondly, the gradient term has to be changed so as to satisfy the requirement of gauge invariance. In the previous section it has been shown that this condition makes it necessary to replace the gradient $\nabla\Phi$ of the condensate wave function phase by $\nabla\Phi - 2e\mathbf{A}/\hbar c$. In the present case, this means making the substitution
+\[\nabla\psi = \e^{\ii \Phi} \nabla|\psi| + \ii \psi \nabla\Phi \rightarrow \nabla\psi - (2ie/\hbar c) \mathbf{A}\psi.\]
+Thus we have the following basic equation:
+\[F = F_{n0} + \int \left\{ \frac{\mathbf{B}^2}{8\pi} + \frac{\hbar^2}{4m} \left| \left( \nabla - \frac{2ie}{\hbar c} \mathbf{A} \right) \psi \right|^2 + a|\psi|^2 + \frac{1}{2}b|\psi|^4 \right\} \dd V,\tag{45.10}\]
+where $F_{n0}$ is the free energy of the body in the normal state in the absence of the magnetic field. It must be emphasized that the coefficient $2ie/\hbar c$ in this expression is not arbitrary (in contrast to the above-mentioned conventional choice of the coefficient $\hbar^2/4m$). The doubling of the electron charge is due to the Cooper effect (L. P. Gor'kov 1959); this coefficient could not, of course, be found by purely phenomenological means.
+
+The differential equations which determine the distribution of the wave function $\psi$ and the magnetic field in a superconductor are now found by minimizing the free energy as a functional of the three independent functions $\psi$, $\psi^*$ and $\mathbf{A}$.
+
+The complex quantity $\psi$ is a set of two real quantities, so that $\psi$ and $\psi^*$ must be regarded as independent functions in the variation. Varying the integral
+% Source PDF 191
+\origpage{181}%
+with respect to $\psi^*$ and integrating by parts in the integral of the term $(\nabla\psi - 2ieA/\hbar c) \nabla \delta \psi^*$, we find
+\[\begin{aligned} \delta F = & \int \left\{ -\frac{\hbar^2}{4m} \left( \nabla - \frac{2ie}{\hbar c} \mathbf{A} \right)^2 \psi + \alpha \psi + b |\psi|^2 \psi \right\} \delta \psi^* \dd V \\ & + \frac{\hbar^2}{4m} \oint \left( \nabla \psi - \frac{2ie}{\hbar c} \mathbf{A} \psi \right) \delta \psi^* \dd f; \end{aligned}\tag{45.11}\]
+the second integral is taken over the surface of the body. Putting $\delta F = 0$, we obtain as the condition for the volume integral to be zero for arbitrary $\delta \psi^*$
+\[\frac{1}{4m} \left( -\ii \hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi + \alpha \psi + b |\psi|^2 \psi = 0;\tag{45.12}\]
+varying the integral with respect to $\psi$ gives the complex conjugate equation, and therefore nothing new.
+
+Similarly, varying the integral with respect to $\mathbf{A}$ gives Maxwell's equation
+\[\nabla\times  \mathbf{B} = (4\pi/c) \mathbf{j},\tag{45.13}\]
+and the current density is
+\[\mathbf{j} = -\frac{ie\hbar}{2m} (\psi^* \nabla \psi - \psi \nabla \psi^*) - \frac{2e^2}{mc} |\psi|^2 \mathbf{A},\tag{45.14}\]
+which agrees with (44.7); we have written $\mathbf{j}$ for $\mathbf{j}_*$, since in thermodynamic equilibrium there is no normal current. From (45.13) we have the equation of continuity $\nabla\cdot \mathbf{j} = 0$, which may also be obtained by direct differentiation of (45.14), using (45.12).
+
+Equations (45.12)--(45.14) form the complete set of \emph{Ginzburg-Landau equations}.
+
+The boundary conditions on these equations are found from the condition that the surface integrals in the variation $\delta F$ are zero. Thus we get from (45.11) the boundary condition
+\[\mathbf{n} \cdot \left( -\ii \hbar \nabla \psi - \frac{2e}{c} \mathbf{A} \psi \right) = 0,\tag{45.15}\]
+where $\mathbf{n}$ is the normal vector at the surface of the body. As a result of this condition, the normal component of the current (45.14) is also zero, as it should be: $\mathbf{n} \cdot \mathbf{j} = 0$.\fn{With the boundary condition (45.15), $\psi$ itself is not zero, as the wave function apparently ought to be at the boundary of the body. This is because $\psi$ actually falls to zero only at distances $\sim \xi_0$ from the surface, but such distances are regarded as negligible in the Ginzburg-Landau theory.
+The condition (45.15) has been derived here essentially for a superconductor-vacuum boundary. It remains valid for a boundary with an insulator, but it is not correct for an inter-}
+
+% Source PDF 192
+\origpage{182}%
+The boundary conditions for the field are as follows. From equation (45.13), since $\mathbf{j}$ is finite in all space (up to the surface of the body), the tangential component $\mathbf{B}_r$ of the induction is continuous. The equation $\nabla\cdot \mathbf{B} = 0$ shows that the normal component $B_n$ of the induction is continuous. Thus the boundary conditions require the continuity of the whole vector $\mathbf{B}$.
+
+In a weak magnetic field, we can neglect the influence of the field on $|\psi|^2$, and take the latter to have the value (45.6) at all points in the body. Then the substitution of (45.14) in (45.13), followed by taking the curl of both sides, gives the London equation (44.11), with penetration depth
+\[\delta = \left[ \frac{mc^2 b}{8\pi e^2 |a|} \right]^{1/2} = \left[ \frac{mc^2 b}{8\pi e^2 \alpha (T_c - T)} \right]^{1/2}.\tag{45.16}\]
+The Ginzburg-Landau equations contain another characteristic length besides this: the correlation radius of the fluctuations of the order parameter $\psi$ (in the absence of the field), which we denote by $\xi(T)$. From the formulae of fluctuation theory (see Part 1, \S{}146), this radius is expressed in terms of the coefficients in the free energy (45.3) by
+\[\begin{aligned} \xi(T) &= \hbar/2(m|a|)^{1/2} \\ &= \hbar/2(m\alpha)^{1/2} (T_c - T)^{1/2}. \end{aligned}\tag{45.17}\]
+The characteristic lengths (45.16) and (45.17) determine the order of magnitude of the distances over which there is a significant change in the order parameter $\psi$ and the magnetic field, as described by the Ginzburg-Landau equations. The length $\delta$ is in general characteristic of the magnetic field, and $\xi(T)$ of the distribution of $\psi$. Both these lengths must be large in comparison with the ``dimensions of the pair'' $\xi_0$, in order to satisfy the assumption that all quantities vary sufficiently slowly in space. Since both lengths increase as the transition point is approached (in proportion to $(T_c - T)^{-1/2}$), this condition is in general satisfied near the transition point (see below).
+
+In the theory given here, the \emph{Ginzburg-Landau parameter} is important; it is defined as the constant (temperature-independent) ratio of the two lengths:
+\[\kappa = \delta(T)/\xi(T) = mcb^{1/2}/(2\pi)^{1/2}|e|\hbar.\tag{45.18}\]
+face between different metals (one superconducting, the other normal), since it does not take into account the partial penetration of superconducting electrons into the normal metal. In this case, (45.15) is replaced by a more general condition compatible with $\mathbf{n} \cdot \mathbf{j} = 0$:
+\[\mathbf{n} \cdot \left( -\ii \hbar \nabla \psi - \frac{2e}{c} \mathbf{A} \psi \right) = \ii \psi/\lambda,\tag{45.15a}\]
+where $\lambda$ is a real constant (with the dimensions of length); however, an estimate of this constant would need a more detailed microscopic investigation.
+
+% Source PDF 193
+\origpage{183}%
+In order of magnitude, $\varkappa \sim \delta_0/\xi_0$, where $\xi_0$ is the coherence length (39.21), and $\delta_0$ is the London penetration depth at absolute zero. There is also a formula
+\[\varkappa = 2\sqrt{2(|e|/\hbar c)} H_c(T) \delta^2(T),\tag{45.19}\]
+obtained from (45.9) and (45.16), expressing $\varkappa$ directly in terms of observable quantities.
+
+Having established the form of the equations, let us now consider their range of applicability.
+
+At low temperatures, this range is in any case limited by the condition $T_c - T \ll T_c$, enabling the order parameter to be regarded as small, which is thus fundamental to the expansion that has been obtained for the free energy. The same condition ensures that $\xi(T) \gg \xi_0$, but it is not strong enough to ensure that $\delta(T) \gg \xi_0$ in superconductors for which the parameter $\varkappa$ is small;\fn{As examples, the values of $\varkappa$ for some pure metals are: aluminium 0.01, tin 0.13, mercury 0.16, lead 0.23.} in such cases, the inequality $\delta \gg \xi_0$ gives the condition
+\[T_c - T \ll \varkappa^2 T_c.\tag{45.20}\]
+As $T \rightarrow T_c$, the validity of the equations is limited only by the general condition for the validity of the Landau theory of phase transitions, relating to the occurrence of fluctuations in the order parameter. In the present case, however, this condition is extremely weak: it is expressed in terms of the coefficients in the expansion (45.3) by the inequality
+\[T_c - T \gg b^2 T_c^2 / \alpha(\hbar^2/m)^3\]
+(see Part 1, (146.15)). For instance, an estimate of the expression on the right, using the values of $b$ and $\alpha$ in the BCS model, gives
+\[(T_c - T)/T_c \gg (T_c/\mu)^4.\tag{45.21}\]
+Since the ratio $T_c/\mu \sim 10^{-3} - 10^{-4}$ is very small, we can regard this condition as satisfied almost up to the transition point itself. The fluctuation region for the transition of the second kind between the superconducting and normal phases practically disappears.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the critical magnetic field (parallel to the film plane) which destroys the superconductivity for a plane film with thickness $d \ll \xi$, $\delta$ (V. L. Ginzburg and L. D. Landau 1950).\fn{See \S{}47 for the corresponding problem of a small sphere.}
+
+\solution We take the median plane of the film as the $xz$-plane, with the $x$-axis in the direction of the field. In equation (45.13) for the field $B \equiv B_z(y)$ (which varies along the $y$-axis normal to the film), we can take $\varphi = \text{constant}$. Then the first term in the expression (45.14) for
+% Source PDF 194
+\origpage{184}%
+the current is zero, and taking the curl of (45.13) gives $B'' = \theta^2 B/\delta^2$, where $\theta = \psi/\psi_0$, $\psi_0^2 = |a|/b$. The solution of this equation, symmetrical in $y$, is
+\[B(y) = \frac{\psi}{\cosh(\dd \theta/2\omega)} \approx \frac{\psi}{\psi} \left[ 1 + \frac{y^2 - (\frac{1}{2}d)^2}{2\delta^2} - \theta^2 \right],\]
+where $\psi$ is the external field. This corresponds to the current distribution
+\[j = j_z = -cB'/4\pi \approx -c\theta^2 \frac{\psi}{\psi} y/4\pi\delta^2.\]
+In equation (45.12), however, we cannot completely neglect the dependence of $\psi$ on $y$: the small derivative $\partial^2\psi/\partial y^2$ is here multiplied by $\hbar^2/m|a| \sim \xi^2$, and thus acquires the large (from the condition $d \ll \xi$) coefficient $(\xi/d)^2$. We can neglect the potential $A = A_s(y)$ in this equation, which here leads to terms of a higher order of smallness in $d/\xi$. In order to avoid the need to consider the dependence of $\psi$ on $y$, we average equation (45.12) over the film thickness; the derivatives with respect to $y$ then disappear, because of the boundary condition $\partial\psi/\partial y = 0$ at the surface of the film. Noting also that
+\[-\frac{\partial^2\psi}{\partial z^2} \approx \left( \frac{mj}{|e|\hbar|\psi|^2} \right)^2 \psi\]
+because of the $z$-dependence of the phase of $\psi$ (and the relation between its gradient and the current), we find, after cancelling $\psi$,
+\[\frac{m\bar{j}^2}{4e^2|\psi|^4} - |a| + b|\psi|^2 = 0,\]
+where
+\[\bar{j}^2 = \frac{1}{d} \int_{-d/2}^{d/2} j^2 \dd y = \frac{c^2 \dd^2 \theta^4 \psi^2}{3(8\pi)^2 \delta^4}.\]
+Using also (45.9) and (45.16), we arrive at the equation
+\[\frac{1}{24} \int \left( \frac{\psi d}{H_s \delta} \right)^2 = 1 - \frac{|\psi|^2}{\psi_0^2},\]
+which determines $\psi$ for a film in a magnetic field. The critical field $H_c'$ for the film is that for which $\psi = 0$. It is related to the critical field $H_s$ for a bulk superconductor by
+\[H_c' = \sqrt{(24)} H_s \delta/d.\]
+In the conditions considered, the removal of superconductivity by the field takes place through a phase transition of the second kind: $\psi$ tends to zero continuously as $\psi$ increases. This is entirely reasonable, since for $d \ll \delta$ the field actually penetrates into the superconducting film and there is no cause for a transition of the first kind, which would consist in a sudden penetration of the field into the body.
+
+\section{Surface tension at the boundary of superconducting and normal phases}
+
+The Ginzburg-Landau equations allow, in particular, the calculation of the surface tension at the boundary of superconducting ($s$) and normal ($n$) phases (in the same sample) in terms of bulk characteristics of the material (V. L. Ginzburg and L. D. Landau 1950). Such boundaries exist in metallic samples that are in the ``intermediate'' state in a magnetic field. Since the only difference between the two phases is that $\psi$ is zero in one but not in the other, the transition
+% Source PDF 195
+\origpage{185}%
+between them is continuous over a certain layer and is described by the Ginzburg-Landau equations with boundary conditions established only at large distances on either side of this layer.
+
+Let us consider a plane interface between $n$ and $s$ phases in a metal, taking the interface as the $yz$-plane and the $x$-axis into the $s$ phase; the distribution of all quantities in both phases depends only on the coordinate $x$. The vector potential of the field, the choice of which is not yet uniquely specified, will now be subjected to the gauge in which $\nabla\cdot \mathbf{A} = 0$; in the present problem this gives $\dd A_x/\dd x = 0$, whence we see that it is possible to take $A_x = 0$. It is evident from symmetry that the vector $\mathbf{A}$ is everywhere in one plane; let this be the $xy$-plane, so that $A_y \equiv A$; then the induction vector is in the $xz$-plane, with
+\[B \equiv B_z = A'\tag{46.1}\]
+(the prime denoting differentiation with respect to $x$).
+
+Next, we rewrite (45.13) in the form usual in macroscopic electrodynamics, curl $\mathbf{H} = 0$, with the field strength $\mathbf{H}$ given by\fn{To avoid misunderstanding, we may mention that the comment in \emph{ECM} \S{}41 about the unsuitability of using $\mathbf{H}$ referred to the electrodynamics of superconductors, where the range of penetration of the magnetic field was regarded as infinitesimally short. The Ginzburg-Landau equations, however, are applied to the structure of precisely this region.}
+\[\mathbf{H} = \mathbf{B} - 4\pi\mathbf{M}, \quad c \nabla\times  \mathbf{M} = \mathbf{j}.\]
+From this equation, it follows in the present case that $H = \text{constant}$. Far from the interface, within the normal phase, the induction and the field are the same and equal to the critical field: $B = H = H_c$ (we neglect the magnetic susceptibility of the normal phase). Hence $H \equiv H_z = H_c$ in all space.
+
+Neglecting the change in the density of the material in the superconducting phase transition, we shall regard the density (and the temperature) as constant throughout the body.\fn{Strictly speaking, in phase equilibrium the chemical potential, not the density, is constant throughout the system. When taking account of the change in the density it would therefore be necessary to consider the thermodynamic potential $\Omega$, not the free energy.} Let $f$ denote the free energy per unit volume (in contrast to $F$, the free energy of the whole body). At constant temperature and density, and with surface effects neglected, the differential $\dd f$ is
+\[\dd f = \mathbf{H} \cdot \dd \mathbf{B}/4\pi;\tag{46.2}\]
+cf.~\emph{ECM}, \S{}30. Hence we see that the additional requirement of constant $\mathbf{B}$ would lead in these conditions to constancy of
+\[\tilde{f} = f - \mathbf{H} \cdot \mathbf{B}/4\pi.\tag{46.3}\]
+Thus the whole contribution to the integral $\tilde{F} = \int f \dd V$ from the variable part of $\tilde{F}$ is due only to the presence of the interface. Taking this contribution per
+% Source PDF 196
+\origpage{186}%
+unit area of the interface, we can therefore calculate the surface tension coefficient as the integral
+\[\alpha_{ns} = \int_{-\infty}^{\infty} (\tilde{f} - \tilde{f}_n) \dd x,\tag{46.4}\]
+where the constant $\tilde{f}_n$ is the value of $\tilde{f}$ far from the interface, for example within the normal phase.
+
+For the normal phase, the free energy $f_n = f_{n0} + B^2/8\pi = f_{n0} + H_c^2/8\pi$, so that
+\[\begin{aligned} \tilde{f}_n &= f_n - H_c^2/4\pi \\ &= f_{n0} - H_c^2/8\pi \\ &= f_{n0} - a^2/2b, \end{aligned}\]
+where the last expression is found by means of (45.9). The quantity $\tilde{f}$ at any point is expressed in terms of the free energy density $f$ by
+\[\tilde{f} = f - H_c B/4\pi.\]
+Now, using (45.10), we reach the following formula for the surface tension:
+\[\alpha_{ns} = \int_{-\infty}^{\infty} \left\{ \frac{B^2}{8\pi} + \frac{\hbar^2}{4m} \left( |\psi'|^2 + \frac{4e^2}{\hbar^2 c^2} A^2 |\psi|^2 + a |\psi|^2 \right) + \frac{1}{2} b |\psi|^4 - \frac{H_c B \pi a^2}{4\pi} + \frac{a^2}{2b} \right\} \dd x.\tag{46.5}\]
+The integrand vanishes, as it should, both within the normal phase ($x \rightarrow -\infty$), where $\psi = 0$ and $B = H_c$, and within the superconducting phase ($x \rightarrow \infty$), where $|\psi|^2 = -a/b$, $B = 0$.
+
+It should be noted that, in the integrand of (46.5), the term $\ii \mathbf{A} \cdot \nabla \psi$ does not appear, since $A_x = 0$. The corresponding term also does not appear in (45.12), and so the equation remaining has real coefficients; its solution may therefore be taken real, as will be assumed below. The first term in the current density (45.14) disappears, leaving
+\[\mathbf{j} = -(2e^2/mc) \psi^2 \mathbf{A}.\tag{46.6}\]
+We shall use instead of the variable $x$ and the functions $A(x)$ and $\psi(x)$ the dimensionless quantities
+\[\bar{x} = x/\delta, \quad \bar{\psi} = \psi \sqrt{(b/|a|)}, \quad \bar{A} = A/H_c \delta, \quad \bar{B} = \dd \bar{A}/\dd \bar{x} = B/H_c.\tag{46.7}\]
+In the rest of this section, only these quantities will be used, and the bars over the letters will be omitted, for brevity. In these variables, equation (45.12) becomes
+\[\psi'' = \kappa^2 [(\frac{1}{2} A^2 - 1) \psi + \psi^3].\tag{46.8}\]
+% Source PDF 197
+\origpage{187}%
+Equation (45.13) with $j$ from (46.6) is
+\[A'' = A\psi^2.\tag{46.9}\]
+The boundary conditions on these equations in the problem considered (corresponding to the $n$ and $s$ phases as $x \rightarrow -\infty$ and $x \rightarrow \infty$) are
+\[\left. \begin{aligned} \psi = 0, \quad B = A' = 1 & \text{ at } x = -\infty, \\ \psi = 1, \quad A' = 0 & \text{ at } x = \infty. \end{aligned} \right\}\tag{46.10}\]
+It is easily verified that equations (46.8), (46.9) have the first integral
+\[(2/x^2)\psi^{\prime 2} + (2-A^2)\psi^2 - \psi^4 + A^{\prime 2} = \text{constant} = 1,\tag{46.11}\]
+the value of the constant being determined from the boundary conditions.\fn{From the conditions (46.10) it necessarily follows that $\psi' = 0$ at $x = \pm\infty$, and from the same conditions and (46.9), that $A'' = 0$ and $A = 0$ at $x = \infty$; the definite value of $A(\infty)$ is the result of taking $\psi$ real.}
+
+Lastly, the expression (46.5) becomes
+\[\begin{aligned} \alpha_{ns} &= \frac{\delta H_c^2}{8\pi} \int_{-\infty}^{\infty} \left[ \frac{2}{x^2} \psi^{\prime 2} + (A^2 - 2) \psi^2 + \psi^4 + (A' - 1)^2 \right] \dd x \\ &= \frac{\delta H_c^2}{4\pi} \int_{-\infty}^{\infty} \left[ \frac{2}{x^2} \psi^{\prime 2} + A'(A' - 1) \right] \dd x, \end{aligned}\tag{46.12}\]
+with the second equation obtained by taking $\psi^4$ from (46.11).
+
+Let us now examine the above equations, and take first the case $\kappa \ll 1$ (which usually occurs in superconducting pure metals). This inequality signifies that $\delta(T) \ll \xi(T)$, i.e.~the magnetic field varies considerably over a distance small compared with the characteristic distance of variation of the function $\psi(x)$.
+
+Figure 6 shows diagrammatically the distribution pattern for the field and $\psi$ in this case. Where the field is large we have $\psi \approx 0$; then the field falls abruptly and $\psi(x)$ begins to change slowly (over distances $\sim 1/\kappa$) in the absence of the field. Putting $A = 0$ in (46.11), we find the equation
+\[\psi' = \frac{\kappa}{\sqrt{2}} (1 - \psi^2),\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig006}
+  \caption{}\label{fig:6}
+\end{figure}
+
+% Source PDF 198
+\origpage{188}%
+which is to be solved with the condition $\psi = 0$ at $x = 0$, taken somewhere in the region of decreasing field. This solution is
+\[\psi = \tanh \kappa x / \sqrt{2},\tag{46.13}\]
+and a calculation of the integral (46.12) with this function (and $A = 0$) gives
+\[\alpha_{ns} = \frac{H_c^2 \delta}{3\sqrt{2\pi\kappa}} = \frac{H_c^2}{8\pi} \cdot \frac{1.9\delta}{\kappa}.\tag{46.14}\]
+The error in this value is due to neglecting here the contribution to the integral from the region where the field decreases. To estimate the width $\delta_1$ of this region,\fn{We must emphasize that $\delta_1$ is not the same as the field penetration depth in a superconductor adjoining a vacuum. In the latter case, $\psi \sim 1$ in the field penetration region, whereas in penetration from the $n$ phase the field decreases in a region where $\psi$ is small.} we note, first, that $1/\delta_1^2 \sim \psi^2$ from (46.9); second, that formula (46.13) must remain valid in order of magnitude even at the boundary of the region $x \sim \delta_1$, whence $\psi \sim \kappa \delta_1$. From these two relations we find $\delta_1 \sim 1/\sqrt{\kappa}$. The contribution to the surface tension from this region is $\sim H_c^2 \delta / \sqrt{\kappa}$, i.e.~is small in comparison with (46.14) only in the ratio $\sim \sqrt{\kappa}$ (so that the accuracy of (46.14) is fairly low).
+
+When the parameter $\kappa$ increases, the surface tension coefficient passes through zero and becomes negative. This is evident from the fact that the inequality $\alpha_{ns} < 0$ is always satisfied for sufficiently large $\kappa$: the characteristic distances of variation of $\psi(x)$ in this problem cannot be less than those for $A(x)$, since any change in $A$ causes a change in $\psi$; hence, for large $\kappa$, the term $\psi^{\prime 2} / \kappa^2$ in the integrand in (46.12) may be neglected, and the integrand is negative since $0 < A' < 1$ (i.e.~$0 < B < H_c$ in ordinary units). We shall show that $\alpha_{ns}$ is zero at
+\[\kappa = 1/\sqrt{2}.\tag{46.15}\]
+To do so, we rewrite the expression for $\alpha_{ns}$ as
+\[\alpha_{ns} = \frac{H_c^2 \delta}{8\pi} \int_{-\infty}^{\infty} [(A' - 1)^2 - \psi^4] \dd x,\tag{46.16}\]
+which is obtained from the first integral (46.12) by integrating the term $\psi^{\prime 2}$ by parts and then substituting $\psi''$ from (46.8). The integral is certainly zero if the integrand is identically zero, i.e.~if
+\[A' - 1 = -\psi^2;\tag{46.17}\]
+the opposite sign cannot occur, since the field $B = A'$ must decrease with increasing $x$. Eliminating $\psi$ from (46.17) and (46.9), we find
+\[A'' = A(1 - A'),\tag{46.18}\]
+% Source PDF 199
+\origpage{189}%
+the solution of which (with the boundary conditions $A' = 1$ at $x = -\infty$ and $A = 0$ at $x = \infty$) determines the field distribution; by virtue of (46.17), the boundary conditions (46.10) for $\psi$ are then satisfied automatically. We need not actually solve (46.18), but simply verify that for $\kappa^2 = \frac{1}{2}$ the equation (46.8), which has not yet been used, or equivalently its first integral (46.11), must necessarily be satisfied. Substituting (46.17) in (46.9), we obtain $\psi' = -\frac{1}{2}A\psi$; this value of $\psi'$, with $A'$ from (46.17), in fact satisfies equation (46.11) identically with $\kappa^2 = \frac{1}{2}$.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+For a superconductor with $\kappa \ll 1$, find the first field correction to the penetration depth in weak fields.
+
+\solution We take the surface of the superconductor as the $yz$-plane, with the $z$-axis in the direction of the external field $\hat{\phi}$, and the $x$-axis into the body. The distribution of the field and $\psi$ in the superconductor is given by equations (46.8), (46.9), which are to be solved with the boundary conditions
+\[\begin{aligned}\psi' &= 0, \quad B = A' = \hat{\phi} \quad \text{at } x = 0, \\ \psi' &= 1, \quad A = 0 \quad \text{at } x = \infty;\end{aligned}\]
+the first of these is (45.15). We seek the solution in the form
+\[\psi = 1 + \psi_1(x), \quad A_1 = -\hat{\phi} e^{-x} + A_1(x),\]
+where $\psi_1$ and $A_1$ are small corrections to the solution at $\kappa = 0$, which corresponds to the London decay of the field (44.13). The correction $\psi_1$ is given by the equation
+\[\psi_1'' = 2\kappa^2\psi_1 + \frac{1}{2}\kappa^2\hat{\phi}^2 e^{-2x},\]
+whence, with the boundary conditions,
+\[\psi_1 = \frac{1}{8} \kappa^2 \hat{\phi}^2 e^{-2x} - \frac{1}{4\sqrt{2}} \kappa \hat{\phi}^2 e^{-\sqrt{2\kappa x}}.\tag{1}\]
+For $A_1$ we can now write the equation
+\[A_1'' = A_1 - 2\hat{\phi} e^{-x}\psi_1,\]
+and substitute for $\psi_1$ only the second term in (1), which is of the first order in $\kappa$. Using the boundary condition ($A_1' = 0$ when $\kappa = 0$) and neglecting where possible the higher-order terms with respect to $\kappa$ in the coefficients, we find
+\[A_1 = -\frac{1}{8} \hat{\phi}^3 [(1 + \sqrt{2\kappa}) e^{-x} - e^{-(1+\sqrt{2\kappa})x}].\tag{2}\]
+This gives the corrections to the field decay within the superconductor. The effective penetration depth $\delta_{ett}$ is, by definition, such that
+\[\hat{\phi} \delta_{ett} = \int_0^\infty B(x) \dd x = -A(0) = \hat{\phi} - A_1(0).\]
+Returning to ordinary units, we find from (2)
+\[\delta_{ett} = \delta \left[ 1 + \frac{\kappa}{4\sqrt{2}} \left( \frac{\hat{\phi}}{H_0} \right)^2 \right].\]
+
+% Source PDF 200
+\origpage{190}%
+\section{The two types of superconductor}
+
+The sign of the surface tension $\alpha_{ns}$ has a considerable influence on the properties of superconductors. This forms the basis for the division of all superconductors into two classes: those of the first kind, with $\alpha_{ns} > 0$, and those of the second kind, with $\alpha_{ns} < 0$. Since the sign of $\alpha_{ns}$ is governed by the value of the Ginzburg-Landau parameter $\kappa$, values $\kappa < 1/\sqrt{2}$ correspond (near $T_c$) to the former and $\kappa > 1/\sqrt{2}$ to the latter.\fn{The first kind includes superconducting pure metallic elements; the second kind includes superconducting alloys. The hypothesis that $\kappa > 1/\sqrt{2}$ in alloys was first put forward by L. D. Landau.}
+
+Let us consider a solid cylindrical superconductor in a longitudinal external magnetic field $\phi$. If the superconductor is of the first kind, it undergoes a phase transition of the first kind as the field increases to a critical value $H_c$. The role of the surface tension is then (as in any phase transition of the first kind) to impede the formation of the first nuclei of the new phase and thus make possible a metastable continuance of the $s$ phase at fields somewhat above $H_c$.
+
+If the superconductor is of the second kind, however, the occurrence of ``inclusions'' of the $n$ phase may be thermodynamically favourable even before $H_c$ is reached; the increase of volume energy is compensated by the negative surface energy of such a nucleus. The lower limit of fields for which this is possible is usually denoted by $H_{c1}$ and called the \emph{lower critical field}. Similarly, starting from a metal in the normal state in a high external field, we reach a value $H_{c2} > H_c$, the \emph{upper critical field}, below which the occurrence of ``inclusions'' of the $s$ phase is thermodynamically favourable, again because of the advantage from the negative energy of the boundaries. Thus, over a certain range of fields, $H_{c1} < \phi < H_{c2}$, the superconductor is in a \emph{mixed state}.\fn{Not to be confused with the intermediate state of a superconductor of the first kind, which results from certain configurations of the sample in the external magnetic field.} Its properties in this state gradually change from purely superconducting at
+\begin{figure}[htbp]
+  \centering\input{figures/fig007}
+  \caption{}\label{fig:7}
+\end{figure}
+
+% Source PDF 201
+\origpage{191}%
+$H_{c1}$ to purely normal at $H_{c2}$; at the same time, the magnetic field gradually penetrates into it. The value of $H_c$ determined only by the relation between the bulk energies of the $n$ and $s$ phases has no special significance in this case.
+
+The two critical fields depend, of course, on the temperature, and become zero at $T = T_c$. This gives a phase diagram as shown in Fig.~7 for superconductors of the second kind. The broken curve in Fig.~7 is explained below.
+
+The upper critical field can be determined (in the Ginzburg-Landau theory) even without previously ascertaining the structure of the mixed state. We need only observe that in fields somewhat below $H_{c2}$ a nucleus of the $s$ phase must have a small value of the order parameter $\psi$; it is evident that $\psi \rightarrow 0$ when $\check{\phi}$ tends to $H_{c2}$. Hence the state of these nuclei can be described by the Ginzburg-Landau equations linearized with respect to $\psi$. Omitting the non-linear term in (45.12), we obtain the equation
+\[\frac{1}{4m} \left( -\ii \hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi = |a| \psi,\tag{47.1}\]
+where $\mathbf{A}$ is to be taken as the vector potential of the uniform field $\check{\phi}$ at $\psi = 0$, when the body is in the normal state and the external field penetrates it completely.
+
+But (47.1) is in form just the Schrödinger's equation for a particle of mass $2m$ and charge $2e$ in a magnetic field, with $|a|$ as the energy level. The boundary conditions also agree: $\psi = 0$ at infinity. It is known (see \emph{QM}, \S{}112) that the minimum energy of a particle moving in a uniform magnetic field is $E_0 = \frac{1}{2}\hbar\omega_H$, where $\omega_H = 2|e|\check{\phi}/2mc$; this is the energy value at which the continuous energy spectrum begins. The analogy between the two problems therefore shows that the $s$-phase nuclei described by (47.1) can exist only if
+\[|a| > |e|\hbar\check{\phi}/2mc,\]
+so that the critical field $H_{c2} = 2mc|a|/|e|\hbar$. By means of (45.9), (45.17) and (45.18) this formula may be written
+\[H_{c2} = \sqrt{2xH_c}\tag{47.2}\]
+(A. A. Abrikosov 1952).
+
+The solution of equation (47.1), with the boundary condition $\psi = 0$ at infinity, corresponds to the formation of an $s$-phase nucleus within the sample, far from its surface. We shall show that the presence of the surface favours nucleation, and that nuclei may thus be formed in a thin surface layer even if $\check{\phi} > H_{c2}$ (P. G. de Gennes and D. Saint-James 1963).
+
+The solution of equation (47.1), describing an $s$-phase nucleus near the surface of the body (assumed plane), must satisfy on the surface the boundary condition $\partial\psi/\partial x = 0$, where $x$ is the coordinate along the normal to the surface (the condition (45.15) with $A_x = 0$). To establish the required quantum%
+% Source PDF 202
+\origpage{192}%
+mechanical analogy, we recall that the above-mentioned problem of the motion of a particle in a uniform magnetic field is in turn equivalent to that of motion in a one-dimensional parabolic potential well
+\[U = \frac{1}{2} 2m\omega_H^2(x - x_0)^2,\]
+where $x_0$ is a constant corresponding to the ``centre of the orbit'' (see \emph{QM}, \S{}112). Let us now consider a double well consisting of two equal parabolic wells lying symmetrically relative to the plane $x = 0$ (Fig.~8). The ground state of a particle in such a field corresponds to a wave function $\psi(x)$ that is
+\begin{figure}[htbp]
+  \centering\input{figures/fig008}
+  \caption{}\label{fig:8}
+\end{figure}
+even in $x$ and has no zeros; such a function automatically satisfies the condition $\psi' = 0$ at $x = 0$. The ground level of a particle in the double well is, however, below that in the single well;\fn{This is because the potential energy in the half-space $x < 0$ is less than it would be for a single well shown by the broken curve in Fig.~8; see, for example, \emph{QM}, \S{}50, Problem 3.} when applied to the nucleation problem, this proves the above assertion about their easier formation near the surface.
+
+Numerical calculation of the level in a double well gives the result that its minimum value (as a function of the parameter $x_0$) is $0.59E_0$. Repeating the arguments that led to (47.2), we find that the upper limit of fields in which surface nuclei of the $s$ phase occur is $H_{c3} = H_{c2}/0.59$, i.e.
+\[H_{c3} = 1.7H_{c2} = 2.4\kappa H_c.\tag{47.3}\]
+Thus, in the range of fields between $H_{c2}$ and $H_{c3}$, there arises the phenomenon of surface superconductivity; the boundary of this region is shown by the broken curve in Fig.~7. The thickness of the superconducting layer at the surface of the normal phase is of the order of $\xi(T)$. This estimate is easily derived from the same quantum-mechanical analogy: the wave function of a particle in a potential well (at the level $E_0$) is concentrated in the region $x \sim \hbar/\sqrt{(mE_0)}$. The corresponding dimension of the nucleus is obtained by replacing $E_0$ by $|a|$ and is, according to (45.17), $\xi(T)$.
+
+The above discussion relates entirely to superconductors of the second kind, but the critical fields $H_{c2}$ and $H_{c3}$ defined here may have a certain physical significance for those of the first kind also.
+
+If $\kappa$ is in the range $1/\sqrt{2} = 0.71 > \kappa > 0.59/\sqrt{2} = 0.42$, then $H_{c2} < H_c$ but $H_{c3} > H_c$. Although no mixed phase occurs in this case, there is surface superconductivity in the range of fields between $H_c$ and $H_{c3}$.
+
+% Source PDF 203
+\origpage{193}%
+Finally, in the sense of the above derivation, the value of $H_{c2}$ (47.2) determines (for any $\kappa$) the upper limit of fields in which the formation of $s$-phase nuclei with arbitrarily small $\psi$ is possible. Hence, in a superconductor of the first kind (where $H_{c2} < H_c$) in fields $\tilde{\phi} < H_{c2}$, the thermodynamically unfavourable normal phase is absolutely unstable; but in the range $H_{c2} < \tilde{\phi} < H_c$ the normal phase can exist as a metastable phase. In this range, the phase transition of the first kind from the $n$ to the $s$ phase can only occur by the formation of $s$-phase nuclei with finite values of $\psi$, which is opposed by the positive surface tension at their boundaries (V. L. Ginzburg 1956).
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the critical field for a superconducting sphere of small radius $R \ll \delta$ (V. L. Ginzburg 1958).
+
+\solution In this case (as in a thin film; see \S{}45, Problem) the superconductivity is destroyed by a phase transition of the second kind. The critical field for a sphere may be found as that below which the $n$ phase ceases to be stable with respect to the formation of $s$-phase nuclei. As in the text, this amounts to finding the lowest eigenvalue of the Schrödinger's equation (47.1). With the condition $R \ll \delta$, this may be sought by means of perturbation theory with respect to the external field, the unperturbed wave function being $\psi = \text{constant}$ (the nucleus occupies the whole volume of the sphere). The eigenvalue is then simply the mean value of the perturbation operator $(2e\mathbf{A}/c)^2/4m$ (the mean value of the operator $(ie\hbar/mc) \mathbf{A} \cdot \nabla$ for $\psi = \text{constant}$ is zero). The vector potential of the uniform field must here be taken as $\mathbf{A} = \frac{1}{2}\tilde{\phi} \times \mathbf{r}$; with this gauge, the solution $\psi = \text{constant}$ satisfies on the surface of the sphere the boundary condition (45.15), which reduces to $\mathbf{n} \cdot \mathbf{A} = 0$. The result of the averaging is
+\[E_0 = \frac{e^2}{4mc^2} \frac{2}{3} \tilde{\phi}^2 r^2 = \frac{e^2 \tilde{\phi}^2 R^2}{10mc^2}.\]
+The critical field is found, as in the text, from the condition $E_0 = |a|$, which gives
+\[H_s^{\text{ph}} = \sqrt{20H_s\delta/R}.\]
+The legitimacy of using perturbation theory is confirmed by the fact that the value found for $E_0$ (at $\tilde{\phi} = H_s^{\text{ph}}$), with the condition $R \ll \delta$, is in fact small compared with the next eigenvalue, which would correspond to a wave function varying within the sphere and would be of the order of $\hbar^2/mR^2$.
+
+\section{The structure of the mixed state}
+
+We shall again consider (as in \S{}47) a cylindrical sample of a superconductor of the second kind in a longitudinal magnetic field $\tilde{\phi}$, and ascertain the structure of the mixed state of the body in fields slightly exceeding the lower critical field $H_{c1}$.\fn{The results in this section and in the Problems are due to A. A. Abrikosov (1957).}
+
+In this case there are nuclei of the normal phase in the main superconducting phase. To attain the maximum thermodynamic favourability they must have (with negative surface tension) the largest possible surface. The structure expected is therefore one in which the $n$-phase nuclei are filaments parallel to the
+% Source PDF 204
+\origpage{194}%
+field. The magnetic field that penetrates into the body and the annular superconductivity currents surrounding these \emph{vortex filaments} are concentrated near the filaments.
+
+As the external field approaches $H_{c1}$, the number of such filaments in the body decreases and the distance between them increases. When this distance is sufficiently great, the arguments given at the end of \S{}44 become applicable to the individual vortex filaments, whereby the total magnetic flux concentrated near a filament must be an integral multiple of the flux quantum $\phi_0 = \pi \hbar c / |e|$; we shall see later that filaments with the lowest possible flux, $\phi_0$ itself, are thermodynamically favourable. The fact that $\phi_0$ is not zero is what sets a limit to the further fragmentation of the $n$-phase nuclei.
+
+When the external field, increasing from low values, reaches $H_{c1}$, one vortex filament appears in the cylinder. We can write down the thermodynamic condition that determines this point without for the present investigating the structure of the filament itself, but merely using the fact that it is associated with some (positive) energy; this energy per unit length of the filament will be denoted by $\varepsilon$ (and calculated below).
+
+It is evident that, in a cylindrical body in a longitudinal external field, the induction $\mathbf{B}$ also will be everywhere parallel to the axis of the cylinder. The same is true of the macroscopic field $\mathbf{H} = \mathbf{B} - 4\pi\mathbf{M}$ defined in \S{}46. The equation curl $\mathbf{H} = 0$ then shows that $\mathbf{H}$ is constant over the cross-section (and therefore throughout the volume) of the cylinder; because of the boundary condition that the tangential component of $\mathbf{H}$ is continuous, this constant value must be equal to the external field: $\mathbf{H} = \hat{\mathbf{s}}$. Thus we have to consider the thermodynamic equilibrium of the body for given volume, temperature, and field strength $\mathbf{H}$. The condition for such an equilibrium is for $\hat{\mathbf{F}}$, the thermodynamic potential with respect to these variables, to be a minimum (see \emph{ECM}, \S{}30). Let $\hat{\mathbf{F}}_s$ be this potential for a superconducting cylinder; since $\mathbf{B} = 0$ in the superconducting phase, $\hat{\mathbf{F}}_s$ is the same as the free energy $F_s$. Then the potential $\hat{\mathbf{F}}$ for a cylinder with one vortex filament will be
+\[\begin{aligned}\hat{\mathbf{F}} &= \hat{\mathbf{F}}_s + L\varepsilon - \int \mathbf{H} \cdot \mathbf{B} \, \dd V / 4\pi \\ &= F_s + L\varepsilon - \hat{\zeta} \int \mathbf{B} \, \dd V / 4\pi.\end{aligned}\]
+The term $L\varepsilon$ is the free energy of the filament ($L$ being the length of the filament, which is equal to that of the cylinder), and the last term is the difference between the potential $\hat{\mathbf{F}}$ and the free energy $F$. Since the induction $\mathbf{B}$ is entirely concentrated near the vortex filament in the body, we have $\int \mathbf{B} \, \dd V = L\phi_0$, where $\phi_0$ is the flux of the induction through the cross-section of the filament. Thus
+\[\hat{\mathbf{F}} = \hat{\mathbf{F}}_s + L\varepsilon - L\phi_0\hat{\zeta}/4\pi.\tag{48.1}\]
+The occurrence of vortex filaments becomes thermodynamically favourable when the quantity added to $\hat{\mathbf{F}}_s$ is negative. Equating it to zero, we thus have as
+% Source PDF 205
+\origpage{195}%
+the critical value of the external field
+\[H_{c1} = 4\pi\varepsilon/\phi_0.\tag{48.2}\]
+Let us now consider the structure of a single vortex filament. We shall take only the important case where
+\[\kappa \gg 1,\tag{48.3}\]
+i. e. $\delta \gg \xi$. The length $\xi$ determines the order of magnitude of the radius of the ``core'' of the filament, in which $|\psi|^2$ varies from zero (corresponding to the normal state on the filament axis) to the finite value corresponding to the main $s$ phase; at large distances $r$ from the filament axis, $|\psi|^2$ remains constant.\fn{In this section, $r$ will denote a cylindrical coordinate, the distance from the axis.} The induction $B(r)$ varies much more slowly, decaying only at distances $r \sim \delta \gg \xi$. Thus essentially the whole of the magnetic flux passes through the region outside the core, where $|\psi|^2 = \text{constant}$ (Fig.~9).
+\begin{figure}[htbp]
+  \centering\input{figures/fig009}
+  \caption{}\label{fig:9}
+\end{figure}
+The latter fact enables us to use the London equation (whose validity, let us recall, does not depend on the temperature's being close to $T_c$) in order to find the field distribution. To put it in the appropriate form, we first rewrite the relation (44.7) between the superconductivity current density and the phase of the wave function:
+\[\mathbf{A} + \delta^2 \nabla\times  \mathbf{B} = \phi_0 \nabla \Phi / 2\pi,\tag{48.4}\]
+using the penetration depth $\delta$ and expressing $\mathbf{j}$ in terms of the induction by $\mathbf{j} = c \nabla\times  \mathbf{B} / 4\pi$. The London approximation corresponds to the assumption that $\delta$ is constant. We integrate (48.4) along a closed contour $C$ that embraces the filament and passes at distances $r \gg \xi$ from its axis. Transforming the integral
+% Source PDF 206
+\origpage{196}%
+of $\mathbf{A}$ by Stokes's theorem into an integral over a surface spanning the contour $C$, we find
+\[\int \mathbf{B} \cdot \dd \mathbf{f} + \delta^2 \oint \nabla\times  \mathbf{B} \cdot \dd \mathbf{l} = \phi_0,\tag{48.5}\]
+and a similar transformation of the second integral gives
+\[\int (\mathbf{B} + \delta^2 \nabla\times  \nabla\times    \mathbf{B}) \cdot \dd \mathbf{f} = \phi_0;\tag{48.6}\]
+on the right we have written the lowest possible (non-zero) value, corresponding to a phase increase of only $2\pi$. If the contour $C$ passes at distances $r \gg \delta$ from the filament, where the field and the currents may be regarded as zero, the second integral in (48.5) may be omitted, and we see that $\phi_0$ is equal to the total flux of the induction concentrated around the isolated vortex filament. The filament axis itself is a line singularity, a passage around which alters the phase of the wave function.
+
+Since the equation (48.6) must be satisfied for any contour $C$ that satisfies the conditions stated, it shows that we must have
+\[\mathbf{B} + \delta^2 \nabla\times  \nabla\times    \mathbf{B} = \mathbf{B} - \delta^2 \Delta \mathbf{B} = \phi_0 \delta(\mathbf{r}),\tag{48.7}\]
+where $\mathbf{r}$ is the two-dimensional position vector in the plane of cross-section of the vortex filament. Writing the right-hand side of this equation as a delta function signifies that distances $\sim \xi$ are here regarded as zero. In all space except the line $\mathbf{r} = 0$, equation (48.7) is the same as the London equation (44.11), but to describe the vortex filament we need a solution with a singularity at $r = 0$.
+
+The field distribution at distances $r$ from the axis in the range $\delta \gg r \gg \xi$ can be found directly from (48.5). We take as the contour $C$ a circle of radius $r$ in this range. The flux of induction through this contour, the first term on the left of (48.5), is only a small part of the total magnetic flux, in the ratio $\sim (r/\delta)^2$; it will be neglected. In the second term, $\dd \mathbf{l}$ is an element of length of the circle; since the vector $\mathbf{B}$ is along the $z$-axis (in cylindrical polar coordinates with the axis along the filament) and depends only on $r$, we have
+\[\mathbf{l} \cdot (\nabla \times \mathbf{B}) = (\mathbf{l} \times \nabla) \cdot \mathbf{B} = -\partial B_z / \partial r = -\dd B/\dd r,\]
+where $\mathbf{l}$ is a unit tangent vector to the circle. Thus we obtain the equation
+\[\mathbf{l} \cdot \nabla\times  \mathbf{B} = -\dd B/\dd r = \phi_0 / 2\pi r \delta^2,\tag{48.8}\]
+whence
+\[B(r) = \frac{\phi_0}{2\pi r \delta^2} \log \frac{\delta}{r}, \quad \xi \ll r \ll \delta.\tag{48.9}\]
+Because of the logarithmic dependence, the upper limit of integration (at which we should have $B \approx 0$) may be taken equal to the upper limit of the range of distances $r$ under consideration.
+
+% Source PDF 207
+\origpage{197}%
+To continue the distribution found above into the range $r \gtrsim \delta$, we use equation (48.7), which is valid for all $r \gg \xi$. Expanding the Laplacian operator in cylindrical polar coordinates (with $B = B_z(r)$), we can rewrite the equation (for $r \neq 0$) as
+\[B'' + B'/r + B/\delta^2 = 0.\]
+The solution of this equation that decreases as $r \rightarrow \infty$ is
+\[B(r) = \text{constant} \times K_0(r/\delta),\]
+where $K_0$ is the Macdonald function (the Hankel function with imaginary argument). The constant coefficient is determined by ``joining'' to the solution (48.9), using the known limiting form $K_0(z) \approx \log(2/z\gamma)$ for $z \ll 1$ ($\gamma = e^C = 1.78$). Thus we have finally
+\[B(r) = \frac{\phi_0}{2\pi\delta^2} K_0(r/\delta), \quad r \gg \xi.\tag{48.10}\]
+By means of the known asymptotic expression $K_0(z) \approx (\pi/2z)^{1/2} e^{-z}$ for $z \rightarrow \infty$, we therefore find, in particular, the law of decrease of the field far from the axis of the filament:
+\[B(r) = \frac{\phi_0}{(8\pi r \delta^3)^{1/2}} e^{-r/\delta}.\tag{48.11}\]
+Attention may be drawn to the evident analogy between the properties of vortex filaments in superconductors and those in liquid helium (\S{}29). In both cases, they are line singularities, a passage around which alters the phase of the condensate wave function. The circular paths of superfluid motion round vortex filaments in liquid helium correspond to circular currents in the superconductor; in the former, the velocity $v_y$ of superfluid motion decreases as $1/r$, and in the latter the superconductivity current density
+\[j = \frac{c}{4\pi} |\nabla\times  \mathbf{B}| = \frac{c\phi_0}{8\pi^2 \delta^2 r}\tag{48.12}\]
+decreases in the same way. This agreement is to be expected, since in both cases the relation is a direct consequence of the existence of the line singularity. But, whereas in liquid helium this relation $v_y(r)$ extends to all distances, in a superconductor the decrease of $j(r)$ becomes exponential for $r \gg \delta$. The difference is due to the charged state of the electron liquid: the motion of charged particles creates a magnetic field, which in turn screens the field; if the particle charge $e$ is made to tend to zero, the penetration depth $\delta \rightarrow \infty$.
+
+We can now calculate the free energy of a vortex filament. The contribution from the region of space outside the core ($r \gg \xi$), is given by the integrals
+\[F_{\text{fil}} = \frac{1}{8\pi} \int \mathbf{B}^2 \dd V + \frac{\delta^2}{8\pi} \int (\nabla\times  \mathbf{B})^2 \dd V\tag{48.13}\]
+% Source PDF 208
+\origpage{198}%
+taken over this region. For, on varying this expression with respect to $\mathbf{B}$ (at a given temperature i.e.~given $\delta$), we immediately obtain the London equation (48.7) (for $r \neq 0$).\fn{The second term in (48.13), expressed as a function of the current $\mathbf{j}$, is
+\[2\pi c^2 \delta^2 \int \mathbf{j}^2 \dd V = \int \frac{1}{2} \rho_s \mathbf{v}_s^2 \dd V;\]
+in the second expression we have also substituted $\delta^2 = mc^2/4\pi e^2 n_s$, and the density and velocity of the superfluid component according to $\mathbf{j} = e\rho_s \mathbf{v}_s/m$; see the first footnote to \S{}44. We see that this term can be regarded as the kinetic energy of the superconducting electrons.} The second integral in (48.13), which diverges logarithmically at both ends of the range $\delta \gg r \gg \xi$, is large in comparison with the first. Substituting here $|\nabla\times  \mathbf{B}|$ from (48.8), we obtain for the energy per unit length of the filament
+\[\varepsilon = (\phi_0/4\pi\delta)^2 \log(\delta/\xi).\tag{48.14}\]
+This expression has logarithmic accuracy, i.e.~we assume not only $\delta/\xi \gg 1$ but also $\log(\delta/\xi) \gg 1$; to this accuracy we can neglect the contribution to $\varepsilon$ from the core of the filament.
+
+The result (48.14) allows, in particular, the proof of the statement made above, that the formation of vortex filaments with the lowest magnitude of the magnetic flux is thermodynamically favourable. Since the free energy of the filament is proportional to the square of the magnetic flux attached to the filament, the energy for a filament with flux $n\phi_0$ would contain a further factor $n^2$, and the break-up of such filament into $n$ filaments with flux $\phi_0$ would lead to an $n$-fold gain in energy.
+
+Substituting (48.14) in (48.2), we find the lower critical field
+\[H_{c1} = \frac{\phi_0}{4\pi\delta^2} \log(\delta/\xi).\tag{48.15}\]
+As $T \rightarrow T_c$, this expression may also be written, by means of (45.19), as\fn{Since this formula has been derived on the assumption that $\log \kappa \gg 1$, it cannot be used when $\kappa \sim 1$. In particular, for $\kappa = 1/\sqrt{2}$ the field $H_{c1}$ (like $H_{c2}$) must be simply $H_c$.}
+\[H_{c1} = H_c \frac{\log \kappa}{\sqrt{2\kappa}}.\tag{48.16}\]
+As the external field increases, so does the number of vortex filaments and therefore the penetration of the magnetic field into the superconductor. When the interaction between filaments is taken into account, thermodynamic equilibrium corresponds to a certain ordered configuration of the filaments, forming a two-dimensional lattice in the plane of cross-section of the cylinder.\fn{The most favourable lattice seems to be that formed by equilateral triangles with vortex filaments at their vertices.} For any number density of filaments, the axis of each remains a line such that passage around it alters the phase of the wave function $\psi$ by $2\pi$. The mean value (over the cross-section of the cylinder) of the induction is
+\[\bar{B} = \nu\phi_0,\tag{48.17}\]
+% Source PDF 209
+\origpage{199}%
+where $\nu$ is the number of filaments per unit area of the cross-section. For, if we integrate the relation (48.4) along the contour around the whole cross-section of the sample, we obtain equation (48.5) with $S\nu\phi_0$ on the right ($S$ being the cross-sectional area); on the left-hand side, the first integral is the total flux $SB$ of the induction, and the second represents an edge effect that is small in comparison with the first, in the ratio $\sim \delta/R$, and is therefore negligible ($R$ is the linear size of the cross-section); here it is important, of course, that the field around the filaments decays at distances $\sim \delta$.
+
+So long as the distances $d$ between the filaments remain large in comparison with the correlation radius $\xi$, we can assert that the magnetic fields of the vortex filaments are simply additive: when $d \gg \xi$, we can still draw a contour embracing any number of vortex filaments in such a way as to pass everywhere far (at distances $\gg \xi$) from their cores. On such a contour, the condition for the London approximation is satisfied ($\delta$ is constant), and we therefore again arrive at an equation that differs from (48.7) only in that the delta function on the right is replaced by a sum of delta functions of the distances from each filament; since this equation is linear, the statement made is proved.
+
+When the external field approaches $H_{c2}$, the distances between vortex filaments become comparable with $\xi$. This is clear also from the expression (47.2) for the critical field if it is written, by means of (45.9) and (45.16)--(45.18), in the form
+\[H_{c2} = \phi_0/2\pi\xi^2;\tag{48.18}\]
+it corresponds to a flux $\phi_0$ concentrated on an area $\sim \xi^2$.
+
+The disappearance of the superconductivity at $\xi = H_{c2}$ takes place as a phase transition of the second kind. In accordance with the general theory of such transitions, we can assert that the order parameter $\psi$ as a function of the external field vanishes as $|\psi|^2 \propto H_{c2} - \xi$. On the other hand, the magnetization of the substance $M = (B - H)/4\pi$, a quantity independent of the choice of the phase of $\psi$, is itself proportional to $|\psi|^2$ in this range. Since at $\xi = H_{c2}$ we must also have $B = H_{c2}$, we thus obtain a linear relation between the induction $B$ in a superconductor and the external field near the transition point:
+\[B - H_{c2} \propto \xi - H_{c2}.\tag{48.19}\]
+\problems
+
+\problem Calculate the energy of interaction of two vortex filaments at a distance $d \gg \xi$ apart.
+
+\solution We transform the expression (48.13) for the free energy of a system of two vortex filaments to a form in which the integrations are taken only near each separate filament. To do so, we write, using equation (48.7),
+\[\begin{aligned} \mathbf{B}^2 + \delta^2(\nabla\times  \mathbf{B})^2 &= \delta^2\{-\mathbf{B} \cdot \nabla\times  \nabla\times  \mathbf{B} + (\nabla\times  \mathbf{B})^2\} \\ &= \delta^2 \nabla\cdot (\mathbf{B} \times \nabla\times  \mathbf{B}). \end{aligned}\]
+% Source PDF 210
+\origpage{200}%
+The volume in tegral is transformed to
+\[F_{\text{tms}} = (\delta^2/8\pi) \int_{f_1+f_2} \mathbf{B} \times \nabla\times  \mathbf{B} \cdot \dd \mathbf{f},\tag{1}\]
+taken over the cylindrical surfaces $f_1$ and $f_2$ (of small radius $r_0$: $\xi \ll r_0 \ll \delta$) embracing the cores of the filaments. When $d \gg \xi$, the filament fields are additive, i.e.~$\mathbf{B} = \mathbf{B}_1 + \mathbf{B}_2$. The filament interaction energy is then given by the part of the integral (1) that depends on both $\mathbf{B}_1$ and $\mathbf{B}_2$:
+\[L\varepsilon_{12} = (\delta^2/8\pi) \left\{ \int \mathbf{B}_2 \times \nabla\times  \mathbf{B}_1 \cdot \dd \mathbf{f}_1 + \int \mathbf{B}_1 \times \nabla\times  \mathbf{B}_2 \cdot \dd \mathbf{f}_2 \right\};\]
+the integrals of the form $\int \mathbf{B}_2 \times \nabla\times  \mathbf{B}_1 \cdot \dd \mathbf{f}_2$ tend to zero with $r_0$. Using (48.8) and (48.10), we now find
+\[\varepsilon_{12} = 2 \frac{\delta^2}{8\pi} 2\pi r_0 \frac{\phi_0}{2\pi r_0 \delta^2} B(d) = \frac{\phi_0^2}{8\pi^2 \delta^2} K_0(d/\delta).\]
+In particular, at distances $d \gg \delta$,
+\[\varepsilon_{12} = \frac{\phi_0^2}{2^{7/2} \pi^{3/2} \delta^2} (\delta/d)^{1/2} e^{-d/\delta}.\tag{2}\]
+\problem Determine the dependence of the mean (over the cross-section of a cylindrical sample) magnetic induction $\vec{B}$ on the external field $\mathfrak{S}$ in the mixed state when the vortex filaments are at distances $d \gg \delta$ apart, forming (in the cross-section of the sample) a lattice of equilateral triangles.
+
+\solution The area of an equilateral triangle is $\sqrt{3}\dd^2/4$ (where $d$ is the length of a side), and the number of filaments is half the number of triangles in the lattice ($N$ triangles have $3N$ vertices, but each vertex in the lattice belongs to six triangles that meet there); hence $\nu = 2/\sqrt{3}\dd^2$.
+
+The thermodynamic potential $f$ per unit volume of the body in the mixed state is
+\[f = f_* - \frac{\phi_0}{4\pi} \nu (-H_{e1} + \mathfrak{S}) + \frac{1}{2} \sum_{i,k} \varepsilon_{ik}\]
+where the second term corresponds to the expression (48.1) with $H_{e1}$ from (48.2); in the third term, $\varepsilon_{12}$ is the energy of interaction of two filaments, and the summation is over all filaments passing through a unit area. Because of the exponential decrease of $\varepsilon_{12}$ when $d \gg \delta$, it is sufficient to consider only pairs of neighbouring filaments. In the triangular lattice, each filament has six nearest neighbours, so that
+\[\frac{1}{2} \sum_{i,k} \varepsilon_{ik} = 6 \cdot \frac{1}{2} \sum_i \varepsilon_{i1} = 3\nu \varepsilon_{12}(d).\]
+Substituting $\varepsilon_{12}$ from (2), Problem 1, we find
+\[f = f_* + \frac{\phi_0}{2\sqrt{3}\dd \delta^2} \left[ -\frac{\mathfrak{S} - H_{e1}}{a^2} + \frac{3\phi_0}{2\sqrt{(2\pi)\delta^2}} \frac{e^{-a}}{a^{\delta/2}} \right],\]
+where $a = d/\delta$. The dependence of $a$ on $\mathfrak{S}$ is determined by the condition for the function $f(a)$ to be a minimum, which gives
+\[\mathfrak{S} - H_{e1} = \frac{3\phi_0}{4\sqrt{(2\pi)\delta^2}} \sqrt{a} e^{-a};\tag{3}\]
+he term of higher order in $1/a \ll 1$ is omitted. This equation, together with $\vec{B} = \nu \phi_0$, i.e.
+\[a = (2\phi_0/\sqrt{3}\delta^2 \vec{B})^{1/2},\]
+gives the required dependence $\vec{B}(\mathfrak{S})$. As $\mathfrak{S} \rightarrow H_{e1}$, the derivative $d\vec{B}/d\mathfrak{S}$ tends to infinity according to
+\[\frac{d\vec{B}}{d\mathfrak{S}} \propto \frac{1}{\mathfrak{S} - H_{e1}} \log^{-3} \frac{1}{\mathfrak{S} - H_{e1}}.\]
+
+% Source PDF 211
+\origpage{201}%
+\section{Diamagnetic susceptibility above the transition point}
+
+It has been mentioned at the end of \S{}45 that the range of temperatures $T_c$ in which the fluctuations of the order parameter $\psi$ become large is extremely narrow in superconductors. Outside this range, the fluctuation corrections to the thermodynamic quantities are in general very small. They may, however, be important as regards the magnetic susceptibility of a metal above the transition point: the occurrence, because of fluctuations, of even a relatively small number of superconducting electrons may give a contribution to the susceptibility that exceeds the ordinarily very small susceptibility of the normal metal far from the transition point.\fn{This effect was pointed out by V. V. Shmidt (1966).}
+
+Let us consider a metal in a weak ($\check{S} \ll H_c$) external magnetic field at a temperature above but close to $T_c$. The equilibrium value of the order parameter is here $\psi = 0$, and to calculate its fluctuations we can use the free energy from the Ginzburg--Landau theory. In the expression (45.10), since the fluctuations are small, we need retain only the terms quadratic in $\psi$, omitting the term in $|\psi|^4$ and taking $\mathbf{A}$ to be the vector potential of the uniform field $\check{S}$. The fluctuations of the induction $\mathbf{B}$ due to those of $\psi$ are quadratic in $\psi$ (since the current density $\mathbf{j}$ is quadratic). Hence, in the term $\mathbf{B}^2/8\pi$, we can take $\mathbf{B}$ to be the mean (thermodynamic) value of the induction, and neglect its fluctuations. Thus the change in the total free energy of the metal in a fluctuation is given by the following functional of $\psi$:\fn{To avoid misunderstanding, we should mention that the magnetic field is not, with regard to the superconductor, the ``external field'' $h$ in the sense in which it was defined in Part 1, \S{}144. The latter would have to appear in the free energy as a term $-h(\psi + \psi^*)$, which in the present case is certainly impossible because such a term is not invariant with respect to the choice of the phase of $\psi$.}
+\[\Delta F[\psi] = \int \left\{ \frac{1}{4m} \left| \left( -\ii \hbar \nabla - \frac{2e}{c} \mathbf{A} \right) \psi \right|^2 + a |\psi|^2 \right\} \dd V.\tag{49.1}\]
+To calculate the fluctuational contribution $\Delta F$ to the free energy, we must regard the functional (49.1) as the ``effective Hamiltonian'', which determines $\Delta F$ from the formula
+\[\exp(-\Delta F/T) = \int \exp(-\Delta F[\psi]/T) D\psi.\tag{49.2}\]
+where the (functional) integration is taken over all distributions $\psi(\mathbf{r})$; see Part 1, \S{}147. In practice, it is carried out by expanding $\psi$ in terms of some complete set of eigenfunctions and integrating over the infinite number of coefficients in this expansion. For a homogeneous system (without external field), the expansion is made simply with respect to plane waves (see, for example, the calculation of the fluctuational correction to the specific heat in Part 1, \S{}147, Problem).
+
+% Source PDF 212
+\origpage{202}%
+In the present case, the expansion is to be made with respect to the eigenfunctions of the ``Schrödinger's equation''
+\[\frac{1}{4m} \left( -\ii \hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi = E\psi,\tag{49.3}\]
+corresponding to the Hamiltonian (49.1). It has been mentioned in \S{}47 that this equation is formally identical with Schrödinger's equation for the motion of a particle (with mass $2m$ and charge $2e$) in a uniform magnetic field. Its eigenfunctions are labelled by one discrete ($n$) and two continuous ($p_x, p_z$) quantum numbers, the eigenvalues depending only on $n$ and $p_z$ (the $z$-axis is in the direction of $\hat{\mathbf{y}}$) and being given by
+\[E(n + \frac{1}{2}, p_z) = (n + \frac{1}{2}) |e| \hbar \hat{y} / mc + p_z^2 / 4m;\tag{49.4}\]
+the number of different eigenfunctions for a given $n$ with $p_z$ in the range $\dd p_z$ and any possible $p_x$ is
+\[[V \cdot 2 |e| \hat{y} / (2\pi\hbar)^2 c] \dd p_z\]
+(see \emph{QM}, \S{}112).
+
+For brevity, we shall denote the set of numbers $n, p_z, p_x$ by one symbol $q$, and write the expansion of the function $\psi(\mathbf{r})$ as
+\[\psi = \sum_q c_q \psi_q(\mathbf{r}),\tag{49.5}\]
+where $c_q = c'_q + ic''_q$ are arbitrary complex coefficients and the eigenfunctions are assumed normalized by the condition $\int |\psi_q|^2 \dd V = 1$ (with integration over the volume of the metal).
+
+Substitution of the expansion (49.5) in (49.1) allows, first of all, a change from integration over the volume to summation over $q$: integrating the first term by parts, we can bring (49.1) to the form
+\[\Delta F[\psi] = \int \left\{ \psi^* \frac{1}{4m} \left( -\ii \hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi + \psi^* a \psi \right\} \dd V.\]
+Substituting (49.5) here and noting that each of the functions $\psi_q$ satisfies equation (49.3) with $E = E_q$ and that the eigenfunctions with different $q$ are orthogonal, we find
+\[\Delta F[\psi] = \sum_q |c_q|^2 (E_q + a).\tag{49.6}\]
+The functional integration in (49.2) denotes integration over all $\dd c'_q \dd c''_q$. After the substitution of (49.6), the integrations over all these variables separate, giving
+\[\exp(-\Delta F/T) = \prod_q \frac{\pi T}{E_q + a}\]
+% Source PDF 213
+\origpage{203}%
+or
+\[\Delta F = -T \sum_q \log \frac{\pi T}{E_q + a}.\tag{49.7}\]
+In terms of the quantum numbers $n$ and $p_z$, this expression becomes
+\[\Delta F = -V \frac{2|e|T\tilde{\phi}}{(2\pi\hbar)^2 c} \sum_n \int_{-\infty}^{\infty} \log \frac{\pi T}{E(p_z, n + \frac{1}{2}) + a} \dd p_z.\tag{49.8}\]
+This sum diverges for large $E$, but the divergence is in fact spurious and due only to the fact that the original formula (49.1) is applicable only for slowly varying functions $\psi(\mathbf{r})$: the change in $\psi$ over distances $\sim \xi_0$ must be small. In terms of the eigenvalues $E_q$, this means that only $E_q \ll \hbar^2/m\xi_0^2$ are allowable. Cutting off the sum over $n$ at some large $N$ which satisfies the condition stated, we use Poisson's formula
+\[\sum_{n=0}^N f(n + \frac{1}{2}) \approx \int_0^N f(x) \dd x - \frac{1}{24} [f'(x)]_0^N;\]
+see Part 1, (59.10). When applied to (49.8), the integral term here is easily seen to give a contribution to the free energy that is independent of $\tilde{\phi}$; this term is not needed in calculating the magnetic susceptibility, and we shall omit it. In the second term, we can now let $N \rightarrow \infty$, so that the cut-off parameter does not appear in the result:\fn{In the coefficient we have put $T \approx T_c$. For $T$ close to $T_c$, the important values in this integral are $p_z \sim \sqrt{(ma)} \sim \hbar/\xi(T) \ll \hbar/\xi_0$, i.e.~satisfy the requirement stated.}
+\[\Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{48\pi^2 \hbar m c^2} \int_{-\infty}^{\infty} \frac{\dd p_z}{a + p_z^2/4m}.\]
+Finally, calculation of the integral gives
+\[\Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{24\pi\hbar c^2 \sqrt{(ma)}}.\tag{49.9}\]
+Hence the magnetic susceptibility is
+\[\chi = -\frac{1}{V} \frac{\partial^2 \Delta F}{\partial \tilde{\phi}^2} = -\frac{e^2 T_c}{12\hbar c^2 (m\alpha)^{1/2} (T - T_c)^{1/2}}\tag{49.10}\]
+(H. Schmidt 1968, A. Schmid 1969). We see that the susceptibility increases as $(T - T_c)^{-1/2}$ near the transition point. In this range, (49.10) is the principal contribution to the magnetic susceptibility of a normal metal.
+
+% Source PDF 214
+\origpage{204}%
+\problems
+
+\problem Determine the magnetic moment of a thin film (thickness $d \ll \xi(T)$) in a weak magnetic field perpendicular to its plane at temperatures $T > T_e$ with $T - T_e \ll T_e$.
+
+\solution The finite thickness of the film makes the quantum number $p_s$ in (49.4) discrete; for a thin film, we must take in (49.7) only the value $p_s = 0$; even the first non-zero value $p_s \sim \hbar/d$, so that $E \sim \hbar^2/m\,\dd^2 \gg \hbar^2/m\xi^2 \sim a$. The number of eigenfunctions with given $n$ and $p_s$ (and any possible $p_s$) is $2|e|\S S/2\pi\hbar c$, where $S$ is the area of the film; hence the summation over $q$ in (49.7) is to be taken as $(\S S/\pi\hbar c) \sum_n$. Applying Poisson's formula to the sum, we get
+\[\Delta F = S \frac{e^2 T_e \S^2}{24\pi m c^2 a}.\]
+The magnetic moment of the film is
+\[M = -\partial \Delta F / \partial \S = -S \frac{e^2 T_e \S}{12\pi m c^2 \alpha (T - T_e)}.\]
+It should be noted that this increases faster, as $T \rightarrow T_e$, than for an infinite metal.
+
+\problem The same as Problem 1, but for a sphere of radius $R \ll \xi(T)$ (V. V. Shmidt 1966).
+
+\solution In this case, of all the eigenvalues of equation (49.3), only the lowest is important, corresponding to the eigenfunction $\psi = \text{constant}$, and equal to $E_0 = e^2 R^2 \S^2 / 10 m c^2$; see the discussion in \S{}47, Problem. The sum (49.7) reduces to a single term, and the magnetic moment is
+\[M \approx -\frac{T_e}{a} \frac{\partial E_0}{\partial \S} = \frac{e^2 T_e R^2 \S}{5 m c^2 \alpha (T - T_e)}.\]
+\section{The Josephson effect}
+
+Let us consider two superconductors separated by a thin layer of an insulator. For electrons, this layer is a potential barrier, and if it is sufficiently thin there is a finite probability that they will penetrate it by quantum tunnelling. Even if the transmission coefficient of the barrier is small, its difference from zero is of fundamental importance: the two superconductors become one system described by a single condensate wave function. This leads to effects first predicted by B. D. Josephson (1962).
+
+Because there is a single condensate wave function of the system, a superconductivity current can flow through the contact between the two superconductors even when no external potential difference is applied. Just as the current density within the superconductors is determined by the gradient of the phase $\Phi$ of the condensate wave function, so the density $j$ of the superconductivity current through the contact depends on the difference of the phase values $\Phi_1$ and $\Phi_2$ on the two sides of the contact.\fn{In order that the superconductivity current through the contact should have an appreciable value, the thickness of the insulating layer must in fact be very small, $\sim 10^{-7}$ cm. Such distances are small even in comparison with the smallest characteristic length parameter of the superconductor, the coherence length $\xi_0$. In this sense the layer is to be regarded as of infinitesimal thickness, and the behaviour of the phase within it does not appear in the theory at all.} Since values of the difference $\Phi_2 - \Phi_1$
+% Source PDF 215
+\origpage{205}%
+which differ by an integral multiple of $2\pi$ are physically identical, it is clear that the function
+\[j = j(\Phi_{21}), \quad \Phi_{21} = \Phi_2 - \Phi_1,\tag{50.1}\]
+must be periodic, with period $2\pi$. The operation of time reversal changes the sign of the current $j$ and also that of the phase $\Phi_{21}$, since the wave functions are replaced by their complex conjugates. This means that the function (50.1) must be odd, and is zero when $\Phi_{21} = 0$. Being bounded, of course, $j(\Phi_{21})$ has maximum and minimum values, between which it varies with the phase difference; since the function is odd, these values are equal in magnitude, and will be denoted by $\pm j_m$.
+
+The form (50.1) presupposes that the current is not affected by the magnetic field of the currents within the contact. In the contrary case, the difference $\Phi_{21}$ would have to be replaced by the gauge-invariant expression
+\[\Phi_2 - \Phi_1 - \frac{2e}{\hbar c} \int_1^2 A_x \dd x.\]
+Because the thickness of the insulating layer is very small, the condition for the integral of the continuous function $A_x(x)$ to be negligible is easily satisfied, and the values of $A_x$ itself on either side of the contact may be regarded as equal.
+
+The form of the function $j(\Phi_{21})$ at all temperatures can be established only from the microscopic theory. We shall give here only a phenomenological treatment within the range of applicability of the Ginzburg-Landau theory.
+
+If the contact were entirely impermeable to electrons, the wave functions $\psi$ in each superconductor would satisfy at the boundary of the contact the conditions (45.15):
+\[\frac{\partial \psi_1}{\partial x} - \frac{2ie}{\hbar c} A_x \psi_1 = 0, \quad \frac{\partial \psi_2}{\partial x} - \frac{2ie}{\hbar c} A_x \psi_2 = 0.\]
+The finite permeability of the barrier and the finite value of $\psi$ at the boundaries of the contact lead to non-zero expressions on the right-hand sides of these conditions, depending on the values of $\psi$ on the other side of the contact. Since $\psi$ is small (near the transition point $T_c$), we need consider only the terms linear in $\psi$ in these functions, putting
+\[\frac{\partial \psi_1}{\partial x} - \frac{2ie}{\hbar c} A_x \psi_1 = -\frac{\psi_2}{\lambda}, \quad \frac{\partial \psi_2}{\partial x} - \frac{2ie}{\hbar c} A_x \psi_2 = \frac{\psi_1}{\lambda},\tag{50.2}\]
+the coefficient $1/\lambda$ being proportional to the permeability of the barrier. The equations (50.2) must satisfy the requirements of symmetry under time reversal, remaining valid under the transformation $\psi \rightarrow \psi^*$, $\mathbf{A} \rightarrow -\mathbf{A}$, whence it
+% Source PDF 216
+\origpage{206}%
+follows that the constant $\lambda$ is real; then, under the transformation mentioned, equations (50.2) simply become their complex conjugates.
+
+The relation between the superconductivity current through the contact and the difference between the phases of $\psi$ can be determined by applying formula (45.14) to either side of the contact, say side 1:
+\[j = - \frac{ie\hbar}{2m} \left( \psi_1^* \frac{\partial \psi_1}{\partial x} - \psi_1 \frac{\partial \psi_1^*}{\partial x} \right) - \frac{2e^2}{mc} A_x \psi_1^* \psi_1.\]
+Substituting $\partial \psi_1 / \partial x$ from the boundary condition (50.2), we find
+\[j = \frac{ie\hbar}{2m\lambda} (\psi_1^* \psi_2 - \psi_1 \psi_2^*).\]
+For contacts of the same metal, $\psi_1$ and $\psi_2$ differ only in phase, and we then have for the current density
+\[j = j_m \sin \Phi_{21}, \quad j_m = (e\hbar/m\lambda) |\psi|^2.\tag{50.3}\]
+As the transition point is approached, $|\psi|^2$ tends to zero as $T_c \rightarrow T$, and therefore so does the maximum current density through the contact.\fn{The microscopic theory based on the BCS model shows that a relation of the type (50.3) between $j$ and $\Phi_{21}$ is valid at all temperatures. The same theory gives a relation between $j_m$ and the electrical resistance of the contact between two metals in the normal state. This theory is described by I. O. Kulik and I. K. Yanson, \emph{The Josephson Effect in Superconductive Tunneling Structures}, Israel Program for Scientific Translations, Jerusalem 1972.}
+
+Now let a potential difference be applied from an external source to the tunnel contact, so that there is an electric field $\mathbf{E}$ in the contact. We shall describe this field by a scalar potential, denoted by $V$: $\mathbf{E} = - \nabla V$. The influence of this field on the superconductivity current through the contact can be ascertained from the requirements of gauge invariance.
+
+In the absence of the field ($V = 0$), the phase of the wave function is independent of time: $\partial \Phi / \partial t = 0$.\fn{The time factor $\exp(-2i\mu t/\hbar)$ is eliminated from the wave function because the Hamiltonian $\hat{H}$ of the system is replaced by $\hat{H}' = \hat{H} - \mu \hat{N}$; cf.~the sixth footnote to \S{}31.} To generalize this equation to the case where the electric field is present, we note that the general relation must be invariant under the gauge transformation
+\[V \rightarrow V - \frac{1}{c} \frac{\partial \chi(t)}{\partial t}\tag{50.4}\]
+of the scalar potential, which does not affect the vector potential (assumed independent of time). Just as in the derivation of the transformation (44.3), (44.6), we find that together with $V$, the phase of the wave function must be transformed, by
+\[\Phi \rightarrow \Phi + (2e/\hbar c) \chi(t).\tag{50.5}\]
+% Source PDF 217
+\origpage{207}%
+Hence it is clear that the relation
+\[\frac{\partial \Phi}{\partial t} + \frac{2e}{\hbar} V = 0\tag{50.6}\]
+is gauge-invariant; it becomes $\partial \Phi / \partial t = 0$ when $V = 0$.
+
+When the electric field is independent of time, integration of (50.6) gives
+\[\Phi = \Phi^{(0)} - (2e/\hbar) V t,\]
+where $\Phi^{(0)}$ is independent of time. Hence, if a constant electric potential difference $V_{21}$ is applied to the contact, the phase difference there is
+\[\Phi_{21} = \Phi_{21}^{(0)} - (2e/\hbar) V_{21} t.\]
+Substituting this expression in (50.3), we find the superconductivity current through the contact:
+\[j = j_m \sin(\Phi_{21}^{(0)} - (2e/\hbar) V_{21} t).\tag{50.7}\]
+We thus arrive at a noteworthy result: the application of a constant potential difference to the tunnel contact causes the appearance of a superconductivity alternating current with frequency
+\[\omega_j = 2 |eV_{21}|/\hbar.\tag{50.8}\]
+The power consumed at the contact is $jV_{21}$; its (time) average value is zero, i.e.~there is no systematic expenditure of energy by the external source; this is as it should be for a superconductivity current, which does not involve any dissipation of energy. We must emphasize, however, that when there is an external e.m.f. there will also be a normal current (weak when $V_{21}$ is small) through the contact, and this is accompanied by dissipation.
+
+The conclusion that the superconductivity current through the contact varies periodically with the frequency (50.8) follows, in fact, from the periodic dependence of $j$ on $\Phi_{21}$ and the linear time dependence of $\Phi_{21}$; it does not rest on any assumptions about the magnitude of the potential difference. The specific formula (50.7) is valid only if the frequency $\omega_j$ is small in comparison with the frequency $\Delta/\hbar$ that characterizes the superconductivity:
+\[\hbar\omega_j = 2 |eV| \ll \Delta(T).\tag{50.9}\]
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Write down the equation for the current in a circuit consisting of a resistor $R$ connected in series with a superconductor having a tunnel contact, with an e.m.f. $V_0$ acting in the circuit.
+
+\solution The total voltage drop in the circuit is $V_0 = RJ + V_{21}$, where $J$ is the current in the circuit and $V_{21}$ the potential difference across the contact.\fn{We neglect the normal current in the superconductor, which is small if $V_0$ is small.} Substituting $J = J_m \sin \Phi_{21}$,
+% Source PDF 218
+\origpage{208}%
+and $V_{21}$ from (50.6), we find
+\[\frac{\hbar}{2|e|} \frac{\partial \Phi_{21}}{\partial t} = V_0 - RJ_m \sin \Phi_{21}.\]
+The variable current described by this equation is not sinusoidal.
+
+\section{Relation between current and magnetic field in a superconductor}
+
+Formulae have been derived in \S{}44 which give the relation between the current and the magnetic field in a superconductor in the limiting (London) case where all quantities vary slowly through the body; the field was assumed to be much less than the critical value. Let us now consider this problem in the general case where the static field, though still assumed weak, varies in any manner in space. The words ``varies in any manner'' here mean that the field may vary considerably over distances $\sim \xi_0$ (but, of course, will still vary only slightly over distances of the order of the lattice constant; the inhomogeneity of the metal over atomic distances is therefore unimportant).
+
+In the general case, the relation between the current and the magnetic field in a spatially infinite medium is given by an integral formula of the type
+\[j_i(\mathbf{r}) = - \int Q_{ik}(\mathbf{r} - \mathbf{r}') A_k(\mathbf{r}') \dd^3x',\tag{51.1}\]
+where the kernel $Q_{ik}$ depends only on the properties of the medium itself.\fn{The problem of an infinite medium here has only formal significance. Its actual importance lies in the subsequent application of the results to the problem of a finite medium (\S{}52).} The linearity of (51.1) corresponds to the assumption that the field is weak.
+
+The current density may be regarded as the variational derivative of the energy of the system with respect to the vector potential: the change in the Hamiltonian of the system when $\mathbf{A}$ is varied is
+\[\delta H = -(1/c) \int \mathbf{j} \cdot \delta \mathbf{A} \dd^3x;\]
+see $QM$, (115.1). Hence the kernel $Q_{ik}$ in (51.1) is the second variational derivative, and the symmetry as regards the order of the twofold differentiation (with respect to $A_i(\mathbf{r})$ and $A_k(\mathbf{r}')$) has the result that
+\[Q_{ik}(\mathbf{r} - \mathbf{r}') = Q_{ki}(\mathbf{r}' - \mathbf{r}).\tag{51.2}\]
+Expanding $\mathbf{A}(\mathbf{r})$ and $\mathbf{j}(\mathbf{r})$ in Fourier integrals, we can write the relation (51.1) for the Fourier components as
+\[j_i(\mathbf{k}) = -Q_{ik}(\mathbf{k}) A_k(\mathbf{k}),\tag{51.3}\]
+where, from (51.2), $Q_{ik}(\mathbf{k}) = Q_{ki}(-\mathbf{k})$.
+
+% Source PDF 219
+\origpage{209}%
+Some important properties of the function $Q_{ik}(\mathbf{k})$ follow from the requirements of gauge invariance. The current $\mathbf{j}$ must be unaltered by the gauge transformation $\mathbf{A}(\mathbf{r}) \rightarrow \mathbf{A}(\mathbf{r}) + \nabla \chi(\mathbf{r})$ or, in Fourier components,
+\[\mathbf{A}(\mathbf{k}) \rightarrow \mathbf{A}(\mathbf{k}) + \ii \mathbf{k}\chi(\mathbf{k}).\]
+This means that the tensor $Q_{ik}(\mathbf{k})$ must be orthogonal to the wave vector:
+\[Q_{ik}(\mathbf{k}) k_k = 0.\tag{51.4}\]
+In particular, in a crystal with cubic symmetry, the tensor dependence of $Q_{ik}$ reduces to terms of the forms $\delta_{ik}$ and $k_i k_k$; it then follows from (51.4) that
+\[Q_{ik} = \left( \delta_{ik} - \frac{k_i k_k}{k^2} \right) Q(\mathbf{k}),\tag{51.5}\]
+where $Q(\mathbf{k})$ is a scalar function.
+
+We now choose a potential gauge such that $\nabla\cdot \mathbf{A}(\mathbf{r}) = 0$. This implies that for the Fourier components $\mathbf{k} \cdot \mathbf{A}(\mathbf{k}) = 0$. Hence the relation (51.3) between the current and the potential reduces to
+\[\mathbf{j}(\mathbf{k}) = -Q(\mathbf{k}) \mathbf{A}(\mathbf{k}),\tag{51.6}\]
+i.e.~is determined only by the scalar function $Q(\mathbf{k})$.
+
+The London case corresponds to the limit of $Q(\mathbf{k})$ as $\mathbf{k} \rightarrow 0$. This is easily found by taking the curl of both sides of equation (44.8),
+\[\nabla\times  \mathbf{j} = -(e^2 n_s / mc) \nabla\times  \mathbf{A},\]
+and using the fact that $\nabla\cdot \mathbf{A} = 0$. Since the equation of continuity gives $\nabla\cdot \mathbf{j} = 0$, we find
+\[\Delta \mathbf{j} = -(e^2 n_s / mc) \Delta \mathbf{A}.\]
+In infinite space with the functions $\mathbf{j}(\mathbf{r})$ and $\mathbf{A}(\mathbf{r})$ everywhere finite, it then follows that
+\[\mathbf{j}(\mathbf{r}) = -(e^2 n_s / mc) \mathbf{A}(\mathbf{r}),\tag{51.7}\]
+i.e.~the value of the current at every point is determined only by the value of the potential at that point. $\mathbf{A}$ similar equation is valid between the Fourier components $\mathbf{j}(\mathbf{k})$ and $\mathbf{A}(\mathbf{k})$, and comparison with (51.6) shows that $Q(\mathbf{k})$ is independent of $\mathbf{k}$:\fn{In this and the following sections, the London penetration depth is denoted by $\delta_L$.}
+\[Q(\mathbf{k}) = e^2 n_s / mc (= c/4\pi\delta_L^2 \text{ as } \mathbf{k} \rightarrow 0).\tag{51.8}\]
+The rest of this section will deal with the calculation of $Q(\mathbf{k})$ for the BCS model, which supposes, as already mentioned, an isotropic degenerate Fermi
+% Source PDF 220
+\origpage{210}%
+gas with weak attraction between the particles (electrons). It is also assumed that these particles interact with the magnetic field through their charge $e$.
+
+In \S{}42 we have given the equations (42.5) for the temperature Green's functions of a Fermi gas in the absence of an external field. The introduction of the magnetic field is achieved by replacing the operator $\nabla$ by $\nabla - ie\mathbf{A}/c$ in the Hamiltonian $\hat{H}^{(0)}$ (7.7).\fn{We put $\hbar = 1$ in the rest of this section (in equations (51.9)--(51.19)).} A similar change therefore occurs in equation (7.8) for $\hat{\Psi}$ and correspondingly the change $\nabla \rightarrow \nabla + ie\mathbf{A}/c$ in the similar equation for $\hat{\Psi}^+$; it is evident that the same applies to the equations for $\hat{\Psi}^M$ and $\hat{\Pi}^M$. The spin term ($\sim \sigma.\mathbf{H}$), corresponding to the direct interaction of the magnetic moment of the electron with the field, is small and may be neglected in the Hamiltonian and in the equations. When the operator $\nabla$ acts on the functions $Q(\tau, \mathbf{r}; \tau', \mathbf{r}')$ and $\bar{\mathcal{F}}(\tau, \mathbf{r}; \tau', \mathbf{r}')$, the operators $\hat{\Psi}^M(\tau, \mathbf{r})$ and $\hat{\Pi}^M(\tau, \mathbf{r})$ respectively are differentiated. Hence, in equations (42.5), the magnetic field is introduced by the same substitutions $\nabla \rightarrow \nabla \mp ie\mathbf{A}/c$.
+
+The presence of the external field makes the system no longer homogeneous in space, and the dependence of the Green's functions on the arguments $\mathbf{r}$ and $\mathbf{r}'$ is no longer simply a dependence on $\mathbf{r} - \mathbf{r}'$; but the functions still depend on $\tau$ and $\tau'$ only through the difference $\tau - \tau'$. We shall write down immediately the equations for the Fourier components with respect to $\tau - \tau'$:
+\[\left. \begin{aligned}&\left\{ i\zeta_s + \frac{1}{2m} \left[ \nabla - \frac{ie}{c} \mathbf{A}(\mathbf{r}) \right]^2 + \mu \right\} Q(\zeta_s; \mathbf{r}, \mathbf{r}^{\prime}) + g \bar{\mathcal{E}} \bar{\mathcal{F}}(\zeta_s; \mathbf{r}, \mathbf{r}^{\prime}) = \delta(\mathbf{r}-\mathbf{r}^{\prime}), \\ &\left\{ -i\zeta_s + \frac{1}{2m} \left[ \nabla + \frac{ie}{c} \mathbf{A}(\mathbf{r}) \right]^2 + \mu \right\} \bar{\mathcal{F}}(\zeta_s; \mathbf{r}, \mathbf{r}^{\prime}) - g \bar{\mathcal{E}}^* Q(\zeta_s; \mathbf{r}, \mathbf{r}^{\prime}) = 0. \end{aligned}\right\}\tag{51.9}\]
+For a weak field, the only case we shall consider here, these equations can be linearized; we put
+\[Q = Q^{(0)} + Q^{(1)}, \quad \bar{\mathcal{F}} = \bar{\mathcal{F}}^{(0)} + \bar{\mathcal{F}}^{(1)},\tag{51.10}\]
+where the first terms are the values of the functions in the absence of the field, and the second terms are small corrections linear in the field, and we retain in the equations only the terms of the first order of smallness in $\mathbf{A}$.
+
+Here it must be borne in mind that the presence of the field also changes the condensate wave function $\bar{\mathcal{E}}$, which in this case does not reduce to a constant. This complication, however, does not occur with our choice of the vector potential gauge, in which
+\[\nabla\cdot \mathbf{A} = 0.\tag{51.11}\]
+This is because the first-order correction (to the constant value $\bar{\mathcal{E}}^{(0)}$) in the scalar function $\bar{\mathcal{E}}(\mathbf{r})$ could only be proportional to $\nabla\cdot \mathbf{A}$, and is zero with the condition (51.11). Hence, with the necessary accuracy, we can put $g\bar{\mathcal{E}} =$
+% Source PDF 221
+\origpage{211}%
+$= g\mathcal{E}^{(0)} \equiv \Delta$ in the linearized equations, where $\Delta$, the gap in the energy spectrum of the gas in the absence of the field, is a real quantity.
+
+The linearized equations (51.9) then become
+\[\left. \begin{aligned} \left( i\zeta_s + \frac{\Delta}{2m} + \mu \right) \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') + \Delta \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') \\ = (ie/mc) \mathbf{A}(\mathbf{r}) \cdot \nabla \mathcal{Q}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'), \\ \left( -i\zeta_s + \frac{\Delta}{2m} + \mu \right) \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') - \Delta \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') \\ = -(ie/mc) \mathbf{A}(\mathbf{r}) \cdot \nabla \overline{\mathcal{F}}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'). \end{aligned} \right\}\tag{51.12}\]
+Since these equations are linear in $\mathbf{A}$, it is sufficient to solve them for one Fourier component of the field, i.e.
+\[\mathbf{A}(\mathbf{r}) = \mathbf{A}(\mathbf{k}) \e^{\ii \mathbf{k} \cdot \mathbf{r}}, \quad \mathbf{k} \cdot \mathbf{A}(\mathbf{k}) = 0.\tag{51.13}\]
+With this $\mathbf{A}(\mathbf{r})$, the dependence of $\mathcal{Q}^{(1)}$ and $\overline{\mathcal{F}}^{(1)}$ on $\mathbf{r} + \mathbf{r}'$ can be separated immediately by putting
+\[\left. \begin{aligned} \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') &= g(\zeta_s; \mathbf{r} - \mathbf{r}') \e^{\ii \mathbf{k} \cdot (\mathbf{r} + \mathbf{r}')/2}, \\ \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') &= f(\zeta_s; \mathbf{r} - \mathbf{r}') \e^{\ii \mathbf{k} \cdot (\mathbf{r} + \mathbf{r}')/2}. \end{aligned} \right\}\tag{51.14}\]
+For example, the first equation (51.12) then becomes
+\[\left. \begin{aligned} \left[ i\zeta_s + \frac{1}{2m} \left( \nabla + \frac{1}{2} \ii \mathbf{k} \right)^2 + \mu \right] g(\zeta_s; \mathbf{r} - \mathbf{r}') + \Delta f(\zeta_s; \mathbf{r} - \mathbf{r}') \\ = (ie/mc) \mathbf{A}(\mathbf{k}) \e^{\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')/2} \nabla \mathcal{Q}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'), \end{aligned} \right\}\]
+and similarly for the second equation. We now make a Fourier transformation of the functions $g$ and $f$ with respect to $\mathbf{r} - \mathbf{r}'$. We finally arrive at the following pair of algebraic equations:
+\[\left. \begin{aligned} \left[ i\zeta_s - \frac{1}{2m} \left( \mathbf{p} + \frac{1}{2} \mathbf{k} \right)^2 + \mu \right] g(\zeta_s, \mathbf{p}) + \Delta f(\zeta_s, \mathbf{p}) \\ = -(e/mc) \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \mathcal{Q}^{(0)} \left( \zeta_s, \mathbf{p} - \frac{1}{2} \mathbf{k} \right), \\ \left[ -i\zeta_s - \frac{1}{2m} \left( \mathbf{p} + \frac{1}{2} \mathbf{k} \right)^2 + \mu \right] f(\zeta_s, \mathbf{p}) - \Delta g(\zeta_s, \mathbf{p}) \\ = (e/mc) \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \overline{\mathcal{F}}^{(0)} \left( \zeta_s, \mathbf{p} - \frac{1}{2} \mathbf{k} \right). \end{aligned} \right\}\tag{51.15}\]
+After some simple calculations using (42.7) and (42.8) for $\mathcal{Q}^{(0)}$ and $\overline{\mathcal{F}}^{(0)}$, the solution of these equations is found to be
+\[g(\zeta_s, \mathbf{p}) = -\frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \varepsilon_+^2)(\zeta_s^2 + \varepsilon_-^2)},\tag{51.16}\]
+% Source PDF 222
+\origpage{212}%
+where $\varepsilon_{\pm} = \varepsilon(\mathbf{p} \pm \frac{1}{2}\mathbf{k})$, $\eta_{\pm} = \eta(\mathbf{p} \pm \frac{1}{2}\mathbf{k})$; the function $f(\zeta, \mathbf{p})$ will not be needed below.
+
+Let us now calculate the current. To do so, we start from the expression for the current density operator in the second-quantization representation:\fn{See \emph{QM}, \S{}115. The term giving the contribution to the current from the particle spin is here omitted. For a non-ferromagnetic system, in which the Green's function $\mathcal{Q}_{\alpha\beta} = \mathcal{Q} \delta_{\alpha\beta}$, this term gives zero on averaging.}
+\[\mathbf{j} = \frac{ie}{2m} [(\nabla \Psi_{\alpha}^+) \Psi_{\alpha} - \Psi_{\alpha}^+ (\nabla \Psi_{\alpha})] - \frac{e^2}{mc} \mathbf{A} \Psi_{\alpha}^+ \Psi_{\alpha}.\]
+To change to the Matsubara representation of this operator, the Heisenberg operators $\Psi$, $\Psi^+$ are to be replaced by the Matsubara operators $\Psi^M$, $\hat{\Psi}^M$. Using the definition of the Green's function (37.2), we find that the current density (the diagonal matrix element of the operator $\mathbf{j}$, averaged over the Gibbs distribution) may be written
+\[\mathbf{j}(\mathbf{r}) = 2 \frac{ie}{2m} [(\nabla' - \nabla) \mathcal{Q}(\tau, \mathbf{r}; \tau', \mathbf{r}')]_{\mathbf{r}'=\mathbf{r}, \tau'=\tau+0} - (e^2/mc) \mathbf{A}(\mathbf{r}) n,\tag{51.17}\]
+where $n$ is the particle number density; the factor 2 comes from $\mathcal{Q}_{\alpha\alpha} = 2\mathcal{Q}$.
+
+When we substitute $\mathcal{Q} = \mathcal{Q}^{(0)} + \mathcal{Q}^{(1)}$ in (51.17), the term in $\mathcal{Q}^{(0)}$ disappears: for a homogeneous isotropic system, $\mathcal{Q}^{(0)}(\mathbf{r} - \mathbf{r}')$ is even, and its derivative is zero for $\mathbf{r} - \mathbf{r}' = 0$. Taking a Fourier expansion with respect to $\tau - \tau'$, we obtain
+\[\mathbf{j}(\mathbf{r}) = \frac{ie}{m} T \sum_{s=-\infty}^{\infty} [(\nabla' - \nabla) \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}')]_{\mathbf{r}'=\mathbf{r}} - \frac{e^2 n}{mc} \mathbf{A}(\mathbf{r}),\]
+and on substituting $\mathbf{A}(\mathbf{r})$ and $\mathcal{Q}^{(1)}$ from (51.13) and (51.14),
+\[\mathbf{j}(\mathbf{k}) = \frac{2eT}{m} \sum_{s=-\infty}^{\infty} \int \text{pg}(\zeta_s, \mathbf{p}) \frac{\dd^3p}{(2\pi)^3} - \frac{ne^2}{mc} \mathbf{A}(\mathbf{k}).\]
+When $g(\zeta, \mathbf{p})$ is substituted here from (51.16), it is convenient to use at the same time the fact that the vectors $\mathbf{j}(\mathbf{k})$ and $\mathbf{A}(\mathbf{k})$ are transverse and to average over directions of $\mathbf{p}_{\perp}$ in a plane perpendicular to $\mathbf{k}$, using the formula
+\[\overline{p_{\perp} i p_{\perp} k} = \frac{1}{2} p^2 \sin^2 \theta (\delta_{ik} - k_i k_k / k^2),\]
+where $\theta$ is the angle between $\mathbf{k}$ and $\mathbf{p}$. We thus obtain the following expression for the function $Q(\mathbf{k})$ which determines the relation between $\mathbf{j}(\mathbf{k})$ and $\mathbf{A}(\mathbf{k})$:
+\[\left. \begin{aligned} Q(\mathbf{k}) &= \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty} \int p^2 \sin^2 \theta \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \varepsilon_+^2)(\zeta_s^2 + \varepsilon_-^2)} \frac{\dd^3p}{(2\pi)^3} + \frac{ne^2}{mc}, \\ \varepsilon_{\pm}^2 &= \eta_{\pm}^2 + \Delta^2, \quad \eta_{\pm} = \frac{1}{2m} \left( \mathbf{p} \pm \frac{1}{2} \mathbf{k} \right)^2 - \mu. \end{aligned} \right\}\tag{51.18}\]
+% Source PDF 223
+\origpage{213}%
+The integrals and the sum as written here are formally divergent. Although these divergences are actually spurious, the calculation must be made with caution: until the divergence is removed, the result may depend on the order of integration and summation.
+
+This difficulty can be avoided by making use of the obvious fact that $Q = 0$ when $\Delta = 0$: in a normal metal there is no superconductivity current. We therefore do not alter the result by subtracting from (51.18) the same expression with $\Delta = 0$:
+\[Q(\mathbf{k}) = \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty} \int p^2 \sin^2 \theta \left\{ \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \varepsilon_+^2)(\zeta_s^2 + \varepsilon_-^2)} - \frac{1}{(i\zeta_s - \eta_+)(i\zeta_s - \eta_-)} \right\} \frac{\dd^3 p}{(2\pi)^3}.\tag{51.19}\]
+This expression is satisfactorily convergent, and the integration and summation can be performed in any order.
+
+First of all, let us note that the relevant values of $\mathbf{k}$ are small in the sense that $k \ll p_F$; this inequality simply expresses the fact that the characteristic distances over which the field and current vary in a superconductor are large in comparison with the distances between the particles, i.e.~with $\sim 1/p_F$.
+
+In (51.19), we first integrate with respect to $p$. The integral comes mainly from a narrow range of momenta near the Fermi surface, $|p - p_F| \sim k$. In this range,
+\[\eta_{\pm} \approx \eta \pm \frac{1}{2} v_F k \cos \theta \approx v_F (p - p_F) \pm \frac{1}{2} v_F k \cos \theta;\]
+the factor $p^2$ in the integrand may be replaced by $p_F^2$, and integration over $\dd^3 p$ by one over $2\pi m p_F \dd \eta \dd \cos \theta$. The integral over $\dd \eta$ of the second term in the braces in (51.19) is then zero: the contour of integration can be closed by an infinite semicircle in the complex $\eta$-plane, and the integral vanishes because both poles of the integrand are in the same half-plane (upper or lower, depending on the sign of $\zeta_s$). The integration over $\dd \eta$ in the first term in (51.19) is elementary, and this leaves only the integral with respect to $x = \cos \theta$. With the density $n$ from the equation $p_F^3 = 3\pi^2 n$, we have as the final result (in ordinary units)
+\[Q(\mathbf{k}) = \frac{3\pi T n e^2}{4mc} \sum_{s=-\infty}^{\infty} \int_{-1}^1 \frac{\Delta^2 (1-x^2) \dd x}{[\zeta_s^2 + \Delta^2 + (\frac{1}{2} \hbar v_F k x)^2] [\zeta_s^2 + \Delta^2]^{1/2}}, \quad \left. \begin{aligned} \zeta_s &= (2s+1)\pi T \end{aligned} \right\}\tag{51.20}\]
+(J. Bardeen, L. N. Cooper and J. R. Schrieffer 1957).\fn{The derivation given here, using the temperature Green's functions, is due to A. A. Abrikosov and L. P. Gor'kov (1958).}
+
+In the limit of small $k$ ($k\xi_0 \ll 1$, where $\xi_0 \sim \hbar v_F/\Delta_0 \sim \hbar v_F/T_c$ is the coherence length), it can be shown that (51.20) reduces to the London expression (51.8), which is independent of $k$, but we shall not pause to prove this.
+
+% Source PDF 224
+\origpage{214}%
+In the opposite limit, when $k\xi_0 \gg 1$, the important range in the integral (51.20) is $x \lesssim T_c/\hbar k v_F \ll 1$. We can therefore neglect $x^2$ in comparison with unity in the numerator of the integrand, and then (because of the rapid convergence) extend the integration from $-\infty$ to $\infty$. The result is
+\[Q(\mathbf{k}) = \frac{3\pi^2 n e^2 T}{2mc\hbar v_F k} \sum_{s=-\infty}^{\infty} \frac{\Delta^2}{\xi_s^2 + \Delta^2}.\]
+Carrying out the summation by means of (42.10), we can write this as\fn{A formula of this kind was suggested by A. B. Pippard (1953) from qualitative arguments, before the microscopic theory of superconductivity existed.}
+\[\left. \begin{aligned} Q(\mathbf{k}) &= c\beta/4\pi k, \\ \beta &= \frac{4\pi n e^2}{mc^2} \frac{3\pi^2}{4\hbar v_F} \Delta \tanh \frac{\Delta}{2T}, \quad k\xi_0 \gg 1. \end{aligned} \right\}\tag{51.21}\]
+When $T \ll T_c$ we have $n_s \approx n$, $\Delta \approx \Delta_0$, and $\beta \sim 1/\delta_L^2 \xi_0$. When $T_c - T \ll T_c$, the gap $\Delta$ is small, so that $\tanh(\Delta/2T) \approx \Delta/2T_c$; using formulae (40.4) and (40.5), we again find $\beta \sim 1/\delta_L^2 \xi_0$. Thus, at all temperatures from 0 to $T_c$,
+\[\beta \sim 1/\delta_L^2 \xi_0.\tag{51.22}\]
+The function $Q(\mathbf{k})$ therefore remains approximately constant in the range $k \lesssim 1/\xi_0$ (and has a regular expansion in powers of $k^2$ near $\mathbf{k} = 0$); outside this range, $Q(\mathbf{k})$ decreases, as $1/k$ when $k \gg 1/\xi_0$. This behaviour of $Q(\mathbf{k})$ corresponds to a coordinate function $Q(\mathbf{r})$ that decreases slowly (as $1/r^2$) in the range $r \lesssim \xi_0$ and rapidly (exponentially) outside that range. Thus the correlation between the field and the current always extends to distances $\sim \xi_0$. It should be emphasized that this statement is valid at all temperatures from zero to $T_c$. We have thus justified the assertion in \S{}44 that $\xi_0$ is universal as a characteristic length parameter for superconductivity.
+
+\section{Depth of penetration of a magnetic field into a superconductor}
+
+Let us apply the results of \S{}51 to the problem of the penetration of an external magnetic field into a superconductor, which has been analysed in the London approximation in \S{}44.
+
+Let the superconductor have a plane boundary surface and be in the half-space $x > 0$; let the external field $\mathbf{j}$ (and therefore the induction $\mathbf{B}$ within the superconductor) be along the $z$-axis parallel to the surface. Then all quantities depend only on the coordinate $x$, and the current $\mathbf{j}$ and the vector potential $\mathbf{A}$ (in the gauge with $\nabla\cdot \mathbf{A} = 0$) are along the $y$-axis. Maxwell's equation curl $\mathbf{B} = -\Delta \mathbf{A} = 4\pi \mathbf{j}/c$ reduces to
+\[A''(x) = -4\pi \mathbf{j}(x)/c, \quad x > 0,\tag{52.1}\]
+where the prime denotes differentiation with respect to $x$.
+
+% Source PDF 225
+\origpage{215}%
+The boundary conditions on this equation depend, however, on the physical properties of the metal surface as regards electrons incident on it. The simplest case is that of mirror reflection of electrons from the surface. It is evident that, with this law of reflection, the problem of a half-space is equivalent to that of an infinite medium in which the field $A(x)$ is distributed symmetrically on either side of the plane $x = 0$: $A(x) = A(-x)$. The derivative $A'(x)$, an odd function of $x$, is discontinuous at $x = 0$, changing sign as $x$ passes through zero. Thus the condition $B = A' = \frac{1}{2}$ on the surface of the half-space corresponds in the infinite-medium problem to the condition
+\[A'(+0) - A'(-0) = 2\frac{1}{2}.\tag{52.2}\]
+We multiply (52.1) by $\e^{-\ii kx}$ and integrate with respect to $x$ from $-\infty$ to $\infty$. On the left-hand side, we write
+\[\int_{-\infty}^{\infty} A'' \e^{-\ii kx} \dd x = \int_{-\infty}^0 (A' \e^{-\ii kx})' \dd x + \int_0^{\infty} (A' \e^{-\ii kx})' \dd x + ik \int_{-\infty}^{\infty} A' \e^{-\ii kx} \dd x.\]
+The first two integrals together give $-2\frac{1}{2}$, and in the third integral we can simply integrate by parts, since $A(x)$ itself is continuous at $x = 0$. The result is
+\[2\frac{1}{2} + k^2 A(k) = 4\pi j(k)/c,\]
+where $A(k)$ and $j(k)$ are the Fourier components of the functions $A(x)$ and $j(x)$ defined through all space. They are related by $j(k) = -Q(k) A(k)$, where $Q(k)$ is given by the formulae derived in \S{}51. Thus we have for the Fourier components of the field
+\[A(k) = -\frac{2\frac{1}{2}}{k^2 + 4\pi Q(k)/c}.\tag{52.3}\]
+The penetration depth $\delta$ is defined as\fn{When the field decays exponentially, this definition agrees with (44.13).}
+\[\delta = \frac{1}{\frac{1}{2}} \int_{-\infty}^{\infty} B(x) \dd x = -\frac{A(x=0)}{\frac{1}{2}}.\tag{52.4}\]
+Expressing $A(x=0)$ in terms of the Fourier components $A(k)$ and substituting the latter from (52.3), we have
+\[\delta = -\frac{1}{\frac{1}{2}} \int_{-\infty}^{\infty} A(k) \frac{\dd k}{2\pi} = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\dd k}{k^2 + 4\pi Q(|k|)/c}.\tag{52.5}\]
+The important range of values of $k$ in this integral is that for which $k^2 \sim 4\pi Q/c$. In the London case (when $\delta_L \gg \frac{1}{2}$), these values are small in the sense that $k\frac{1}{2} \ll 1$. Here $Q(k)$ is given by the expression (51.8), which is independent of $k$, and the integration in (52.5) leads, of course, to the value $\delta = \delta_L$.
+
+% Source PDF 226
+\origpage{216}%
+In the opposite (Pippard) case, for which $\delta_L \ll \xi_0$, the important values in the integral are $k \gg 1/\xi_0$. Here $Q(k)$ is given by (51.21), and the integral (52.5) gives
+\[\delta = \delta_P = 4/3^{3/2}\beta^{1/3}.\tag{52.6}\]
+Using (51.22), we thus find for the Pippard penetration depth
+\[\delta_P \sim (\delta_L^2 \xi_0)^{1/3}.\tag{52.7}\]
+These calculations have related to the case of mirror reflection of electrons from the surface of the metal. In the London case, however, the penetration depth is independent of the law of reflection, as is clear from the derivation of the value of $\delta_L$ in \S{}44; when $\delta \gg \xi_0$, the details of the surface structure are not significant.
+
+In the Pippard case also, however, the dependence of the penetration depth on the law of reflection is in fact very slight. For example, in the opposite case to mirror reflection, namely diffuse reflection, when the velocities of the reflected electrons have directions distributed isotropically for any direction of incidence, the value of $\delta_p$ is only a factor of $9/8$ larger than for mirror reflection.
+
+\section{Superconducting alloys}
+
+The presence of impurities has a much more profound effect on the properties of superconductors than on those of normal metals. The corrections to the thermodynamic quantities for a normal metal remain small so long as the impurity atom concentration $x$ is small, and become considerable only when $x \sim 1$, i.e.~when the mean distance between impurity atoms becomes comparable with the lattice constant $a$. We should emphasize that we are speaking here, of course, only of the electronic contributions to the thermodynamic quantities, and only of those that are determined by the mean quantum state distribution density of conduction electrons in momentum space (for example, the specific heat and the magnetic susceptibility in weak fields).
+
+The situation in superconducting metals is different, because of the existence of a characteristic length parameter, which is large compared with $a$, namely the coherence length $\xi_0$. Since the scattering of electrons by impurity atoms destroys the correlation between electrons, the properties of the superconductor may alter considerably when the electron mean free path $l$ is comparable with $\xi_0$, the concentration $x$ being still small. We shall here describe qualitatively the basic results needed for a general understanding of the properties of such low-concentration alloys.\fn{The full theory of superconducting alloys by A. A. Abrikosov and L. P. Gor'kov is quite complicated and lies outside the scope of this book. See the original papers in \emph{Soviet Physics JETP} 8, 1090, 1959; 9, 220, 1959.}
+
+% Source PDF 227
+\origpage{217}%
+Let the impurity atoms have no angular momentum, and therefore no magnetic moment (non-paramagnetic impurities). In such a case, they only slightly affect the thermodynamic properties of the superconductor in the absence of a magnetic field. The reason is that such impurities do not destroy the symmetry under time reversal: the interaction between impurity atoms (distributed in some manner) and electrons can be described by specifying a potential field $U(\mathbf{r})$. According to Kramers' theorem, the electron energy levels in such a field remain doubly degenerate, and the states corresponding to these levels are changed into each other by time reversal, so that electrons in them can form Cooper pairs. This will happen, as before, near the sharply defined Fermi surface, with the difference that this surface itself now forms the boundary of the occupied states not in momentum space but in the space of quantum numbers in the field $U(\mathbf{r})$; at low impurity concentrations, the density of quantum states near the Fermi surface changes only slightly.
+
+It is therefore clear that, after averaging over the positions of the impurity atoms, we must obtain formulae that differ from those of the theory of pure superconductors only by corrections that are of the same order of smallness as $x$. When these unimportant corrections are neglected there is, in particular, no change in the temperature $T_c$ of the transition point and the discontinuity of the specific heat at that point (P. W. Anderson 1959). There is therefore also no change in the ratio $\alpha^2/b$ of the coefficients in the Ginzburg-Landau equation (see (45.8)); the form of this equation is independent of the presence or absence of impurities, and it is equally valid for pure superconductors and for superconducting alloys.
+
+On the other hand, the magnetic properties of a superconductor, and in particular the magnetic field penetration depth, change considerably even when $l \sim \xi_0$. Let us estimate the penetration depth, assuming that the mean free path $l \ll \xi_0$ although the concentration $x \ll 1$ (A. B. Pippard 1953).
+
+The collisions of electrons with impurity atoms annihilate the correlation in the motion of electrons at distances $r \gtrsim l$. This means that the kernel $Q(r)$ in the integral relation between the current and the field in the superconductor will decay exponentially at distances $r \sim l \ll \xi_0$. Accordingly, in the momentum representation, the function $Q(k)$ will remain constant in the range $k \lesssim 1/l$. The value of this constant may be found by ``joining'' at $kl \sim 1$ to formula (51.21), which remains valid for $k \gg 1/l \gg 1/\xi_0$. Thus we find that
+\[Q(k) \sim \frac{ne^2}{mc} \frac{l\Delta}{\hbar v_F} \tanh \frac{\Delta}{2T} \quad \text{for } kl \lesssim 1.\tag{53.1}\]
+The penetration depth $\delta$ is determined by the relation $k^2 \sim Q(k)/c$ when $k \sim 1/\delta$ (see \S{}52). Using (53.1), we find
+\[\delta \sim \delta_L^{\text{pure}}(T = 0) \left[ \frac{\xi_0}{l \tanh(\Delta/2T)} \right]^{1/2} \sim \delta_L^{\text{pure}}(T) (\xi_0/l)^{1/2};\tag{53.2}\]
+% Source PDF 228
+\origpage{218}%
+for this formula to be valid, we must have $\delta \gg l$, which justifies the use of (53.1). The superscript ``pure'' denotes the value in the absence of impurities, and $\xi_0$ is also assumed to have its value for a pure superconductor. The expression (53.2) can also be represented by a London formula, taking the number density of superconducting electrons in it as
+\[n_s \sim n_s^{\text{pure}} \xi_0 / l.\tag{53.3}\]
+In terms of the coefficients $\alpha$ and $b$ in the Ginzburg-Landau equation, the relation (53.2) implies (see (45.16)) that
+\[b/\alpha \sim (b/\alpha)_{\text{pure}} \xi_0 / l.\]
+Since also, as mentioned above, $\alpha^2/b$ is independent of the presence of impurities, we find that
+\[\alpha \sim \alpha_{\text{pure}} \xi_0 / l, \quad b \sim b_{\text{pure}} (\xi_0/l)^2.\tag{53.4}\]
+According to (45.17), we hence have for the correlation radius
+\[\xi(T) \sim \xi(T)_{\text{pure}} (l/\xi_0)^{1/2}\tag{53.5}\]
+and for the parameter $\varkappa$ (45.18)
+\[\varkappa \sim \varkappa_{\text{pure}} \xi_0 / l \gg \varkappa_{\text{pure}}.\tag{53.6}\]
+When the mean free path is sufficiently short, $\varkappa$ exceeds $1/\sqrt{2}$, and so sufficiently ``dirty'' superconductors are of the second kind.
+
+The range of applicability of the Ginzburg-Landau equations to ``dirty'' superconductors is limited at low temperatures, in practice, only by the condition $T_c - T \ll T_c$. The necessary inequality $\delta(T) \gg l$ is equivalent in this case to the weaker condition
+\[\frac{T_c - T}{T_c} \ll \varkappa_{\text{pure}}^2 (\xi_0/l)^3 \sim \varkappa^2 \xi_0 / l.\]
+Finally, some comments on the properties of superconductors containing paramagnetic impurities. Such impurities destroy the symmetry of the system under time reversal, and therefore the pairing of electrons (when magnetic moments are present, time reversal implies a change in their sign, i.e.~essentially replaces one physical system by another). A quantitative measure of the influence of these impurities on the properties of the superconductor is the mean free path $l_s$ for scattering with change of spin direction (due to the exchange interaction with impurity atoms). The superconductivity disappears when the concentration $x$ reaches the critical value at which $l_s \sim \xi_0$.
+
+Actually, however, there are two critical concentrations, of the same order of magnitude. At the lower ($x_1$), the gap $\Delta$ in the energy spectrum becomes zero; the condensate wave function $\Xi$, however, becomes zero only at some concentration $x_2 > x_1$. At concentrations between $x_1$ and $x_2$, there is \emph{zero-gap} superconductivity. Since, in deriving the London equation in \S{}44, we used only
+% Source PDF 229
+\origpage{219}%
+the existence of the condensate function and considerations of gauge invariance, it is clear that the basic properties of the superconductor (the superconductivity current, and the Meissner effect) will continue to exist in this range. The absence of a gap in the spectrum is shown (in the equilibrium properties of the superconductor) by a non-exponential temperature dependence of the specific heat. There is no conflict with the Landau condition for superfluidity (\S{}23), because in disordered systems (such as the alloys in question) this condition does not apply, the elementary excitations having no definite momentum.\fn{See also the fourth footnote to \S{}39. The theory of zero-gap superconductivity is described in the original paper by A. A. Abrikosov and L. P. Gor'kov, \emph{Soviet Physics JETP} 12, 1243, 1961.}
+
+\section{The Cooper effect for non-zero orbital angular momenta of the pair}
+
+It has been mentioned several times that the occurrence of superfluidity in a Fermi system is due ultimately to the Cooper effect, the formation of bound states (pairing) by mutually attracting particles at the Fermi surface. For a Fermi gas, the condition of attraction is formulated as that of a negative scattering length $a = \int U \dd^3x$, i.e.~a positive scattering amplitude for two particles in a state with zero orbital angular momentum of their relative motion, $l = 0$ (this state makes the main contribution to the scattering at low energies).
+
+A much stronger statement is valid, however: pairing (and therefore superfluidity) occurs if the interaction is attractive even for just one value of the angular momentum $l$ (L. D. Landau 1959). We must emphasize that the system in question is an isotropic one (liquid or gas), in which the states can be classified according to the value of $l$.
+
+The statement will be proved for a Fermi gas by a method that in principle allows us to determine the temperature $T_c$ at which the transition to the superfluid state occurs, using only the properties of the system (normal Fermi gas) at temperatures $T > T_c$.
+
+It has been noted in \S{}18 that, in the mathematical formalism of Green's functions for a normal Fermi system, the energy of the bound state of the pair of particles appears as the pole of the vertex function $\Gamma$; the same is true (when $T \neq 0$) of the temperature vertex function, which we denote by $\tau$. When such a pole appears, the whole formalism in fact becomes inapplicable, but it is still applicable at the instant when, with decreasing temperature at $T = T_c$, a pole appears; the binding energy of the pair must then be zero, and the states of the superfluid and normal phases coincide.
+
+In the skeleton diagram
+% Source PDF 230
+\origpage{220}%
+the circle denotes $-\mathcal{U}$. The transition point $T_c$ is determined, from the above, as the temperature at which $\mathcal{U}$ has a pole with
+\[\zeta_{s1} = \zeta_{s2} = 0, \quad \mathbf{p}_1 + \mathbf{p}_2 = 0.\tag{54.1}\]
+The first equation states that the particles paired are on the Fermi surface, and that the binding energy of the pair is zero; the second equation states that the particles paired have opposite momenta.
+
+The pairing of particles occurs if they have any attraction, however slight. It is clear that, if a pole is to occur, the perturbation-theory series for the vertex function must include terms containing integrals that diverge with the condition (54.1) and as $T_c \rightarrow 0$ ($T_c$ is small when the attraction is weak); otherwise, all corrections to the (finite) first-approximation term would certainly be small in comparison with that term at all temperatures, and no pole could occur.
+
+This requirement is satisfied by the series of ladder diagrams
+
+As will be seen below, in all these diagrams (from the second onwards) the smallness with regard to the interaction (from the adding of the broken lines) is compensated, in the sense mentioned, by the divergence of the integrals.\fn{The diagrams (54.2) should be supplemented by a further series of diagrams with the external lines 3 and 4 interchanged, making the vertex function antisymmetrical with respect to its spin and orbital arguments. However, for the present purpose of determining $T_c$ this is not necessary, since the pole appears simultaneously in both these parts of the vertex function.}
+
+Applying to this series the procedure used to obtain (17.4) from (17.3), we find that the equation (54.2) is equivalent to the diagram equation
+
+The external and internal lines in the diagrams correspond to the arguments which are shown in (54.3) with (54.1) taken into account:
+\[P_1 = (0, \mathbf{p}_1), \quad P_3 = (0, \mathbf{p}_3), \quad Q = (i\zeta_s, \mathbf{q}).\]
+The spin dependence of the Green's functions of an ideal gas is separated in the form $Q_{\alpha\beta}^{(0)} = \delta_{\alpha\beta} Q^{(0)}$ and the spin dependence of the vertex function (without antisymmetrization) in the form
+\[\mathcal{U}_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2) = \delta_{\alpha\gamma} \delta_{\beta\delta} \mathcal{U}(P_3, P_4; P_1, P_2).\]
+
+% Source PDF 231
+\origpage{221}%
+Expanding the diagrams (54.3) by the rules given in \S{}38 and cancelling the spin factors, we obtain for $\mathcal{U}$ the integral equation
+\[\begin{aligned} \mathcal{U}(\mathbf{p}_3, -\mathbf{p}_3; \mathbf{p}_1, -\mathbf{p}_1) \\ + T \sum_{s=-\infty}^{\infty} \int U(\mathbf{p}_3 - \mathbf{q}) \mathcal{Q}^{(0)}(\zeta_s, \mathbf{q}) \mathcal{Q}^{(0)}(-\zeta_s, -\mathbf{q}) \\ {}\times \mathcal{U}(\mathbf{q}, -\mathbf{q}; \mathbf{p}_1, -\mathbf{p}_1) \frac{\dd^3q}{(2\pi)^3} = U(\mathbf{p}_1 - \mathbf{p}_3). \end{aligned}\tag{54.4}\]
+In the sum and integrals here, small values of the discrete variable $\zeta_s$ are important, and values of $\mathbf{q}$ near the Fermi surface (see below). Hence we can put $\zeta_s = 0$ and $\mathbf{q} = p_F$ in the factors $U$ and $\mathcal{U}$ in the integrand. The vectors $\mathbf{p}_1$ and $\mathbf{p}_3$ are also on the Fermi surface. Thus the functions $\mathcal{U}$ and $U$ in (54.4) will each depend on only one independent variable, the angle between any two of the three vectors $\mathbf{p}_1$, $\mathbf{p}_3$ and $\mathbf{q}$ on the Fermi surface.
+
+Equation (54.4) can now be solved by expanding $U$ and $\mathcal{U}$ in series of Legendre polynomials:
+\[\left. \begin{aligned} U(\vartheta) &= \sum_{l=0}^{\infty} (2l+1) a_l P_l(\cos \vartheta), \\ \mathcal{U}(\vartheta) &= \sum_{l=0}^{\infty} (2l+1) \mathcal{U}_l P_l(\cos \vartheta), \end{aligned} \right\}\tag{54.5}\]
+where $\vartheta$ is any of the angles mentioned. Substituting these expansions in (54.4) and integrating by the addition theorem for spherical harmonics, we find
+\[\mathcal{U}_l(1+a_l \Pi) = a_l,\tag{54.6}\]
+where
+\[\Pi = T \sum_{s=-\infty}^{\infty} |\mathcal{Q}^{(0)}(\zeta_s, \mathbf{q})|^2 \frac{\dd^3q}{(2\pi)^3} = \frac{T}{(2\pi)^3} \sum_{s=-\infty}^{\infty} \int \frac{\dd^3q}{\zeta_s^2 + \eta_q^2};\tag{54.7}\]
+the function $\mathcal{Q}^{(0)}$ is taken from (37.13), and $\eta_q = q^2/2m - \mu \approx v_F(q - p_F)$. According to the summation formula (42.10),
+\[\Pi = \frac{1}{2(2\pi)^3} \int \tanh \frac{\eta_q}{2T} \frac{\dd^3q}{\eta_q}.\tag{54.8}\]
+The divergence of the integral over $\dd q = \dd \eta/v_F$ at the upper limit is spurious (cf.~the last footnote to \S{}39), and the integral must be cut off at some $\eta_i \approx \bar{\varepsilon}_i$.\fn{Because of the rapid convergence of the sum over $s$ in (54.7), only small values of $\zeta_s$ are actually important, and the logarithmic form of the integral over $\dd q$ justifies the assumption that $q$ is close to $p_F$.} As $T \rightarrow 0$, however, the integral diverges logarithmically at the lower limit also, i.e.~behaves as $\log(1/T)$.
+
+% Source PDF 232
+\origpage{222}%
+It is seen from (54.6) that $\mathcal{U}_i$ becomes infinite (i.e.~$\mathcal{U}$ has a pole) under the condition
+\[1 + a_i II = 0.\tag{54.9}\]
+This equation has the same form as that which determines the transition point for pairing with $l = 0$, differing from it only in that the ``coupling constant'' $g$ is replaced by $-a_i$ (cf.~(42.11)); taking this as an equation to determine $T_c$, we must put $\Delta = 0$, and $\varepsilon(p)$ then coincides with $\eta_p$. We see, therefore, that the vertex function has a pole if any of the quantities $a_i$ is negative; the transition temperature is then
+\[T_c^{(l)} = (\gamma \tilde{\varepsilon}_l / \pi) \exp(-2/|a_i| v_F);\tag{54.10}\]
+cf.~(40.4) and (39.19). If $a_i < 0$ for several different values of $l$, the transition occurs at a temperature $T_c^{(l)}$ corresponding to the largest $|a_i|$.\fn{If all $a_i > 0$ there is no transition, and formula (54.6) for $\mathcal{U}_i$ is valid at all temperatures down to zero. Then all $\mathcal{U}_i$ tend to zero as $1/|\log T|$ when $T \rightarrow 0$. This is an instance of the fact, already mentioned in the last footnote to \S{}6, that when $T = 0$ the function $\mathcal{U}$ (and therefore the quasi-particle interaction function $f$) is zero for particles with opposite momenta.}
+
+It can be shown that for any Fermi gas (or liquid) consisting of electrically neutral atoms, the quantities $a_i$ must always become negative for sufficiently large $l$ (L. P. Pitaevskii 1959). The reason is that, in the interaction of neutral atoms, there is always a range of (large) distances at which it is an attraction (the van der Waals attraction).
+
+In an actual liquid of this kind, the liquid isotope $\text{He}^3$, the occurrence of superfluidity seems to be due to pairing with $l = 1$.\fn{The transition occurs at a temperature $\sim 10^{-3}$ K. The smallness of $T_c$ ensures the existence of a range in which the theory of the normal Fermi liquid is applicable to liquid $\text{He}^3$.} We shall not consider here the structure of the superfluid phase, and shall discuss only briefly the choice of the order parameter which distinguishes this from the normal phase. The anomalous Green's function $F_{\alpha\beta}(t, \mathbf{r}_1; t, \mathbf{r}_2) \equiv F_{\alpha\beta}(\mathbf{r}_1 - \mathbf{r}_2)$ is a quantity that is zero above the transition point but not below it; as already mentioned in \S{}41, it acts as the wave function for bound pairs of particles. Its Fourier component $F_{\alpha\beta}(\mathbf{p})$ on the Fermi surface (i.e.~for $\mathbf{p} = 2p_F \mathbf{n}$) is a function of the direction $\mathbf{n}$, and not a constant as in pairing with $l = 0$. Since the $\psi$ operators anticommute, the function $F_{\alpha\beta}(\mathbf{n})$ is antisymmetrical, as it should be, with respect to the interchange of particles: $F_{\alpha\beta}(\mathbf{n}) = -F_{\beta\alpha}(-\mathbf{n})$.
+
+In pairing with $l = 1$, as with any odd angular momentum, $F_{\alpha\beta}$ is an odd function of $\mathbf{n}$, and so it is a symmetrical spinor. This means that the spin of the pair is 1, as it should be for a state of two equal fermions with odd $l$. A symmetrical spinor of rank two is equivalent to a vector, which we denote by $\mathbf{d}$. In the case $l = 1$, the dependence of $\mathbf{d}$ on $\mathbf{n}$ must correspond to the Legendre polynomial $P_1(\cos \theta)$, i.e.~must be linear, $d_i = \psi_{ik} n_k$. The complex tensor $\psi_{ik}$ of rank two (not necessarily symmetrical) describes the superfluid phase. There are in fact two different superfluid phases of liquid $\text{He}^3$, with different forms of the tensor $\psi_{ik}$.

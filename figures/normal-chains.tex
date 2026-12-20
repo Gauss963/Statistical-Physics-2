@@ -1,0 +1,11 @@
+\begin{tikzpicture}[graph]
+\foreach \y/\side in {0/above,-.85/below}{
+ \draw[prop] (.98,\y)--node[\side] {$P$} (0,\y);
+ \draw[dotted] (1.35,\y)--(2.45,\y);
+ \draw[prop] (5,\y)--node[\side] {$P$} (4.15,\y);
+ \foreach \x in {1.2,2.65,3.93}\node[block] at (\x,\y) {};
+}
+\draw[prop] (3.69,0)--node[above] {$P$} (2.88,0);
+\draw[prop] (2.88,-.85)--node[below] {$-P$} (3.69,-.85);
+\draw[guide] (3.69,.53)--(3.69,-1.4);
+\end{tikzpicture}%

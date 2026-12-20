@@ -1,0 +1,1087 @@
+% Source PDF 233
+\chapter{Electrons in the Crystal Lattice}
+\origpage{223}%
+\section{An electron in a periodic field}
+
+\lead{The} electron clouds of the atoms in a crystal interact strongly with one another, and in consequence we cannot speak of the energy levels of individual atoms, but only of levels for the electron clouds of all the atoms in the body as a whole. The nature of the electron energy spectrum is different for various types of solids. As the first step in the study of these spectra, however, we must consider the more formal problem of the behaviour of a single electron in a spatially periodic external electric field, which serves as a model of a crystal lattice. This subject is dealt with in \S{}\S{}55--60.
+
+The periodicity of the field signifies that it is unaltered by a translation of the form $\mathbf{a} = n_1\mathbf{a}_1 + n_2\mathbf{a}_2 + n_3\mathbf{a}_3$ (where $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$ are the basic lattice vectors and $n_1, n_2, n_3$ are any integers):
+\[U(\mathbf{r} + \mathbf{a}) = U(\mathbf{r}).\tag{55.1}\]
+Hence the Schrödinger's equation describing the motion of the electron in such a field is invariant under any transformation $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$. Thus, if $\psi(\mathbf{r})$ is the wave function of a stationary state, then $\psi(\mathbf{r} + \mathbf{a})$ is also a solution of Schrödinger's equation describing the same state of the electron. This means that the two functions must be the same apart from a constant factor: $\psi(\mathbf{r} + \mathbf{a}) = \text{constant} \times \psi(\mathbf{r})$. It is evident that the constant must have unit modulus; otherwise, the wave function would tend to infinity when the displacement through $\mathbf{a}$ (or $-\mathbf{a}$) was repeated indefinitely. The general form of a function having this property is
+\[\psi_{sk}(\mathbf{r}) = \e^{\ii \mathbf{k} \cdot \mathbf{r}} u_{sk}(\mathbf{r}),\tag{55.2}\]
+where $\mathbf{k}$ is an arbitrary (real) constant vector and $u_{sk}$ is a periodic function:
+\[u_{sk}(\mathbf{r} + \mathbf{a}) = u_{sk}(\mathbf{r}).\tag{55.3}\]
+This result was first derived by F. Bloch (1929); wave functions of the form (55.2) are called \emph{Bloch functions}, and in this connection an electron in a periodic field is often called a \emph{Bloch electron}.
+
+For a given value of $\mathbf{k}$, Schrödinger's equation has in general an infinity of different solutions corresponding to an infinity of different discrete values of the electron energy $\epsilon(\mathbf{k})$; these solutions are labelled by the suffix $s$ in $\psi_{sk}$.
+
+% Source PDF 234
+\origpage{224}%
+A similar suffix, the number of the \emph{energy band}, must be assigned to the various branches of the function $\varepsilon_s(\mathbf{k})$, the electron dispersion relation in the periodic field. In each band, the energy takes values in a certain finite range.
+
+For different bands, these ranges are separated by ``energy gaps'' or partly overlap; in the latter case, in the overlap region, each value of the energy corresponds to values of $\mathbf{k}$ that are different for the various bands. Geometrically, this means that the constant-energy surfaces corresponding to two overlapping bands $s$ and $s'$ are in different regions of $\mathbf{k}$-space. Formally, the overlapping of the bands signifies degeneracy: different states have the same energy, but this does not cause any peculiarity in the spectrum, because they correspond to different values of $\mathbf{k}$. The general case of overlapping is to be distinguished from the intersection of bands, when the values of $\varepsilon_s(\mathbf{k})$ and $\varepsilon_{s'}(\mathbf{k})$ coincide at particular points $\mathbf{k}$ (the constant-energy surfaces intersect). Degeneracy is usually understood to refer only to such a case; intersection leads to the occurrence of certain peculiarities in the spectrum.
+
+All the functions $\psi_{sk}$ with different $s$ or $\mathbf{k}$ are, of course, orthogonal. In particular, the orthogonality of $\psi_{sk}$ with different $s$ and the same $\mathbf{k}$ implies that the functions $u_{sk}$ are orthogonal. Because they are periodic, it is sufficient to integrate over the volume $v$ of one lattice cell; with the appropriate normalization,
+\[\int u_{s'k}^* u_{sk} \dd v = \delta_{ss'}.\tag{55.4}\]
+The significance of the vector $\mathbf{k}$ is that it determines the behaviour of the wave function under translation: the transformation $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$ multiplies it by $\e^{\ii \mathbf{k}\cdot\mathbf{a}}$,
+\[\psi_{sk}(\mathbf{r} + \mathbf{a}) = \e^{\ii \mathbf{k}\cdot\mathbf{a}} \psi_{sk}(\mathbf{r}).\tag{55.5}\]
+Hence it follows immediately that $\mathbf{k}$ is by definition not unique: values differing by any vector $\mathbf{b}$ of the reciprocal lattice give the same value of the wave function; the factor $\exp \{i(\mathbf{k} + \mathbf{b})\cdot\mathbf{a}\} = \exp(\ii \mathbf{k}\cdot\mathbf{a})$. That is, such values of $\mathbf{k}$ are physically equivalent; they correspond to the same state of the electron, i.e.~to the same wave function. We can say that the functions $\psi_{sk}$ are periodic (in the reciprocal lattice) with respect to the suffix $\mathbf{k}$:
+\[\psi_{s, \mathbf{k}+\mathbf{b}}(\mathbf{r}) = \psi_{sk}(\mathbf{r}).\tag{55.6}\]
+The energy also is periodic:
+\[\varepsilon_s(\mathbf{k} + \mathbf{b}) = \varepsilon_s(\mathbf{k}).\tag{55.7}\]
+The functions (55.2) have a certain similarity to the wave functions of a free electron, the plane waves $\psi = \text{constant} \times \exp(\ii \mathbf{p}\cdot\mathbf{r}/\hbar)$, the conserved momentum being replaced by the constant vector $\hbar\mathbf{k}$. We again arrive, as with the phonon (see Part 1, \S{}71), at the concept of the \emph{quasi-momentum} of an electron in a periodic field. It must be emphasized that in this case there is no actual
+% Source PDF 235
+\origpage{225}%
+conserved momentum, since in the external field there is no law of conservation of momentum. It is noteworthy, however, that in a periodic field an electron is still characterized by a certain constant vector.
+
+In a stationary state with a given quasi-momentum $\hbar\mathbf{k}$, the actual momentum can have, with various probabilities, an infinity of values, of the form $\hbar(\mathbf{k} + \mathbf{b})$. This follows because the Fourier-series expansion of a function periodic in space contains terms $\e^{\ii \mathbf{b}\cdot\mathbf{r}}$:
+\[u_{s\mathbf{k}}(\mathbf{r}) = \sum_{\mathbf{b}} a_{s, \mathbf{k}+\mathbf{b}} \e^{\ii \mathbf{b}\cdot\mathbf{r}},\]
+and the expansion of the wave function (55.2) in plane waves is therefore
+\[\psi_{s\mathbf{k}}(\mathbf{r}) = \sum_{\mathbf{b}} a_{s, \mathbf{k}+\mathbf{b}} \e^{i(\mathbf{k}+\mathbf{b})\cdot\mathbf{r}}.\tag{55.8}\]
+The fact that the expansion coefficients depend only on the sums $\mathbf{k} + \mathbf{b}$ expresses the property of periodicity in the reciprocal lattice (55.6). We must emphasize that this fact, like the property (55.6), is not an extra condition imposed on the wave function, but follows necessarily from the periodicity of the field $U(\mathbf{r})$.
+
+All physically different values of the vector $\mathbf{k}$ lie in one unit cell of the reciprocal lattice. The ``volume'' of this cell is $(2\pi)^3/v$, where $v$ is the volume of the unit cell of the crystal lattice itself. On the other hand, the volume in $(\mathbf{k}/2\pi)$-space determines the number of corresponding states (per unit volume of the body). Thus the number of such states in each energy band is $1/v$, i. e. the number of unit cells per unit volume of the crystal.
+
+In addition to being periodic in $\mathbf{k}$-space, the functions $\varepsilon_s(\mathbf{k})$ are symmetrical under the rotations and reflections that correspond to the symmetry of directions (the crystal class) of the lattice. Independently of the presence or absence of a centre of symmetry in the crystal class concerned, we always have
+\[\varepsilon_s(-\mathbf{k}) = \varepsilon_s(\mathbf{k}).\tag{55.9}\]
+This property is a consequence of the symmetry under time reversal: because of the symmetry, if $\psi_{s\mathbf{k}}$ is the wave function of a stationary state of the electron, the complex conjugate function $\psi_{s\mathbf{k}}^*$ also describes a state with the same energy. But $\psi_{s\mathbf{k}}^*$ is multiplied by $\e^{-\ii \mathbf{k}\cdot\mathbf{a}}$ on translation, i.e.~corresponds to a quasi-momentum $-\mathbf{k}$.\fn{In the presence of overlapping bands, it follows from these considerations, strictly speaking, only that $\varepsilon_s(-\mathbf{k}) = \varepsilon_s(\mathbf{k})$, where $s$ and $s'$ are the numbers of certain bands. Equation (55.9) can, however, always be satisfied by appropriately numbering the various branches of the function $\varepsilon(\mathbf{k})$.}
+
+Next, let us consider two electrons in a periodic field. Regarding them together as one system with the wave function $\psi(\mathbf{r}_1, \mathbf{r}_2)$, we find that this function must be multiplied by a factor $\e^{\ii \mathbf{k}\cdot\mathbf{a}}$ on translation, where $\mathbf{k}$ may be called the quasi-momentum of the system. On the other hand, for large distances between
+% Source PDF 236
+\origpage{226}%
+the electrons $\psi(\mathbf{r}_1, \mathbf{r}_2)$ reduces to the product of the wave functions of the individual electrons, and is multiplied by $\e^{\ii \mathbf{k}_1 \cdot \mathbf{a}} \e^{\ii \mathbf{k}_2 \cdot \mathbf{a}}$ on translation. Since the two forms of the factor must be same, we find that
+\[\mathbf{k} = \mathbf{k}_1 + \mathbf{k}_2 + \mathbf{b}.\tag{55.10}\]
+In particular, it follows from this that, in a collision of two electrons moving in a periodic field, the sum of their quasi-momenta is conserved to within a reciprocal lattice vector:
+\[\mathbf{k}_1 + \mathbf{k}_2 = \mathbf{k}'_1 + \mathbf{k}'_2 + \mathbf{b}.\tag{55.11}\]
+A further analogy between the quasi-momentum and the actual momentum is shown by determining the mean velocity of the electron. The calculation requires a knowledge of the velocity operator $\hat{\mathbf{v}} = \hat{\mathbf{r}}$ in the $\mathbf{k}$ representation. The operators in this representation act on the coefficients $c_{sk}$ in the expansion of an arbitrary wave function in terms of the eigenfunctions $\psi_{sk}$:
+\[\psi = \sum_s \int c_{sk} \psi_{sk} \dd^3k.\tag{55.12}\]
+Let us first find the operator $\hat{\mathbf{r}}$. We have identically
+\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int c_{sk} \mathbf{r} \psi_{sk} \dd^3k \\ &= \sum_s \int c_{sk} \left( -i \frac{\partial \psi_{sk}}{\partial \mathbf{k}} + i \e^{\ii \mathbf{k} \cdot \mathbf{r}} \frac{\partial u_{sk}}{\partial \mathbf{k}} \right) \dd^3k. \end{aligned}\]
+In the first term we integrate by parts, and in the second we expand the function $\partial u_{sk} / \partial \mathbf{k}$, which is periodic (like $u_{sk}$), in terms of the mutually orthogonal functions $u_{sk}$ with the same $\mathbf{k}$:
+\[\partial u_{sk} / \partial \mathbf{k} = -i \sum_s \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle u_{s'\mathbf{k}},\tag{55.13}\]
+where $\langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle$ are constant coefficients. We then find
+\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int i\psi_{sk} \frac{\partial c_{sk}}{\partial \mathbf{k}} \dd^3k + \sum_{s,s'} \int c_{sk} \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle \psi_{s'\mathbf{k}} \dd^3k \\ &= \sum_s \int \left\{ i \frac{\partial c_{sk}}{\partial \mathbf{k}} + \sum_s \langle s'\mathbf{k} | \Omega | s\mathbf{k} \rangle c_{s'\mathbf{k}} \right\} \psi_{sk} \dd^3k. \end{aligned}\]
+From the definition of the operator $\hat{\mathbf{r}}$, we must have
+\[\mathbf{r}\psi = \sum_s \int (\hat{\mathbf{r}} c_{sk}) \psi_{sk} \dd^3k.\]
+Comparison with the above expression gives
+\[\hat{\mathbf{r}} = i \frac{\partial}{\partial \mathbf{k}} + \hat{\Omega},\tag{55.14}\]
+% Source PDF 237
+\origpage{227}%
+where the Hermitian operator $\hat{\Omega}$ is specified by its matrix $\langle s'\mathbf{k} | \hat{\Omega} | s\mathbf{k} \rangle$. It is important to note that this matrix is diagonal in $\mathbf{k}$, and the operator $\hat{\Omega}$ therefore commutes with the operator $\hat{\mathbf{k}} \equiv \mathbf{k}$.
+
+The velocity operator is found, according to the general rules, by commuting the operator $\hat{\mathbf{r}}$ with the Hamiltonian of the electron. In the $\mathbf{k}$ representation, the Hamiltonian $\hat{H}$ is a diagonal matrix (with respect to $\mathbf{k}$ and with respect to the band numbers $s$) with elements $\varepsilon_s(\mathbf{k})$.\fn{More precisely, it is the $\mathbf{k}s$ representation. We may recall that the wave functions $c_{s\mathbf{k}}$ in this representation are not completely arbitrary, but must be periodic in $\mathbf{k}$.} The operator $\partial/\partial\mathbf{k}$, which acts only on the variable $\mathbf{k}$, is diagonal with respect to $s$. Hence, in the expression
+\[\begin{aligned} \hat{\mathbf{v}} &= \frac{i}{\hbar} (\hat{H}\hat{\mathbf{r}} - \hat{\mathbf{r}}\hat{H}) \\ &= -\frac{1}{\hbar} \left( \hat{H} \frac{\partial}{\partial\mathbf{k}} - \frac{\partial}{\partial\mathbf{k}} \hat{H} \right) + \hat{\hat{\Omega}}, \end{aligned}\]
+the first term is a diagonal matrix with elements
+\[-\frac{1}{\hbar} \left( \varepsilon_s(\mathbf{k}) \frac{\partial}{\partial\mathbf{k}} - \frac{\partial}{\partial\mathbf{k}} \varepsilon_s(\mathbf{k}) \right) = \frac{1}{\hbar} \frac{\partial \varepsilon_s(\mathbf{k})}{\partial\mathbf{k}}.\]
+The matrix elements of $\hat{\Omega}$ are related to those of $\hat{\Omega}$ by
+\[\langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle = (i/\hbar) [\varepsilon_s(\mathbf{k}) - \varepsilon_{s'}(\mathbf{k})] \langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle;\]
+this is zero when $s = s'$, i. e. $\hat{\Omega}$ has no elements diagonal with respect to the band number. Thus we have finally for the matrix elements of the electron velocity
+\[\langle s\mathbf{k} | \mathbf{v} | s\mathbf{k} \rangle = \partial \varepsilon_s(\mathbf{k}) / \hbar \partial \mathbf{k}, \quad \langle s\mathbf{k} | \mathbf{v} | s'\mathbf{k} \rangle = \langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle \quad (s \neq s').\tag{55.15}\]
+The diagonal elements of this matrix are the mean values of the velocity in the corresponding states. These values are therefore given as functions of the quasi-momentum by
+\[\bar{\mathbf{v}}_s = \partial \varepsilon_s(\mathbf{k}) / \hbar \partial \mathbf{k},\tag{55.16}\]
+which is entirely analogous to the usual classical relation.
+
+So far the discussion has ignored the existence of the electron spin. When relativistic effects (the spin-orbit interaction) are neglected, the inclusion of the spin simply causes a twofold degeneracy of each energy level with a given value of the quasi-momentum $\mathbf{k}$, there being two values of the spin projection on any fixed direction in space. When the spin-orbit interaction is taken into account, the situation differs according as the crystal lattice does or does not have a centre of inversion.
+
+% Source PDF 238
+\origpage{228}%
+The spin-orbit interaction for an electron in a periodic field is described by the operator
+\[H_{sl} = \frac{i\hbar^2}{4m^2c^2} \sigma \times \nabla U \cdot \nabla,\tag{55.17}\]
+where $\sigma$ is the Pauli matrix vector (see RQT, \S{}33). The wave functions on which this operator acts are spinors $\psi_{sk\alpha}$ of rank one, where $\alpha$ is the spinor index. According to Kramers' theorem (see QM, \S{}60), which relates to any electric field (periodic or not), the complex conjugate spinors $\psi_{sk\alpha}^*$ and $\psi_{sk\alpha}^*$ always describe two different states with the same energy. Since also the function $\psi_{sk\alpha}^*$ corresponds to the quasi-momentum $-k$, we again obtain (and now with inclusion of the spin-orbit interaction) a relation of the type (55.9):
+\[\varepsilon_{so}(-k) = \varepsilon_{so'}(k),\tag{55.18}\]
+where $\sigma$ and $\sigma'$ denote two different (time-reversed) spin states.\fn{When the spin-orbit interaction is taken into account, the spin projection operator does not commute with the Hamiltonian; the spin projection is therefore not conserved, and the spin states cannot, strictly speaking, be characterized by this number.}
+
+Equation (55.18) does not, of course, imply degeneracy in the sense considered above, since the energies on the two sides of the equation refer to different values of $k$. If the lattice has a centre of inversion, however, the states $k$ and $-k$ have the same energy. We then get $\varepsilon_{so}(k) = \varepsilon_{so'}(k)$, which again signifies double degeneracy of each level with a given quasi-momentum.
+
+As well as the degeneracy due to the symmetry under time reversal, for an electron in a periodic field there can also be degeneracy due to the spatial symmetry of the lattice. This is dealt with in \S{}68.
+
+\problems
+
+\problem Find the dispersion relation for one-dimensional motion of an electron in the periodic field shown in Fig.~10 (R. de L. Kronig and W. G. Penney 1930).
+\begin{figure}[htbp]
+  \centering\input{figures/fig010}
+  \caption{}\label{fig:10}
+\end{figure}
+\solution The wave function in the well region I ($0 < x < a$) is of the form
+\[\psi = c_1 \e^{i\kappa_1 x} + c_2 \e^{-i\kappa_1 x}, \quad \kappa_1 = \sqrt{2m\varepsilon}/\hbar,\tag{1}\]
+and in the barrier region II ($-b < x < 0$)
+\[\psi = c_3 \e^{i\kappa_2 x} + c_4 \e^{-i\kappa_2 x}, \quad \kappa_2 = \sqrt{2m(\varepsilon - U_0)/\hbar}.\tag{2}\]
+% Source PDF 239
+\origpage{229}%
+In the next barrier region III, the wave function can differ from (2) only by the phase factor $\e^{ik(a+b)}$, $a+b$ being the period of the field:
+\[\psi = \e^{ik(a+b)} (c_8 \e^{i\kappa_2(x-a-b)} + c_4 \e^{-i\kappa_2(x-a-b)}).\tag{3}\]
+The conditions of continuity of $\psi$ and $\psi'$ at $x=0$ and $x=a$ give four equations for $c_1, \dots, c_4$; the condition for these equations to be compatible leads to the dispersion relation
+\[\cos k(a+b) = \cos \kappa_1 a \cos \kappa_2 b - \frac{1}{2} \left( \frac{\kappa_2}{\kappa_1} + \frac{\kappa_1}{\kappa_2} \right) \sin \kappa_1 a \sin \kappa_2 b,\tag{4}\]
+which implicitly determines the required relation $\epsilon(k)$. For $\epsilon < U_0$, $\kappa_2$ is imaginary, and the equation must then be written
+\[\cos k(a+b) = \cos \kappa_1 a \cosh |\kappa_2 b| + \frac{1}{2} \left( \frac{|\kappa_2|}{\kappa_1} - \frac{\kappa_1}{|\kappa_2|} \right) \sin \kappa_1 a \sinh |\kappa_2 b|.\tag{5}\]
+If we take in (5) the limit $U_0 \rightarrow \infty$, $b \rightarrow 0$ with $U_0 b = \text{constant} \equiv Pa$, we obtain the dispersion relation
+\[\cos ka = \cos \kappa_1 a + \frac{Pma^2}{\hbar^2} \frac{\sin \kappa_1 a}{\kappa_1 a}.\tag{6}\]
+This solves the problem of energy levels in a periodic field composed of delta-function peaks:
+\[U(x) = aP \sum_n \delta(x-an).\]
+Figure 11 shows a graphical plot of the distribution of roots of equation (6). The right-hand side is represented as a function of $\kappa_1 a$; when it takes values between $\pm 1$, the roots of the equation take values in the ranges shown by the thick segments of the horizontal axis.
+\begin{figure}[htbp]
+  \centering\input{figures/fig011}
+  \caption{}\label{fig:11}
+\end{figure}
+\problem Find the dispersion relation for one-dimensional motion of a particle in a weak periodic field $U(x)$.
+
+\solution Regarding the field as a small perturbation, we start from the zero-order approximation, in which the particle is in free motion described by a plane wave
+\[\psi^{(0)}(x) = (Na)^{-1/2} e^{\ii kx}\]
+(with normalization to one particle in the length $Na$, where $a$ is the period of the field); the particle energy $\epsilon^{(0)} = \hbar^2 k^2 / 2m$. We write the periodic function $U(x)$ as a Fourier series:
+\[U(x) = \sum_{n=-\infty}^{\infty} U_n e^{2\pi i n x/a}.\]
+The matrix elements of this field with respect to the plane waves are zero except for transitions between states with wave numbers $k$ and $k' = k + 2\pi n/a$; for these, they are $U_{k'k} = U_n$.
+
+In first-order perturbation theory, the correction to the energy is given by the diagonal matrix element $\epsilon^{(1)} = U_{kk} = U_0$, a constant independent of $k$, which merely shifts the origin
+% Source PDF 240
+\origpage{230}%
+of energy. An exception occurs, however, for the energy levels near $k = \pi n/a$ ($n = \pm 1, \pm 2, \dots$). At these points, $k$ differs only in sign from $k' = k - 2\pi n/a$, so that the energies $\epsilon^{(0)}(k)$ and $\epsilon^{(0)}(k')$ are equal. Near these values, therefore, the matrix elements are non-zero for transitions between states with similar energies, and to find the correction we must use perturbation theory as applied to the case of close eigenvalues (see QM, \S{}79). The answer is given by QM (79.4), according to which we have in the present case
+\[\begin{aligned} \epsilon_n(k) &= \frac{1}{2}[\epsilon^{(0)}(k) + \epsilon^{(0)}(k - K_n) \pm \\ &\quad \pm \{\frac{1}{4}[\epsilon^{(0)}(k) - \epsilon^{(0)}(k - K_n)]^2 + |U_n|^2\}^{1/2}, \end{aligned}\]
+where $K_n = 2\pi n/a$, and the additive constant $U_0$ is omitted; the choice of the sign of the square root is determined by the requirement that, far from the value $k = \pm \frac{1}{2}K_n$, the function $\epsilon(k)$ becomes $\epsilon^{(0)}(k)$: the signs + and - refer respectively to the ranges $|k| > |\frac{1}{2}K_n|$ and $|k| < |\frac{1}{2}K_n|$. At the points $k = \pm \frac{1}{2}K_n$ themselves, the function $\epsilon(k)$ has a discontinuity of 2 $|U_n|$. In Fig.~12a the energy $\epsilon(k)$ is shown as a function of the variable $k$, which runs from $-\infty$ to $\infty$. If $k$, the quasi-momentum, is restricted to the range between $\pm\pi/a$, we have Fig.~12b, which shows the first two energy bands.
+\begin{figure}[htbp]
+  \centering\input{figures/fig012}
+  \caption{}\label{fig:12}
+\end{figure}
+It should be noted that the bands in Fig.~12, as in Fig.~11, do not overlap. This is a general property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate (with respect to the sign of $k$), and no higher degree of degeneracy is possible in one-dimensional motion. Moreover, in the one-dimensional case the limits of each band, the minimum and maximum values of $\epsilon(k)$, correspond to $k = 0$ and $k = \pi/a$. This is because the wave functions corresponding to energies in the forbidden range are multiplied by some real factor upon displacement through the period $a$, and therefore increase without limit at infinity. The wave functions in the allowed energy ranges are multiplied by $e^{ika}$ upon such a displacement. At the boundary between the allowed and forbidden ranges, this factor must consequently be a quantity both real and of unit modulus, whence it follows that $ka = 0$ or $\pi$.
+
+\problem Find the dispersion relation for a particle in a one-dimensional periodic field consisting of a sequence of symmetrical potential wells satisfying the condition of quasi-classicality (so that the probability that the particle penetrates the barrier between the wells is small).
+
+\solution This is similar to the solution of the problem of level-splitting in a double well (QM \S{}50, Problem 3). Let $\psi_0(x)$ be the normalized wave function describing the motion (with a certain energy $\epsilon_0$, Fig.~13) in one of the wells, i.e.~decaying exponentially beyond the
+\begin{figure}[htbp]
+  \centering\input{figures/fig013}
+  \caption{}\label{fig:13}
+\end{figure}
+
+% Source PDF 241
+\origpage{231}%
+limits of this well on either side; it may be either an odd or an even function of $x$. The correct wave function in the zero-order approximation for the motion of a particle in a periodic field is the sum
+\[\psi_k(x) = C \sum_{n=-\infty}^{\infty} e^{ikan} \psi_0(x-an),\tag{1}\]
+where $C$ is a normalization constant; the displacement $x \rightarrow x+a$ multiplies this function by $e^{ika}$, as it should.
+
+Schrödinger's equations are
+\[\begin{aligned} \psi_k'' + (2m/\hbar^2)[\varepsilon(k) - U(x)] \psi_k &= 0, \\ \psi_0'' + (2m/\hbar^2)[\varepsilon_0 - U(x)] \psi_0 &= 0; \end{aligned}\]
+we multiply the former by $\psi_0$, the latter by $\psi_k$, subtract corresponding terms, and integrate with respect to $x$ from $-\frac{1}{2}a$ to $\frac{1}{2}a$ (Fig.~13). Since the products $\psi_0(x)\psi_0(x-an)$ with $n \neq 0$ are everywhere negligible, we have
+\[\int_{-a/2}^{a/2} \psi_k(x) \psi_0(x) \dd x \approx C.\]
+The result is
+\[\varepsilon(k) - \varepsilon(0) = (\hbar^2/2mC) [\psi_0'\psi_k - \psi_0\psi_k']_{-a/2}^{a/2}.\]
+At $x = \frac{1}{2}a$, only the terms with $n = 0$ and 1 need be retained in the sum (1); $\psi_0(-\frac{1}{2}a) = \pm\psi_0(\frac{1}{2}a)$, according as the function $\psi_0(x)$ is even or odd:
+\[\begin{aligned} \psi_k(\frac{1}{2}a) &= C\psi_0(\frac{1}{2}a) (1 \pm e^{ika}), \\ \psi_k'(\frac{1}{2}a) &= C\psi_0'(\frac{1}{2}a) (1 \mp e^{ika}); \end{aligned}\]
+similarly, when $x = -\frac{1}{2}a$, only the terms with $n = 0$ and $-1$ need be retained. The result is
+\[\varepsilon(k) - \varepsilon_0 = \pm(2\hbar^2/m) \psi_0(\frac{1}{2}a) \psi_0'(\frac{1}{2}a) \cos ka.\]
+Here we must substitute
+\[\begin{aligned} \psi_0(\frac{1}{2}a) &= \left[ \frac{m\omega}{2\pi p(\frac{1}{2}a)} \right]^{1/2} \exp \left[ -\frac{1}{\hbar} \int_{x_0}^{a/2} |p(x)| \dd x \right], \\ \psi_0'(\frac{1}{2}a) &= \frac{p(\frac{1}{2}a)}{\hbar} \psi_0(\frac{1}{2}a), \end{aligned}\]
+where $\omega$ is the classical frequency of oscillations of the particle in the well, and $x_0$ is the turning point, corresponding to the energy $\varepsilon_0$. The final result is
+\[\varepsilon(k) - \varepsilon_0 = \pm(\hbar\omega/\pi) \sqrt{D} \cos ka,\]
+\[D = \exp \left[ -\frac{4}{\hbar} \int_{x_0}^{a/2} |p(x)| \dd x \right].\]
+Thus each energy level $\varepsilon_0$ for the motion of a particle in an isolated well is broadened into a band with small width $2\hbar\omega\sqrt{D}/\pi$, dependent on the transmission coefficient of the potential barrier between the two wells.
+
+% Source PDF 242
+\origpage{232}%
+\section{Effect of an external field on electron motion in a lattice}
+
+Let us consider the motion of an electron when a constant magnetic field $\mathbf{H}$ is applied to the lattice. If we start from the Hamiltonian of an electron in a periodic field $U(\mathbf{r})$ in the coordinate representation,
+\[\hat{H} = \hat{p}^2/2m + U(\mathbf{r}),\tag{56.1}\]
+where $\hat{p} = -i\hbar\nabla$ is the operator of the actual momentum, the external magnetic field is introduced in the usual way:
+\[\hat{H} = \frac{1}{2m} \left( \hat{p} - \frac{e}{c} \mathbf{A} \right)^2 + U(\mathbf{r}),\tag{56.2}\]
+where $\mathbf{A}(\mathbf{r})$ is the vector potential of the field. The problem is, however, greatly simplified (in the case of a sufficiently weak field) by changing to the quasi-momentum representation.
+
+Because of the great variety of the possible forms of the band structure in the energy spectrum of an electron in a lattice, the condition for the external field to be small can be generally formulated only in a fairly crude way. Let the electron be in some $s$th band before the field is applied. Let $\epsilon_0$ denote the smallest of the energy characteristics for this band, such as its characteristic width, or the distance to the neighbouring bands, i. e. the difference $\epsilon_s(\mathbf{k}) - -\epsilon_v(\mathbf{k})$ for given $\mathbf{k}$. If the magnetic field may be supposed weak, the following condition must certainly be satisfied:
+\[\hbar\omega_H \ll \epsilon_0,\tag{56.3}\]
+where the ``Larmor frequency'' $\omega_H \sim |e|H/m^*c$, and $m^* \sim \hbar k/v$ is the effective mass of the electron.\fn{A more precise definition of the frequency is given in (57.7) below. For conduction electrons in a metal (see \S{}61), the characteristic values of $k \sim 1/a$ (where $a$ is the lattice constant); putting also $\epsilon_0 \sim \hbar^2/m^*a^2$, we find that the condition (56.3) is equivalent to $r_H \gg a$, where the ``orbit radius'' $r_H \sim v/\omega_H$.}
+
+In the absence of an external field, the Hamiltonian of the electron in the lattice in the $\mathbf{k}$ representation is, as already mentioned, a diagonal matrix with elements $\epsilon_s(\mathbf{k})$. In the presence of the field, the Hamiltonian will also contain the potential $\mathbf{A}(\mathbf{r})$ and its derivatives with respect to the coordinates, the field $\mathbf{H}$ (and in a non-uniform field also the derivatives of the field); in the $\mathbf{k}$ representation, the function $\mathbf{A}(\mathbf{r})$ is replaced by the operator $\hat{\mathbf{A}} = \mathbf{A}(\hat{\mathbf{r}})$, where $\hat{\mathbf{r}}$ is the operator (55.14).
+
+The potential $\mathbf{A}(\mathbf{r})$ is an increasing (for a uniform field, linearly increasing) function of the coordinates. Because of this increase, the potential is not, even for a weak field, a small perturbation in the Hamiltonian of an infinite system (an electron in a lattice). For this reason, even a weak magnetic field considerably alters the properties of a large system, making the spectrum discrete
+% Source PDF 243
+\origpage{233}%
+instead of continuous; it quantizes the levels (see \S{}58). The weak field intensity, in contrast to the potential, gives only small corrections.
+
+We shall show that, when these corrections are neglected, the dependence of the Hamiltonian on the field potential may be ascertained in a general form by using only the requirements of gauge invariance. Since we are considering constant fields, it is sufficient to use the invariance of the equations under time-independent transformations of the potential and the wave functions, of the form
+\[\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad \psi \rightarrow \psi \exp(ief/\hbar c),\tag{56.4}\]
+where $f(\mathbf{r})$ is an arbitrary function of the coordinates; see QM, (111.8), (111.9).
+
+In a weak field, the potential $\mathbf{A}(\mathbf{r})$ is a slowly varying function of the coordinates. In order to elucidate the significance of this slowness, let us first consider the limiting case of a constant potential, $\mathbf{A}(\mathbf{r}) = \text{constant} \equiv \mathbf{A}_0$ (the constant potential is of course fictitious, there being then no actual field, so that a formal transformation is in question). The change from $\mathbf{A} = 0$ to $\mathbf{A} = \mathbf{A}_0$ is equivalent to the transformation (56.4) with $f = \mathbf{A}_0 \cdot \mathbf{r}$; hence, instead of the original eigenfunctions (for $\mathbf{A} = 0$)
+\[\psi_{sk} = u_{sk} \e^{ik \cdot \mathbf{r}},\tag{56.5}\]
+the eigenfunctions of the new Hamiltonian will be
+\[u_{sk}(\mathbf{r}) \exp \left\{ i \left( \mathbf{k} + \frac{e}{\hbar c} \mathbf{A}_0 \right) \cdot \mathbf{r} \right\}.\]
+From this we see that, in order to give the quasi-momentum its previous significance as a quantity determining the change in the phase of the wave function in translations, we must put $\mathbf{k} + e\mathbf{A}_0/\hbar c = \mathbf{K}$; the quantity $\mathbf{K}$ thus defined may be called the \emph{generalized quasi-momentum}. Then the new eigenfunctions are
+\[\psi_{s\mathbf{K}} = u_{s, \mathbf{K} - e\mathbf{A}_0/\hbar c}(\mathbf{r}) \e^{\ii \mathbf{K} \cdot \mathbf{r}},\]
+and the corresponding electron energy values are $\varepsilon_s(\mathbf{k}) = \varepsilon_s(\mathbf{K} - e\mathbf{A}_0/\hbar c)$.
+
+We can now assert that, for a potential $\mathbf{A}(\mathbf{r})$ that is not constant but varies slowly in space, the wave functions of the ``zero-order'' approximation (with respect to the field) are
+\[\psi_{s\mathbf{K}} = u_{s, \mathbf{K} - e\mathbf{A}(\mathbf{r})/\hbar c} \e^{\ii \mathbf{K} \cdot \mathbf{r}};\tag{56.6}\]
+the functions $u$ are no longer strictly periodic, because of the variability of $\mathbf{A}$.\fn{If the functions (56.6) are expanded in terms of the $\psi_{s\mathbf{k}}$, the expansion will in general include functions with various $s$. It must be emphasized, however, that this does not signify an actual transition to a different band, but simply expresses the change in the wave function under the action of the constant field. In this connection it may be recalled that a constant field cannot cause an actual transition with change of energy. To understand the position, it should be remarked that, although the field is weak, the resulting change in the classification of states (including the relation between quasi-momentum and energy) is considerable.} The energies $\varepsilon_s(\mathbf{K} - e\mathbf{A}/\hbar c)$ must now be regarded as operators forming the
+% Source PDF 244
+\origpage{234}%
+Hamiltonian in the $\mathbf{K}$ representation. In this representation, moreover, $\hat{\mathbf{r}}$ is to be understood as the operator $\hat{\mathbf{r}} = i\partial/\partial\mathbf{K}$, the second term ($\hat{\Omega}$) in the definition (55.14) being omitted. For, when the operator $i\partial/\partial\mathbf{K}$ acts on the wave function, the effect, in order of magnitude, is to multiply it by the ``orbit dimension'' $r_H$, which increases as the field decreases; the result of the action of the operator $\hat{\Omega}$ on the wave function does not contain such an increasing factor. In this sense, $\hat{\Omega}$ in a weak field is small compared with $i\partial/\partial\mathbf{K}$. Since, on the other hand, the operator $\partial/\partial\mathbf{K}$ is diagonal with respect to the band numbers, the Hamiltonian also is diagonal.
+
+We thus conclude that the motion of an electron in a weak magnetic field is described by the Hamiltonian (in the $\mathbf{K}$ representation)
+\[\hat{H}_s = \varepsilon_s \left( \mathbf{K} - \frac{e}{\hbar c} \mathbf{A}(\hat{\mathbf{r}}) \right), \quad \hat{\mathbf{r}} = i \frac{\partial}{\partial \mathbf{K}}\tag{56.7}\]
+(R. E. Peierls 1933). In this approximation, therefore, there is a complete analogy with the introduction of the magnetic field in the Hamiltonian of a free particle in the momentum representation.
+
+The expression (56.7) is still not fully determinate, as the order of action of the non-commuting operators (the components of the vector $\hat{\mathbf{k}} = \mathbf{K} - e\hat{\mathbf{A}}/\hbar c$) has not been specified. This must be determined in such a way as to make the Hamiltonian Hermitian, which can in principle always be achieved by expressing the function $\varepsilon_s(\mathbf{k})$, which is periodic (in the reciprocal lattice) as a Fourier series
+\[\varepsilon_s(\mathbf{k}) = \sum_{\mathbf{a}} A_{s\mathbf{a}} \e^{\ii \mathbf{k} \cdot \mathbf{a}};\tag{56.8}\]
+the summation is over all vectors $\mathbf{a}$ in the original lattice. After the change $\mathbf{k} \rightarrow \hat{\mathbf{k}}$, the exponent of each term in this series will contain only one operator (the projection of the vector $\hat{\mathbf{A}}$ on $\mathbf{a}$), so that the question of the order of action does not arise, everything reducing to powers of this one operator. This method of ``Hermitianization'' is, of course, not the only one, but it is important that the difference between the different methods lies beyond the range of the approximation considered, since the commutators of the operators $\hat{k}_x, \hat{k}_y, \hat{k}_z$ are small quantities in this approximation. For instance, in a uniform field the operator
+\[\hat{\mathbf{A}} = \frac{1}{2} \mathbf{H} \times \hat{\mathbf{r}} = \frac{1}{2} i \mathbf{H} \times \partial/\partial \mathbf{K};\tag{56.9}\]
+a direct calculation easily shows that the commutators
+\[\hat{k}_x \hat{k}_y - \hat{k}_y \hat{k}_x = i(e/\hbar c) H_z, \dots,\tag{56.10}\]
+are proportional to the low field strength $H$.
+
+The operators $\hat{\mathbf{r}} = i\partial/\partial\mathbf{K}$ and $\hat{\mathbf{K}} \equiv \mathbf{K}$ obey the same commutation rules as the coordinates and generalized momenta of a ``free'' particle (without the lattice). It is therefore natural that the calculation of the commutators of these operators
+% Source PDF 245
+\origpage{235}%
+with the Hamiltonian gives the operator equations
+\[\hbar\hat{\mathbf{K}} = -\partial\hat{H}/\partial\mathbf{r}, \quad \hat{\mathbf{r}} = \partial\hat{H}/\hbar\partial\mathbf{K},\tag{56.11}\]
+which have the form of the usual Hamilton's equations; for the calculation see QM (16.4) and (16.5).
+
+We repeat that the Hamiltonian (56.7) is approximate in the sense that it omits all terms depending on the field $\mathbf{H}$ and not containing large factors of the order of the orbit size $r_H$. In subsequent approximations, the result may again be expressed as an effective Hamiltonian $\hat{H}_s(\mathbf{K} - e\hat{\mathbf{A}}/\hbar\mathbf{c}, \mathbf{H})$, diagonal with respect to band numbers but not expressible in terms of the functions $\varepsilon_s(\mathbf{k})$ only.\fn{A simple example of the calculation of the correction term will be given in \S{}59. An account of the regular method of deriving the Hamiltonian as a series in powers of $\mathbf{H}$, and general expressions for the first few terms in this series, are given by E. I. Blount, \emph{Physical Review} 126, 1636, 1962; \emph{Solid State Physics} 13, 305, 1962. If the crystal has a centre of inversion, the series begins with terms of order $H^2$ (see \S{}59).}
+
+If the spin-orbit interaction is neglected, the inclusion of the electron spin causes the Hamiltonian to contain the usual term describing the interaction of the magnetic moment with the field: $-\beta\sigma\cdot\mathbf{H}$, where $\sigma$ are the Pauli matrices and $\beta = |e/\hbar/2mc|$ is the Bohr magneton. If the crystal has a centre of inversion, the spin-orbit interaction simply changes the magnetic moment of the electron, so that the interaction of the spin with the magnetic field becomes
+\[-\beta\sigma_i H_k \xi_{ik}(\mathbf{k}).\tag{56.12}\]
+For in this case the Hamiltonian must be invariant under the simultaneous operations of time reversal and inversion. The transformation must be accompanied by the changes $\mathbf{H} \rightarrow -\mathbf{H}$ and $\sigma \rightarrow -\sigma$ with $\mathbf{k}$ unchanged; (56.12) is the most general expression satisfying the given condition. The tensor $\xi_{ik}(\mathbf{k})$ cannot, of course, be calculated in a general form.
+
+Lastly, let us consider the behaviour of the electron when a weak electric field $\mathbf{E}$ is applied to the lattice. The weakness condition is that the energy acquired by the electron in the field over a distance $\sim a$ is small compared with the characteristic energy $\varepsilon_0 : |e|Ea \ll \varepsilon_0$.
+
+As with a magnetic field, the most important terms are those which contain an increasing function of the coordinates, the scalar potential $\phi(\mathbf{r})$ of the electric field. The dependence of the Hamiltonian on $\phi$ can again be found in a general form by arguments similar to those used above. The application of a fictitious constant potential $\phi = \phi_0$ is equivalent in Schrödinger's equation to the inclusion in the energy of a constant term $e\phi_0$; such a term is also added to each of the eigenvalues $\varepsilon_s(\mathbf{k})$. When the potential $\phi(\mathbf{r})$ is not constant but varies slowly in space, a corresponding operator term is added to the effective Hamiltonian in the $\mathbf{k}$ representation:
+\[\hat{H}_s = \varepsilon_s(\mathbf{k}) + e\phi(\hat{\mathbf{r}}).\tag{56.13}\]
+% Source PDF 246
+\origpage{236}%
+\section{Quasi-classical trajectories}
+
+Let us apply the results of \S{}56 to the important case where the electron motion in the magnetic field is quasi-classical. The condition for this is, as we know, that the de Broglie wavelength of the particle varies only slightly over distances of the order of itself. In the present case, this condition is equivalent to the inequality
+\[r_H \gg \lambda:\tag{57.1}\]
+the radius of curvature of the orbit is large in comparison with the wavelength $\lambda \sim 1/k$.\fn{This condition is in general stronger than (56.3). But, if $k \sim 1/a$, as occurs for conduction electrons in a metal, the two conditions coincide and are in practice always satisfied: for $r_H \sim c\hbar k/|e|H \sim c\hbar/a|e|H$, the condition $r_H \gg a$ leads to $H \ll c\hbar/|e|a^2 \sim 10^8 - 10^9$ Oe.}
+
+In the quasi-classical case, the particle trajectory is a meaningful concept. This is determined by the equations of motion, which are obtained from (56.11) by replacing the operators by the corresponding classical quantities:
+\[\hbar\dot{\mathbf{K}} = -\partial H/\partial \mathbf{r}, \quad \mathbf{v} = \partial H/\hbar \partial \mathbf{K}, \quad H = \varepsilon \left( \mathbf{K} - \frac{e}{\hbar c} \mathbf{A}(\mathbf{r}) \right);\]
+the suffix $s$ is omitted, for brevity. We expand these equations by changing from the generalized quasi-momentum $\mathbf{K}$ to the ``kinetic quasi-momentum''
+\[\mathbf{k} = \mathbf{K} - e\mathbf{A}(\mathbf{r})/\hbar c.\]
+We have
+\[\hbar \frac{\dd \mathbf{k}}{\dd t} + \frac{e}{c} \frac{\dd \mathbf{A}(\mathbf{r})}{\dd t} = -\frac{\partial H}{\partial \mathbf{r}} = \frac{e}{c} v_t \frac{\partial A_t}{\partial \mathbf{r}}.\]
+Writing here $\dd \mathbf{A}/\dd t = (\mathbf{v} \cdot \nabla) \mathbf{A}$ and noting that
+\[(v_t \nabla) A_t - (\mathbf{v} \cdot \nabla) \mathbf{A} = \mathbf{v} \times \nabla\times  \mathbf{A} = \mathbf{v} \times \mathbf{H},\]
+we obtain the equation of motion
+\[\hbar \frac{\dd \mathbf{k}}{\dd t} = \frac{e}{c} \mathbf{v} \times \mathbf{H}, \quad \mathbf{v} = \frac{\partial \varepsilon(\mathbf{k})}{\hbar \partial \mathbf{k}}.\tag{57.2}\]
+This equation differs from the ordinary classical Lorentz equation only as regards the function $\varepsilon(\mathbf{k})$, which instead of a simple quadratic function is a complicated periodic function, and the function $\mathbf{v}(\mathbf{k})$ is therefore also of this kind. There is consequently, of course, a considerable change in the motion of the electron.
+
+Let us consider this motion in a uniform magnetic field. Multiplying equation (57.2) by $\mathbf{v}$, we find in the usual way that $\hbar \mathbf{v} \cdot \dd \mathbf{k}/\dd t = \dd \varepsilon/\dd t = 0$. Multiplying
+% Source PDF 247
+\origpage{237}%
+(57.2) by $\mathbf{H}$ gives $\dd (\mathbf{H} \cdot \mathbf{k})/\dd t = 0$. Thus for the motion of the electron in the lattice, as in the motion of a free electron in a magnetic field,
+\[\varepsilon = \text{constant}, \quad k_z = \text{constant},\tag{57.3}\]
+the $z$-axis being in the direction of the field $\mathbf{H}$. The equations (57.3) define the path of the electron in $\mathbf{k}$-space. Geometrically, it is the outline of a cross-section of the constant-energy surface $\varepsilon(\mathbf{k}) = \text{constant}$ by a plane perpendicular to the magnetic field.
+
+The constant-energy surfaces may have many different forms. They may include (in each cell of the reciprocal lattice) several disconnected sheets, which may be singly or multiply connected, open or closed. To illustrate the latter difference, it is useful to consider a constant-energy surface which continues periodically throughout the reciprocal lattice. In each cell, there will be equal closed cavities; the open surfaces pass continuously through the whole lattice to infinity.\fn{To avoid misunderstanding, we should mention that it may be impossible to choose the reciprocal lattice cell in such a way that all the essentially different (i.e.~not periodic repetitions) closed cavities are within one cell and not cut by its faces.}
+
+The cross-sections of the constant-energy surface are made up of an infinity of contours. These include both cross-section contours of different sheets of the constant-energy surface within one reciprocal lattice cell and those of sheets repeated in different cells. If a sheet of the constant-energy surface is closed, all its cross-sections are closed curves. If it is open, its cross-sections may be either closed, or open (i.e.~continuous throughout the reciprocal lattice).
+
+The quasi-classicality of the motion also presupposes the smallness of the probability of \emph{magnetic breakdown}, i.e.~a discontinuous change in the electron quasi-momentum as it passes from one contour to another; we shall give the condition for this smallness at the end of the section. If this probability is neglected, therefore, the electron moves only along one contour of the constant-energy surface.
+
+Let us consider in more detail the motion along closed trajectories in quasi-momentum space. It is evident that such a motion is periodic in time, and we can determine its period as follows. Taking the projection of equation (57.2) on the $k_x k_y$-plane perpendicular to the field, we obtain
+\[\frac{\dd l_k}{\dd t} = \frac{|e|H}{c\hbar} v_{\perp}, \quad v_{\perp} = \sqrt{(v_x^2 + v_y^2)},\]
+where $\dd l_k = \sqrt{(\dd k_x^2 + \dd k_y^2)}$ is an element of length of the $\mathbf{k}$ orbit. Hence
+\[t = \frac{c\hbar}{|e|H} \int \frac{\dd l_k}{v_{\perp}}.\]
+
+% Source PDF 248
+\origpage{238}%
+If the trajectory is closed, the period of the motion is given by the integral
+\[T = \frac{c\hbar}{|e|H} \oint \frac{\dd l_k}{v_\perp},\tag{57.4}\]
+taken along the whole contour. This expression may now be converted into a more obviously significant form.
+
+We use the area $S(\epsilon, k_z)$ of the cross-section of the constant-energy surface $\epsilon = \text{constant}$ by the plane $k_z = \text{constant}$. The width of the annulus in this plane between the contours $\epsilon = \text{constant}$ and $\epsilon + \dd \epsilon = \text{constant}$ is at each point
+\[\frac{\dd \epsilon}{|\partial\epsilon/\partial\mathbf{k}_\perp|} = \frac{\dd \epsilon}{\hbar v_\perp},\]
+so that the area of the annulus is
+\[\dd S = \dd \epsilon \oint \dd l_k / \hbar v_\perp.\]
+Hence we see that the integral in (57.4) is just the partial derivative $\partial S / \partial \epsilon$. Thus the period of the motion is
+\[T = \frac{c\hbar^2}{|e|H} \frac{\partial S(\epsilon, k_z)}{\partial\epsilon}\tag{57.5}\]
+(W. Shockley 1950). Here it is natural to introduce the quantity
+\[m^* = (\hbar^2/2\pi) \partial S / \partial\epsilon,\tag{57.6}\]
+called the \emph{cyclotron mass} of the electron in the lattice. The orbital revolution frequency of the electron is expressed in terms of this quantity by
+\[\omega_H = |e| H / m^* c,\tag{57.7}\]
+which differs from the usual formula for the Larmor frequency of free electrons in that their mass is replaced by $m^*$.\fn{For a free electron, the constant-energy surface is the sphere $\epsilon = \hbar^2 k^2 / 2m$. Its cross-sections are circles with area $S = \pi(2m\epsilon/\hbar^2 - k_z^2)$, and so the derivative $\partial S / \partial\epsilon = 2\pi m / \hbar^2$, and $m^* = m$.}
+
+We must emphasize, however, that for electrons in a lattice the cyclotron mass is not a constant, but a function of $\epsilon$ and $k_z$, and is therefore different for different electrons. Moreover, it may be either positive or negative, the electron moving in its orbit as a negatively charged particle or positively charged hole respectively. Accordingly we speak of \emph{electron} and \emph{hole trajectories}.
+
+Hitherto we have discussed the trajectory of an electron in $\mathbf{k}$-space. It is easy to see, however, that there is a close relationship between the trajectories in quasi-momentum space and ordinary space. The equation of motion (57.2), written in the form
+\[\hbar \dd \mathbf{k} = -|e| \dd \mathbf{r} \times \mathbf{H}/c,\]
+% Source PDF 249
+\origpage{239}%
+gives on integration (with the appropriate choice of the origin of the coordinates $\mathbf{r}$ and the quasi-momenta $\mathbf{k}$)
+\[\hbar\mathbf{k} = -|\mathbf{e}| \mathbf{r} \times \mathbf{H}/c.\tag{57.8}\]
+From this we see that the $xy$-projection of the orbit in ordinary space essentially repeats the $\mathbf{k}$ trajectory, differing from it only in orientation and scale: it is obtained from the $\mathbf{k}$ trajectory by the changes
+\[k_x \rightarrow -|\mathbf{e}| Hy/\hbar c, \quad k_y \rightarrow |\mathbf{e}| Hx/\hbar c.\]
+Moreover, in ordinary space there is a motion along the $z$-axis with velocity $v_z = \partial \epsilon / \hbar \partial k_z$. If the trajectory in $\mathbf{k}$-space is closed, in ordinary space it is a helix with the axis along the field. If the trajectory is open, so is its projection on the $xy$-plane in ordinary space, and the motion in this plane is therefore infinite.
+
+Some comments may be added about the quasi-classical motion of an electron when a constant and uniform electric field $\mathbf{E}$ is applied to the lattice. The quasi-classical equation $\hbar\mathbf{k} = e\mathbf{E}$ gives
+\[\mathbf{k} = \mathbf{k}_0 + e\mathbf{E}t/\hbar.\tag{57.9}\]
+The law of conservation of energy gives
+\[\epsilon(\mathbf{k}) - e\mathbf{E} \cdot \mathbf{r} = \text{constant}.\tag{57.10}\]
+But the energy $\epsilon(\mathbf{k})$ takes values in a finite range $\Delta\epsilon$ (the band width); it therefore follows from (57.10) that the motion of an electron in a uniform electric field is finite in the direction of the field: the electron oscillates in that direction with amplitude $\Delta\epsilon/|\mathbf{e}| E$. If the field is parallel to any basic vector $\mathbf{b}$ of the reciprocal lattice, the motion is periodic with frequency $\omega = 2\pi|\mathbf{e}| E/\hbar b$; when $b \sim 1/a$, we have $\hbar\omega_E \sim |\mathbf{e}| Ea$. In the general case of an arbitrary direction of the field, the motion is quasi-periodic.
+
+Lastly, let us consider the condition for the magnetic breakdown described above to be negligible. The probability of transition from one trajectory (in $\mathbf{k}$-space) to another is, of course, large if these trajectories anywhere pass unusually close to each other. Such a situation arises when the trajectory is close to a self-intersecting one, or if it passes near the intersection of two sheets of the constant-energy surface (i.e.~near a point of degeneracy). Figure 14 shows a
+\begin{figure}[htbp]
+  \centering\input{figures/fig014}
+  \caption{}\label{fig:14}
+\end{figure}
+
+% Source PDF 250
+\origpage{240}%
+typical pattern of trajectories in such cases; the gap $\delta k$ between the trajectories is small compared with the characteristic dimensions of the orbits as a whole, and the radius of curvature $R_k$ of the trajectories near their points of closest approach is in general of the order of $\delta k$. The transition from one orbit to the other takes place by quantum tunnelling. The probability of this process is (exponentially) small if $\delta k$ is large compared with the distance $\Delta k_x$ over which the wave function decays in the classically inaccessible region between the trajectories.
+
+An estimate of $\Delta k_x$ can be obtained by using the analogy between the motion of the electron in the magnetic field and a one-dimensional motion in a potential field $U(x)$. This analogy is based on the fact that, according to (56.10), the operators $\hat{q} \equiv \hat{k}_x \hbar c / |e| H$ and $\hat{p} \equiv \hbar \hat{k}_y$ obey a commutation rule that is the same as for the coordinate and momentum. Near the points of closest approach, the trajectories are parabolic, like the $(x, p)$ phase trajectory of one-dimensional motion in a uniform field ($U = -Fx$), whose equation is $p^2/2m = Fx$ if the coordinate $x$ is measured from the turning point. In the latter case, the wave function decays over a distance $\Delta x \sim (\hbar^2/mF)^{1/3}$ beyond the turning point (see $QM$, \S{}24); with the radius of curvature of the phase trajectory $R \sim (\dd^2x/\dd p^2)^{-1} \sim mF$, we find $\Delta x \sim (\hbar^2/R)^{1/3}$. By the analogy mentioned, the $\Delta k_x$ sought can be found by making the changes $\Delta x \rightarrow \hbar c \Delta k_x / |e| H$, $R \rightarrow R_k \hbar |e| H/c$. Thus we have $\Delta k_x \sim (|e| H/\hbar c)^{2/3} (\delta k)^{-1/3}$, and the condition $\Delta k_x \ll \delta k$ becomes
+\[|e| H/\hbar c \ll (\delta k)^2.\tag{57.11}\]
+\section{Quasi-classical energy levels}
+
+We have seen that classical motion of an electron in a lattice in a magnetic field, along a closed trajectory in $\mathbf{k}$-space, corresponds in ordinary space to a motion that is finite in a plane perpendicular to the direction of the field $H$. When we change to quantum mechanics, there are discrete energy levels for any fixed value of the longitudinal quasi-momentum $k_z$. These are determined by the general rules of quasi-classical quantization.
+
+We choose the vector potential of the uniform magnetic field (along the $z$-axis) in the form $A_x = -Hy$, $A_y = A_z = 0$. Then the components of the generalized quasi-momentum are
+\[K_x = k_x + |e| Hy/c\hbar, \quad K_y = k_y, \quad K_z = k_z.\tag{58.1}\]
+The coordinate $x$ is a cyclic variable, and the $x$-component of the generalized quasi-momentum is therefore conserved:
+\[K_x = k_x + |e| Hy/c\hbar = \text{constant}.\tag{58.2}\]
+According to Bohr and Sommerfeld's quantization rule (see $QM$, \S{}48), we can write the condition
+\[\frac{1}{2\pi} \left| \oint K_y \dd y \right| = n,\tag{58.3}\]
+% Source PDF 251
+\origpage{241}%
+where the integration is taken over the period of the motion, and $n$ is a positive integer, assumed large.\fn{For motion in a uniform magnetic field, the integral $\oint \mathbf{K}_t \cdot \dd \mathbf{r}/2\pi$ is an adiabatic invariant independent of the choice of the vector potential, $\mathbf{K}_t$ being the projection of the generalized quasi-momentum on the plane perpendicular to the field; cf.~\emph{Fields},\S{}21. With our choice of $\mathbf{A}$, the integral $\oint K_x \dd x = K_x \oint \dd x = 0$, so that the adiabatic invariant is the same as the integral in (58.3).} Substituting here from (58.1) and (58.2) $K_y = k_y$ and $\dd y = -(c\hbar/e|H|) \dd k_x$, we obtain
+\[\frac{c\hbar}{2\pi|e|H} \left| \oint k_y \dd k_x \right| = n,\tag{58.4}\]
+where the integral is now taken along a closed trajectory in $\mathbf{k}$-space. This integral is just the area enclosed by the trajectory, i.e.~the area $S(e, k_z)$ of the cross-section of the constant-energy surface by the plane $k_z = \text{constant}$, as defined in \S{}57.
+
+Thus we have finally
+\[S(e, k_z) = 2\pi(|e||H|/c\hbar)n\tag{58.5}\]
+(I. M. Lifshitz 1951, L. Onsager 1952). This condition implicitly determines the energy levels $\varepsilon_n(k_z)$. Thus the energy band (whose number $s$ is omitted, for brevity) consists of a discrete set of \emph{Landau sub-bands}, each of which is a range of energy levels distinguished by the value of the continuous variable $k_z$.
+
+The quasi-classical quantization condition can be refined by including a correction which amounts to adding a number of the order of unity to the large quantum number $n$. The determination of this correction involves a consideration of the motion near the ``turning points'' which form the limits of the range of integration in (58.3).
+
+The dependence of $K_y = k_y$ on $y$ on the electron trajectory is determined by the equation
+\[\varepsilon(\mathbf{k}) = \left( K_x - \frac{|e|H}{c\hbar} y, k_y, k_z \right) = \text{constant}\tag{58.6}\]
+for given $k_z$ and with $K_x = \text{constant}$; the turning point $y = y_0$ is determined by the condition for the velocity $v_y = \partial\varepsilon/\hbar\partial k_y$ to be zero. Near this point, an expansion of (58.6) in powers of $y - y_0$ gives
+\[-\frac{|e|H}{c\hbar} \left( \frac{\partial\varepsilon}{\partial k_x} \right)_0 (y - y_0) + \frac{1}{2} \left( \frac{\partial^2\varepsilon}{\partial k_y^2} \right)_0 (k_y - k_{y0})^2 = 0,\]
+where $k_{y0} = k_y(y_0)$. Hence we see that the turning point is approached according to a square-root law:
+\[k_y - k_{y0} = \pm A\sqrt{(y - y_0)};\]
+% Source PDF 252
+\origpage{242}%
+we take the particular case where the classically inaccessible region is in $y < y_0$. This law is the same as the one covered by the usual derivation of the correction to the quasi-classical quantization (see QM \S{}\S{}47 and 48). The corrected rule (58.5) is consequently
+\[S(\epsilon, k_z) = 2\pi(|e| H/\hbar)(n + \frac{1}{2}).\tag{58.7}\]
+As is clear from the derivation, which is based on the expansion of the function (58.6), it is necessary for the validity of the corrected quantization rule that the trajectory should pass sufficiently far from the singular points of the function $\epsilon(\mathbf{k})$ (including the complex branch-points). It is also necessary that the quasi-classicality condition should be satisfied at all points near the trajectory, and in particular that the xy-projection of the velocity $\partial\epsilon/\partial\mathbf{k}$ should not be zero.\fn{Near points of anomalous approach of two trajectories, these conditions coincide with the requirement that the probability of magnetic breakdown is small.} Lastly, it must be remembered that the Hamiltonian (56.7), on which the whole of the derivation is based, is itself approximate. If the lattice has a centre of inversion, the corrections to the Hamiltonian are quadratic in the field, and do not affect the condition (58.7), but if there is no centre of inversion they are linear in $\mathbf{H}$; in the latter case the correction term $\frac{1}{2}$ in (58.7) is meaningless, since the approximate nature of the Hamiltonian implies an error of the same order.\fn{For free electrons (see the last footnote to \S{}57), the condition (58.7) gives
+\[\epsilon = \hbar\omega_B(n + \frac{1}{2}) + \hbar^2 k_z^2 / 2m, \quad \omega_B = |e| H/mc\]}
+
+The interval $\Delta\epsilon$ between two successive levels corresponds to a change of unity in the large number $n$. It is therefore determined by
+\[\Delta S = (\partial S/\partial\epsilon) \Delta\epsilon = 2\pi |e| H/\hbar c.\tag{58.8}\]
+With the classical frequency $\omega_H$ of periodic motion from (57.7), we have
+\[\Delta\epsilon = \hbar\omega_H.\tag{58.9}\]
+It must be emphasized that the frequency $\omega_H$ is itself a function of $\epsilon$ (and of $k_z$). Hence the successive energy levels $\epsilon_n$ (for given $k_z$) are not strictly equidistant as in the case of free electrons (where $\omega_H$ is a constant).
+
+The fact that the energy levels are independent of the conserved quantity $K_z$ means that they are degenerate (as are those of free electrons in a magnetic field; see QM \S{}112). If we imagine a lattice with a large but finite volume $V$, the degree of degeneracy is finite. The number of states in the range $\dd k_z$ with a given value of $n$ is $V \Delta S \cdot \dd k_z / (2\pi)^3$, where $\Delta S$ is the area in the plane $k_z = =$ constant between the trajectories with quantum numbers $n$ and $n+1$. This
+% Source PDF 253
+\origpage{243}%
+area is given by (58.8), and we thus find for the required number of states
+\[\frac{V \dd k_z}{(2\pi)^2} \frac{|e| H}{c\hbar},\tag{58.10}\]
+the same as in the case of free electrons.
+
+The intuitive reason for the degeneracy of levels in a magnetic field is that the energy is independent of the spatial position of the centre of the Larmor orbit of the electron. For a free electron, the degeneracy is exact, but for an electron in a lattice it may be only approximate: because of the presence of the non-uniform (periodic) electric field, the different positions of the centre of the orbit in the unit cell of the lattice are not equivalent. This must cause some splitting of the Landau levels.
+
+Taking account of the electron spin causes each level to be split into two components; if the spin-orbit coupling is neglected, these components are separated (like those for a free electron) by a constant interval $2\beta H$, where $\beta$ is the Bohr magneton:
+\[\varepsilon_{no}(k_z) = \varepsilon_n(k_z) + \sigma\beta H, \quad \sigma = \pm 1.\tag{58.11}\]
+The same situation exists when the spin-orbit interaction is not neglected, if the crystal has a centre of inversion. In this case, the states of the electron in the absence of the field are degenerate with respect to the spin, and the magnetic field removes this degeneracy. The result is the same formula (58.11) with $\beta$ replaced by $\beta\xi_n(k_z)$, where $\xi_n(k_z)$ represents the change in the electron magnetic moment.
+
+\section{The electron effective mass tensor in the lattice}
+
+Let us consider a point $\mathbf{k} = \mathbf{k}_0$ in $\mathbf{k}$-space where the electron energy $\varepsilon_s(\mathbf{k})$ has an extremum; for example, the points corresponding to the top and bottom of a band. If there is no degeneracy at this point (apart from the possible Kramers degeneracy with regard to the spin; see the end of \S{}55), the function $\varepsilon_s(\mathbf{k})$ near it has a regular expansion in powers of the difference $\mathbf{q} = \mathbf{k} - \mathbf{k}_0$. The first terms in this expansion are quadratic:
+\[\varepsilon_s(\mathbf{k}) = \varepsilon_s(\mathbf{k}_0) + \frac{1}{2}\hbar^2m^{-1} {}_{ik}q_i q_k.\tag{59.1}\]
+The tensor $m_{ik}$, the inverse of the tensor of the coefficients $m^{-1}_{ik}$ in (59.1), is called the electron \emph{effective mass tensor} in the lattice. We shall show how this tensor may be expressed in terms of the matrix elements with respect to the Bloch functions $\psi_{s\mathbf{k}_0}$ at the point $\mathbf{k}_0$.
+
+If the spin-orbit interaction is neglected, the electron Hamiltonian has the form (56.1). We substitute in Schrödinger's equation with this Hamiltonian the wave function in the form
+\[\psi_{s\mathbf{k}} = \e^{i(\mathbf{k}_0 + \mathbf{q}) \cdot \mathbf{r}} u_{s\mathbf{k}} \equiv \e^{\ii \mathbf{q} \cdot \mathbf{r}} \phi_{s\mathbf{k}}.\tag{59.2}\]
+% Source PDF 254
+\origpage{244}%
+The equation then becomes
+\[\left\{ -\frac{\hbar^2}{2m} \Delta + U(\mathbf{r}) + \left[ \frac{\hbar}{m} \mathbf{q} \cdot \hat{\mathbf{p}} + \frac{\hbar^2 q^2}{2m} \right] \right\} \phi_{sk} = \varepsilon_s(\mathbf{k}) \phi_{sk},\tag{59.3}\]
+where $\hat{\mathbf{p}} = -i\hbar \nabla$ is the operator of the actual momentum.
+
+In the neighbourhood of the point $\mathbf{k} = \mathbf{k}_0$, the vector $\mathbf{q}$ is a small quantity, and the expression in the square brackets in (59.3) may be regarded as the operator of a perturbation. In the zero-order approximation, when $\mathbf{q} = 0$, the functions $\phi_{sk}$ are the same as the $\psi_{sk_0}$. The usual perturbation theory therefore enables us to express the correction to the energy in terms of the matrix elements with respect to these functions.
+
+Since $\mathbf{k}_0$ is an extremum point, there is no correction linear in $\mathbf{q}$. This means that the diagonal matrix elements are
+\[\langle s\mathbf{k}_0 | \mathbf{p} | s\mathbf{k}_0 \rangle = 0.\tag{59.4}\]
+To determine the correction quadratic in $\mathbf{q}$, we must take into account the $q^2$ term in the perturbation operator in first-order perturbation theory, and the $\mathbf{q}$ term in the second order. This leads to formula (59.1) for $\varepsilon_s(\mathbf{k})$, where
+\[m^{-1} {}_{ik} = \frac{\delta_{ik}}{m} + \frac{1}{m^2} \sum' \frac{(p_i)_{ss'}(p_k)_{s's} + (p_k)_{ss'}(p_i)_{s's}}{\varepsilon_s(\mathbf{k}_0) - \varepsilon_s(\mathbf{k}_0)};\tag{59.5}\]
+the summation is over all $s' \neq s$.\fn{The summation over $\mathbf{k}'$ does not appear, since, according to (55.15), the momentum $\mathbf{p} = m\mathbf{v}$ has only matrix elements diagonal in $\mathbf{k}$, so that all the intermediate states pertain to the same quasi-momentum $\mathbf{k}_0$.} To simplify the notation, the matrix elements are written here and henceforward without the diagonal suffix $\mathbf{k}_0$: $p_{ss'} \equiv \langle s\mathbf{k}_0 | \mathbf{p} | s'\mathbf{k}_0 \rangle$. When there are close bands (i.e.~small differences $\varepsilon_s - \varepsilon_s$), the second term in (59.5) may be large in comparison with the first, and the effective masses are then small compared with $m$.
+
+Now let a uniform magnetic field $\mathbf{H}$ be applied to the crystal. According to (56.7), the Hamiltonian acting on functions of the generalized quasi-momentum $\mathbf{Q}$ is obtained from (59.1) on replacing $\mathbf{q}$ by the operator
+\[\hat{\mathbf{q}} = \mathbf{Q} - e\hat{\mathbf{A}}/\hbar c, \quad \hat{\mathbf{A}} = \frac{1}{2} \mathbf{H} \times i \partial / \partial \mathbf{Q}.\tag{59.6}\]
+The resulting Hamiltonian
+\[\hat{H}_s^{(0)} = \varepsilon_s(\mathbf{k}_0) + \frac{1}{2} \hbar^2 m^{-1} {}_{ik} \hat{q}_i \hat{q}_k\tag{59.7}\]
+is, of course, valid only in the same energy range as the original formula (59.1). This means that, as well as the condition (56.3) for the field to be weak, it is assumed that the Landau levels considered are not too high. In this sense, the quantities $\mathbf{q}$ and $\mathbf{Q}$ are to be regarded as small; the increase of the potential $\mathbf{A}$ has the effect that, even in a weak field, we cannot suppose that $\mathbf{A}$ is small compared with $\mathbf{Q}$.
+
+% Source PDF 255
+\origpage{245}%
+The next terms in the Hamiltonian after (59.7) contain the field $\mathbf{H}$ in the ``pure'' form (i.e.~without accompanying operators $\partial/\partial\mathbf{Q}$). Such terms cannot be found simply from considerations of gauge invariance. Let us determine the first of these terms, which is linear in $\mathbf{H}$. Because of the relative smallness of this correction, we can calculate it with $\mathbf{Q} = 0$.
+
+Let us first investigate this problem without the spin-orbit interaction. The term of interest, linear in $\mathbf{H}$, can only arise from the term linear in $\mathbf{A}$ in the original exact Hamiltonian (56.2) of the electron, i.e.~by averaging with respect to the wave function $\psi_{s\mathbf{k}_0}$ the expression
+\[-(e/2mc)(\hat{\mathbf{p}} \cdot \mathbf{A} + \mathbf{A} \cdot \hat{\mathbf{p}}) = -(e/mc)\mathbf{A} \cdot \hat{\mathbf{p}};\tag{59.8}\]
+the equality depends on the gauge already chosen, with $\nabla\cdot \mathbf{A} = 0$. This adds to the Hamiltonian (59.7) the term
+\[H_s^{(1)} = -\mathbf{M} \cdot \mathbf{H},\tag{59.9}\]
+where
+\[\mathbf{M} = (e/2mc)\langle s\mathbf{k}_0 | \mathbf{r} \times \mathbf{p} | s\mathbf{k}_0 \rangle\tag{59.10}\]
+is just the mean value of the magnetic moment of the electron in the state $s\mathbf{k}_0$. We must emphasize that the correction (59.9) may be added to the Hamiltonian (59.7) without any fear that this effect has already been partly taken into account by the substitution (59.6): the terms linear in $\mathbf{H}$ in (59.7) do not occur when $\mathbf{Q} = 0$.
+
+We expand the expression (59.10) by the matrix multiplication rule, using the fact that, from (59.4), $\mathbf{p}$ has no diagonal matrix elements:
+\[M_x = \frac{e}{2mc} \sum'_s [(\Omega_y)_{ss'}(p_z)_{s's} - (\Omega_z)_{ss'}(p_y)_{s's}]\]
+(and similarly for $M_y$ and $M_z$); the correction to the Hamiltonian (59.7) is, as it should be, expressed in terms of matrix elements of the operator $\Omega$. Using the relation
+\[\Omega_{s's} = \mathbf{p}_{s's}/i(\epsilon_s - \epsilon_s),\]
+we can put $\mathbf{M}$ in the form
+\[M_x = \frac{ie}{2mc} \sum'_s \frac{(p_z)_{ss'}(p_y)_{s's} - (p_y)_{ss'}(p_z)_{s's}}{\epsilon_s(\mathbf{k}_0) - \epsilon_s(\mathbf{k}_0)}, \dots\tag{59.11}\]
+If the crystal has a centre of inversion, $\mathbf{M}$ is zero, and therefore so is the whole correction (59.9): under simultaneous time reversal and inversion, the state of the electron is unchanged (if its spin is ignored), and the right-hand side of (59.11) is therefore unchanged, whereas the magnetic moment must change sign under this transformation.
+
+We now take into account the spin-orbit interaction in the crystal by adding to the Hamiltonian (56.1) the spin-orbit term $\hat{H}_s$ from (55.17). This changes
+% Source PDF 256
+\origpage{246}%
+the term linear in $\mathbf{q}$ in equation (59.3): the operator $\hat{\mathbf{p}}$ in this term is replaced by
+\[\hat{\pi} = \hat{\mathbf{p}} + (\hbar^2/4m^2c^2) \bm{\sigma} \times \nabla U.\tag{59.12}\]
+The operator $\hat{\pi}$ has a simple physical significance: on directly commuting the Hamiltonian (including $\hat{H}_{sl}$) with $\mathbf{r}$, we find, in the absence of a magnetic field,
+\[\hat{\mathbf{r}} = \hat{\pi}/m.\tag{59.13}\]
+Similarly, in the presence of a magnetic field, by making the usual substitution $\hat{\mathbf{p}} \rightarrow \hat{\mathbf{p}} - e\mathbf{A}/c$ in the original Hamiltonian (including $\hat{H}_{sl}$), we find that the term linear in $\mathbf{A}$ has the form $-e\hat{\pi} \cdot \mathbf{A}/mc$, which differs from (59.8) only in that $\hat{\mathbf{p}}$ is replaced by $\hat{\pi}$. The magnetic moment (59.11) must be supplemented by the spin magnetic moment of the free electron, giving
+\[M_x = \beta \langle s\mathbf{k}_0 | \sigma_x | s\mathbf{k}_0 \rangle + \frac{ie}{2mc} \sum' \frac{(\pi_z)_{ss'}(\pi_y)_{s's} - (\pi_y)_{ss'}(\pi_z)_{s's}}{\varepsilon_{s'} - \varepsilon_s}.\tag{59.14}\]
+With the spin-orbit interaction included, the second term in this expression is not zero even if the crystal has a centre of inversion: simultaneous time reversal and inversion yield a state with the opposite spin direction, so that the whole expression (59.14), if it changes sign under this transformation, must reduce to the mean value of the operator $\beta\sigma_i \xi_{ik}(\mathbf{k})$; cf.~(56.12).
+
+Let us calculate the tensor $\xi_{ik}$ for the case where the spin-orbit interaction may be regarded as a perturbation.\fn{The expression (55.17) for $\hat{H}_{sl}$ is the first term in an expansion in powers of the relativistic ratio $(v/c)^2$, and is therefore, in a certain sense, always small. This smallness, however, is irrelevant to the applicability of perturbation theory in any particular band. Hence $\hat{H}_{sl}$, in the problem under consideration, cannot always be regarded as a small perturbation.} We can rewrite (55.17) as
+\[\hat{H}_{sl} = \bm{\sigma} \cdot \hat{\chi}, \quad \hat{\chi} = (i\hbar^2/4m^2c^2) \nabla U \times \nabla.\tag{59.15}\]
+Regarding (59.9) and (59.15) as a perturbation, we find the correction to the energy in second-order perturbation theory, retaining only the cross-terms from (59.9) and (59.15). This correction (which still is an operator, a matrix with respect to the spin variables) has the form (56.12), with the tensor $\xi_{ik}$ given by
+\[\xi_{ik} = \delta_{ik} + \frac{1}{2} \sum' \frac{(\chi_i)_{ss'}(L_k)_{s's} + (L_k)_{ss'}(\chi_i)_{s's}}{\varepsilon_{s'} - \varepsilon_s}\tag{59.16}\]
+where $\hbar\hat{L} = \mathbf{r} \times \hat{\mathbf{p}}$.
+
+The above discussion has related to states that are not degenerate (except with respect to the spin). If there is degeneracy at $\mathbf{k} = \mathbf{k}_0$, the energy has to be determined by setting up the secular equation which takes account of the perturbation (the square brackets in (59.3)) as far as the second-order terms, i. e. according to $QM$, (39.4). The properties of the resulting secular equation depend on the symmetry at the point $\mathbf{k}_0$. We shall return to this topic in \S{}68.
+
+% Source PDF 257
+\origpage{247}%
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the quasi-classical energy levels for a particle with the quadratic dispersion relation (59.1) in a magnetic field acting in any direction.
+
+\solution We reduce the tensor $m_{ik}$ to diagonal form, and measure energy and momentum from an extremum point, say the minimum. Then
+\[\epsilon(\mathbf{k}) = \frac{1}{2} \hbar^2 \left( \frac{k_1^2}{m_1} + \frac{k_2^2}{m_2} + \frac{k_3^2}{m_3} \right),\tag{1}\]
+where $m_1, m_2, m_3$ are the principal values of the tensor $m_{ik}$ (and are positive quantities). Let $\mathbf{n}$ be a unit vector in the direction of the field $\mathbf{H}$; then
+\[k_z = \mathbf{n} \cdot \mathbf{k} = n_1 k_1 + n_2 k_2 + n_3 k_3,\tag{2}\]
+where $n_1, n_2, n_3$ are the direction cosines of the field relative to the principal axes of the tensor $m_{ik}$. We have to find the area $S$ of the part of the plane (2) that lies within the ellipsoid (1); it may be written as the integral
+\[S = \int \delta(\mathbf{n} \cdot \mathbf{k} - k_z) \dd^3k,\tag{3}\]
+taken over the volume of the ellipsoid (1).\fn{Let $f(x, y, z) = \text{constant}$ be a family of surfaces occupying a certain volume. The distance $\dd l$ between two of these surfaces, infinitely close to each other, is $\dd l = \dd f / |\nabla f|$, and the volume between them is $\dd V = S(f)\dd l$, where $S(f)$ is the area of the surface having a given value of $f$. Multiplying the equation $S(f)\dd f = |\nabla f| \dd V$ by the delta function $\delta(f)$ and integrating over the volume and $\dd f$, we find the area of the surface $f(x, y, z) = 0$ as $S(0) = \int |\nabla f| \delta(f) \dd^3x$. In our case $|\nabla f| = 1$, and this gives equation (3).} By the change of variables $\hbar k_i = (2\epsilon m_i)^{1/2} q_i$, the integral is brought to the form
+\[S = (2\epsilon)^{3/2} \hbar^{-3} (m_1 m_2 m_3)^{1/2} \int \delta(\mathbf{v} \cdot \mathbf{q} - k_z) \dd^3q,\]
+where the vector $\mathbf{v}$ in $\mathbf{q}$-space has the components $v_i = (2\epsilon m_i)^{1/2} n_i / \hbar$, and the integration is taken over the volume of the sphere $\mathbf{q}^2 = 1$. The integration is easily carried out in cylindrical polar coordinates with the axis along $\mathbf{v}$, and gives
+\[S(\epsilon, k_z) = (2\pi/\hbar^2) m_\perp (\epsilon - \hbar^2 k_z^2 / 2m_{\parallel}),\]
+where
+\[\begin{aligned} m_{\parallel} &= m_1 n_1^2 + m_2 n_2^2 + m_3 n_3^2, \\ m_\perp &= (m_1 m_2 m_3 / m_{\parallel})^{1/2}. \end{aligned}\tag{4}\]
+Substituting in (58.7), we find the energy levels
+\[\epsilon_n(k_z) = \frac{|e| \hbar H}{m_\perp c} \left( n + \frac{1}{2} \right) + \frac{\hbar^2 k_z^2}{2m_{\parallel}}.\tag{5}\]
+\section{Symmetry of electron states in a lattice in a magnetic field}
+
+In this section we shall consider the exact general properties of translational symmetry of the wave functions of a Bloch electron in a magnetic field, which do not depend on any approximation (such as the condition for the field to be weak or the quasi-classicality condition).
+
+The application of a uniform magnetic field does not affect the physical translational symmetry of the system, which remains spatially periodic. A
+% Source PDF 258
+\origpage{248}%
+distinctive feature is, however, that the electron Hamiltonian (56.2) does lose its symmetry, because it involves not the constant field strength $\mathbf{H}$ but the vector potential $\mathbf{A}(\mathbf{r})$, which depends on the coordinates and is not periodic.
+
+The non-invariance of the Hamiltonian naturally complicates the transformation law for wave functions under translation. We take the vector potential of the uniform field in the gauge
+\[\mathbf{A} = \frac{1}{2} \mathbf{H} \times \mathbf{r},\tag{60.1}\]
+and let $\psi(\mathbf{r})$ be an eigenfunction of the Hamiltonian $\hat{H}(\mathbf{r})$. Under a translation $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$ (where $\mathbf{a}$ is any of the basic lattice vectors), this function becomes $\psi(\mathbf{r} + \mathbf{a})$, and is then an eigenfunction of the Hamiltonian $\hat{H}(\mathbf{r} + \mathbf{a})$, which is not the same as $\hat{H}(\mathbf{r})$, because the vector potential has changed:
+\[\mathbf{A}(\mathbf{r}) \rightarrow \mathbf{A}(\mathbf{r} + \mathbf{a}) = \mathbf{A}(\mathbf{r}) + \frac{1}{2} \mathbf{H} \times \mathbf{a}.\]
+To find the required transformation law, we must go back to the original Hamiltonian by the gauge transformation
+\[\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad f = -\frac{1}{2} \mathbf{H} \times \mathbf{a} \cdot \mathbf{r}.\]
+The wave function is then transformed according to (56.4): $\psi \rightarrow \psi \exp(ief/\hbar c)$. Denoting the result of all these operations by $\hat{T}_a \psi(\mathbf{r})$, we thus find
+\[\hat{T}_a \psi(\mathbf{r}) = \psi(\mathbf{r} + \mathbf{a}) \exp(\frac{1}{2} i \mathbf{r} \cdot \mathbf{h} \times \mathbf{a}),\tag{60.2}\]
+where $\mathbf{h} = |e| \mathbf{H}/\hbar c$; $\hat{T}_a$ is called the \emph{magnetic translation operator}. If $\psi(\mathbf{r})$ is a solution of Schrödinger's equation $\hat{H}(\mathbf{r})\psi = \epsilon \psi$, then (60.2) is a solution of that equation for the same energy $\epsilon$ (R. E. Peierls 1933).
+
+From the definition (60.2), we easily find that
+\[\hat{T}_a \hat{T}_{\mathbf{r}'} = \hat{T}_{\mathbf{a}+\mathbf{a}'} \omega(\mathbf{a}, \mathbf{a}'), \quad \omega(\mathbf{a}, \mathbf{a}') = \exp(-\frac{1}{2} i \mathbf{h} \cdot \mathbf{a} \times \mathbf{a}').\tag{60.3}\]
+When $\mathbf{a}$ and $\mathbf{a}'$ are interchanged, the exponent in the factor $\omega(\mathbf{a}, \mathbf{a}')$ changes sign, and the operators $\hat{T}_a$ and $\hat{T}_{\mathbf{r}'}$ therefore do not in general commute:
+\[\hat{T}_a \hat{T}_{\mathbf{r}'} = \hat{T}_{\mathbf{a}} \hat{T}_{\mathbf{a}'} \exp(-i \mathbf{h} \cdot \mathbf{a} \times \mathbf{a}').\tag{60.4}\]
+Thus the product of two operators $\hat{T}_a$ and $\hat{T}_{\mathbf{r}'}$ generally differs by a phase factor from the operator $\hat{T}_{\mathbf{a}+\mathbf{a}'}$. In mathematical terms, this means that the operators $\hat{T}_a$ give not an ordinary but a projective representation of the translation group; the basis of these representations is formed by the wave functions of the stationary states of a Bloch electron in a magnetic field.\fn{Projective representations of groups have already been met with in Part 1, \S{}134. The projective representations of a group $\mathbf{G}$ are those given by operators $\hat{G}$ such that the relations between them are the same as those between the corresponding elements of $\mathbf{G}$ only to within phase factors: if $G_1 G_2 = G_3$, we have for the operators $\hat{G}_1 \hat{G}_2 = \omega_{12} \hat{G}_3$, where $\omega_{12}$ need only have unit modulus.} The classifica%
+% Source PDF 259
+\origpage{249}%
+tion of the energy levels must consequently be based on the irreducible projective representations of the translation group, just as, in the absence of the field, they are based on the irreducible ordinary representations of this group.
+
+The translation group is Abelian (all its elements commute), and therefore all its irreducible ordinary representations are one-dimensional. The base function $\psi$ of each such representation is simply multiplied by a phase factor under translation; for two successive translations, this factor must be equal to the product of the factors for each translation separately. This means that
+\[\hat{T}_{\mathbf{a}}\psi = \e^{\ii \mathbf{k}\cdot\mathbf{a}}\psi,\]
+where $\mathbf{k}$ is a constant vector, the quasi-momentum of the electron, which is the parameter classifying the irreducible representations.
+
+A complete classification of the irreducible projective representations of the translation group can be made (E. Brown 1964, J. Zak 1964) if the magnetic field satisfies the condition
+\[\mathbf{h} = 4\pi p\mathbf{a}_3/qv,\tag{60.5}\]
+where $p$ and $q$ are any two relatively prime integers, and $\mathbf{a}_3$ is one of the three arbitrary chosen basic vectors $\mathbf{a}_1$, $\mathbf{a}_2$, $\mathbf{a}_3$ of the lattice; $v = \mathbf{a}_1 \times \mathbf{a}_2 \cdot \mathbf{a}_3$ is the volume of a unit cell of the lattice. Thus the magnetic field must be along one of the lattice vectors, and $hv/4\pi a_3$ must be a rational number. Multiplying (60.5) by $\mathbf{a}_1 \times \mathbf{a}_2$, we can also write this condition as
+\[\mathbf{h} \cdot \mathbf{a}_1 \times \mathbf{a}_2 = 4\pi p/q.\tag{60.6}\]
+To classify the irreducible projective representations of the translation group it is important to note that we can select from this group a sub-group (the \emph{magnetic sub-group}) with respect to which the representation is not projective but ordinary. With the condition (60.6), such a sub-group is the set of translations of the form
+\[\mathbf{a}_m = n_1\mathbf{a}_1 + n_2q\mathbf{a}_2 + n_3\mathbf{a}_3\tag{60.7}\]
+with integral coefficients $n_1$, $n_2$, $n_3$. For, when the vector $\mathbf{h}$ is along $\mathbf{a}_3$ and satisfies the condition (60.6) for all translations of this form, the exponent in (60.3) is zero or a multiple of $2\pi$, so that all the factors $\omega(\mathbf{a}, \mathbf{a}') = 1$.\fn{The choice of the magnetic sub-group is in general not unique: instead of (60.7) we can take any set of translations of the form $\mathbf{a}_m = n_1q_1\mathbf{a}_1 + n_2q_2\mathbf{a}_2 + n_3\mathbf{a}_3$, where $q_1$, $q_2$ are integers such that $q_1q_2 = q$.} The set of translations (60.7) forms a lattice with basic vectors $\mathbf{a}_1$, $q\mathbf{a}_2$, $\mathbf{a}_3$, which we call the \emph{magnetic lattice}. The magnetic reciprocal lattice correspondingly has basic vectors $\mathbf{b}_1$, $\mathbf{b}_2/q$, $\mathbf{b}_3$, where $\mathbf{b}_1$, $\mathbf{b}_2$, $\mathbf{b}_3$ are basic vectors of the original reciprocal lattice.
+
+The irreducible ordinary representations of the magnetic sub-group, like those of the whole translation group, are one-dimensional; they are charac%
+% Source PDF 260
+\origpage{250}%
+terized by wave vectors (quasi-momenta) $\mathbf{K}$, all non-equivalent values of which are in one cell of the magnetic reciprocal lattice.
+
+Let $\psi^{(1)}$ be the base function of one such representation with quasi-momentum $\mathbf{k}^{(1)} \equiv \mathbf{K}$. For this function,
+\[\hat{T}_{\mathbf{a}_m} \psi^{(1)}(\mathbf{r}) = \e^{\ii \mathbf{k}^{(1)} \cdot \mathbf{a}_m} \psi^{(1)}(\mathbf{r}).\tag{60.8}\]
+In a translation through the basic vector $\mathbf{a}_2$ (which is not in the magnetic sub-group), we obtain from $\psi^{(1)}$ a function $\psi^{(2)}$ with a different quasi-momentum. To determine the latter, we use (60.4) and (60.8) to write
+\[\begin{aligned} \hat{T}_{\mathbf{a}_m} \psi^{(2)} &= \hat{T}_{\mathbf{a}_m} \hat{T}_{\mathbf{a}_2} \psi^{(1)}(\mathbf{r}) \\ &= \exp(-\ii \mathbf{h} \cdot \mathbf{a}_m \times \mathbf{a}_2) \hat{T}_{\mathbf{a}_2} \hat{T}_{\mathbf{a}_m} \psi^{(1)}(\mathbf{r}) \\ &= \exp\{-\ii \mathbf{a}_m \cdot \mathbf{a}_2 \times \mathbf{h} + \ii \mathbf{a}_m \cdot \mathbf{k}^{(1)}\} \hat{T}_{\mathbf{a}_2} \psi^{(1)}(\mathbf{r}) \end{aligned}\]
+or finally
+\[\hat{T}_{\mathbf{a}_m} \psi^{(2)}(\mathbf{r}) = \e^{\ii \mathbf{k}^{(1)} \cdot \mathbf{a}_m} \psi^{(2)}(\mathbf{r}),\]
+where
+\[\mathbf{k}^{(2)} = \mathbf{k}^{(1)} - \mathbf{a}_2 \times \mathbf{h} = \mathbf{K} - 2(p/q) \mathbf{b}_1;\]
+in the last equation we have substituted (60.5) and the reciprocal lattice vector $\mathbf{b}_1 = 2\pi\mathbf{a}_2 \times \mathbf{a}_3/v$. We must now take separately the cases of odd and even $q$.\fn{When $q = 1$, the magnetic sub-group is the same as the complete translation group. Thus, if $\mathbf{h}$ is an integral multiple of $4\pi\mathbf{a}_3/v$, the irreducible projective representations of the translation group are the same as the ordinary irreducible representations, and the electron states are classified in the same way as in the absence of the field.}
+
+Let $q$ be odd. Repeating the translation through $\mathbf{a}_2$ a further $q-2$ times, we obtain a total of $q$ different functions with quasi-momenta
+\[\mathbf{k}^{(1)} = \mathbf{K}, \quad \mathbf{k}^{(2)} = \mathbf{K} - 2(p/q) \mathbf{b}_1, \dots, \mathbf{k}^{(q)} = \mathbf{K} - 2 \frac{p(q-1)}{q} \mathbf{b}_1.\tag{60.9}\]
+By subtracting an appropriate integral multiple of the vector $\mathbf{b}_1$, these values are converted (in some order) to the values
+\[\mathbf{k} = \mathbf{K}, \quad \mathbf{K} + \mathbf{b}_1/q, \quad \mathbf{K} + 2\mathbf{b}_1/q, \dots, \mathbf{K} + (q-1) \mathbf{b}_1/q.\tag{60.10}\]
+These $q$ functions form a $q$-dimensional irreducible projective representation of the translation group. We obtain all the non-equivalent representations when $K$ takes values in a cell with sides $\mathbf{b}_1/q$, $\mathbf{b}_2/q$, $\mathbf{b}_3$; the quasi-momenta $\mathbf{k}^{(1)}$, $\mathbf{k}^{(2)}$, ... then take values in a cell with sides $\mathbf{b}_1$, $\mathbf{b}_2/q$, $\mathbf{b}_3$.
+
+Now let $q$ be even. Then, in the sequence (60.9), the $(\frac{1}{2}q+1)$th value, equal to $\mathbf{K} - p\mathbf{b}_1$, differs from $\mathbf{K}$ only by an integral multiple of the reciprocal lattice vector $\mathbf{b}_1$. Thus there are only $\frac{1}{2}q$ nonequivalent values of $\mathbf{k}$, which are given by (60.10) with $\frac{1}{2}q$ instead of $q$. In this case, therefore, the irreducible represen%
+% Source PDF 261
+\origpage{251}%
+tations are $\frac{1}{2}q$-dimensional, and $\mathbf{K}$ takes values in a cell with edges $2\mathbf{b}_1/q$, $\mathbf{b}_2/q$, $\mathbf{b}_3$.
+
+These results enable us to formulate the following conclusion about the manner of variation of the electron energy spectrum in the lattice when a magnetic field is applied to it that satisfies the condition (60.5). In the absence of the field, the spectrum consists of discrete energy bands, in each of which the energy $\varepsilon(\mathbf{k})$ is a function of the quasi-momentum, the latter taking values in one reciprocal lattice cell. When the field is applied, the band splits into $q$ sub-bands, in each of which all the energy levels are $q$-fold or $\frac{1}{2}q$-fold degenerate, according as $q$ is odd or even. The energy in the sub-band may be expressed as a function $\varepsilon(\mathbf{K})$ of the vector $\mathbf{K}$, the latter taking values in $1/q^2$ or $2/q^2$ of the reciprocal lattice cell, according as $q$ is odd or even.
+
+The picture given above is, in a certain sense, extremely sensitive to the magnitude and direction of the magnetic field. For, there are values of $\mathbf{H}$ arbitrarily close to a value satisfying (60.5) with some $p$ and $q$, which satisfy the same condition with much larger $q$, so that by an infinitesimal change of the field the number of sub-bands can be increased indefinitely. It must be emphasized, however, that this does not imply a similar instability in observable physical properties. These are determined not by the specific band structure, but by the distribution of the number of states among small but finite energy ranges, and this distribution changes only slightly with the field, because what is greatly changed is not the energy of the states but only their classification as a result of the altered range of definition of the quasi-momentum.
+
+\section{Electron spectra of normal metals}
+
+In actual crystals of normal (not superconducting) metals, the electrons form a quantum Fermi liquid of the type described in Chapter I. Certain differences arise, however, because this is not a ``free'' isotropic liquid but a liquid in the anisotropic periodic field of the lattice.
+
+Just as the energy spectrum of a free Fermi liquid has a similar structure to that of an ideal Fermi gas, so the spectrum of the electron Fermi liquid in a metal has a similar structure to that of an ideal ``gas in the lattice''. The occurrence of the quasi-momentum as a conserved quantity is due only to the spatial periodicity of the system (just as the conservation of the actual momentum is a consequence of the complete spatial homogeneity). It is therefore natural that the properties enumerated in \S{}55 apply to the classification of levels in the spectrum of an electron liquid in a metal, the role of the particles (electrons) being taken by the quasi-particles.
+
+At absolute zero, the particles of an ideal Fermi gas in a periodic field occupy all the lowest levels, with energies $\varepsilon$ up to a limiting value $\varepsilon_F$ (which is equal to the chemical potential $\mu$ at $T = 0$), determined by the condition that the number of states with $\varepsilon \leq \varepsilon_F$ is equal to the total number of electrons. The energy
+% Source PDF 262
+\origpage{252}%
+bands such that $\epsilon_s(\mathbf{k}) < \epsilon_F$ for all $\mathbf{k}$ are fully occupied; those with $\epsilon_s(\mathbf{k}) > \epsilon_F$ are empty, and those for which the equation
+\[\epsilon_s(\mathbf{k}) = \epsilon_F\tag{61.1}\]
+has a solution are partly occupied. Equation (61.1) determines in $\mathbf{k}$-space the limiting Fermi surface which (for each band) separates the filled and empty states.
+
+Similarly, in an actual metal there is a surface in $\mathbf{k}$-space which separates the region of quasi-particle states that are filled (at $T = 0$) from the unoccupied states; on one side of this surface the quasi-particle energies $\epsilon > \epsilon_F$, and on the other side $\epsilon < \epsilon_F$. However, the concept of quasi-particles in a Fermi liquid has a real physical significance only near the Fermi surface, where the decay of the elementary excitations is relatively slight (see \S{}1). Hence the idea of occupied energy bands which occurs in the description of the spectrum of an ideal Fermi gas has no literal meaning in an actual electron liquid.
+
+The quasi-particles near the Fermi surface are called \emph{conduction electrons}. Their energy is in general a linear function of the quasi-momentum; similarly to (1.12), we have
+\[\epsilon(\mathbf{k}) - \epsilon_F \approx \hbar(\mathbf{k} - \mathbf{k}_F) \cdot \mathbf{v}_F,\tag{61.2}\]
+where $\mathbf{k}_F$ is a point on the Fermi surface and
+\[\hbar\mathbf{v}_F \approx (\partial\epsilon/\partial\mathbf{k})_{\mathbf{k}=\mathbf{k}_F}\tag{61.3}\]
+gives the conduction electron velocity at such a point.\fn{Formulae such as (2.11) for the effective mass, derived in \S{}2 for the ``free'' Fermi liquid from considerations of Galilean invariance, of course do not apply to the electron liquid in a crystal lattice.}
+
+Near the Fermi surface there must also be a ``transitional zone'' in the conduction electron distribution at non-zero temperatures. Hence we have as the condition for the Fermi-liquid theory to be valid $T \ll \hbar k_F v_F$, where $k_F$ and $v_F$ are the characteristic values for the dimensions of the Fermi surface and the velocity on it. The dimensions $k_F$ are usually of the same order of magnitude as those of the reciprocal lattice cell, so that $k_F \sim 1/a$; an exception occurs for the semi-metals (see below). Putting also as an estimate $v_F \sim \hbar k_F/m$, we get the condition $T \ll 10^4 - 10^5$ K, which is always satisfied in practice.
+
+Almost all metals have crystal lattices with a centre of inversion. According to the discussion at the end of \S{}55, all energy levels of the conduction electrons (with given $\mathbf{k}$) are doubly degenerate with respect to the spin (the metals referred to are neither ferromagnetic nor antiferromagnetic).
+
+The shape and configuration of the Fermi surface are important characteristics of any particular metal. In various metals they are quite different and in general complicated. The Fermi surface may consist of several separate
+% Source PDF 263
+\origpage{253}%
+sheets, which may be singly or multiply connected, open or closed; cf.~the discussion of constant-energy surfaces in \S{}55.
+
+The closed sheets of the Fermi surface can be divided into two classes, according as they form the boundary of regions of filled (at $T = 0$) or empty states of quasi-particles (in the former case $\varepsilon < \varepsilon_F$ within the cavity, in the latter case $\varepsilon > \varepsilon_F$). Both cases can, however, be described in a similar manner if we suppose in the second case that the ``empty'' cavity is filled with ``quasi-holes''; the transition of the system to the excited state is then described as a transition of quasi-holes from inside to outside the Fermi surface. The Fermi surface itself is then said to be \emph{hole-type}, in contrast to \emph{electron-type} in the first case.\fn{We must emphasize, however, to avoid misunderstanding, that the term ``hole'' is not used here in the same sense as in the alternative method (see the end of \S{}1) for describing the spectrum of a Fermi liquid; there, the holes were simply empty places formed in the filled region on excitation of the system.} The physical difference between the two types of quasi-particles (electrons and holes) is clearly seen when they move in external fields. For example, all cross-sections of a hole-type (or electron-type) Fermi surface, which determine the quasi-classical trajectories for motion in a magnetic field, are of the hole (or electron) type as defined in \S{}57.
+
+In an isotropic ``free'' Fermi liquid, as considered in \S{}1, the Fermi surface was a sphere whose radius was determined by the density of the liquid in accordance with Landau's theorem (1.1). An analogous relation holds for the electron liquid in a metal, but the specific nature of the properties resulting from the periodicity of the lattice causes some changes in its formulation.
+
+The number of electrons in the metal is conveniently expressed per unit lattice cell. Let $n$ be the total number of electrons in the atoms in one cell, and $\tau_F$ the total volume per cell of the reciprocal lattice on the occupied side of the Fermi surface (i.e.~the side where $\varepsilon < \varepsilon_F$). The word ``total'' here signifies that if the occupied regions corresponding to different sheets of the Fermi surface partly overlap, they must still be combined independently. The volume $\tau_F$ will be measured in units of the reciprocal lattice cell volume itself, and the remark just made about overlapping regions means that $\tau_F$ thus defined may exceed unity.
+
+The requisite proposition (\emph{Luttinger's theorem}), which replaces Landau's theorem (\S{}20) for a metal, is expressed by
+\[n_c \equiv 2\tau_F = n - 2l\tag{61.4}\]
+where $l$ is an integer ($\geq 0$). In the model of an ideal gas in a lattice, this number has a simple significance: complete occupation of each band corresponds to two electrons in the reciprocal lattice cell (because of the two spin states), so that $2l$ is the number of electrons occupying the $l$ lowest bands, and $n - 2l$ is the number of electrons in partly filled bands. Formula (61.4) expresses the far from trivial result that a similar situation continues to hold when the
+% Source PDF 264
+\origpage{254}%
+interaction between electrons is taken into account.\fn{For a rigorous derivation of this result, see J. M. Luttinger, \emph{Physical Review} 119, 1153} By the definition of a metal, the integer $n_c$ is not zero.
+
+Let there be only closed sheets (electron-type and hole-type) of the Fermi surface in a metal; let $\tau_-^{(s)}$ and $\tau_+^{(s)}$ be the contributions to $\tau_F$ from the electron and hole cavities individually:
+\[\tau_F = \sum_s \tau_-^{(s)} + \sum_s \tau_+^{(s)};\]
+the summation is over all electron-type and hole-type sheets respectively. The quantity $\tau_-^{(s)}$ is the volume of the electron-type cavity, and $1 - \tau_+^{(s)}$ is that of the hole-type cavity. The numbers of electron and hole quasi-particles are
+\[n_- = 2 \sum_s \tau_-^{(s)}, \quad n_+ = 2 \sum_s (1 - \tau_+^{(s)}).\]
+With $n$ even (and therefore $n_c$ even), cases can occur where $n_c$ is equal to twice the number of hole-type cavities. Equation (61.4) is then easily found to reduce to
+\[n_- = n_+.\tag{61.5}\]
+Such metals with equal numbers of quasi-particles and quasi-holes are said to be \emph{compensated}.
+
+It should be pointed out that, when equation (61.5) is exactly satisfied, $n_-$ and $n_+$ themselves may be arbitrary, and in particular may be arbitrarily small. In such cases, when the volumes of all the cavities of the Fermi surface are very small (in comparison with the volume of one reciprocal lattice cell), the substance is said to be a \emph{semi-metal}.\fn{1960.} There is, however, a lower limit to the number of conduction electrons, beyond which an electron spectrum of the metal type becomes unstable and cannot exist (see the end of \S{}66).
+
+The thermodynamic quantities for a metal consist of lattice and electron parts. The temperature dependence of the latter is determined by the quasi-particles in the neighbourhood of the Fermi surface (the dispersion relation (61.2)). The nature of this dependence is of course the same as for an ideal Fermi gas or an isotropic Fermi liquid (cf.~\S{}1); the only difference in the formulae is due to the different number of quasi-particle states near the Fermi surface, which is no longer a sphere.
+
+Let $v$ de be the number of states (per unit volume of the metal) in an energy range $\dd \varepsilon$. The volume element in $\mathbf{k}$-space between infinitely close constant-energy surfaces corresponding to energies $\varepsilon_F$ and $\varepsilon_F + \dd \varepsilon$ is $\dd f \dd \varepsilon / \hbar v_F$, where $\dd f$ is an element of area on the Fermi surface and $v_F$ the magnitude of the vector $\mathbf{v}_F = (1/\hbar) \partial \varepsilon / \partial \mathbf{k}$ normal to the surface. Hence
+\[v_F = \frac{2}{(2\pi)^3} \int \frac{\dd f}{\hbar v_F},\tag{61.6}\]\fn{For example, in bismuth $n_- = n_+ \sim 10^{-5}$.}
+
+% Source PDF 265
+\origpage{255}%
+where the integration is over all the sheets of the Fermi surface within one reciprocal lattice cell; for an open Fermi surface the faces of the cell itself are, of course, not part of the range of integration.
+
+The quantity (61.6) replaces in the thermodynamic quantities the expression which for a gas of free particles (with a spherical Fermi surface) was
+\[\frac{2}{(2\pi\hbar)^3} \frac{4\pi p_F^2}{p_F/m} = \frac{mp_F}{\pi^2\hbar^3}.\]
+For example, the electron part of the thermodynamic potential $\Omega$ of a metal is (cf.~Part 1, \S{}58)
+\[\Omega_e = \Omega_{0e} - \frac{1}{6} \pi^2 v_F V T^2,\tag{61.7}\]
+where $\Omega_{0e}$ is the value of the potential at $T = 0$. Regarding the second term in (61.7) as a small correction to $\Omega_{0e}$, by the theorem of small increments, we can write down a similar formula for the thermodynamic potential $\Phi$:
+\[\Phi_e = \Phi_{0e} - \frac{1}{6} \pi^2 v_F V T^2,\tag{61.8}\]
+where $v_F$ and $V$ are now assumed to be expressed in terms of $P$ (in the ``zero'' approximation, i.e.~at $T = 0$).
+
+Determining from (61.8) the entropy and hence the specific heat, we find
+\[C_e = \frac{1}{3} \pi^2 v_F V T.\tag{61.9}\]
+The lattice part of the specific heat is proportional to $T^3$ (at temperatures small compared with the Debye temperature $\Theta$); hence, at sufficiently low temperatures, the electron contribution to the specific heat becomes predominant.\fn{The small parameter of the expansion in (61.9) is the ratio $T/\epsilon_F$; in the lattice specific heat it is $T/\Theta$; thus the two parts of the specific heat become comparable when $T^2 \sim \Theta^3/\epsilon_F$.}
+
+For the same reason, the electron contribution to the thermal expansion of the metal becomes predominant in this temperature range. Determining from (61.8) the volume $V = \partial\Phi/\partial P$ and hence the thermal expansion coefficient $\alpha$, we find
+\[\alpha = \frac{1}{V} \left( \frac{\partial V}{\partial T} \right)_P = -T \frac{\pi^2}{3V} \frac{\partial(Vv_F)}{\partial P}.\tag{61.10}\]
+Here, as also in the range $T \gg \Theta$ (see Part 1, \S{}67), the ratio
+\[\alpha V/C = -\partial \log(Vv_F)/\partial P\]
+is independent of the temperature.
+
+\section{Green's function of electrons in a metal}
+
+The discussion in \S{}\S{}56--58 related to the motion of one electron in a lattice to which an external magnetic field is applied. We shall now show that the results obtained remain essentially valid for quasi-particles (conduction electrons)
+% Source PDF 266
+\origpage{256}%
+in the electron liquid in an actual metal; there is only a certain change in the definitions of the quantities appearing in the relations (Yü. A. Bychkov and L. P. Gor'kov 1961, J. M. Luttinger 1961). The Green's function formalism is suitable for a general treatment of the electron liquid.
+
+In Chapter II, this formalism has been developed for a ``free'' Fermi liquid. We shall now show how it must be modified for a liquid in a lattice.
+
+The Green's function for an electron liquid (at $T = 0$) is defined in terms of the Heisenberg $\psi$ operators of the electrons by the same formula (7.9), where the averaging is with respect to the ground state of the metal. Because of the homogeneity of time, this function depends on the arguments $t_1$ and $t_2$ only through the difference $t = t_1 - t_2$. The spatial homogeneity, however, is now destroyed by the presence of the lattice field, which is external to the liquid. Hence the Green's function does not depend only on the difference $\mathbf{r}_1 - \mathbf{r}_2$. All we can say is that it is invariant under a simultaneous shift of $\mathbf{r}_1$ and $\mathbf{r}_2$ by the same arbitrary basic lattice vector. In the following we shall consider the Green's function in the $\omega$, $\mathbf{r}$ representation, i.e.~use its Fourier component with respect to $t$, $G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2)$. This function enables us, in principle, to determine the energy spectrum of the electron liquid in the metal. We shall repeat (without going through all the calculations again) the arguments of \S{}8 as they apply to the present case.
+
+It has been shown in \S{}8 that the homogeneity of the system allows a complete determination of the coordinate dependence of the matrix elements of the $\psi$ operators and thus the formulation of a general expression for the Green's function in the space-time representation in the form (8.5), (8.6); from this we can go to the momentum representation in the form of the expansion (8.7).
+
+For the electron liquid in a lattice, the invariance of the matrix elements, expressed by equation (8.3), occurs only for translations through basic vectors of the lattice, i.e.~for $\mathbf{r} = \mathbf{a}$. This naturally leads to less definiteness in the dependence on the coordinates: instead of (8.4), we can only say that
+\[\left. \begin{aligned} \langle 0 | \hat{\Psi}_{\alpha}(t, \mathbf{r}) | m\mathbf{k} \rangle &= \chi_{\alpha m\mathbf{k}}^{(+)}(\mathbf{r}) \exp[-\ii \omega_{m0}(\mathbf{k}) t], \\ \langle m\mathbf{k} | \hat{\Psi}_{\alpha}(t, \mathbf{r}) | 0 \rangle &= \chi_{\alpha m, -\mathbf{k}}^{(-)}(\mathbf{r}) \exp[\ii \omega_{m0}(\mathbf{k}) t], \end{aligned} \right\}\tag{62.1}\]
+where
+\[\left. \begin{aligned} \chi_{\alpha m\mathbf{k}}^{(+)}(\mathbf{r}) &= \e^{\ii \mathbf{k} \cdot \mathbf{r}} u_{\alpha m\mathbf{k}}(\mathbf{r}), \\ \chi_{\alpha m\mathbf{k}}^{(-)}(\mathbf{r}) &= \e^{\ii \mathbf{k} \cdot \mathbf{r}} v_{\alpha m\mathbf{k}}(\mathbf{r}), \end{aligned} \right\}\tag{62.2}\]
+$\mathbf{k}$ is the quasi-momentum of the state, $m$ is the set of all other quantum numbers describing the state, and $u$ and $v$ are some functions of the coordinates, periodic in the lattice; we have written the matrix elements only for transitions from the ground state, i.e.~state 0. The properties of the functions $\chi^{(+)}$ and $\chi^{(-)}$ are similar to those of the Bloch wave functions of an electron in a periodic field. Expressing the Green's function in terms of these matrix elements and then changing to the Fourier components with respect to time (as in \S{}8), we now obtain
+% Source PDF 267
+\origpage{257}%
+instead of (8.7) the expansion
+\[G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) = \sum_{m, \mathbf{k}} \left\{ \frac{\chi_{\alpha m \mathbf{k}}^{(+)}(\mathbf{r}_1) \chi_{\beta m \mathbf{k}}^{(+)*}(\mathbf{r}_2)}{\omega + \mu - \epsilon_{m \mathbf{k}}^{(+)} + i0} + \frac{\chi_{\alpha m \mathbf{k}}^{(-)}(\mathbf{r}_1) \chi_{\beta m \mathbf{k}}^{(-)*}(\mathbf{r}_2)}{\omega + \mu - \epsilon_{m \mathbf{k}}^{(-)} - i0} \right\},\tag{62.3}\]
+with the same notation $\epsilon^{(+)}$ and $\epsilon^{(-)}$ as previously, and the change $\mathbf{k} \rightarrow -\mathbf{k}$ in the second term.
+
+The presence of non-decaying one-particle elementary excitations near the Fermi surface of a metal has the result that, when $\epsilon$ is near $\mu$, the energy of the state depends only on $\mathbf{k}$. For such states the function $G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2)$ has a pole at $\omega = \epsilon(\mathbf{k}) - \mu$. Near the pole, it has the form
+\[G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) = \frac{\chi_{\alpha \mathbf{k}}(\mathbf{r}_1) \chi_{\beta \mathbf{k}}^*(\mathbf{r}_2)}{\omega + \mu - \epsilon(\mathbf{k}) + i0 \cdot \text{sgn } \omega}.\tag{62.4}\]
+When there is degeneracy with respect to spin, we must also sum over the two spin states.
+
+The determination of the energy spectrum from the Green's function reduces, in principle, to an eigenvalue problem for a certain linear integro-differential operator.
+
+The basic ideas of the diagram technique in coordinate space remain the same in this case as for an ordinary Fermi liquid. In particular, with the self-energy function $\Sigma_{\alpha\beta}(t, \mathbf{r}_1, \mathbf{r}_2)$ as the sum of the set of diagrams determined in \S{}14, we can write the Green's function $G_{\alpha\beta}(t, \mathbf{r}_1, \mathbf{r}_2)$ as the series (14.3), which is summed as the diagram equation (14.4). The thin continuous line in these diagrams represents the Green's function $G_{\alpha\beta}^{(0)}(t, \mathbf{r}_1 - \mathbf{r}_2)$ of free electrons that interact neither with one another nor with the lattice. According to (9.6), this function satisfies the equation
+\[\left( i \frac{\partial}{\partial t} + \frac{\Delta_1}{2m} + \mu \right) G_{\alpha\beta}^{(0)}(t, \mathbf{r}_1 - \mathbf{r}_2) = \delta_{\alpha\beta} \delta(t) \delta(\mathbf{r}_1 - \mathbf{r}_2).\]
+Applying the operator $(\dots)$ to the left of (14.4) and then changing to Fourier components with respect to time, we obtain the required equation
+\[\begin{aligned} (\omega + \mu + \Delta_1/2m) G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) - \int \Sigma_{\alpha\gamma}(\omega; \mathbf{r}_1, \mathbf{r}') G_{\gamma\beta}(\omega; \mathbf{r}', \mathbf{r}_2) \dd^3x' \\ = \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2). \end{aligned}\tag{62.5}\]
+Near the pole of $G$ (with respect to the variable $\omega$) the right-hand side of the equation may be omitted, leaving a homogeneous integro-differential equation whose eigenvalues determine the energy spectrum of the system. The suffix $\beta$ and the variable $\mathbf{r}_2$ are not affected by any operations here, i.e.~they act as unimportant parameters in the equation. To determine the spectrum, we can therefore use the equation\fn{For a microscopically homogeneous Fermi liquid, this equation in the momentum representation reduces to (14.13):
+\[\omega + \mu = \epsilon^{(0)}(\mathbf{p}) + \Sigma(\omega, \mathbf{p}).\]}
+\[(\omega + \mu + \Delta_1/2m) \chi_{\alpha}(\mathbf{r}) - \int \Sigma_{\alpha\gamma}(\omega; \mathbf{r}, \mathbf{r}') \chi_{\gamma}(\mathbf{r}') \dd^3x' \equiv (\omega - \hat{L}) \chi(\mathbf{r}) = 0.\tag{62.6}\]
+% Source PDF 268
+\origpage{258}%
+For an electron Fermi liquid in a metal, it replaces the ordinary Schrödinger's equation. Its eigenvalues determine the spectrum, as already mentioned, with $\omega = \epsilon(\mathbf{k}) - \mu$; the corresponding eigenfunctions are $\chi_{\text{ek}}(\mathbf{r})$ from (62.4), as is evident from a direct substitution of (62.4) in (62.5). Since the decay of excitations near the Fermi surface is only slight, the operator $\hat{L}$ is Hermitian for small $\omega$ (up to and including terms of order $\omega$).
+
+To go to the case where a weak external magnetic field is present, we must note that, in a gauge transformation of the vector potential, the $\psi$ operators are transformed as wave functions (cf.~(44.3), (44.4)), and therefore the Green's function $G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2)$ is transformed as a product of $\psi$ functions, $\psi(\mathbf{r}_1)\psi^*(\mathbf{r}_2)$. This means that the function $\chi(\mathbf{r})$ in (62.6) must also be transformed as an ordinary $\psi$ function. If the arguments of \S{}56 are followed through, we easily find that they make use only of the periodicity of the crystal lattice, the general properties of the gauge transformation, and the fact that the energy spectrum is determined by the eigenvalues of a certain Hamiltonian; in the present case, the latter is the operator $\hat{L}$ in (62.6).\fn{There may seem to be an important difference here in that the operator $\hat{L}$ in (62.6) itself depends on $\omega$. In fact, this merely causes the Hamiltonian to be written in an implicit form. For small $\omega$ (near the Fermi surface) we can change to an explicit form by expanding $\hat{L} \approx \hat{L}_0 + \omega \hat{L}_1$ and then multiplying the equation $\hat{L}_0 \chi = \omega(1 - \hat{L}_1) \chi$ on the left by the operator $(1 - \hat{L}_1)^{-1}$.} It is therefore clear that the result, that is the rule for changing from the spectrum in the absence of the field to that in the presence of the field, will be the same; the new spectrum is determined from the eigenvalues of the Hamiltonian
+\[\epsilon \left( \mathbf{K} - \frac{e}{\hbar c} \mathbf{A}(\hat{\mathbf{r}}) \right), \quad \hat{\mathbf{r}} = i \frac{\partial}{\partial \mathbf{K}},\tag{62.7}\]
+where $\epsilon(\mathbf{k})$ is the spectrum in the absence of the field. The significance of $\epsilon(\mathbf{k})$ itself is now, of course, different from that in (56.7), since it takes account of the collective interaction of all the electrons in the system.
+
+Next, since the treatment of the quasi-classical case in \S{}\S{}57 and 58 was entirely based on the existence of a Hamiltonian of the form (62.7), the results obtained there are also directly applicable to an electron liquid. The question arises, however, of what is to be regarded as the field strength acting on a conduction electron (and thus what is to be taken as the vector potential $\mathbf{A}$). Strictly speaking, it should be the exact microscopic value of the field at the point $\mathbf{r}$ due to all the electrons (and to the external field). In the quasi-classical case, however, the characteristic dimension $r_H$ of the region in which interaction occurs (the Larmor radius of the orbits) is large compared with the order of magnitude of the distances between electrons, i.e.~the lattice constant $a$. This causes an automatic averaging of the microscopic field. The origin of the averaging may be explained as follows.
+
+Let us represent the microscopic field strength as the sum of its mean value (which is, according to customary terminology of macroscopic electrodynamics,
+% Source PDF 269
+\origpage{259}%
+the magnetic induction $\mathbf{B}$) and a rapidly varying part $\tilde{\mathbf{H}}$. The vector potential corresponding to the uniform field $\mathbf{B}$ increases over the whole extent of the orbit, taking characteristic values $\sim Br_H$. The potential corresponding to the field $\tilde{\mathbf{H}}$ which oscillates over distances $\sim a$ does not increase steadily, and only reaches values $\sim Ba$, which are negligible in comparison with $Br_H$. But, as shown in \S{}56, it is the potential of the field which determines the quantization of the motion of the electrons. Thus we conclude that it is sufficient to take account of just the potential $\mathbf{A}$ of the uniform induction $\mathbf{B}$ = curl $\mathbf{A}$, which will play the part of the field acting on the electron (D. Shoenberg 1962). We shall see later (at the end of \S{}63) that this situation may lead to some new phenomena in the magnetization of metals.
+
+Thus the quasi-classical quantization rule (58.7) for the electron liquid in a metal is written
+\[S(\varepsilon, k_z) = (2\pi |e|/\hbar c) B(n + \frac{1}{2}),\tag{62.8}\]
+where $S(\varepsilon, k_z)$ is now the cross-sectional area of the actual constant-energy surfaces of the conduction electrons in a metal (near its Fermi surface).
+
+As in the problem of one electron in a lattice having a centre of inversion\fn{As in fact do the crystal lattices of all metals.}, the inclusion of the conduction electron spin causes a splitting of the levels in the magnetic field into two components:
+\[\varepsilon_{no}(k_z) = \varepsilon_n(k_z) + \sigma\beta\xi(k_z) B, \quad \sigma = \pm 1.\tag{62.9}\]
+The quantity $\xi(k_z)$ results from the averaging of a function $\xi(\mathbf{k})$ over the quasi-classical trajectory. We can with sufficient accuracy regard all trajectories as lying on the Fermi surface itself, so that the result of the averaging depends only on $k_z$. We should emphasize that, for electrons in the Fermi liquid, the difference of $\xi(k_z)$ from the value unity which it has for free electrons is due not only to the spin-orbit interaction but also to the exchange interaction between electrons.
+
+\section{The de Haas--van Alphen effect}
+
+The magnetic susceptibility of a metal in weak magnetic fields ($\beta B \ll T$, where $\beta$ is the Bohr magneton and $B$ the magnetic induction) cannot be calculated in general form. The reason is that in the theory of the Fermi liquid we can only deal with the paramagnetic (spin) part of the susceptibility: this part is determined by the conduction electrons near the Fermi surface, since the electron spins within the distribution compensate one another. The diamagnetic (orbital) part of the susceptibility, however, contains contributions from all the electrons, including those within the distribution, where the concept of quasi-particles in the theory of the Fermi liquid has no meaning. The two parts of the conductivity are in general of the same order of magnitude, and only their sum has an actual physical significance.
+
+% Source PDF 270
+\origpage{260}%
+Let us now consider ``strong'' fields, for which
+\[T \lesssim \beta B \ll \mu,\tag{63.1}\]
+i.e.~the intervals between the Landau levels are comparable with the temperature but still small in comparison with the chemical potential. In this case, the paramagnetic and diamagnetic parts of the magnetization cannot be separated at all, but the situation is different in that the magnetization of the metal has an oscillatory dependence on the field (\emph{the de Haas-van Alphen effect}).\fn{Cf. Part 1, \S{}60, where this effect has been discussed for an ideal electron gas.} The monotonic part of the magnetization depends in this case also on all the electrons in the metal and cannot be calculated within the theory of the Fermi liquid. But the oscillatory part of the magnetization is, as we shall see, determined only by the conduction electrons near the Fermi surface and can be considered in a general form (I. M. Lifshitz and A. M. Kosevich 1965); we shall now discuss this part.
+
+The oscillatory dependence of the magnetization on the field is a consequence of the quantization of the energy levels of the orbital motion of the electrons. But the quantization affects only states corresponding to the motion of electrons in trajectories that are closed (in $\mathbf{k}$-space). Hence the contribution to the oscillatory part of the thermodynamic quantities comes only from the conduction electrons on closed cross-sections of the constant-energy surfaces by planes perpendicular to the given direction of the field. We shall assume that the quasi-classicality condition is satisfied on these cross-sections, i.e.~that the numbers $n$ determined by equation (62.8) are large:
+\[\hbar c S / |e| B \gg 1.\tag{63.2}\]
+For typical Fermi surfaces in metals, the linear dimensions of the cross-sections are $\sim 1/a$, so that $S \sim a^{-2}$, and the condition (63.2) is certainly satisfied; cf.~the first footnote to \S{}57.
+
+The quasi-classical levels are given (with allowance for spin) by the expression (62.9), where $\varepsilon_n(k_z)$ are the solutions of equation (62.8); for each level there is a number of states given by formula (58.10). Hence the partition function which determines the thermodynamic potential $\Omega$ (a function of $\mu$, $T$ and the volume $V$ of the system) is as shown in
+\[\Omega = -T \frac{|e| BV}{4\pi^2 \hbar c} \sum_n \int \sum_s \log \left\{ 1 + \exp \frac{\mu - \varepsilon_{ns}^{(s)}(k_z)}{T} \right\} \dd k_z.\tag{63.3}\]
+The suffix $s$ numbers the various sheets of the constant-energy surface; this suffix, and the sign of summation with respect to it, will be omitted for brevity. The integration with respect to $k_z$ is taken over an interval such as to include all different cross-sections (i.e.~excluding periodic repetitions) of all sheets of the constant-energy surfaces.
+
+% Source PDF 271
+\origpage{261}%
+Let us first separate from $\Omega$ the part $\tilde{\Omega}$ that is an oscillatory function of the field, transforming the sum (63.3) by means of Poisson's formula:\fn{See Part 1, \S{}60. It is not important that the term $F(0)$ in the sum in (63.4) has a coefficient $\frac{1}{2}$, since only the terms with large $n$ are significant in the sum (63.3).}
+\[\frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x + 2 \operatorname{re} \sum_{l=1}^{\infty} \int_0^{\infty} F(x) e^{2\pi i l x} \dd x.\tag{63.4}\]
+The first term in this formula when applied to (63.3) gives the non-oscillatory contribution to $\Omega$; we omit this, and write
+\[\tilde{\Omega} = - \frac{|e| B V T}{4\pi^2 c \hbar} 2 \operatorname{re} \sum_{l=1}^{\infty} \sum_{\sigma=\pm 1} I_{l\sigma},\tag{63.5}\]
+where $I_{l\sigma}$ is the oscillatory part of the integral
+\[I_{l\sigma} = \int_0^{\infty} \dd n \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \varepsilon_n(k_z)}{T} \right\} e^{2\pi i l n} \dd k_z\tag{63.6}\]
+and we have used the notation $\mu_\sigma = \mu - \sigma \beta \xi B$.
+
+For the further analysis we define the function
+\[n(\varepsilon, k_z) = \frac{c \hbar S(\varepsilon, k_z)}{2\pi |e| B} - \frac{1}{2}\tag{63.7}\]
+(cf.~(62.8)), and change from integration over $n$ in (63.6) to integration over $\varepsilon$:
+\[I_{l\sigma} = \int_0^{\infty} \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \varepsilon}{T} \right\} e^{2\pi i l n} \frac{\partial n}{\partial \varepsilon} \dd k_z \dd \varepsilon;\tag{63.8}\]
+the choice of the lower limit of integration over $\varepsilon$, which has been arbitrarily taken as zero, is immaterial, since in any case only the neighbourhood of $\varepsilon = \mu_\sigma$ is important in the integral.
+
+Since the function $n(\varepsilon, k_z)$ is large, the exponential factor in the integrand in (63.8) is a rapidly oscillating function of $k_z$. These oscillations reduce to nothing the integral with respect to $k_z$, and so the main contribution comes from the ranges of the variable $k_z$ in which $n(\varepsilon, k_z)$ varies least rapidly and the oscillations are therefore slowest. That is, the main contribution to the integral comes from the regions near the extrema of $n$ as a function of $k_z$ for any given $\varepsilon$. Let $k_{z, \text{ex}}(\varepsilon)$ be one such point; near it, we calculate the integral by the saddle-point method, putting in the exponent of the exponential
+\[n(\varepsilon, k_z) \approx n_{\text{ex}}(\varepsilon) + \frac{1}{2} \left( \frac{\partial^2 n}{\partial k_z^2} \right)_{\text{ex}} (k_z - k_{z, \text{ex}})^2,\]
+\[n_{\text{ex}}(\varepsilon) = n(\varepsilon - k_{z, \text{ex}}(\varepsilon)),\]
+% Source PDF 272
+\origpage{262}%
+and in the non-exponential factors taking the value at $k_z = k_{z, \text{ex}}$. The result is that each of the extrema contributes to the integral the term
+\[\int_0^\infty \log \left\{ 1 + \exp \left( \frac{\mu_\sigma - \varepsilon}{T} \right) \right\} \frac{\dd n_{\text{ex}}}{\dd \varepsilon} \cdot \frac{1}{\sqrt{l}} \left| \frac{\partial^2 n}{\partial k_z^2} \right|_{\text{ex}}^{-1/2} \exp \left\{ 2\pi i l n_{\text{ex}} \pm \frac{1}{4} i \pi \right\} \dd \varepsilon.\]
+The replacement of $\partial n(\varepsilon, k_z)/\partial \varepsilon$ by $\dd n_{\text{ex}}/\dd \varepsilon$ is legitimate, since at the extremum $\partial n/\partial k_z = 0$. The plus and minus signs in the exponent refer respectively to the cases where $k_{z, \text{ex}}$ is a minimum and a maximum of $n(\varepsilon, k_z)$.\fn{The saddle-point integral of the form $\int \e^{i \alpha x} \dd z$ is calculated by putting $z = u \e^{i \pi/4}$ or $z = u \e^{-i \pi/4}$ for $a > 0$ or $a < 0$, after which the integration with respect to $u$ extends from $-\infty$ to $\infty$.} We transform this expression by integration by parts, with
+\[\frac{\dd n_{\text{ex}}}{\dd \varepsilon} \exp(2\pi i l n_{\text{ex}}) \dd \varepsilon = \frac{1}{2\pi i l} d \exp(2\pi i l n_{\text{ex}}(\varepsilon))\]
+and using the fact that the slowly varying function $|\partial^2 n/\partial k_z^2|_{\text{ex}}$ need not be differentiated. The integrated term does not give an oscillatory dependence on the field; omitting it, we have
+\[I_{l\sigma} = \sum_{\text{ex}} \frac{e^{\pm i \pi/4}}{2\pi i T^{3/2}} \int_0^\infty \frac{\exp(2\pi i l n_{\text{ex}}) \dd \varepsilon}{\left[ 1 + \exp \left( \frac{\varepsilon - \mu_\sigma}{T} \right) \right] |\partial^2 n/\partial k_z^2|_{\text{ex}}^{1/2}},\tag{63.9}\]
+where the summation is over all the extrema (whose significance is further discussed below).
+
+The factor $\exp(2\pi i l n_{\text{ex}})$ in the numerator of the integrand is a rapidly oscillating function of $\varepsilon$. These oscillations reduce to nothing the integral with respect to $\varepsilon$ everywhere except in the region $\varepsilon - \mu_\sigma \sim T$, where the denominator varies rapidly. The function $n_{\text{ex}}(\varepsilon)$ itself varies smoothly in this region, and may therefore be represented as
+\[n_{\text{ex}}(\varepsilon) \approx n_{\text{ex}}(\mu_\sigma) + n'_{\text{ex}}(\mu_\sigma)(\varepsilon - \mu_\sigma);\]
+the factor $|\partial^2 n/\partial k_z^2|_{\text{ex}}^{-1/2}$ is simply replaced by its value at $\varepsilon = \mu_\sigma$. Then, changing from integration with respect to $\varepsilon$ to one with respect to $x = (\varepsilon - \mu_\sigma)/T$ and replacing the lower limit $-\mu_\sigma/T$ by $-\infty$ (since $\mu/T \gg 1$), we obtain\fn{We use the value of the integral
+\[I \equiv \int_{-\infty}^{\infty} \frac{\e^{i \alpha z}}{e^{\alpha} + 1} \dd z = - \frac{i \pi}{\sinh \pi \alpha}.\]
+This formula may be derived by considering the integral along a closed contour in the complex $z$-plane, consisting of the real axis, the straight line $\text{im } z = 2\pi$, and two ``sides'' at infinity; to ensure convergence on the latter, the real parameter $\alpha$ is replaced by $\alpha - i0$. The integral along this contour is determined by the residue at the pole $z = \ii \pi$, whence we find $I - e^{-2\pi i \alpha} I = -2\pi i e^{-\pi \alpha}$.}
+\[I_{l\sigma} = - \sum_{\text{ex}} \frac{\exp[2\pi i l n_{\text{ex}}(\mu_\sigma) \pm \frac{1}{4} i \pi]}{2^{l/2} |\partial^2 n/\partial k_z^2|_{\text{ex}, \mu_\sigma}^{1/2}} \sinh^{-1}[2\pi^2 l T n'_{\text{ex}}(\mu_\sigma)].\]
+
+% Source PDF 273
+\origpage{263}%
+In summing this expression over $\sigma = \pm 1$, we can everywhere (except in the exponential factor) replace $\mu_\sigma$ by $\mu$, since by the hypothesis (63.1) $\beta B \ll \mu$. In the phase (exponential) factor, however, this replacement is not allowable: since $n_{ex}(\varepsilon)$ is large, even a relatively small change in its argument causes a considerable change of the phase. It is sufficient here, nevertheless, to expand $n_{ex}(\mu \pm \beta B)$ in powers of $\beta B$, taking only the linear terms. The result is
+\[\begin{aligned} \sum_\sigma I_{l\sigma} = & - \sum_{ex} \frac{\exp [2\pi i l n_{ex}(\mu) \pm \frac{1}{4} i \pi]}{|\beta^{1/2}| \partial^2 n / \partial k_z^2|_{ex, \mu}^{1/2}} \times \\ & \times \sinh^{-1} [2\pi^2 l T n'_{ex}(\mu)] \cos [2\pi l \beta B \xi_{ex} n'_{ex}(\mu)], \end{aligned}\tag{63.10}\]
+where $\xi_{ex} = \xi(k_{z, ex})$. It remains to elucidate the significance of the quantities appearing in this expression, and to substitute it in (63.5).
+
+According to the definition (63.7), the function $n_{ex}(\varepsilon)$ is related to the extremum value $S_{ex}(\varepsilon)$ of the cross-sectional area of the constant-energy surface $S(\varepsilon, k_z)$ as a function of $k_z$, and its value at $\varepsilon = \mu$ is the area of the extremal cross-section of the Fermi surface. As an illustration, Fig.~15 shows the extremal
+\begin{figure}[htbp]
+  \centering\input{figures/fig015}
+  \caption{}\label{fig:15}
+\end{figure}
+(two maxima and one minimum) cross-sections of a dumb-bell-shaped Fermi surface; they are perpendicular to the direction of the field, which is shown by the arrow. The summation over $ex$ in (63.10) is over all extremal closed cross-sections of all sheets of the Fermi surface. To simplify the notation, we shall also use the cyclotron mass of the conduction electron in its motion along an extremal closed trajectory. According to the definition (57.6), this mass is
+\[m^* = \frac{\hbar^2}{2\pi} \left[ \frac{\partial S(\varepsilon, k_z)}{\partial \varepsilon} \right]_{\mu, k_z, ex} = \frac{\hbar^2}{2\pi} S'_{ex}(\mu),\]
+where $S_{ex}(\varepsilon) = S(\varepsilon, k_{z, ex}(\varepsilon))$; the second equation again follows because at the extremum point $\partial S(\varepsilon, k_z)/\partial k_z = 0$.
+
+We thus have the final formula for the oscillatory part of the thermodynamic potential:
+\[\begin{aligned} \Omega &= \sum_{ex} \sum_{l=1}^{\infty} (-1)^l \Omega_l \cos \left( \frac{l\hbar^2 S_{ex}}{2m\beta B} \pm \frac{1}{4} \pi \right), \\ \Omega_l &= \frac{2V(m\beta B)^{5/2}}{\pi^{7/2}\hbar^3 m^* |\beta|^{5/2}} \left| \frac{\partial^2 S(\mu, k_z)}{\partial k_z^2} \right|_{ex}^{-1/2} \frac{\lambda}{\sinh \lambda} \cos \pi l m^* \xi_{ex}/m, \\ \lambda &= l\pi^2 T m^* / m \beta B, \end{aligned}\tag{63.11}\]
+% Source PDF 274
+\origpage{264}%
+where $m$ is the actual mass of the electron, and the plus and minus signs in the argument of the cosine relate to minimum and maximum cross-sections respectively.\fn{For a gas of free electrons, the Fermi surface is a sphere with radius $k_F = \sqrt{(2m\mu)/\hbar}$, $S_{ex} = \pi k_F^2$, and formula (63.11) becomes that in Part 1, (60.5).}
+
+The magnetization $\mathbf{M}$ (the magnetic moment per unit volume) is calculated as the derivative\fn{The differentiation with respect to $\mathbf{B}$ needs explaining. Formula (63.12) may be derived as follows. The change in the Hamiltonian of the system due to an infinitesimal change in the vector potential of the field is
+\[\delta\hat{H} = - \int \hat{j} \cdot \delta \mathbf{A} \dd V/c,\]
+where $\hat{j}$ is the current density operator; see QM, (115.1). The change in the thermodynamic potential $\Omega$ is found by averaging $\delta\hat{H}$ for given values of $\mu$, $T$ and $V$. Since the quantization of the system is determined (as shown in \S{}62) not by the exact microscopic field $\mathbf{H}$ but by its macroscopic mean value $\mathbf{B}$, this means that in $\delta\hat{H}$ also $\mathbf{A}$ is to be taken as the vector potential of the mean field $\mathbf{B}$. The variation $\delta \mathbf{A}$ can therefore be taken outside the averaging, after which
+\[\delta\Omega = \langle \delta H \rangle = - \int \langle \hat{j} \rangle \cdot \delta \mathbf{A} \dd V/c.\]
+Now with the magnetic moment defined by $\langle \hat{j} \rangle = c \nabla\times  \mathbf{M}$, integration by parts gives
+\[\delta\Omega = -\delta \mathbf{B} \cdot \int \mathbf{M} \dd V.\]}
+\[\mathbf{M} = -\frac{1}{V} \frac{\partial \Omega}{\partial \mathbf{B}}.\tag{63.12}\]
+In (63.11), only the most rapidly varying factors, the cosines, are to be differentiated. Because of the anisotropy of the Fermi surface ($m^*$ and $S_{ex}$ depend on the direction of the field) the direction of $\mathbf{M}$ is not in general the same as that of $\mathbf{B}$. For the oscillatory part of the longitudinal (along the field) magnetization we find
+\[M_z = \sum_{ex} (-1)^{l+1} M_l \sin\left(\frac{l\hbar^2 S_{ex}}{2m\beta B} \pm \frac{1}{4}\pi\right),\]
+\[M_l = \frac{B^{1/2}(m\beta)^{3/2} S_{ex}}{\pi^{7/2} m^* l^{3/2} \hbar} \left| \frac{\partial^2 S(\mu, k_z)}{\partial k_z^2} \right|_{ex}^{-1/2} \frac{\lambda}{\sinh \lambda} \cos \pi l m^* \xi_{ex}/m.\tag{63.13}\]
+The expressions (63.11) and (63.13) are complicated oscillatory functions of the magnetic field, and in general contain terms of various periodicities: terms originating from each of the extremal cross-sections of the Fermi surface have different periods with respect to the variable $1/B$, namely
+\[\mathcal{A} \frac{1}{B} = \frac{4\pi m\beta}{\hbar^2 S_{ex}} = \frac{2\pi |e|}{c\hbar S_{ex}}.\tag{63.14}\]
+These periods do not depend on the temperature.
+
+The temperature dependence of the amplitude of the oscillations is given by the factor $\lambda/\sinh \lambda$. When $\lambda \gg 1$, the amplitudes decrease exponentially and the oscillations almost disappear. When $\lambda \lesssim 1$, the factor $\lambda/\sinh \lambda \sim 1$, and the order of magnitude of the amplitudes is determined by the remaining factors in $\Omega_l$ and $M_l$; all the following estimates refer to this case.
+
+% Source PDF 275
+\origpage{265}%
+For a rough estimate we put $m^* \sim m$, $\mu \sim \hbar^2 k_F^2/m$, $S \sim k_F^2$, where $k_F \sim 1/a$ is the linear dimension of the Fermi surface. Then
+\[\bar{\Omega} \sim V(m\beta B)^{5/2}/\hbar^2 \sim Vn\mu(\beta B/\mu)^{5/2}, \quad \tilde{M} \sim n\beta(\beta B/\mu)^{1/2},\tag{63.15}\]
+where $n \sim k_F^3$ is the number density of electrons. The part $\tilde{M}$ of the magnetization that varies monotonically with the field may be estimated by putting
+\[\tilde{M} \sim \bar{\chi} B \sim \beta^2 m k_F B/\hbar^2 \sim n\beta \cdot \beta B/\mu,\tag{63.16}\]
+where $\bar{\chi}$ is the ``monotonic'' part of the magnetic susceptibility, estimated, for example, by means of the formula for the susceptibility of an electron gas in weak fields (see Part 1, \S{}59). Accordingly, the monotonic part of the thermodynamic potential is $\bar{\Omega} \ll V\tilde{M}B \sim Vn\mu(\beta B/\mu)^2$. A comparison of the above expressions shows that the oscillatory part of the thermodynamic potential is small in comparison with its monotonic magnetic part:
+\[\bar{\Omega}/\bar{\Omega} \sim (\beta B/\mu)^{1/2} \ll 1,\]
+and therefore in comparison with its value $\Omega_0 \sim Vn\mu$ in the absence of the field: $\bar{\Omega}/\Omega_0 \ll (\beta B/\mu)^{5/2}$. The oscillatory part of the magnetization, on the other hand, is large in comparison with the monotonic part:
+\[\tilde{M}/\tilde{M} \sim (\mu/\beta B)^{1/2} \gg 1.\]
+Regarding the whole of the above theory of the oscillations of the magnetization, it should be noted that this applies to an electron liquid in an ideal crystal, and takes no account of a possible influence from processes of conduction electron scattering by phonons and by lattice defects (e.g.~impurity atoms). These processes cause an uncertainty in the electron energy, $\Delta\varepsilon \sim \hbar/\tau \sim \hbar v_F/l$, where $\tau$ is the time between collisions, $l$ is the mean free path, and $v_F$ is the electron velocity. The blurring of the sharp energy levels in turn smooths out the oscillations of the magnetization. The condition for it to be permissible to neglect scattering processes is that the uncertainty $\Delta\varepsilon$ is small in comparison with the intervals between the levels:
+\[\hbar\omega_B \gg \hbar v_F/l.\tag{63.17}\]
+When $T \rightarrow 0$ the values of $B$ allowed by the condition (63.1) become arbitrarily small, and only the condition (63.17) sets a limit. The magnetization $\tilde{M}$ may in principle become comparable with the induction $B$ itself (since $\tilde{M}/B \sim \sim \bar{\chi}(\mu/\beta B)^{1/2}$), but the magnetic susceptibility $\chi = \partial M/\partial H$ becomes large (in modulus) sooner:\fn{To avoid unnecessary complications, the influence of anisotropy will be ignored in the following qualitative treatment.} since again only the oscillating factors need be differentiated, we have
+\[|\tilde{\chi}| \sim \bar{\chi}(\mu/\beta B)^{3/2}.\tag{63.18}\]
+% Source PDF 276
+\origpage{266}%
+In such a situation, the oscillations of the magnetization cause the curve of the macroscopic field $H = B - 4\pi M(B)$ as a function of the induction $B$ to have a series of bends, as shown diagrammatically in Fig.~16 (A. B. Pippard 1963). The condition of thermodynamic stability requires that\fn{Cf. \emph{ECM}, \S{}18, where a similar condition is derived for the electric case.}
+\begin{figure}[htbp]
+  \centering\input{figures/fig016}
+  \caption{}\label{fig:16}
+\end{figure}
+Hence the states corresponding to parts of the curve such as $bc$ cannot occur. The resulting situation is exactly similar to the one which causes a phase transition in a substance when there is such a bend on the curve of pressure against volume (cf.~Part 1, \S{}\S{}84 and 152). The equilibrium $H(B)$ curve will in fact include a straight horizontal section $ad$, drawn so that the two shaded areas in Fig.~16 are equal; the sections $ab$ and $cd$ correspond to metastable states.
+
+Let a metal sample have the form of a cylinder with its axis along the external field $\phi$. Then the field $H$ within the cylinder is the same as $\phi$, and as the latter increases the body will undergo successive phase transitions with discontinuous changes of the induction: each time a point such as $a$ is reached, the induction changes discontinuously from $B_a$ to $B_d$.\fn{We assume that the surface energy of the interface between the phases is positive.} If, however, the sample is a flat plate in a magnetic field perpendicular to it, the body separates into alternating layers (\emph{diamagnetic domains}) with different values of the induction, exactly like the separation of a superconductor in the intermediate state into normal and superconducting layers (J. H. Condon 1966). The external field $\phi$ is in this case equal to the magnetic induction averaged over all the layers. For example, in the range $B_a < \phi < B_d$ the plate separates into layers with induction $B_a$ and $B_d$ and, as $\phi$ increases, the volume of the latter increases at the expense of the volume of the former.
+
+\section{Electron--phonon interaction}
+
+So far, we have considered the conduction electrons in a crystal without reference to their interaction with the lattice vibrations, i.e.~the phonons. This interaction represents the fact that the deformation of the lattice alters the field
+% Source PDF 277
+\origpage{267}%
+in which the electron moves; this change in the field is called the \emph{deformation potential}.
+
+The electron-phonon interaction plays a decisive role in transport phenomena in semiconductors and metals, but here we shall be interested only in the qualitative influence of this interaction on the energy spectrum of the electrons. To study it, we may usefully ignore the complications due to the anisotropy of the lattice and its microscopic inhomogeneity. Thus we regard the medium as a microscopically homogeneous isotropic liquid, and accordingly only longitudinal acoustic vibrations can occur in it.
+
+In the first approximation with respect to the deformation, the potential corresponding to this simplified model may be written
+\[U_{\text{\dd ef}}(\mathbf{r}) = \frac{1}{\rho} \int W(\mathbf{r} - \mathbf{r}') \rho'(\mathbf{r}') \dd^3x',\tag{64.1}\]
+where $\rho'$ is the variable part of the density of the medium (and $\rho$ is its constant equilibrium value). The function $W(\mathbf{r} - \mathbf{r}')$ decreases over distances of the order of the interatomic distances $a$. We shall simplify the expression (64.1) further by noting that, for interaction with phonons with wave numbers $k \ll 1/a$, these distances may be taken as zero, i.e.~we assume that $W = w\delta(\mathbf{r} - \mathbf{r}')$ with $w$ a constant. Then $U_{\text{\dd ef}} = w\rho'(\mathbf{r})/\rho$. In the quantum theory in the second-quantization representation, this potential is written as the Hamiltonian of the electron-phonon interaction,
+\[\dot{H}_{\text{ep}} = (w/\rho) \int \Psi_{\alpha}^+(t, \mathbf{r}) \hat{\rho}'(t, \mathbf{r}) \Psi_{\alpha}(t, \mathbf{r}) \dd^3x,\tag{64.2}\]
+where the operators $\Psi$ and $\Psi^+$ refer to the electrons, and $\hat{\rho}'$ is the Heisenberg density operator describing the phonon field; for free phonons (not interacting with electrons), it is given by (24.10).
+
+In the mathematical formalism of Green's functions, as applied to the electron-phonon interaction, we have not only the electron Green's function $G$ but also the phonon Green's function defined by
+\[D(X_1, X_2) \equiv D(X_1 - X_2) = -i\langle T \hat{\rho}'(X_1) \hat{\rho}'(X_2) \rangle,\tag{64.3}\]
+the chronological product being expanded by the rule (31.2), which corresponds to the case of bosons. For free phonons, the Green's function in the momentum representation is
+\[\begin{aligned} D^{(0)}(\omega, \mathbf{k}) &= \frac{\rho k}{2u} \left\{ \frac{1}{\omega - uk + i0} - \frac{1}{\omega + uk - i0} \right\} \\ &= \frac{\rho k^2}{\omega^2 - u^2 k^2 + i0}; \end{aligned}\tag{64.4}\]
+see \S{}31, Problem. (In these intermediate formulae, we put $\hbar = 1$.)
+% Source PDF 278
+\origpage{268}%
+If the electron-phonon interaction is regarded as a small perturbation, we can set up a diagram technique based on the operator (64.2), as was done in \S{}13 for a pair interaction of fermions. Without repeating all the arguments, we shall formulate the resulting rules for the construction of the diagrams (in the momentum representation).\fn{The structure of the expression (64.2) for the electron-phonon interaction operator is similar to that of the electron-photon interaction operator in quantum electrodynamics. The rules of the diagram technique are therefore also analogous in the two cases.}
+
+The basic elements of the diagrams are electron (continuous) lines and phonon (broken) lines, each having assigned to it a certain ``4-momentum''. An electron line with 4-momentum $P$ corresponds to a factor $iG_{\alpha\beta}^{(0)} = i\delta_{\alpha\beta}G^{(0)}(P)$, the Green's function of free electrons. A phonon line with 4-momentum $K$ corresponds to a factor $iD^{(0)}(K)$, the Green's function of free phonons. Two continuous lines and one broken line meet at each vertex of the diagram; such a point has an additional factor $-iw/\rho$.
+
+For example, the first correction to the electron Green's function is represented by the diagram\fn{There is no diagram with a closed electron line, similar to (13.13a), because $D^{(0)}(0) = 0$. Here it is assumed that the limit $\mathbf{k} \rightarrow 0$ is taken before $\omega \rightarrow 0$. This corresponds to the fact that in coordinate space the integration over $\dd^3x$ (which in the present case signifies the passage to $\mathbf{k} \rightarrow 0$) is present in the definition of the Hamiltonian (64.2), and is therefore carried out before the integration with respect to time which arises when perturbation theory is applied to this Hamiltonian.}
+
+with the corresponding analytical expression
+\[i\delta G(P) = -(w^2/\rho^2)[G^{(0)}(P)]^2 \int G^{(0)}(P-K) D^{(0)}(K) \dd^4K/(2\pi)^4.\tag{64.6}\]
+The first correction to the phonon Green's function is represented by the diagram
+
+or, in analytical form,
+\[i\delta D(K) = 2(w^2/\rho^2)[D^{(0)}(K)]^2 \int G^{(0)}(P) G^{(0)}(P-K) \dd^4P/(2\pi)^4;\tag{64.8}\]
+the coefficient 2 comes from the contraction of the spin factors ($\delta_{\alpha\beta}\delta_{\beta\alpha} = 2$), and we have also included the factor $-1$ due to the presence of one closed fermion loop (cf.~\S{}13).
+
+We shall show that the electron-phonon interaction in a metal leads to the occurrence of an ``effective attraction'' between electrons near the Fermi sur%
+% Source PDF 279
+\origpage{269}%
+face. It can be intuitively described as resulting from the emission of a virtual phonon by one electron and its absorption by another (J. Bardeen 1950, H. Fröhlich 1950).
+
+Let us consider the diagram
+
+representing the scattering of two electrons by the exchange of virtual phonons; the 4-momenta $P = (e - \mu, \mathbf{p})$, $K = (\omega, \mathbf{k})$, and $\mu$ is the chemical potential of the electrons at $T = 0$, which is equal to the limiting energy $\varepsilon_F$. This diagram corresponds to the vertex function
+\[\Gamma_{\gamma\delta, \alpha\beta} = \Gamma \delta_{\alpha\gamma} \delta_{\beta\delta}, \quad i\Gamma = (-iw/\rho)^2 iD^{(0)}(K),\]
+or
+\[\Gamma = - \frac{w^2 k^2}{\rho(\omega^2 - u^2 k^2 + i0)},\tag{64.10}\]
+with $\hbar\omega = \varepsilon_1' - \varepsilon_1$, $\hbar\mathbf{k} = \mathbf{p}_1' - \mathbf{p}_1$.
+
+The momenta of electrons near the Fermi surface are in order of magnitude $p \sim p_F \sim \hbar/a$. Scattering of electrons through an angle $\sim 1$ corresponds to a phonon momentum $\hbar k \sim \hbar/a$ and phonon energy $\hbar u k \sim \hbar u/a \sim \hbar\omega_D$, where $\omega_D$ is the Debye frequency; for metals, $\hbar\omega_D \ll \varepsilon_F$. On the other hand, the electron cannot transfer an amount of energy greater than $\varepsilon - \varepsilon_F$. Hence, if for both electrons $|\varepsilon - \varepsilon_F| \ll \omega_D$, we certainly have
+\[\Gamma \approx w^2/\rho u^2 > 0.\tag{64.11}\]
+Taking into account the significance of $\Gamma$ as a scattering amplitude (\S{}16), we see that its sign corresponds to attraction between particles. It must be emphasized that this result is valid only for electrons in a comparatively narrow shell (with energy thickness $\sim \hbar\omega_D$) in momentum space near the Fermi surface. This fact has already been used in \S{}43 to determine the value of the cut-off parameter in the theory of the superconductivity of metals\fn{For a rough estimate of the constant $w$ in metals, we may note that the change in the electron energy must be of the order of the energy itself ($\sim \varepsilon_F$) when the density change $\rho' \sim \rho$; hence $w \sim \varepsilon_F$.}.
+
+% Source PDF 280
+\origpage{270}%
+\section{Effect of electron--phonon interaction on the electron spectrum in a metal}
+
+Let us consider the influence of the electron-phonon interaction on the energy spectrum of electrons in a metal.\fn{The results in this section are due to A. B. Migdal (1958).}
+
+It has been shown in \S{}14 that for a Fermi-type spectrum the correction to the dispersion relation $\epsilon(\mathbf{p})$ (in comparison with the spectrum of a system of free fermions) is
+\[\delta\epsilon(\mathbf{p}) = \Sigma(\epsilon - \mu, \mathbf{p}) - \Sigma(0, \mathbf{p}),\tag{65.1}\]
+where $\Sigma = [G^{(0)}]^{-1} - G^{-1}$ is the self-energy function. In the present case, the correction is due to the interaction with phonons, and the ``unperturbed'' spectrum is that which takes account of the ``direct'' interaction of the particles (electrons). According to (64.6)\fn{In the intermediate formulae, we put $h = 1$.},
+\[\Sigma(P) = -\delta G^{-1} = \delta G / [G^{(0)}]^2 = i(w^2/\rho^2) \int G^{(0)}(P-K) D^{(0)}(K) \dd^4K / (2\pi)^4,\tag{65.2}\]
+but $G^{(0)}$ must now be taken as the Green's function for electrons interacting with one another. Near its pole, such a function has the form
+\[G^{(0)}(\epsilon - \mu, \mathbf{p}) = Z[\epsilon - \mu - v_F^{(0)}(p - p_F) + i0. \text{sgn}(\epsilon - \mu)]^{-1};\tag{65.3}\]
+see (10.2). The superscript (0) to $v_F$ denotes that this quantity does not yet include the effect of the electron-phonon interaction.
+
+Our object is now to obtain an estimate of the quantity (65.1), i.e.~of the integral
+\[\delta\epsilon = \frac{iw^2}{\rho^2} \int \{G^{(0)}(\epsilon - \mu - \omega, \mathbf{p} - \mathbf{k}) - G^{(0)}(-\omega, \mathbf{p} - \mathbf{k})\} D^{(0)}(\omega, \mathbf{k}) \dd^4K / (2\pi)^4.\tag{65.4}\]
+It will be seen from the subsequent calculations that the main contribution to this integral comes from the range in which the momentum $\mathbf{p} - \mathbf{k}$ and the energy $\epsilon - \omega$ (like $\mathbf{p}$ and $\epsilon$) lie within the Fermi surface, i.e.~$k \ll p_F$, $\omega \ll \mu$. For this reason we can take (65.3) as the functions $G^{(0)}$.
+
+In spherical polar coordinates in $\mathbf{k}$-space, with the polar axis parallel to $\mathbf{p}$, we have $\dd^4K = 2\pi k^2 \dd k \dd \omega \dd \cos \theta$, where $\theta$ is the angle between $\mathbf{k}$ and $\mathbf{p}$. Instead of $\cos \theta$ we use the variable $p_1 = |\mathbf{p} - \mathbf{k}|$; since $p_1^2 = p^2 + k^2 - 2pk \cos \theta$, we have
+\[\dd^4K = 2\pi k^2 \dd k \dd \omega p_1 \dd p_1/pk \approx 2\pi k \dd k \dd \omega \dd p_1,\]
+putting $p_1 \approx p \approx p_F$.
+
+In the integrand in (65.4), only the factor in the braces depends on $p_1$; it is
+\[\{\dots\} = -(\epsilon - \mu) Z[\epsilon - \mu - \omega - v_F^{(0)}(p_1 - p_F) + i0. \text{sgn}(\epsilon - \mu - \omega)]^{-1} \times \times [-\omega - v_F^{(0)}(p_1 - p_F) - i0. \text{sgn} \omega]^{-1}.\]
+
+% Source PDF 281
+\origpage{271}%
+Because of the rapid convergence of the integral with respect to $p_1 - p_F$, we can extend the integration to $\pm \infty$; with the variable $\eta = v_F^{(0)}(p_1 - p_F)$, we obtain the integral
+\[\begin{gathered} \int \{\dots\} \dd p_1 \\ = - \frac{(\varepsilon - \mu) Z}{v_F^{(0)}} \int_{-\infty}^{\infty} \frac{\dd \eta}{[\eta - (\varepsilon - \mu - \omega) - i0. \text{sgn}(\varepsilon - \mu - \omega)][\eta + \omega + i0. \text{sgn} \omega]}. \end{gathered}\]
+If the two poles of the integrand are on the same side of the real axis, the integral is zero (as may be shown by closing the contour of integration in the other half-plane). The integral is therefore non-zero only if $\varepsilon - \mu > \omega > 0$ or $\varepsilon - \mu < \omega < 0$; it is $-2\pi i Z / v_F^{(0)}$ in the first case and $2\pi i Z / v_F^{(0)}$ in the second. Thus, using also the fact that $D^{(0)}(\omega, \mathbf{k})$ is an even function of $\omega$, we find
+\[\delta\varepsilon = \frac{Zw^2}{8\pi^2 \rho u v_F^{(0)}} \int_0^{|\varepsilon - \mu|} \int_0^{|\varepsilon - \mu|} \left[ \frac{1}{\omega - uk + i0} - \frac{1}{\omega + uk - i0} \right] k^2 \dd \omega \dd k.\tag{65.5}\]
+The real and imaginary parts of this expression determine respectively the correction to the spectrum of quasi-particles (conduction electrons) and their decay. Let us first consider the latter.
+
+Separating from (65.5) the imaginary part by the rule (8.11), we find
+\[-im \delta\varepsilon = \frac{Zw^2}{8\pi \rho u v_F^{(0)}} \int k^2 \dd k;\tag{65.6}\]
+the integration with respect to $k$ is taken from 0 to $|\varepsilon - \mu|/u$, for which the pole $\omega = uk$ of the integrand in (65.5) lies in the range from 0 to $|\varepsilon - \mu|$. Thus (in ordinary units)
+\[-im \delta\varepsilon = \frac{Zw^2 |\varepsilon - \mu|^3}{24\pi \hbar^3 \rho u^4 v_F^{(0)}}.\tag{65.7}\]
+For a rough estimate of this quantity, we note that the parameters $v_F^{(0)}$ and $w$ are of electronic origin and are expressed, in order of magnitude, in terms of only the interatomic distances $a$ and the electron mass $m$: $v_F^{(0)} \sim \sim p_F/m \sim \hbar/ma$, $w \sim \varepsilon_F \sim \hbar^2/ma^2$; see the last footnote to \S{}64. The density $\rho$ and the velocity of sound $u$ depend also on the ion mass $M$: $\rho \propto M$, $u \propto M^{-1/2}$, and so $\rho u^4 \propto 1/M$. Hence an estimate of the decay may be written
+\[-im \delta\varepsilon \sim |\varepsilon - \mu|^3 / (\hbar \omega_D)^2,\tag{65.8}\]
+where the Debye frequency $\omega_D \sim u/a \propto M^{-1/2}$.
+
+Strictly speaking, the estimate (65.8) relates to values $|\varepsilon - \mu| \ll \hbar \omega_D$, for which the integration in (65.6) is taken over the range $k < |\varepsilon - \mu|/u\hbar \ll \omega_D/u$, in which the phonon dispersion relation $\omega = ku$ which we have used is in fact
+% Source PDF 282
+\origpage{272}%
+valid. For a rough order-of-magnitude estimate, however, we can apply (65.8) even at the limit of the range where $\varepsilon - \mu \sim \hbar\omega_D$, obtaining
+\[-\text{im } \delta\varepsilon \sim \hbar\omega_D \sim |\varepsilon - \mu|.\tag{65.9}\]
+Lastly, when $\varepsilon - \mu \gg \hbar\omega_D$, the range of integration in (65.6) is independent of $\varepsilon - \mu$, since the pole $\omega = uk \lesssim \omega_D$ is always between 0 and $\varepsilon - \mu$. In this case, $\int k^2 \dd k \sim (\omega_D/u)^3$, and the decay is
+\[-\text{im } \delta\varepsilon \sim \hbar\omega_D \ll \varepsilon - \mu.\tag{65.10}\]
+The expressions (65.8)--(65.10) give the specific decay due to the emission of phonons by electrons.\fn{The conservation of energy in the creation of a low-frequency phonon by a quasi-particle is expressed by $(\partial\varepsilon/\partial\mathbf{k}) \cdot \delta\mathbf{k} \equiv v \cdot \delta\mathbf{k} = u\delta k$; this can be true only if $v > u$. In a metal this condition is always satisfied, since $v_F \gg u$.} We see that, in the immediate neighbourhood of the Fermi surface, when $|\varepsilon - \mu| \ll \hbar\omega_D$, according to (65.8), the decay is slight ($|\text{im}(\varepsilon - \mu)| \ll |\varepsilon - \mu|$), so that the concept of quasi-particles (conduction electrons) has an entirely definite meaning. In the range $|\varepsilon - \mu| \sim \hbar\omega_D$, however, the decay of the quasi-particle becomes comparable with its energy, and the spectrum is blurred and loses much of its meaning. At still larger distances above the Fermi surface, when $\varepsilon - \mu \gg \hbar\omega_D$ (but of course still $\varepsilon - \mu \ll \mu$), according to (65.10), the decay remains the same in absolute magnitude but again becomes small in comparison with the energy $\varepsilon - \mu$, so that the quasi-particles recover a certain significance. Of course, as well as the phonon decay of the conduction electrons, there is always also the decay due to collisions between electrons. The latter decay, characteristic of any normal Fermi liquid (\S{}1), is proportional to $(\varepsilon - \mu)^2$ and in order of magnitude is $\sim (\varepsilon - \mu)^2/\mu$, i.e.~is always small in the range where the theory is applicable.
+
+Let us now estimate the correction to the real part of $\varepsilon$, i.e.~to the spectrum itself. The real part of the integral over $\omega$ in (65.5) is given by its principal value:
+\[\begin{aligned} \text{re} \int_0^{|\varepsilon - \mu|} D^{(0)}(\omega, \mathbf{k}) \dd \omega &= \frac{\rho k}{2u} P \int_0^{|\varepsilon - \mu|} \left\{ \frac{1}{\omega - uk} - \frac{1}{\omega + uk} \right\} \dd \omega \\ &= \frac{\rho k}{2u} \log \left| \frac{\varepsilon - \mu - uk}{\varepsilon - \mu + uk} \right|. \end{aligned}\]
+We therefore have for $\text{re } \delta\varepsilon$ (in ordinary units)
+\[\text{re } \delta\varepsilon = \frac{Z\omega^2}{8\pi^2 \rho u v_F^{(0)}} \int k^2 \log \left| \frac{\varepsilon - \mu - \hbar uk}{\varepsilon - \mu + \hbar uk} \right| \dd k.\tag{65.11}\]
+When $\varepsilon - \mu \gg \hbar\omega_D$, the logarithm in the integrand is $\sim \hbar uk/(\varepsilon - \mu)$, and the whole integral is estimated as $\hbar uk_{\text{max}}^3/(\varepsilon - \mu) \sim \hbar u/a^3(\varepsilon - \mu)$. Noting also that the
+% Source PDF 283
+\origpage{273}%
+factor $\rho$ in the denominator of (65.11) makes the whole expression $\propto 1/M$, we arrive at the estimate
+\[re \delta \varepsilon \sim (\hbar\omega_D)^2/(\varepsilon - \mu) \ll \varepsilon - \mu.\]
+Thus in this case the correction to the spectrum is relatively small, and so the spectrum is given by
+\[\varepsilon - \mu \approx v_F^{(0)}(p - p_F) \quad \text{for} \quad \varepsilon - \mu \gg \hbar\omega_D,\tag{65.12}\]
+with the ``unperturbed'' value $v_F^{(0)}$ of the velocity on the Fermi surface.
+
+In the range $\varepsilon - \mu \ll \hbar\omega_D$, the logarithm in (65.11) is $\sim (\varepsilon - \mu)/\hbar u_k$, and the integral is estimated as $(\varepsilon - \mu)k_{\max}^2/\hbar u \sim (\varepsilon - \mu)/\hbar u a^2$. The whole expression (65.11) is thus proportional to $\varepsilon - \mu$, with a coefficient independent of the ion mass $M$ (since the product $\rho u^2$ is independent of $M$). This means that the spectrum in that range is again of the same type:
+\[\varepsilon - \mu \approx v_F(p - p_F) \quad \text{for} \quad \varepsilon - \mu \ll \hbar\omega_D,\tag{65.13}\]
+but with the velocity $v_F$, which differs from $v_F^{(0)}$ by an amount of the order of $v_F^{(0)}$ itself.\fn{In these conditions, of course, the use of the first approximation of perturbation theory is not, strictly speaking, legitimate. The use of higher approximations, however, cannot alter the nature of the result: when the first-order correction becomes of the order of unity, the remaining corrections are also of that order.}
+
+Thus the Fermi-type spectrum for electrons in a metal has two different values of the velocity, $v_F$ and $v_F^{(0)}$, one in the immediate neighbourhood of the Fermi surface ($\varepsilon - \mu \ll \hbar\omega_D$) and the other at $\varepsilon - \mu \gg \hbar\omega_D$. The thermodynamic properties of the metal at low temperatures ($T \ll \hbar\omega_D$) involve the parameter $v_F$ from (65.13). Such phenomena as the optical properties of the metal at frequencies $\omega \gg \omega_D$ are determined by the velocity $v_F^{(0)}$.
+
+\par\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the decay of long-wavelength ($k \ll p_F$) phonons in a metal due to their absorption by electrons.
+
+\solution The correction to the Green's function of the phonons is given, according to (64.8), by
+\[i\delta D^{-1}(K) = -(2\omega^2/\rho^2) \int G^{(0)}(P) G^{(0)}(P - K) \dd^4P/(2\pi)^4,\]
+\[P = (p_0, \mathbf{p}), \quad K = (\omega, \mathbf{k}).\]
+In the $G$ functions, however, we must also include corrections due to the interaction of electrons with short-wavelength photons. According to the discussion in the text, these changes simply replace $G^{(0)}$ by a function $G$ that differs from (65.3) only in that the velocity $v_F^{(0)}$ is changed to $v_F$, and the renormalization constant $Z$ to another one $Z'$. For small $K$, formula (17.10) may be used for the product $G^{(0)}(P)G^{(0)}(P - K)$. The integration over $\dd p_0\dd p$ reduces to the removal of the delta functions, after which there remains the integration over $\dd \cos \theta$ (where $\theta$ is the angle between $\mathbf{p}$ and $\mathbf{k}$):
+\[\delta D^{-1}(\omega, k) = -\frac{Z'^2 \omega^2 p_F^2 k}{2\pi^2 \rho^2} \int_{-1}^1 \frac{\cos \theta \dd \cos \theta}{\omega - v_F k \cos \theta + i0}\]
+% Source PDF 284
+\origpage{274}%
+(we take $\omega > 0$). The pole at $\cos \theta = \omega/kv_F$ is within the range of integration (since $v_F > u$), and the imaginary part of the integral is
+\[\text{im } \delta D^{-1} = Z'^2 w^2 p_F^2 \omega / 2\pi \rho^2 v_F^2 k.\]
+The phonon dispersion relation is found from the equation $[D^{(0)}]^{-1} + \delta D^{-1} = 0$, whence (in ordinary units)
+\[\omega = uk(1-i\alpha), \quad \alpha = Z'^2 w^2 p_F^2 / 4\pi \hbar^2 \rho u v_F^2;\]
+the correction to the real part of $\omega$ is not of interest here. The product $\rho u \propto \sqrt{M}$; hence, as a rough estimate, $\alpha \sim \sqrt{(m/M)}$, i.e.~the decay is always small.
+
+\section{The electron spectrum of solid insulators}
+
+A characteristic feature of the electron energy spectrum of a non-magnetic insulating crystal is that even the first excited level is at a finite distance from the ground level, i.e.~there is an energy gap (which in ordinary insulators is of the order of a few electron-volts) between the ground level and the spectrum of excited levels.
+
+An elementary excitation in an insulating crystal may be visualized as an excited state of an atom but one that cannot be assigned to any particular atom; the translational symmetry of the lattice leads, as always, to a ``collectivization'' of the excitation propagated in the crystal as if it were hopping from one atom to another. As in other cases, these excitations may be regarded as quasi-particles (which are here called \emph{excitons}) with definite energies and quasi-momenta. Like all quasi-particles that can occur singly, the excitons have integral angular momentum and obey Bose statistics.\fn{The concept of excitons was first introduced by Ya. I. Frenkel' (1931).}
+
+For a given quasi-momentum $\mathbf{k}$, the exciton energy can take a discrete series of values $\varepsilon_s(\mathbf{k})$. When the quasi-momentum takes values in one cell of the reciprocal lattice, each of the functions $\varepsilon_s(\mathbf{k})$ covers a certain \emph{band} of exciton energy values; different bands may partly overlap. The minimum value of each function $\varepsilon_s(\mathbf{k})$ is non-zero.
+
+The insulator may contain, as well as excitons, electron excitations of another kind. These may be regarded as resulting from the ionization of individual atoms. Each such ionization causes the occurrence in the insulator of two independently propagated quasi-particles, a conduction electron and a ``hole''. The latter is an absence of an electron in an atom, and so behaves as a positively charged particle. Here again, in speaking of the motion of an electron and a hole, we are really referring to certain collective excited states of electrons in the insulator, accompanied (unlike exciton states) by a transfer of a negative or positive unit charge.
+
+The electrons and holes have half-integral spin and obey Fermi statistics. We must emphasize, however, that the electron-hole spectrum of the insulator is not at all like the Fermi-type electron spectrum in metals. The latter is char%
+% Source PDF 285
+\origpage{275}%
+acterized by the existence of a limiting Fermi surface in $\mathbf{k}$-space, near which the electron quasi-momenta lie. In the present case, however, there is no such surface, and the electron and hole that appear simultaneously can have any quasi-momenta.
+
+The distinction between the two types of spectra can be more fully understood by considering the decay of elementary excitations. In a Fermi liquid, any quasi-particle outside the Fermi surface can create pairs of new excitations (a particle and a hole), and therefore has a finite lifetime which decreases rapidly away from the Fermi surface (an electron in a metal can also emit phonons; see \S{}65). The decay of an individual electron (or hole) in an insulator, in an ideal lattice (at $T = 0$) is, however, precisely zero in a finite range of energies above its minimum value:\fn{At finite temperatures there is, of course, always a decay due to scattering by other quasi-particles.} the formation of an electron-hole pair always requires a finite expenditure of energy, because of the energy gap $\Delta$ (see below). The emission of an acoustic phonon by a quasi-particle is possible only if the latter's velocity $v$ is not less than the velocity of sound $u$; see the third footnote to \S{}65.
+
+The possible values of the conduction electron energy $\varepsilon^{(e)}(\mathbf{k})$ and hole energy $\varepsilon^{(h)}(\mathbf{k})$ also occupy bands. The width of the energy gap in an insulator is usually taken as the sum $\Delta = \varepsilon_{\text{min}}^{(e)} + \varepsilon_{\text{min}}^{(h)}$ of the smallest possible values of the electron and hole energies. Since the electron and the hole appear or disappear together, it is this sum which has a real significance, not $\varepsilon_{\text{min}}^{(e)}$ or $\varepsilon_{\text{min}}^{(h)}$ separately; it is usual to take arbitrarily $\varepsilon_{\text{min}}^{(h)} = 0$. The minimum energy values can be reached for electrons and holes with the same or different values of the quasi-momentum $\mathbf{k} = \mathbf{k}_0$; the gap is said to be respectively \emph{direct} and \emph{indirect}. If the energy levels in the band are not degenerate (or have only double degeneracy with respect to the spin because of the symmetry under time reversal), $\varepsilon(\mathbf{k})$ near its minimum has the form
+\[\varepsilon^{(e)}(\mathbf{k}) = \Delta + \frac{1}{2} m^{(e)} - 1_{ik} q_i q_k, \quad \varepsilon^{(h)}(\mathbf{k}) = \frac{1}{2} m^{(h)} - 1_{ik} q_i q_k,\tag{66.1}\]
+where $\mathbf{q} = \mathbf{k} - \mathbf{k}_0$, and $m_{ik}^{(e)}$ and $m_{ik}^{(h)}$ are the electron and hole effective mass tensors.
+
+In the literature, the electron band is often called just the \emph{conduction band}, and the hole band is referred to as the \emph{valency band}, which in the ground state of the crystal is completely filled with electrons. The formation of a pair of quasi-particles (electron and hole) is then regarded as the result of the passage of an electron from the valency band to the conduction band, leaving a hole at its original position.
+
+At large distances (compared with those between the atoms), the electron and the hole attract each other in accordance with Coulomb's law. They can therefore form bound states. The electron and the hole together constitute an electrically neutral quasi-particle, i. e. an exciton. For a given quasi-momentum, the bound states correspond to discrete energy levels of the electron-hole system,
+% Source PDF 286
+\origpage{276}%
+with one exciton energy band for each level. The energies of the excitons thus lie below those of electron-hole excitations; the energy gap in the sense mentioned at the beginning of this section is consequently not the same as $\Delta$, but is less by an amount equal to the maximum binding energy of the exciton.\fn{Exciton states, however, have a finite lifetime, since the electron and hole can recombine with the emission of, for example, a phonon or a photon.}
+
+The exciton energy levels are easily calculated in the limiting case of weakly bound states, when the mean distances between the electron and the hole are large compared with the lattice constant $a$; this is called a \emph{Wannier-Mott exciton}. In the opposite limiting case, when the electron-hole distance is of the order of atomic distances, we have a \emph{Frenkel' exciton}, which can of course be regarded only formally as a bound state of electron and hole.
+
+Let us consider an insulator crystal having cubic symmetry. For a Wannier-Mott exciton, we can suppose that the electron and the hole attract each other according to Coulomb's law, the remaining atoms in the lattice serving only to create a uniform dielectric background which weakens the interaction by a factor $\epsilon$, the permittivity of the crystal (taken for the frequencies that correspond in order of magnitude to the exciton binding energy); thus the electron-hole interaction energy is written as $U = -e^2/\epsilon r$. Let the gap in the spectrum be direct, and let us assume for simplicity that the electron and hole energy minima are at $\mathbf{k} = 0$. In a cubic crystal, the effective mass tensors reduce to scalar constants $m_e$ and $m_h$, so that
+\[\epsilon^{(e)}(\mathbf{k}) = \Delta + \hbar^2 k^2 / 2m_e, \quad \epsilon^{(h)}(\mathbf{k}) = \hbar^2 k^2 / 2m_h.\tag{66.2}\]
+It has been mentioned at the end of \S{}56 that the motion of the particle in a crystal lattice subjected to an external electric field varying slowly in space is described by Schrödinger's equation with a Hamiltonian in which $\epsilon(\mathbf{k})$ plays the part of the kinetic energy. Since in the present case the functions $\epsilon^{(e)}(\mathbf{k}) - \Delta$ and $\epsilon^{(h)}(\mathbf{k})$ are the same in form as the kinetic energies of ordinary free particles, Schrödinger's equation for the system in question is the same in form as that for a system of two ordinary particles with Coulomb interaction, i.e.~Schrödinger's equation for the hydrogen atom. We can therefore write down immediately the energy levels of the system, i.e.~the exciton energy, as
+\[\epsilon_n^{\text{ex}}(\mathbf{k}) - \Delta = \frac{\hbar^2 k^2}{2(m_e + m_h)} - \frac{me^4}{2\epsilon^2 \hbar^2 n^2}\tag{66.3}\]
+(G. H. Wannier 1937). The first term in this expression is the energy of the exciton moving ``as a whole'' with quasi-momentum $\mathbf{k}$. The second term gives the binding energy of the electron and hole in the exciton; $m = m_e m_h / (m_e + m_h)$ is the reduced mass of the system. For a given $\mathbf{k}$, the discrete energy levels of the system become closer as the energy increases to the limit of the continuous spectrum. The condition for (66.3) to be valid is that the orbit radius should be
+% Source PDF 287
+\origpage{277}%
+sufficiently large, $r_{ex} \sim \hbar^2 en^2 / me^2 \gg a$. This is certainly true for large $n$, but in crystals with large $e$ it may also be satisfied for $n \sim 1$.\fn{It is noteworthy that, near the upper edge (maximum) of the band, where the effective masses are negative, bound states of two electrons (or two holes) may be formed. The energy of such states lies in the forbidden region above the maximum total energy of the electrons.}
+
+To conclude this section, let us return to the assertion in \S{}61 that there is a lower limit to the number density of conduction electrons in a semi-metal.
+
+In an insulator, where there are no electrons and holes at $T = 0$, the possibility that they can form bound states means only the occurrence of new branches of the energy spectrum. In a compensated metal, this possibility would mean that a state with free electrons and holes is not the lowest state, i.e.~a spectrum of the metallic type would be unstable. The possibility of forming bound states is eliminated by the screening of the Coulomb interaction between the electron and the hole by other quasi-particles lying ``between them''. That is, the mean distance between the quasi-particles must be of the order of or less than the exciton size $r_{ex}$ (in its ground state). The lower limit of electron and hole number densities in a metal, set by this condition, decreases with their effective mass.
+
+\section{Electrons and holes in semiconductors}
+
+The energy spectrum of pure (or \emph{intrinsic}) crystalline semiconductors differs from that of insulators only quantitatively: the gap $\Delta$ is smaller, and there is therefore a considerable carrier density (in comparison with an insulator) in a semiconductor at ordinary temperatures. The distinction is obviously arbitrary, and also depends on the temperature range concerned.\fn{The values of the energy gap $\Delta$ for several semiconductors are: silicon 1.17 eV, germanium 0.74 eV, indium antimonide 0.24 eV, gallium arsenide 1.52 eV, lead sulphide 0.29 eV. For diamond, a typical insulator, $\Delta = 5.4$ eV.} In \emph{impurity} (or \emph{doped}) semiconductors, the impurity atoms are a further source of electrons or holes, the energy gap of these atoms for electron transfer to the lattice (\emph{donor impurity}) or from the lattice (\emph{acceptor impurity}) being less than the energy gap in the original spectrum.
+
+Let us consider further the relation between the gap $\Delta$ and the density of conduction electrons and holes in a semiconductor (or insulator).
+
+The formation or disappearance of an electron ($e$) and hole ($h$) pair may be thermodynamically regarded as a ``chemical reaction'' $e + h \rightleftharpoons 0$, the ground state of the crystal acting as a ``vacuum''. From the general rules (see Part 1, \S{}101), the condition of thermodynamic equilibrium in this reaction is
+\[\mu_e + \mu_h = 0,\tag{67.1}\]
+where $\mu_e$ and $\mu_h$ are the chemical potentials of the electrons and holes. Because of the comparatively low densities of electrons ($n_e$) and holes ($n_h$) in a semicon%
+% Source PDF 288
+\origpage{278}%
+ductor (at $T \ll \Delta$), the Fermi distribution for them is almost exactly the Boltzmann distribution, so that the electrons and holes form a classical gas.\fn{The electron and hole densities in semiconductors at ordinary temperatures are $10^{18}$--$10^{17} \text{ cm}^{-3}$, whereas in metals they are $10^{22}$--$10^{23} \text{ cm}^{-3}$.} Then the law of mass action follows in the usual way (see Part 1, \S{}101) from (67.1); according to this law, the product of the equilibrium densities is
+\[n_e n_h = K(T),\tag{67.2}\]
+where the right-hand side is a function of temperature depending only on the properties of the host lattice, at whose atoms the electrons and holes are created and annihilated; this function is independent of the presence or absence of impurities. Let us calculate the function $K(T)$ for the particular case where the electron and hole energies are quadratic functions of the quasi-momentum (66.1).
+
+The quasi-momentum distribution of the electrons (per unit volume) is given by the Boltzmann formula
+\[\exp \left[ \frac{\mu_e - \varepsilon_e(\mathbf{k})}{T} \right] 2 \frac{\dd^3k}{(2\pi)^3},\]
+the factor 2 taking account of the two directions of the spin. The energy distribution is given by the substitution
+\[2 \frac{\dd^3k}{(2\pi)^3} \rightarrow \frac{\sqrt{2m_e^{3/2}}}{\pi^2 \hbar^3} \sqrt{(\varepsilon_e - \Delta)} \dd \varepsilon_e,\]
+where $m_e = (m_1 m_2 m_3)^{1/3}$ and $m_1, m_2, m_3$ are the principal values of the effective mass tensor $m_{ik}^{(\varepsilon)}$. The total number of electrons per unit volume is thus
+\[n_e = \frac{\sqrt{2m_e^{3/2}}}{\pi^2 \hbar^3} e^{\mu_e/T} \int_{\Delta}^{\infty} \sqrt{(\varepsilon_e - \Delta)} e^{-\varepsilon_e/T} \dd \varepsilon_e;\]
+the integration can be extended to infinity, because of the rapid convergence. Calculation of the integral gives
+\[n_e = 2 \left( \frac{m_e T}{2\pi \hbar^2} \right)^{3/2} e^{(\mu_e - \Delta)/T}.\tag{67.3}\]
+Similarly,
+\[n_h = 2 \left( \frac{m_h T}{2\pi \hbar^2} \right)^{3/2} e^{\mu_h/T}.\tag{67.4}\]
+Finally, multiplying the two expressions and using (67.1), we obtain the required result:
+\[n_e n_h = \frac{(m_e m_h)^{3/2}}{2\pi^3 \hbar^6} T^3 e^{-\Delta/T}.\tag{67.5}\]
+% Source PDF 289
+\origpage{279}%
+In an intrinsic semiconductor, where all the electrons and holes are formed in pairs,
+\[n_e = n_h = \frac{(m_e m_h)^{3/4}}{\sqrt{2\pi^{3/2}\hbar^3}} T^{3/2} e^{-\Delta/2T}.\tag{67.6}\]
+Equating (67.6) and (67.3), we find the chemical potential of the electrons:\fn{In the literature this is often called the Fermi level, but the chemical potential of the electrons in a semiconductor does \emph{not} have the significance of a limiting energy as in metals.}
+\[\mu_e = \frac{1}{2} \Delta + \frac{3}{4} T \log(m_h/m_e).\tag{67.7}\]
+The contribution of the electrons and holes to the thermodynamic quantities in a semiconductor is exponentially small when $T \ll \Delta$. Since the creation of one electron-hole pair requires an energy close to $\Delta$, we have as the electron-hole contribution to the internal energy $E_{\text{eh}} \approx V n_e \Delta$ with $n_e$ from (67.6). This may usually be neglected in comparison with the lattice contribution to the crystal energy.
+
+\section{The electron spectrum near the degeneracy point}
+
+In this section, we shall use simple examples to show how symmetry arguments may give the form of the energy spectrum of electrons or holes in a semiconductor or insulator near certain points in $\mathbf{k}$-space (the reciprocal lattice) that are distinguished by their symmetry.\fn{When the electron spin is neglected, this problem is formally identical with that of the energy spectrum of phonons in a crystal; see Part 1, \S{}136.}
+
+Let us consider a lattice of the cubic crystal class $\mathbf{O}_h$, and the properties of the energy spectrum near the point $\mathbf{k} = 0$, a vertex of a cubic cell in the reciprocal lattice; this point has the symmetry intrinsic to the complete point group $\mathbf{O}_h$.
+
+As a first example, let us take the spectrum without allowance for the electron spin, and let the energy level in the band, belonging to the irreducible representation $E_g$ of the group $\mathbf{O}_h$, be doubly degenerate at the point $\mathbf{k} = 0$ itself.\fn{For the notation for representations of point groups see QM, \S{}\S{}95 and 99.} Away from the point $\mathbf{k} = 0$, the degeneracy is removed, and the problem is to find all branches of the dispersion relation $\epsilon(\mathbf{k})$ near this point.
+
+It has been shown in \S{}59 how the departure from some point $\mathbf{k} = \mathbf{k}_0$ in $\mathbf{k}$-space may be regarded as a perturbation. The specific form of the perturbation operator is, in the present case, unimportant. It is sufficient to know just the structure of the expressions that give the correction to the energy in each order relative to the small quantity $\mathbf{q} = \mathbf{k} - \mathbf{k}_0$; in our case $\mathbf{k}_0 = 0$, and so $\mathbf{q} \equiv \mathbf{k}$. To the first order, the corrections are determined by the secular equation formed from the matrix elements (for transitions between states belonging to the same degenerate level) of an operator having the form $\mathbf{k} \cdot \hat{\gamma}$, where $\hat{\gamma}$ is some vector
+% Source PDF 290
+\origpage{280}%
+operator. In the present case, because the symmetry group contains a centre of inversion, all the matrix elements of $\hat{\gamma}$ are certainly zero, so that there is no effect of the first order in $\mathbf{k}$ (cf.~Part 1, \S{}136). To the second order in $\mathbf{k}$, the corrections to the energy are determined by the secular equation formed from the matrix elements of an operator having the form
+\[\hat{\mathcal{V}} = \hat{\gamma}_{ik} k_i k_k,\tag{68.1}\]
+where $\hat{\gamma}_{ik}$ is an Hermitian tensor operator (symmetrical in the suffixes $i$ and $k$). These include the corrections from the terms linear in $\mathbf{k}$ in the Hamiltonian in second-order perturbation theory and the corrections from the terms quadratic in $\mathbf{k}$ in first-order perturbation theory. The matrix elements of the operator (68.1) certainly include some that are not zero, but relations exist between them because of the requirements of symmetry.
+
+As regards their transformation law under the symmetry operations, the wave functions which form the basis of the representation $E_g$ can be taken in the form
+\[\psi_1 \sim x^2 + \omega y^2 + \omega^2 z^2, \quad \psi_2 \sim x^2 + \omega^2 y^2 + \omega^2 z^2,\]
+where
+\[\omega = e^{2\pi i/3}, \quad \omega^2 = \omega^*, \quad 1 + \omega + \omega^2 = 0,\]
+and $\sim$ denotes ``is transformed as''. The rotation $C_3$ about a diagonal of the cube transforms the coordinates by $x, y, z \rightarrow z, x, y$; the functions $\psi_1$ and $\psi_2$ are transformed as shown by
+\[C_3: \quad \psi_1 \rightarrow \omega \psi_1, \quad \psi_2 \rightarrow \omega^2 \psi_2.\]
+The rotation $C_4^*$ about an edge of the cube $(x, y, z \rightarrow x, -z, y)$ transforms the functions as follows:
+\[C_4^*: \quad \psi_1 \rightarrow \psi_2, \quad \psi_2 \rightarrow \psi_1;\]
+and so on. Under inversion, the coordinates $x, y, z$ change sign; $\psi_1$ and $\psi_2$ are unchanged.
+
+From this, we easily conclude that all the matrix elements of the non-diagonal components $\hat{\gamma}_{ik}$ are zero, and the matrix elements of the diagonal components reduce to two independent real constants:
+\[\begin{aligned} \langle 1 | \gamma_{xx} | 1 \rangle &= \langle 2 | \gamma_{xx} | 2 \rangle = \langle 1 | \gamma_{yy} | 1 \rangle = \dots \equiv A, \\ \langle 1 | \gamma_{xx} | 2 \rangle &= \langle 2 | \gamma_{xx} | 1 \rangle \equiv B, \\ \langle 1 | \gamma_{yy} | 2 \rangle &= \omega B, \quad \langle 1 | \gamma_{zz} | 2 \rangle = \omega^2 B. \end{aligned}\]
+The matrix elements of the operator (68.1) are now
+\[\begin{aligned} \langle 1 | V | 1 \rangle &= \langle 2 | V | 2 \rangle = Ak^2, \\ \langle 1 | V | 2 \rangle &= \langle 2 | V | 1 \rangle^* = B(k_x^2 + \omega k_y^2 + \omega^2 k_z^2). \end{aligned}\]
+% Source PDF 291
+\origpage{281}%
+Forming and solving the secular equation from these matrix elements, we obtain two branches of the spectrum:
+\[\varepsilon_{1,2}(k) - \varepsilon(0) = Ak^2 \pm B[k^4 - 3(k_x^2k_y^2 + k_x^2k_z^2 + k_y^2k_z^2)]^{1/2}.\tag{68.2}\]
+The degeneracy is removed on departure from the point $\mathbf{k} = 0$ in any direction except the diagonal of the cube ($k_x = k_y = k_z$).\fn{The same result (68.2) is obtained for the representation $E_u$ (at the point $\mathbf{k} = 0$). The dispersion relation near a given point is indeed always the same for representations differing only by a multiplication by any one-dimensional representation of the group (here, $E_u = E_g \times A_{1u}$). It is evident that in such cases the matrix elements for transitions between different base function are in one-to-one relation.}
+
+As a second example, let us consider the spectrum taking account of electron spin; the energy levels then correspond to two-valued (spinor) representations of the symmetry group. Let the level be fourfold degenerate at the point $\mathbf{k} = 0$, corresponding to the irreducible representation $D'_u$ (or $D'_g$) of the group $O_h$.\fn{Such a situation occurs for the bottom of the hole band in diamond, silicon and germanium, which all have the same type of lattice.}
+
+The base functions of this representation may be chosen so as to transform like the eigenfunctions $\psi_m^j$ ($m = -j, \dots, j$) of the angular momentum $j = 3/2$.\fn{In QM, \S{}99, Problem, it is shown that the irreducible representation $D^{(9/2)}$ of the complete rotation group remains irreducible with respect to the group $O$, and is the same as its representation $D'$.} This enables us to use the following procedure, which considerably simplifies the solution of the problem (J. M. Luttinger 1956).
+
+For a four-dimensional representation, the matrix of the operator (68.1) is $4 \times 4$, with 16 elements. Any such matrix can be represented as a linear combination of 16 given linearly independent $4 \times 4$ matrices, which we take as the 15 matrices comprising $f_x, f_x^2, [f_x, f_y]_+, f_x^3, [f_x, f_y^2 - f_z^2]_+$ and those obtained from these five by cyclic permutations of the suffixes $x, y, z$, together with $[f_x, [f_y, f_z]_+]_+$; $[\dots]_+$ denotes the anticommutator. Here $f_x, f_y, f_z$ are the matrices of the Cartesian components of the angular momentum $j = 3/2$, taken with respect to the four functions $\psi_m^{3/2}$. On the other hand, with that choice of the base functions we must assume that the operators $f_x, f_y, f_z$ are transformed under rotations and reflections as the components of an axial vector. This enables us to write the operator $\mathcal{V}$, quadratic in $k_x, k_y$ and $k_z$, as a combination of expressions invariant under all transformations in the group $O_h$:
+\[\begin{aligned} \mathcal{V} = & \beta_1 \mathbf{k}^2 + 4\beta_2(k_x^2 f_x^2 + k_y^2 f_y^2 + k_z^2 f_z^2) \\ & + \beta_3(k_x k_y [f_x, f_y]_+ + k_y k_z [f_y, f_z]_+ + k_x k_z [f_z, f_x]_+), \end{aligned}\tag{68.3}\]
+where $\beta_1, \beta_2, \beta_3$ are real constants.
+
+The matrix elements of the operator (68.3) with respect to the functions
+\[\begin{aligned} \psi_1 & \sim \psi_{3/2}^{3/2}, & \psi_2 & \sim \psi_{1/2}^{3/2}, & \psi_3 & \sim \psi_{-1/2}^{3/2}, & \psi_4 & \sim \psi_{-3/2}^{3/2} \end{aligned}\]
+% Source PDF 292
+\origpage{282}%
+are now easily calculated from the well-known matrix elements of the angular momentum, given in $QM$, (29.7)--(29.10). The calculation gives
+\[\left. \begin{array}{l} V_{11} = V_{44} = (\beta_1 + 3\beta_2)(k_x^2 + k_y^2) + (\beta_1 + 9\beta_2)k_z^2, \\ V_{22} = V_{33} = (\beta_1 + 7\beta_2)(k_x^2 + k_y^2) + (\beta_1 + \beta_2)k_z^2, \\ V_{12} = -V_{34} = \frac{1}{2}\sqrt{3\beta_3}k_x(k_y + ik_x), \\ V_{13} = V_{24} = 2\sqrt{3\beta_2}(k_y^2 - k_x^2) + \frac{1}{2}\sqrt{3\beta_3}ik_xk_y, \\ V_{14} = V_{23} = 0. \end{array} \right\}\tag{68.4}\]
+The construction of the secular equation can be simplified by noting that the splitting of the level certainly cannot be complete; there must remain a twofold (Kramers) degeneracy. This means that each root $\lambda \equiv \varepsilon(\mathbf{k}) - \varepsilon(0)$ of the secular equation (each eigenvalue of the matrix $\hat{V}$) is double. Thus to each eigenvalue $\lambda$ there will correspond two linearly independent sets of quantities $\phi_n$ ($n = 1, 2, 3, 4$), solutions of the equations
+\[\sum_m V_{nm}\phi_m = \lambda\phi_n.\tag{68.5}\]
+By combining these two sets, we can therefore impose one further condition on the $\phi_n$, in particular make one of them vanish, say $\phi_4 = 0$. Then equation (68.5) with $n = 4$ gives
+\[V_{41}\phi_1 + V_{42}\phi_2 + V_{43}\phi_3 = 0.\]
+Substituting $\phi_3$ from this in the equations with $n = 1$ and $2$, we obtain two homogeneous equations in two unknowns $\phi_1$ and $\phi_2$:
+\[\begin{pmatrix} V_{11} - V_{41}V_{13}/V_{43} & V_{12} - V_{42}V_{13}/V_{43} \\ V_{21} - V_{41}V_{23}/V_{43} & V_{22} - V_{42}V_{23}/V_{43} \end{pmatrix} \begin{pmatrix} \phi_1 \\ \phi_2 \end{pmatrix} = \lambda \begin{pmatrix} \phi_1 \\ \phi_2 \end{pmatrix};\]
+the equation with $n = 3$ gives nothing new. Thus the problem of the eigenvalues of the $4 \times 4$ matrix is reduced to the problem for a $2 \times 2$ matrix. Forming and solving its secular equation, with the values of $V_{mm}$ from (68.4), we find
+\[\lambda = \frac{1}{2}(V_{11} + V_{22}) \pm [\frac{1}{4}(V_{11} - V_{22})^2 + |V_{12}|^2 + |V_{13}|^2]^{1/2},\]
+or finally
+\[\varepsilon_{1,2}(\mathbf{k}) - \varepsilon(0) = Ak^2 \pm [Bk^4 + C(k_x^2k_y^2 + k_x^2k_z^2 + k_y^2k_z^2)]^{1/2},\tag{68.6}\]
+where
+\[A = \beta_1 + 5\beta_2, \quad B = 16\beta_3^2, \quad C = 3(\frac{1}{4}\beta_3^2 - 16\beta_2^2)\]
+(G. Dresselhaus, A. F. Kip and C. Kittel 1955). The level is split on departing from the point $\mathbf{k} = 0$ in any direction.\fn{The application of perturbation theory to the states of only one degenerate level presupposes that the intervals $\varepsilon(\mathbf{k}) - \varepsilon(0)$ in the resulting splitting are small in comparison with the distances of the adjacent bands, including those which are split off by the spin-orbit interaction.}
+
+% Source PDF 293
+\origpage{283}%
+Let us briefly consider the form of the equations describing the behaviour of particles near the degenerate bottom of a band in a magnetic field. We shall take a particular case, the second of those considered in this section, i.e.~the spectrum (68.6).
+
+The direct application of the Hamiltonian formed from (68.6) by the general rule (56.7) would encounter difficulties because the spectrum is not analytic near $\mathbf{k} = 0$. These difficulties can be avoided by making the change $\mathbf{k} \rightarrow \hat{\mathbf{k}} = \mathbf{K} - e\hat{\mathbf{A}}/\hbar c$ not in (68.6) but in the matrix Hamiltonian (68.3) (with symmetrization with respect to the components of $\mathbf{k}$, in order to preserve the Hermitian property). Each matrix element of the Hamiltonian is then converted into a linear differential operator which acts not only on the spin indices but also on the arguments of the functions $\phi_n(\mathbf{K})$ in the equations (68.5); these are thereby transformed into a set of four linear differential equations.
+
+To take account of spin effects in the presence of a magnetic field, we must add to the Hamiltonian (68.3) terms which depend directly on $\mathbf{H}$ and are not determined by considerations of gauge invariance. Since the field is assumed weak, the terms added must be linear in $\mathbf{H}$; also, because $\mathbf{k}$ is assumed small, they must be independent of $\mathbf{k}$ (cf.~\S{}59). In the present case, the general form of such terms, invariant under all symmetry transformations of the crystal, is
+\[\beta_4 \mathbf{H} \cdot \hat{\mathbf{j}} + \beta_5 (H_x f_x^3 + H_y f_y^3 + H_z f_z^3).\tag{68.7}\]
+To conclude this section, we may mention the interesting situation that arises if one of the bands meeting at the degeneracy point $\mathbf{k}_0$ is the conduction band and the other the valency band. The energy gap in such a spectrum is zero; an infinitesimal amount of energy is enough to create an electron and a hole with momenta close to $\mathbf{k}_0$. Such crystals are in a certain sense intermediate between insulators and metals. There is no energy gap, but the electron and hole states are separated except at one point in $\mathbf{k}$-space. We may say that it is a metal in which the Fermi surface is shrunk to one point $\mathbf{k}_0$. At $T = 0$, such a \emph{gapless semiconductor}\fn{One example is a modification of tin called \emph{grey tin}.} has no carriers, but at low temperatures their number increases by a power law (not exponentially). The form of the spectrum near the point $\mathbf{k}_0$ cannot be established from symmetry arguments alone; the Coulomb interaction of the electrons and holes causes a singularity in the matrix elements of the perturbation at that point.

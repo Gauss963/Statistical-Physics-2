@@ -1,0 +1,27 @@
+numbering 37 [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15]
+151 fanctions lwin cacol eton feduces ekotad | array reduces
+152 halfplane wrfenmemnt lena anns mntknn even kmnn regro | gathered
+math 152 iG^R(t, \mathbf{r}) = \frac{1}{2} \sum_{m, n} w_n \e^{-\ii (\omega_{mn}t - \mathbf{k}
+math 152 G^R(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_{m, n} w_n \frac{A_{mn} \delta(\m
+153 wpamno igap | cases
+math 153 \rho(u, \mathbf{p}) = -4\pi^4 \sum_{m, n} w_n A_{mn} \delta(u - \omega_{mn}) \delta(\
+154 sexy otemeniytin coth sgno tusio intanh nare | array cases
+math 154 G(\omega, \mathbf{p}) = -\frac{1}{2}(2\pi)^3 \sum_{m,n} w_n A_{mn} \delta(\mathbf{p} 
+155 armtp omntio tanh coth temain oneparticle | aligned cases
+math 155 G^R(\omega, \mathbf{p}) = (2\pi)^3 \sum_{m,n} w_n \frac{A_{mn} \delta(\mathbf{p} - \m
+156 quasiparticles heisenber aetm iajat | aligned
+math 156 \left. \begin{aligned} \hat{\Psi}_\alpha^M(\tau, \mathbf{r}) &= e^{\tau \hat{H}'} \ha
+157 tert | aligned
+math 157 Q = \pm \frac{1}{(2)} e^{Q/T} \tr  \{ e^{-\hat{H}'/T} e^{\tau_2 \hat{H}'} \hat{\psi}_
+math 157 Q = \pm \frac{1}{(2)} e^{Q/T} \tr  \{ e^{-(1/T + \tau) \hat{H}'} \hat{\psi}_\alpha^+(
+math 157 \begin{aligned} Q &= -\frac{1}{(2)} e^{Q/T} \tr  \{ e^{-(1/T - \tau) \hat{H}'} \hat{\
+158 fertet kenn | 
+math 158 Q(\zeta_s, \mathbf{p}) = -\frac{(2\pi)^3}{(2)} \sum_{m,n} w_{mn} \frac{A_{mn} \delta(
+159 nozp bgwetm | 
+160 pige gules geely gash | aligned
+math 160 e^{-\tau \hat{H}'} = e^{-\tau \hat{H}'_0} \hat{\sigma}(\tau, 0),\tag{38.6}
+math 160 e^{-\tau \hat{H}'/T} \hat{\sigma}^{-1}(1/T, 0) = e^{-\hat{H}'_0/T}.
+math 160 e^{\Omega/T}
+math 160 e^{-\Omega/T} = \tr  e^{-\hat{H}'/T} = \tr  e^{-\hat{H}'_0/T} \hat{\sigma}(1/T, 0).
+161 idealgas | 
+4 162 46 tags 2 sections 0 problems 0 solutions

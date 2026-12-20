@@ -1,0 +1,11 @@
+\begin{tikzpicture}[graph]
+\fourvertex{\ii\Gamma^{(1)}}{prop}
+\node at (2,0) {$=$};
+\foreach \x/\a/\b in {4/3/4,8/4/3}{
+ \begin{scope}[shift={(\x,0)}]
+  \ladderline{1}
+  \node[left] at (0,.47) {$P_\a$};\node[left] at (0,-.47) {$P_\b$};
+  \node[right] at (2,.47) {$P_1$};\node[right] at (2,-.47) {$P_2$};
+ \end{scope}}
+\node at (7,0) {$+$};
+\end{tikzpicture}%

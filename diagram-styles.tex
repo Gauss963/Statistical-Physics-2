@@ -14,3 +14,106 @@
  motion/.default=.55
 }
 
+% Green functions. A solid blue arrow is a bare propagator,
+% a wide arrow a full propagator, and a dashed line an interaction.
+\tikzset{
+ graph/.style={baseline=(current bounding box.center),font=\small,
+    line width=.65pt,line cap=round,line join=round,>=Stealth,inner sep=2pt},
+ prop/.style={BodyBlue,-{Stealth[length=4pt,width=3.3pt]},text=black},
+ fullprop/.style={prop,line width=1.45pt},
+ flow/.style={BodyBlue,motion=.58,text=black},
+ link/.style={ForceRed,dash pattern=on 3pt off 2pt,text=black},
+ block/.style={circle,draw=FieldTeal,fill=FieldTeal!5,inner sep=1pt,minimum size=4.6mm},
+ dotnode/.style={circle,fill=BodyBlue,inner sep=1pt},
+}
+\newcommand{\qedgraph}[1]{\vcenter{\hbox{\hypertarget{graph.#1}{}\input{figures/#1}}}}
+\newcommand{\fermiline}[3]{% left, right, height
+  \draw[prop] (#2,#3)--(#1,#3);}
+\newcommand{\spectralchain}[2]{% number of insertions, style of leftmost line
+  \begin{scope}
+  \draw[#2] (.87,0)--(0,0);
+  \ifnum#1>0
+   \foreach \j in {1,...,#1}{
+    \node[block] at (1.1*\j,0) {};
+    \draw[prop] (1.1*\j+.87,0)--(1.1*\j+.23,0);}
+  \fi
+  \end{scope}}
+\newcommand{\tadpole}[3][]{% style, x, height of the base
+  \draw[link] (#2,#3)--++(0,.71);
+  \draw[BodyBlue,motion=.82,#1] (#2,#3+.71) .. controls +(-.59,1.12) and +(.59,1.12) .. (#2,#3+.71);}
+\newcommand{\bubblepair}[2]{% width, bottom
+  \draw[link] (0,0)--(0,#2) (#1,0)--(#1,#2);
+  \draw[flow] (0,#2) to[bend right=42] (#1,#2);
+  \draw[flow] (#1,#2) to[bend right=42] (0,#2);}
+\newcommand{\bentlink}[3]{\draw[link] (#1,0) to[bend left=#3] (#2,0);}
+\newcommand{\sigmabox}[1]{%
+ \node[block,minimum size=.82cm] (sig) at (0,0) {$-\ii\Sigma_{#1}$};
+ \draw[prop] (sig.west)--(-1.17,0);\draw[prop] (1.17,0)--(sig.east);}
+% Anomalous lines with two arrows, pointing outwards or inwards.
+\tikzset{outpair/.style={fullprop,Stealth-Stealth},inpair/.style={fullprop,{Stealth[reversed]}-{Stealth[reversed]}}}
+\newcommand{\contracted}[1]{\overset{\smash{\raisebox{-.3ex}{\color{BodyBlue}$\frown$}}}{#1}}
+% Building blocks of the perturbation series in §§13–14.
+\newcommand{\segments}[1]{\foreach \i in {1,...,#1}{\draw[prop] (\i,0)--(\i-1,0);}}
+\newcommand{\triloop}{%
+ \segments{2}
+ \draw[link] (1,0)--(1,.72) (.45,1.6)--(1.55,1.6);
+ \draw[prop] (1,.72)--(.45,1.6);
+ \draw[prop] (.45,1.6) to[bend left=60] (1.55,1.6);
+ \draw[prop] (1.55,1.6)--(1,.72);}
+\newcommand{\twoloops}{%
+ \segments{2}
+ \draw[link] (1,0)--(1,.65);
+ \draw[flow] (1,.65) to[bend right=55] (1,1.55);
+ \draw[flow] (1,1.55) to[bend right=55] (1,.65);
+ \tadpole{1}{1.55}}
+\newcommand{\orderpair}{\segments5\bentlink{1}{3}{55}\bentlink{2}{4}{-55}}
+\newcommand{\ordernest}{\segments5\bentlink{1}{4}{55}\bentlink{2}{3}{55}}
+\newcommand{\orderbubble}{\segments3\begin{scope}[shift={(1,0)}]\bubblepair{1}{1}\end{scope}}
+\newcommand{\ordertad}{\segments4\tadpole{2}{0}\bentlink{1}{3}{-55}}
+\newcommand{\subgraphat}[5]{\begin{scope}[shift={(#1,#2)}]#3\node[below] at (#4) {(#5)};\end{scope}}
+% Four-point functions. P1 and P2 are incoming on the right.
+\newcommand{\fourvertex}[2]{%
+ \node[block,minimum size=.87cm] (v) at (0,0) {$#1$};
+ \foreach \y/\a/\b in {1/3/1,-1/4/2}{
+  \draw[#2] (v)--(-1,\y) node[left] {$P_\a$};
+  \draw[#2] (1,\y) node[right] {$P_\b$} --(v);}}
+\newcommand{\parallelpair}[3]{%
+ \draw[#1] (1.7,.3)--node[above] {$P_#2=P_1$} (0,.3);
+ \draw[#1] (1.7,-.3)--node[below] {$P_#3=P_2$} (0,-.3);}
+\newcommand{\ladderline}[1]{%
+ \foreach \j in {1,...,#1}{
+  \draw[link] (\j,.47)--(\j,-.47);}
+ \foreach \y in {-.47,.47}{
+  \foreach \j in {1,...,#1}{\draw[prop] (\j,\y)--(\j-1,\y);}
+  \draw[prop] (#1+1,\y)--(#1,\y);}}
+\newcommand{\swaplinks}[2]{%
+ \draw[link] (-#1,#2)--(#1,-#2);
+ \draw[link,preaction={draw=white,solid,line width=3.6pt}] (-#1,-#2)--(#1,#2);}
+% Particle-hole series: number of blocks, number hatched,
+% external labels (0/1), direction (+1 = top line to the left).
+\newcommand{\phseries}[4]{%
+ \begin{scope}
+ \pgfmathtruncatemacro{\lastnode}{#1-1}
+ \foreach \i in {0,...,\lastnode}{
+  \ifnum\i<#2
+   \node[block,pattern=north east lines,pattern color=FieldTeal] (n\i) at (1.68*\i,0) {};
+  \else
+   \node[block,fill=white] (n\i) at (1.68*\i,0) {};
+  \fi
+  \ifnum\i>0
+   \pgfmathtruncatemacro{\prev}{\i-1}
+   \draw[fullprop] (n\i) to[bend right=46*#4] (n\prev);
+   \draw[fullprop] (n\prev) to[bend right=46*#4] (n\i);
+  \fi}
+ \foreach \x/\side/\k in {0/-1/1,\lastnode/1/2}{
+   \draw[prop] (1.68*\x+.69*\side,.78)--(n\x);
+   \draw[prop] (n\x)--(1.68*\x+.69*\side,-.78);
+   \ifnum#3=1
+    \node[above] at (1.68*\x+.69*\side,.78) {$P_\k$};
+    \node[below] at (1.68*\x+.69*\side,-.78) {$P_\k\ifnum\k=1 +\else -\fi K$};
+   \fi}
+ \ifnum#3=1\ifnum#1=2
+  \node[above] at (.84,.37) {$Q+K$};
+  \node[below] at (.84,-.37) {$Q$};
+ \fi\fi
+ \end{scope}}

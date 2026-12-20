@@ -1,0 +1,1001 @@
+% Source PDF 95
+\chapter{Superfluidity}
+\origpage{85}%
+\section{Elementary excitations in a quantum Bose liquid}
+
+\lead{Let} us now consider quantum liquids with an energy spectrum of a completely different type, which may be called a \emph{Bose spectrum}.\fn{The theory of such quantum liquids was worked out by L. D. Landau in 1940--1941, following P. L. Kapitza's discovery of the superfluidity of liquid helium. These discoveries formed the basis for the whole of the modern physics of quantum liquids.}
+
+This spectrum has the property that the elementary excitations (which are absent in the ground state of the liquid) can appear and disappear singly. But the angular momentum of any quantum-mechanical system (in this case, the liquid) can change only by an integer. Hence the elementary excitations appearing singly must have integral angular momenta, and therefore obey Bose statistics. Any quantum liquid consisting of particles with integral spin (such as the liquid isotope He\textsuperscript{4}) must certainly have a spectrum of this type.
+
+For comparison, it may be recalled that in a Fermi liquid, described in terms of the spectrum of elementary excitations, which are absent in the ground state (see the end of \S{}1), these excitations can only appear and disappear in pairs. This is the reason why elementary excitations in that type of spectrum can have a half-integral spin.
+
+In a quantum Bose liquid, elementary excitations with small momenta $p$ (wavelength large compared with the distances between atoms) correspond to ordinary hydrodynamic sound waves, i.e.~are phonons. This means that the energy of such quasi-particles is a linear function of their momentum:
+\[\varepsilon = up, \tag{22.1}\]
+where $u$ is the velocity of sound in the liquid. The latter is given by the usual formula $u^2 = \partial P / \partial \rho$, and there is no need to specify whether the derivative is taken at constant temperature $T$ or at constant entropy $S$, since $S \rightarrow 0$ when $T \rightarrow 0$.\fn{The concept of phonons has been defined in Part 1, \S{}71 and 72, for elementary excitations in solids. It must be emphasized that the momentum of an elementary excitation in a microscopically homogeneous system (a liquid) is the actual momentum, and not the quasi-momentum as in the periodic field of the crystal lattice in a solid.}
+
+The number of elementary excitations in a Bose liquid tends to zero as $T \rightarrow 0$, and at low temperatures, when their density is sufficiently small, the
+% Source PDF 96
+\origpage{86}%
+quasi-particles may be regarded as not interacting with one another, i.e.~as forming an ideal Bose gas. Hence the statistical-equilibrium distribution of elementary excitations in a Bose liquid is given by the Bose distribution formula (with zero chemical potential; cf.~the last footnote to \S{}1)
+\[n(\mathbf{p}) = [e^{\varepsilon(p)/T} - 1]^{-1}.\tag{22.2}\]
+With this distribution, and knowing the function $\varepsilon(p)$ for small $p$, we can calculate the thermodynamic quantities for the liquid at temperatures so close to absolute zero that practically all the elementary excitations present in the liquid have low energies, i.e.~are phonons. The corresponding formulae can be written down immediately by using the expressions for the thermodynamic quantities in a solid at low temperatures (see Part 1, \S{}64). The only difference is that, instead of the three possible directions of polarization of sound waves in a solid (one longitudinal and two transverse), in a liquid there is only one (longitudinal), and so all the expressions for the thermodynamic quantities are to be divided by 3. For example, the free energy of the liquid is
+\[F = F_0 - V \cdot \pi^2 T^4 / 90(\hbar u)^3,\tag{22.3}\]
+where $F_0$ is the free energy at absolute zero. The energy of the liquid is
+\[E = E_0 + V \cdot \pi^2 T^4 / 30(\hbar u)^3,\tag{22.4}\]
+and the specific heat
+\[C = V \cdot 2\pi^2 T^3 / 15(\hbar u)^3,\tag{22.5}\]
+proportional to the cube of the temperature.
+
+The phonon dispersion relation (22.1) is valid only if the wavelength $\hbar/p$ of the quasi-particle is large compared with the interatomic distances. As the momentum increases, the curve of $\varepsilon(p)$ of course deviates from the linear form; its subsequent form depends on the particular law of interaction of the liquid molecules, and therefore cannot be determined in a general form.
+
+In liquid helium, the dispersion relation of the elementary excitations has the form shown in Fig.~2: after an initial linear increase, the function $\varepsilon(p)$ reaches a maximum, then decreases and passes through a minimum at a certain momentum value $p_0$.\fn{This form of the spectrum was first suggested by L. D. Landau (1947) from an analysis of experimental results regarding the thermodynamic quantities for liquid helium; it was later confirmed by neutron scattering experiments.
+A qualitative theory of such spectra was given by R.P. Feynman (1954); see the footnote following (87.5).} In thermal equilibrium, the majority of the elementary excitations in the liquid have energies near the minima of $\varepsilon(p)$, i.e.~in the region of small $\varepsilon$ (near $\varepsilon = 0$) and in the region of $\varepsilon(p_0)$. These regions are therefore particularly important. Near $p = p_0$, the function $\varepsilon(p)$ may be expanded in powers of $p - p_0$. There is no linear term, and we have as far as the second-order terms
+\[\varepsilon = \Delta + (p - p_0)^2 / 2m^*,\tag{22.6}\]
+% Source PDF 97
+\origpage{87}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig002}
+  \caption{}\label{fig:2}
+\end{figure}
+where $\Delta = \varepsilon(p_0)$ and $m^*$ are constants. Quasi-particles of this type are called \emph{rotons}. It must be emphasized, however, that both phonons and rotons are quasi-particles corresponding only to different parts of the same curve, and there is a continuous transition from one to the other.
+
+The empirical values of the energy spectrum parameters for liquid helium (extrapolated to zero pressure and density $\rho = 0.145 \text{ g/cm}^3$) are\fn{The chemical potential of liquid helium at $T = 0$ is $\mu = -7.16^\circ\text{K}$.}
+\[\left. \begin{aligned} u &= 2.4 \times 10^4 \text{ cm/sec}, & \Delta &= 8.7^\circ\text{K}, \\ p_0/\hbar &= 1.9 \times 10^8 \text{ cm}^{-1}, & m^* &= 0.16m \text{ (He}^4\text{)}. \end{aligned} \right\}\tag{22.7}\]
+Since the roton energy always includes the quantity $\Delta$, which is large compared with $T$ at temperatures sufficiently low for a ``roton gas'' to be considered, this gas may be described by the Boltzmann distribution instead of the Bose distribution. Accordingly, to calculate the roton part of the thermodynamic quantities for liquid helium we start from the formula for the free energy of a Boltzmann gas:
+\[F = -NT \log \frac{eV}{N} \int e^{-\varepsilon/T} \dd \tau, \quad \dd \tau = \dd^3p/(2\pi\hbar)^3;\]
+see Part 1, \S{}41. In this formula, $N$ is to be taken as the number of rotons in the liquid, which is itself determined by the condition of thermodynamic equilibrium, i.e.~by the condition of minimum free energy. Equating $\partial F / \partial N$ to zero, we find for the number of rotons
+\[N_r = V \int e^{-\varepsilon/T} \dd \tau,\tag{22.8}\]
+% Source PDF 98
+\origpage{88}%
+which of course corresponds to the Boltzmann distribution with zero chemical potential. The corresponding value of the free energy is
+\[F_r = -VT \int e^{-\varepsilon/T} \dd t.\]
+The expression (22.6) is to be substituted in these formulae. Since $p_0^2 \gg m^*T$, in integrating with respect to $p$ we can take the factor $p^2$ outside the integral and replace it with sufficient accuracy by $p_0^2$. In integrating the exponential we can extend the range of integration from $-\infty$ to $\infty$. The result is
+\[N_r = \frac{2(m^*T)^{1/2} p_0^2 V}{(2\pi)^{3/2} \hbar^3} e^{-d/T}, \quad F_r = -TN_r.\tag{22.9}\]
+Hence the roton contributions to the entropy and the specific heat are
+\[S_r = N_r \left( \frac{3}{2} + \frac{d}{T} \right), \quad C_r = N_r \left( \frac{3}{4} + \frac{d}{T} + \frac{\dd^2}{T^2} \right).\tag{22.10}\]
+We see that the temperature dependence of the roton part of the thermodynamic quantities is essentially exponential. At sufficiently low temperatures (below about 0.8\textdegree{}K for liquid helium), the roton part is therefore less than the phonon part, while at high temperatures the position is reversed and the roton contribution is greater than that of the phonons.
+
+\section{Superfluidity}
+
+A quantum liquid with an energy spectrum of the type described above possesses a remarkable property known as \emph{superfluidity}: the property of flowing through narrow capillaries or slits without exhibiting viscosity. Let us first consider a liquid at absolute zero, at which temperature the liquid is in its ground state.
+
+Let us consider a liquid flowing along a capillary at a constant velocity $v$. Because of the friction against the walls of the tube and the friction within the liquid itself, the presence of viscosity would have the effect that the kinetic energy of the liquid would be dissipated and the flow would gradually become slower.
+
+It will be more convenient to discuss the flow in a coordinate system moving with the liquid. In such a system the liquid helium is at rest, and the walls of the capillary move with velocity $-v$. When viscosity is present, the liquid at rest must also begin to move. It is physically evident that the entrainment of the liquid by the walls of the tube cannot initiate movement of the liquid as a whole. The motion must arise from a gradual excitation of internal motions, that is, from the appearance of elementary excitations in the liquid.
+
+Let us suppose that a single elementary excitation appears in the liquid, with momentum $\mathbf{p}$ and energy $\varepsilon(p)$. Then the energy $E_0$ of the liquid (in the coordinate system in which it was originally at rest) is equal to the energy $\varepsilon$ of the
+% Source PDF 99
+\origpage{89}%
+excitation, and its momentum $\mathbf{P}_0$ is equal to $\mathbf{p}$. Let us now return to the coordinate system in which the capillary is at rest. According to the familiar formulae of mechanics for the transformation of energy and momentum, we obtain for the energy $E$ and momentum $\mathbf{P}$ of the liquid in this system
+\[E = E_0 + \mathbf{P}_0 \cdot \mathbf{v} + \frac{1}{2} M v^2, \quad \mathbf{P} = [\mathbf{P}_0 + M\mathbf{v}],\tag{23.1}\]
+where $M$ is the mass of the liquid. Substituting $\varepsilon$ and $\mathbf{p}$ for $E_0$ and $\mathbf{P}_0$, we have
+\[E = \varepsilon + \mathbf{p} \cdot \mathbf{v} + \frac{1}{2} M v^2.\tag{23.2}\]
+The term $\frac{1}{2} M v^2$ is the original kinetic energy of the flowing liquid; the expression $\varepsilon + \mathbf{p} \cdot \mathbf{v}$ is the change in energy due to the appearance of the excitation. This change must be negative, since the energy of the moving liquid must decrease: $\varepsilon + \mathbf{p} \cdot \mathbf{v} < 0$.
+
+For a given value of $p$, the quantity on the left-hand side of this inequality is a minimum when $\mathbf{p}$ and $\mathbf{v}$ are antiparallel; thus we must always have $\varepsilon - pv < 0$, or
+\[v > \varepsilon/p.\tag{23.3}\]
+This inequality must be satisfied for at least some values of the momentum $p$ of the elementary excitation. Hence the final condition for the occurrence of excitations to be possible in the liquid as it moves along the capillary is obtained by finding the minimum of $\varepsilon/p$. Geometrically, the ratio $\varepsilon/p$ is the slope of the line drawn from the origin (in the $p\varepsilon$-plane) to some point on the curve of $\varepsilon(p)$. Its minimum value is clearly given by the point at which the line from the origin is a tangent to the curve. If this minimum is not zero, then, for velocities of flow below a certain value, excitations cannot appear in the liquid. This means that the flow will not become slower, i.e.~that the liquid exhibits the phenomenon of superfluidity.
+
+The condition just derived for the presence of superfluidity is essentially equivalent to the requirement that the curve of $\varepsilon(p)$ should not touch the axis of abscissae at the origin (ignoring the unlikely possibility that it touches this axis at some other point). Thus any spectrum in which sufficiently small excitations are phonons will lead to superfluidity.
+
+Let us now consider the same liquid at a temperature other than absolute zero (but close to it). In this case the liquid contains excitations, and is not in the ground state. The arguments given above remain valid, since they made no direct use of the fact that the liquid was originally in the ground state. The motion of the liquid relative to the walls of the tube when the above condition is satisfied still cannot cause any new elementary excitations to appear in it. It is, however, necessary to elucidate the effect of excitations already present in the liquid.
+
+To do this, let us imagine that the ``gas of quasi-particles'' moves as a whole with respect to the liquid, with a translational velocity $\mathbf{v}$. The distribution
+% Source PDF 100
+\origpage{90}%
+function for the gas moving as a whole is obtained from the distribution function $n(\varepsilon)$ for the gas at rest by replacing the energy $\varepsilon$ of a particle by $\varepsilon - \mathbf{p} \cdot \mathbf{v}$, where $\mathbf{p}$ is the momentum of the particle. For an ordinary gas this is a direct consequence of Galileo's relativity principle, and is proved by a simple change of coordinates, but in the present case such arguments cannot be applied directly, since the quasi-particle gas is moving not in a vacuum but ``through the liquid''. Nevertheless, the statement remains valid, as can be seen from the following argument.
+
+Let the gas of excitations be moving relative to the liquid with velocity $\mathbf{v}$. Let us take a coordinate system in which the gas is at rest as a whole, and the liquid is accordingly moving with velocity $-\mathbf{v}$ (system $K$). According to the transformation formula (23.1), the energy $E$ of the liquid in the system $K$ is related to the energy $E_0$ in a system $K_0$ where the liquid is at rest by
+\[E = E_0 - \mathbf{P}_0 \cdot \mathbf{v} + \frac{1}{2} M v^2.\]
+Let an elementary excitation of energy $\varepsilon(p)$ in $K_0$ arise in the liquid. Then the additional energy of the liquid in $K$ is $\varepsilon - \mathbf{p} \cdot \mathbf{v}$, and this proves the statement.\fn{For quasi-particles in a Bose liquid, $n(\varepsilon)$ is the distribution (22.2). It should be noted that the superfluidity condition $v < \varepsilon/p$ is precisely the condition for $n(\varepsilon - \mathbf{p} \cdot \mathbf{v})$ to be positive and finite for all energies.}
+
+Thus the total momentum of the quasi-particle gas per unit volume is
+\[\mathbf{P} = \int \mathbf{p} n(\varepsilon - \mathbf{p} \cdot \mathbf{v}) \dd \tau.\]
+Let us assume that the velocity $\mathbf{v}$ is small, and expand the integrand in powers of $\mathbf{p} \cdot \mathbf{v}$. The zero-order term gives zero on integration over the directions of the vector $\mathbf{p}$, leaving
+\[\mathbf{P} = - \int \mathbf{p}(\mathbf{p} \cdot \mathbf{v}) \frac{\dd n(\varepsilon)}{\dd \varepsilon} \dd \tau,\]
+or, on averaging over the directions of $\mathbf{p}$,
+\[\mathbf{P} = \frac{1}{3} \mathbf{v} \int \left( -\frac{\dd n}{\dd \varepsilon} \right) p^2 \dd \tau.\tag{23.4}\]
+First of all, we see that the motion of the quasi-particle gas is accompanied by a transfer of mass: the effective mass per unit volume of the gas is determined by the proportionality coefficient between the momentum $\mathbf{P}$ and the velocity $\mathbf{v}$ in (23.4). On the other hand, in the flow of a liquid along a capillary (say) there is nothing to prevent the quasi-particles from colliding with the walls of the tube and exchanging momentum with them. In consequence the excitation gas will be slowed down, like any ordinary gas flowing along a capillary.
+
+Thus we have the following fundamental result. At non-zero temperatures, part of the mass of the liquid will behave as a normal viscous liquid which
+% Source PDF 101
+\origpage{91}%
+``sticks'' as it moves along the walls of the vessel; the remaining part of the mass will behave as a superfluid without viscosity. Here it is very important that there is no friction between these two parts of the mass of the liquid as they pass ``through one another'', that is, there is no transfer of momentum from one part to the other. For the existence of such motion of one part of the mass of the liquid relative to the other has been derived by considering the statistical equilibrium in a uniformly moving excitation gas. But if any relative motion can occur in a state of thermal equilibrium, it is not accompanied by friction.
+
+It should be emphasized that the treatment of the liquid as a ``mixture'' of normal and superfluid ``parts'' is simply a form of words convenient for the description of the phenomena in a quantum liquid. Like any description of quantum effects in classical terms, it is not entirely adequate. It does not at all mean that the liquid can actually be separated into two parts. In reality we should say that in a quantum Bose liquid there can exist simultaneously two motions, each of which has a corresponding ``effective mass'' such that the sum of these two masses is equal to the actual total mass of the liquid. One of these motions is ``normal'', i.e.~has the same properties as that of an ordinary viscous liquid; the other is ``superfluid''. The two motions occur without transfer of momentum from one to the other.
+
+Thus, in the hydrodynamic sense the density of a Bose liquid can be written as a sum $\rho = \rho_n + \rho_s$ of normal and superfluid parts, each corresponding to a hydrodynamic velocity $v_n$ or $v_s$. An important property of superfluid motion is that it is a potential flow:
+\[\nabla\times  v_s = 0.\tag{23.5}\]
+This property is the macroscopic expression of the fact that the elementary excitations with long wavelength (i. e. with small momentum) are sound quanta (phonons). Hence the macroscopic hydrodynamics of superfluid motion must not allow other than acoustic vibrations,\fn{The liquid is assumed infinite. When there is a free surface, surface capillary waves are also possible, and lead to a definite temperature dependence of the surface tension; see Problem 1.} as is ensured by the condition (23.5); the proof of this condition will be considered in \S{}26.\fn{A detailed account of the hydrodynamics of a superfluid is given in \emph{FM}, Chapter XVI.}
+
+When $T = 0$, the normal part of the density $\rho_n = 0$; the liquid can have only superfluid motion. For non-zero temperatures, $\rho_n$ is given by (23.4):
+\[\rho_n = \frac{1}{3} \int \left( -\frac{\dd n}{\dd \varepsilon} \right) p^2 \dd \tau.\tag{23.6}\]
+To calculate the phonon contribution to $\rho_n$, we put in (23.6) $\varepsilon = up$:
+\[(\rho_n)_{ph} = -\frac{1}{3u} \int_0^\infty \frac{\dd n}{\dd p} p^2 \frac{4\pi p^2 \dd p}{(2\pi\hbar)^3},\]
+% Source PDF 102
+\origpage{92}%
+and obtain, on integration by parts,
+\[(\rho_n)_{ph} = \frac{4}{3u} \int_0^\infty np \frac{4\pi p^2 \dd p}{(2\pi\hbar)^3} = \frac{4}{3u^2} \int \varepsilon n \dd \tau.\]
+The remaining integral here is just the energy of the phonon gas per unit volume; taking this from (22.4), we have finally
+\[\begin{aligned} (\rho_n)_{ph} &= 4E_{ph}/3u^2V \\ &= 2\pi^2 T^4/45\hbar^3 u^5. \end{aligned}\tag{23.7}\]
+To calculate the roton contribution to $\rho_n$ we note that, since rotons can be described by a Boltzmann distribution, for them $\dd n/\dd \varepsilon = -n/T$, and from (23.6)
+\[(\rho_n)_r = \frac{1}{3T} \int p^2 n \dd \tau = \frac{\bar{p}^2}{3T} \frac{N_r}{V}.\]
+Since $\bar{p}^2 = p_0^2$ with sufficient accuracy, we find, taking $N_r$ from (22.9),
+\[(\rho_n)_r = \frac{p_0^2 N_r}{3TV} = \frac{2(m^*)^{1/2} p_0^4}{3(2\pi)^{3/2} T^{1/2} \hbar^3} e^{-d/T}.\tag{23.8}\]
+At very low temperatures, the phonon contribution to $\rho_n$ is large compared with the roton contribution. They become comparable at about 0.6\textdegree{}K, and at higher temperatures the roton contribution predominates.
+
+As the temperature increases, an increasing fraction of the mass of the liquid becomes normal. At the point where $\rho_n = \rho$, the property of superfluidity disappears entirely. This is called the \emph{$\lambda$-point} of the liquid, and is a phase transition point of the second kind.\fn{Liquid helium is called \emph{helium II} at temperatures below this point. The $\lambda$-points form a curve in the phase diagram in the \emph{PT}-plane. This curve intersects the liquid-vapour equilibrium curve at 2.19\textdegree{}K.} The quantitative formulae (23.7) and (23.8) are, of course, inapplicable near the $\lambda$-point, where the quasi-particle concentration becomes large, so that even the concept of quasi-particles is largely meaningless.
+
+We may also consider the behaviour of the atoms of substances dissolved in liquid helium; the concentration of the impurity is assumed to be so small that its atoms may be regarded as not interacting with one another (L. D. Landau and I. Ya. Pomeranchuk 1948).
+
+The presence of an extraneous atom in the liquid gives rise to a new branch of the energy spectrum corresponding to the motion of this atom through the liquid; of course, owing to the strong interaction of the impurity atom with the atoms of the liquid, this motion is really a collective effect in which the liquid atoms also take part. A resultant conserved momentum $\mathbf{p}$ may be ascribed to this motion. Thus quasi-particles of a new type appear in the liquid,
+% Source PDF 103
+\origpage{93}%
+whose number is equal to the number of impurity atoms, and whose energy $\varepsilon_{\text{imp}}(p)$ is a definite function of the momentum. In thermal equilibrium, the energy of these quasi-particles is concentrated near the lowest minimum of the function $\varepsilon_{\text{imp}}(p)$. In practice, we are concerned with the $\text{He}^3$ isotope impurity, and empirical results show that this minimum is at $p = 0$; near that point, the quasi-particle energy is
+\[\varepsilon_{\text{imp}}(p) = p^2/2m_{\text{imp}}^*,\tag{23.9}\]
+with the effective mass $m_{\text{imp}}^*$ equal to 2.8 times the mass of the $\text{He}^3$ atom.
+
+Impurity quasi-particles interact with phonons and rotons when they collide with these, and therefore belong to the normal part of the liquid. Because of their low concentration, their thermal distribution is of the Boltzmann type, and their contribution to $\rho_n$, determined from (23.6), is
+\[(\rho_n)_{\text{imp}} = \frac{N_{\text{imp}}}{V} \frac{\bar{p}^2}{3T} = \frac{N_{\text{imp}}}{V} m_{\text{imp}}^*,\tag{23.10}\]
+where $N_{\text{imp}}/V$ is the number of impurity atoms per unit volume.
+
+\problems
+
+\problem Find the limiting temperature dependence of the surface tension coefficient $\alpha$ of liquid helium near absolute zero (K. R. Atkins 1953).
+
+\solution The coefficient $\alpha$ is the free energy per unit area of the liquid surface; see Part 1, (154.6). It is calculated from Part 1, (64.1), in which the frequencies $\omega_\alpha$ now relate to surface vibrations. In the two-dimensional case, the change from summation to integration (over the wave vectors of the vibrations) is effected by including a factor $\dd^2k/(2\pi)^2$ or $2\pi k \dd k/(2\pi)^2$. Integration by parts gives
+\[\begin{aligned} \alpha &= \alpha_0 + T \int \log(1 - e^{-\hbar\omega/T}) k \dd k/2\pi \\ &= \alpha_0 - \frac{\hbar}{4\pi} \int \frac{k^2 \dd \omega}{e^{\hbar\omega/T} - 1}, \end{aligned}\]
+where $\alpha_0$ is the surface tension at $T = 0$. At sufficiently low temperatures, only vibrations with low frequencies (i.e.~long wavelengths) are important. Such vibrations are hydrodynamic capillary waves, for which $\omega^2 = \alpha k^3/\rho \approx \alpha_0 k^3/\rho$ (where $\rho$ is the density of the liquid). Hence
+\[\alpha = \alpha_0 - \frac{\hbar}{4\pi} \left( \frac{\rho}{\alpha_0} \right)^{2/3} \int_0^\infty \frac{\omega^{4/3} \dd \omega}{e^{\hbar\omega/T} - 1};\]
+since the integral converges rapidly, the upper limit may be replaced by infinity. The calculation of the integral (see the note in Part 1, \S{}58) gives
+\[\begin{aligned} \alpha &= \alpha_0 - \frac{T^{7/3} \rho^{2/3}}{4\pi \hbar^{4/3} \alpha_0^{2/3}} \Gamma(7/3) \zeta(7/3) \\ &= \alpha_0 - 0.13 T^{7/3} \rho^{2/3} / \hbar^{4/3} \alpha_0^{2/3}. \end{aligned}\]
+This applies to liquid $\text{He}^4$ at temperatures so low that the whole mass of the liquid may be regarded as superfluid.\fn{In a Fermi liquid (liquid $\text{He}^3$) capillary waves of the type considered (like volume waves of ordinary sound) do not exist, since the viscosity increases without limit as $T \rightarrow 0$.}
+
+% Source PDF 104
+\origpage{94}%
+\problem Find the dispersion relation $\varepsilon_{\text{imp}}(\mathbf{p})$ for impurity particles in a moving superfluid if its form $\varepsilon_{\text{imp}}^{(0)}(p)$ in a liquid at rest is known (J. Bardeen, G. Baym and D. Pines 1967).
+
+\solution After the addition to the liquid at rest ($T = 0$) of an impurity atom with mass $m$ and momentum $\mathbf{p}_0$, the energy and momentum of the liquid, in the coordinate system in which it was originally at rest, are $E_0 = \varepsilon_{\text{imp}}^{(0)}(p_0)$, $\mathbf{P}_0 = \mathbf{p}_0$. In coordinates such that the liquid is moving with velocity $\mathbf{v}$, we have from (23.1)
+\[E = \varepsilon_{\text{imp}}^{(0)}(p_0) + \mathbf{p}_0 \cdot \mathbf{v} + \frac{1}{2}(M+m)v^2, \quad \mathbf{P} = \mathbf{p}_0 + (M+m)\mathbf{v}.\]
+Hence we see that the changes of energy and momentum of the moving liquid when an impurity atom is added to it are
+\[\varepsilon_{\text{imp}} = \varepsilon_{\text{imp}}^{(0)}(p_0) + \mathbf{p}_0 \cdot \mathbf{v} + \frac{1}{2}mv^2, \quad \mathbf{p} = \mathbf{p}_0 + m\mathbf{v}.\]
+Expressing $\varepsilon_{\text{imp}}$ in terms of $\mathbf{p}$, we find
+\[\varepsilon_{\text{imp}}(\mathbf{p}) = \varepsilon_{\text{imp}}^{(0)}(\mathbf{p} - m\mathbf{v}) + \mathbf{p} \cdot \mathbf{v} - \frac{1}{2}mv^2.\]
+For small $\mathbf{v}$, as far as the first-order terms, with a spectrum $\varepsilon_{\text{imp}}^{(0)}(p)$ of the form (23.9), we have
+\[\varepsilon_{\text{imp}}(\mathbf{p}) = \frac{p^2}{2m_{\text{imp}}^*} + \mathbf{v} \cdot \mathbf{p} \left( 1 - \frac{m}{m_{\text{imp}}^*} \right).\]
+\section{Phonons in a liquid}
+
+When we go from the classical picture of sound waves to the quantum concept of phonons, the hydrodynamic quantities (density, velocity of the liquid, etc.) are replaced by operators that can be expressed in terms of the phonon annihilation and creation operators $\hat{c}_k$, $\hat{c}_k^+$. We shall derive such expressions.
+
+First, we recall that, in the classical description of a sound wave, the density of the liquid undergoes small oscillations whose frequencies and wave vectors are related by $\omega = uk$. The velocity $\mathbf{v}$ of the liquid is a quantity of the same order of smallness as the variable part $\rho' = \rho - \rho_0$ of the density (where $\rho_0$ is the equilibrium value of the density). The motion of the liquid in the wave is a potential flow, i.e.~it can be described by a scalar velocity potential $\phi$ which determines the velocity according to
+\[\mathbf{v} = \nabla\phi.\tag{24.1}\]
+The velocity and the density are related by the equation of continuity $\partial\rho'/\partial t = -\nabla\cdot (\rho\mathbf{v}) \approx -\rho_0 \nabla\cdot \mathbf{v}$, or
+\[\partial\rho'/\partial t = -\rho_0 \Delta\phi.\tag{24.2}\]
+The energy of the liquid in the sound wave is given by the integral
+\[E = \int \left( \frac{1}{2} \rho_0 \mathbf{v}^2 + u^2 \rho^{\prime 2} / 2\rho_0 \right) \dd^3x.\tag{24.3}\]
+The first term in the integrand is the kinetic energy density, and the second the internal energy density, of the liquid; both are quadratic in the small quantities $\mathbf{v}$ and $\rho'$.
+
+% Source PDF 105
+\origpage{95}%
+The subsequent quantization procedure could be carried out in an exactly similar way to that for phonons in solid crystals (see Part 1, \S{}72). We shall take a somewhat different route, however, which illustrates some instructive points of methodology. Let us first consider the liquid density and velocity operators expressed in terms of microscopic variables, the coordinates of the particles.
+
+In the classical theory, the density $\rho$ and the mass flow density $\mathbf{j}$ of the liquid can be written as sums
+\[\rho(\mathbf{r}) = \sum_a m_a \delta(\mathbf{r}_a - \mathbf{r}), \quad \mathbf{j}(\mathbf{r}) = \sum_a \mathbf{p}_a \delta(\mathbf{r}_a - \mathbf{r}),\]
+taken over all the particles, where $\mathbf{r}_a$ and $\mathbf{p}_a$ are the position vectors and momenta of the particles. The integrals of these functions over any volume give the total mass and total momentum of the liquid in that volume. When we go to quantum theory, these functions are replaced by the corresponding operators. The density operator has the same form:
+\[\hat{\rho}(\mathbf{r}) = \sum_a m_a \delta(\mathbf{r}_a - \mathbf{r});\tag{24.4}\]
+the current density operator is
+\[\hat{\mathbf{j}}(\mathbf{r}) = \frac{1}{2} \sum_a \{ \hat{\mathbf{p}}_a \delta(\mathbf{r}_a - \mathbf{r}) + \delta(\mathbf{r}_a - \mathbf{r}) \hat{\mathbf{p}}_a \},\tag{24.5}\]
+where $\hat{\mathbf{p}}_a = -\ii \hbar \nabla_a$ is the momentum operator of the particle.\fn{For simplicity, let the system consist of only one particle. Averaging the operator $\hat{\rho}(\mathbf{r}) = m \delta(\mathbf{r}_1 - \mathbf{r})$ over the state with wave function $\psi(\mathbf{r}_1)$ gives $\int \psi^*(\mathbf{r}_1) \hat{\rho} \psi(\mathbf{r}_1) \dd^3 \mathbf{x}_1 = m |\psi(\mathbf{r})|^2$, as it should. Similarly, averaging the operator $\hat{\mathbf{j}}(\mathbf{r})$ gives the correct expression for the current density,
+$(\hbar/2i) \{ \psi^*(\mathbf{r}) \nabla \psi(\mathbf{r}) - \psi(\mathbf{r}) \nabla \psi^*(\mathbf{r}) \}.$}
+
+Let us find the commutation rule for the operators $\hat{\mathbf{j}}(\mathbf{r})$ and $\hat{\rho}(\mathbf{r}')$ taken at points $\mathbf{r}$ and $\mathbf{r}'$: for brevity, we may consider just one term in the sums (24.4) and (24.5), since the operators corresponding to different particles commute. In the expansion of the commutator, the operators of the form $\delta(\mathbf{r}_1 - \mathbf{r}) \nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}')$ are transformed as follows:
+\[\delta(\mathbf{r}_1 - \mathbf{r}) \nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}') = \delta(\mathbf{r}_1 - \mathbf{r}) (\nabla \delta(\mathbf{r} - \mathbf{r}')) + \delta(\mathbf{r}_1 - \mathbf{r}) \delta(\mathbf{r}_1 - \mathbf{r}') \nabla_1,\]
+where in the first term $(\nabla \delta(\mathbf{r} - \mathbf{r}'))$ denotes simply the gradient of the delta function; because of the presence of the factor $\delta(\mathbf{r}_1 - \mathbf{r})$, we can replace $(\nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}'))$ by $(\nabla \delta(\mathbf{r} - \mathbf{r}'))$ in that term. The result is
+\[\hat{\mathbf{j}}(\mathbf{r}) \hat{\rho}(\mathbf{r}') - \hat{\rho}(\mathbf{r}') \hat{\mathbf{j}}(\mathbf{r}) = -\ii \hbar \hat{\rho}(\nabla \delta(\mathbf{r} - \mathbf{r}')).\tag{24.6}\]
+Now, instead of $\hat{\mathbf{j}}$, we use the liquid velocity operator $\hat{\mathbf{v}}$, defined by
+\[\hat{\mathbf{j}} = \frac{1}{2} (\hat{\rho} \hat{\mathbf{v}} + \hat{\mathbf{v}} \hat{\rho}).\]
+
+% Source PDF 106
+\origpage{96}%
+The commutation rule for the operators $\hat{q}$ and $\hat{v}$ is determined by the requirement that the expression (24.6) is obtained for the commutator of $\hat{q}$ and $\hat{v}$. It is easily verified that for this to be so we must put
+\[\hat{v}(\mathbf{r}) \hat{q}(\mathbf{r}') - \hat{q}(\mathbf{r}') \hat{v}(\mathbf{r}) = -\ii \hbar(\nabla\delta(\mathbf{r} - \mathbf{r}')),\]
+using the obvious commutativity of the operators $\hat{q}(\mathbf{r})$ and $\hat{q}(\mathbf{r}')$. Lastly, putting $\hat{v}(\mathbf{r}) = \nabla\hat{\phi}(\mathbf{r})$, we find the commutation rule for the density and velocity potential operators:
+\[\hat{\phi}(\mathbf{r}) \hat{q}'(\mathbf{r}') - \hat{q}'(\mathbf{r}') \hat{\phi}(\mathbf{r}) = -\ii \hbar\delta(\mathbf{r} - \mathbf{r}');\tag{24.7}\]
+here we must of course replace $\hat{q}$ by the operator $\hat{q}' = \hat{q} - \rho_0$ of the variable part of the density. The rule (24.7) is analogous to that for the particle coordinate and momentum operators; in this sense, $\rho'$ and $\phi$ here act as canonically conjugate generalized ``coordinates'' and ``momenta''.
+
+Having used the expressions (24.4) and (24.5) to establish the rule (24.7), we can now write the operators $\hat{\phi}$ and $\hat{q}'$ in the second-quantization representation (i.e.~express them in terms of the phonon annihilation and creation operators), with the requirement that they satisfy the rule (24.7). To do so, we write
+\[\hat{\phi}(\mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} (A_{\mathbf{k}}\hat{c}_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}} + A_{\mathbf{k}}^*\hat{c}_{\mathbf{k}}^+ \e^{-\ii \mathbf{k} \cdot \mathbf{r}})\]
+with coefficients $A_{\mathbf{k}}$ as yet undetermined; the summation is over all values of the wave vector that occur for a liquid with large but finite volume $V$.\fn{Unlike the $\psi$ operators of particles, the operator of the real quantity $\phi$ is Hermitian and contains both phonon creation and phonon annihilation operators. This property (like the corresponding property of the field operators in quantum electrodynamics) is due to the non-conservation of the number of ``particles'' in the phonon field.} The operators $\hat{c}_{\mathbf{k}}$ and $\hat{c}_{\mathbf{k}}^+$ satisfy the Bose commutation rules
+\[\hat{c}_{\mathbf{k}}\hat{c}_{\mathbf{k}'}^+ - \hat{c}_{\mathbf{k}'}^+\hat{c}_{\mathbf{k}} = \delta_{\mathbf{k}\mathbf{k}'}.\tag{24.8}\]
+For subsequent reference, the non-zero matrix elements of these operators are
+\[\langle n_{\mathbf{k}} - 1 | \hat{c}_{\mathbf{k}} | n_{\mathbf{k}} \rangle = \langle n_{\mathbf{k}} | \hat{c}_{\mathbf{k}}^+ | n_{\mathbf{k}} - 1 \rangle = \sqrt{n_{\mathbf{k}}},\tag{24.9}\]
+where $n_{\mathbf{k}}$ are the occupation numbers of the phonon states.
+
+We shall later need, however, not the Schrödinger operator $\hat{\phi}(\mathbf{r})$ but the Heisenberg operator $\hat{\phi}(t, \mathbf{r})$. This is obtained from $\hat{\phi}(\mathbf{r})$ by simply including the factors $\exp(\pm \ii \omega t)$ with frequencies $\omega = uk$ in each term of the sum
+\[\hat{\phi}(t, \mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} (A_{\mathbf{k}}\hat{c}_{\mathbf{k}} \e^{\ii (\mathbf{k} \cdot \mathbf{r} - kut)} + A_{\mathbf{k}}^*\hat{c}_{\mathbf{k}}^+ \e^{-\ii (\mathbf{k} \cdot \mathbf{r} - kut)});\]
+% Source PDF 107
+\origpage{97}%
+cf.~the relevant comment for the $\psi$ operators at the beginning of \S{}9. The density operator $\hat{\rho}'(t, \mathbf{r})$ must be related to $\hat{\phi}(t, \mathbf{r})$ by (24.2), and is therefore given by a similar sum with factors $iA_{\mathbf{k}}\rho_0k/u$ in place of $A_{\mathbf{k}}$. The factors $A_{\mathbf{k}}$ must then be determined so as to satisfy the commutation rule (24.7). This gives the following final expressions:
+\[\begin{aligned}\hat{\phi}(t, \mathbf{r}) &= \sum_{\mathbf{k}} \left( \frac{\hbar u}{2V\rho_0k} \right)^{1/2} \left( \hat{c}_{\mathbf{k}} \e^{\ii (\mathbf{k} \cdot \mathbf{r} - ukt)} + \hat{c}_{\mathbf{k}}^+ \e^{-\ii (\mathbf{k} \cdot \mathbf{r} - ukt)} \right), \\ \hat{\rho}'(t, \mathbf{r}) &= \sum_{\mathbf{k}} \ii  \left( \frac{\rho_0\hbar k}{2Vu} \right)^{1/2} \left( \hat{c}_{\mathbf{k}} \e^{\ii (\mathbf{k} \cdot \mathbf{r} - ukt)} - \hat{c}_{\mathbf{k}}^+ \e^{-\ii (\mathbf{k} \cdot \mathbf{r} - ukt)} \right).\end{aligned}\tag{24.10}\]
+For, on substituting these expressions on the left of (24.7) and using (24.8), we obtain the required delta function:
+\[\begin{aligned}&-\ii \hbar \frac{1}{V} \sum_{\mathbf{k}} (\hat{c}_{\mathbf{k}}\hat{c}_{\mathbf{k}}^+ - \hat{c}_{\mathbf{k}}^+\hat{c}_{\mathbf{k}}) \e^{\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})} \\ &= -\frac{\ii \hbar}{V} \sum_{\mathbf{k}} \e^{\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})} \rightarrow -\frac{\ii \hbar}{V} \int \e^{\ii \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})} \frac{V \dd^3k}{(2\pi)^3} = -\ii \hbar\delta(\mathbf{r} - \mathbf{r}^{\prime}).\end{aligned}\]
+It is also easy to see that the Hamiltonian of the liquid, obtained by substituting $\hat{\mathbf{v}} = \nabla\hat{\phi}$ and $\hat{\rho}'$ in place of $\mathbf{v}$ and $\rho'$ in the integral (24.3), has the form
+\[\hat{H} = \sum_{\mathbf{k}} u\hbar k (\hat{c}_{\mathbf{k}}^+ \hat{c}_{\mathbf{k}} + \frac{1}{2}),\]
+as it should; its eigenvalues are $\sum u\hbar k (n_{\mathbf{k}} + \frac{1}{2})$, in accordance with the concept of phonons having energies $\varepsilon = u\hbar k$.
+
+The expression (24.3) for the energy of a liquid in a sound wave consists of the first (after the zero-order) terms in an expansion of the exact expression
+\[E = \int [\frac{1}{2} \rho \mathbf{v}^2 + \rho e(\rho)] \dd^3x,\]
+where $e(\rho)$ is the internal energy of the liquid per unit mass. This integral, with $\mathbf{v}$ and $\rho$ replaced by the operators $\hat{\mathbf{v}} = \nabla\hat{\phi}$ and $\hat{\rho} = \rho_0 + \hat{\rho}'$ with $\hat{\phi}$ and $\hat{\rho}'$ from (24.10), acts as the exact Hamiltonian of the liquid:
+\[\hat{H} = \int [\frac{1}{2} \hat{\mathbf{v}} \cdot \rho \hat{\mathbf{v}} + \hat{\rho} e(\hat{\rho})] \dd^3x;\tag{24.11}\]
+the kinetic energy operator is written in the symmetrized form $\frac{1}{2} \hat{\mathbf{v}} \cdot \rho \hat{\mathbf{v}}$, so as to be Hermitian. Here it is important that $\rho$ and $\phi$ are canonically conjugate ``generalized coordinates and momenta'' in terms of which the Hamiltonian must be expressed. This is seen from the fact that the commutation rule (24.7) satisfied by the operators (24.10) is exact; the smallness of the oscillations is nowhere used in deriving it.
+
+The terms of higher (third, etc.) degree in the expansion of this Hamiltonian represent the anharmonicity of the sound vibrations, or in terms of the phonon picture describe the interaction of phonons. They have non-zero
+% Source PDF 108
+\origpage{98}%
+matrix elements for transitions with simultaneous change of several phonon occupation numbers, and thus act as a perturbation causing various phonon scattering and decay processes. The matrix elements of the operators $\hat{c}_k$ and $\hat{c}_k^+$ have, of course, the previous form (24.9), since (as always in perturbation theory) the representation used is one in which the unperturbed Hamiltonian is diagonal. The terms of the third and fourth orders are
+\[\hat{H}^{(3)} = \int \left[ \frac{1}{2} \hat{v} \cdot \hat{q}' \hat{v} + \left( \frac{\dd }{\dd \rho_0} \frac{u^2}{\rho_0} \right) \frac{\hat{q}^{\prime 3}}{6} \right] \dd^3x,\tag{24.12}\]
+\[\hat{H}^{(4)} = \frac{1}{24} \left( \frac{\dd^2}{\dd \rho_0^2} \frac{u^2}{\rho_0} \right) \int \hat{q}^{\prime 4} \dd^3x.\tag{24.13}\]
+\section{A degenerate almost ideal Bose gas}
+
+The fundamental properties of the Bose-type energy spectrum are clear from the model of a slightly non-ideal Bose gas at almost zero temperature. This model will be considered in the present section in the same way as in \S{}6 for a Fermi gas.\fn{The method given below is due to N. N. Bogolyubov (1947). His application of it to the Bose gas was the first consistent microscopic derivation of the energy spectrum of ``quantum liquids''.} The whole of the discussion in \S{}6 relating to the general characteristics of models of a degenerate almost ideal gas applies here also. In particular, the condition of being only slightly non-ideal (the gaseousness parameter $a(N/V)^{1/3} \ll 1$, where $a$ is the scattering length) can again be put in the form of the condition (6.1) that the particle momentum be small: $pa/\hbar \ll 1$.\fn{We shall see below that, in a degenerate Bose gas, the majority of the particles (outside the ``condensate'') have momenta $p \sim \hbar\sqrt{aN/V}$, for which this inequality is indeed satisfied.}
+
+The Hamiltonian of the system of bosons (assumed spinless) interacting in pairs differs from (6.6) only by the absence of the spin suffixes:
+\[\hat{H} = \sum \frac{p^2}{2m} \hat{a}_p^+ \hat{a}_p + \frac{1}{2} \sum \langle \mathbf{p}'_1 \mathbf{p}'_2 | U | \mathbf{p}_1 \mathbf{p}_2 \rangle \hat{a}_{p_1}^+ \hat{a}_{p_2}^+ \hat{a}_{p_3} \hat{a}_{p_4},\tag{25.1}\]
+with summation over all the momenta appearing as suffixes. The particle annihilation and creation operators now obey the commutation rules
+\[\hat{a}_p \hat{a}_p^+ - \hat{a}_p^+ \hat{a}_p = 1.\]
+As in \S{}6, we again make the assumption that the momenta are small, and replace all the matrix elements in (25.1) by their values for zero momenta; then
+\[\hat{H} = \sum \frac{p^2}{2m} \hat{a}_p^+ \hat{a}_p + \frac{U_0}{2V} \sum \hat{a}_{p_1}^+ \hat{a}_{p_2}^+ \hat{a}_{p_3} \hat{a}_{p_4}.\tag{25.2}\]
+% Source PDF 109
+\origpage{99}%
+The starting-point for the application of perturbation theory to this Hamiltonian is the following remark. In the ground state of an ideal Bose gas, all particles are in the \emph{condensate}, i.e.~the state of zero energy; the occupation numbers $N_{p=0} \equiv N_0 = N$, $N_p = 0$ for $p \neq 0$ (see Part 1, \S{}62). In an almost ideal gas, in the ground state and in weakly excited states, the numbers $N_p$ are not zero, but they are very small in comparison with the macroscopically large number $N_0$. The fact that the quantity $\hat{a}_0^+ \hat{a}_0 = N_0 \approx N$ is very large in comparison with unity means that the expression
+\[\hat{a}_0 \hat{a}_0^+ - \hat{a}_0^+ \hat{a}_0 = 1\]
+is small compared with $\hat{a}_0$ and $\hat{a}_0^+$ themselves, which may therefore be regarded as ordinary numbers (equal to $\sqrt{N_0}$), their non-commutativity being neglected.
+
+The application of perturbation theory now signifies formally the expansion of the fourfold sum in (25.2) in powers of the small quantities $\hat{a}_p$, $\hat{a}_p^+$ ($p \neq 0$). The zero-order term in the expansion is
+\[\hat{a}_0^+ \hat{a}_0^+ \hat{a}_0 \hat{a}_0 = a_0^4.\tag{25.3}\]
+The first-order terms are zero (since they cannot satisfy the law of conservation of momentum). The second-order terms are
+\[a_0^2 \sum_{p \neq 0} (\hat{a}_p \hat{a}_{-p} + \hat{a}_p^+ \hat{a}_{-p}^+ 4\hat{a}_p^+ \hat{a}_p).\tag{25.4}\]
+Taking only the second-order terms, we can replace $a_0^2 = N_0$ in (25.4) by the total number of particles $N$. In (25.3), the more accurate relation
+\[a_0^2 + \sum_{p \neq 0} \hat{a}_p^+ \hat{a}_p = N\]
+must be used. The sum of (25.3) and (25.4) is then
+\[N^2 + N \sum_{p \neq 0} (\hat{a}_p \hat{a}_{-p} + \hat{a}_p^+ \hat{a}_{-p}^+ 2\hat{a}_p^+ \hat{a}_p),\]
+and on substitution in (25.2) we get the following expression for the Hamiltonian:
+\[\hat{H} = \frac{N^2}{2V} U_0 + \sum_{p} \frac{p^2}{2m} \hat{a}_p^+ \hat{a}_p + \frac{N}{2V} U_0 \sum_{p \neq 0} (\hat{a}_p \hat{a}_{-p} + \hat{a}_p^+ \hat{a}_{-p}^+ 2\hat{a}_p^+ \hat{a}_p).\tag{25.5}\]
+The first term in this expression gives, in the first approximation, the energy $E_0$ of the ground state of the gas, and its derivative with respect to $N$ the chemical potential $\mu$ at $T = 0$:
+\[E_0 = N^2 U_0 / 2V, \quad \mu = N U_0 / V.\tag{25.6}\]
+The remaining terms in (25.5) give the correction to $E_0$ and the spectrum of weakly excited states of the gas.
+
+% Source PDF 110
+\origpage{100}%
+The integral $U_0$ in (25.5) has still to be expressed in terms of a real physical quantity, the scattering length $a$. In the second-order terms, this can be done directly from the formula (6.2): $U_0 = 4\pi\hbar^2 a/m$. In the first term, however, the more exact formula (6.5) is needed, which takes account of the second Born approximation in the scattering amplitude. Here we are considering the collision of two particles in the condensate, and accordingly in the sum in (6.5) we must put $\mathbf{p}_1 = \mathbf{p}_2 = 0$, $\mathbf{p}'_1 = -\mathbf{p}'_2 \equiv \mathbf{p}$, so that
+\[U_0 = \frac{4\pi\hbar^2 a}{m} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right).\]
+Substitution in (25.5) gives for the Hamiltonian
+\[\begin{aligned} \hat{H} = & \frac{2\pi\hbar^2 a}{m} \frac{N^2}{V} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right) \\ & + \frac{2\pi\hbar^2 a}{m} \frac{N}{V} \sum_{\mathbf{p} \neq 0} (\hat{a}_{\mathbf{p}} \hat{a}_{-\mathbf{p}} + \hat{a}_{\mathbf{p}}^+ \hat{a}_{-\mathbf{p}}^+ 2\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}) + \sum_{\mathbf{p}} \frac{p^2}{2m} \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}. \end{aligned}\tag{25.7}\]
+To determine the energy levels, we must bring the Hamiltonian to diagonal form; this is done by a suitable linear transformation of the operators $\hat{a}_{\mathbf{p}}$, $\hat{a}_{\mathbf{p}}^+$. With new operators $\hat{b}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+$ defined by
+\[\hat{a}_{\mathbf{p}} = u_{\mathbf{p}} \hat{b}_{\mathbf{p}} + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+, \quad \hat{a}_{\mathbf{p}}^+ = u_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+ v_{\mathbf{p}} \hat{b}_{-\mathbf{p}},\]
+and the requirement that they satisfy the same commutation relations
+\[\hat{b}_{\mathbf{p}} \hat{b}_{-\mathbf{p}} - \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}} = 0, \quad \hat{b}_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+ - \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}} = \delta_{\mathbf{p}\mathbf{p}}.\]
+as the $\hat{a}_{\mathbf{p}}$ and $\hat{a}_{\mathbf{p}}^+$ (it is easily seen that for this, we must have $u_{\mathbf{p}}^2 - v_{\mathbf{p}}^2 = 1$), we can write the linear transformation as
+\[\hat{a}_{\mathbf{p}} = \frac{\hat{b}_{\mathbf{p}} + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+}{\sqrt{(1 - L_{\mathbf{p}}^2)}}, \quad \hat{a}_{\mathbf{p}}^+ = \frac{\hat{b}_{\mathbf{p}}^+ L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}}{\sqrt{(1 - L_{\mathbf{p}}^2)}}.\tag{25.8}\]
+The quantity $L_{\mathbf{p}}$ is to be defined so as to eliminate from the Hamiltonian the non-diagonal terms $\hat{b}_{\mathbf{p}} \hat{b}_{-\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+ \hat{b}_{-\mathbf{p}}^+$. A simple calculation gives
+\[L_{\mathbf{p}} = \frac{1}{mu^2} \left\{ \varepsilon(p) - \frac{p^2}{2m} - mu^2 \right\},\tag{25.9}\]
+with the notation
+\[\varepsilon(p) = [u^2 p^2 + (p^2/2m)^2]^{1/2},\tag{25.10}\]
+\[u = (4\pi\hbar^2 a N/m^2 V)^{1/2}.\tag{25.11}\]
+The Hamiltonian is then
+\[\hat{H} = E_0 + \sum_{\mathbf{p} \neq 0} \varepsilon(p) \hat{b}_{\mathbf{p}}^+ \hat{b}_{\mathbf{p}},\tag{25.12}\]
+% Source PDF 111
+\origpage{101}%
+where
+\[E_0 = \frac{1}{2} N m u^2 + \frac{1}{2} \sum_p \left\{ \varepsilon(p) - \frac{p^2}{2m} - m u^2 + \frac{m^3 u^4}{p^2} \right\}.\tag{25.13}\]
+The form of the Hamiltonian (25.12) and the Bose commutation relations for the operators $b_p$, $b_p^+$ enable us to conclude that $b_p^+$ and $b_p$ are creation and annihilation operators for quasi-particles with energy $\varepsilon(p)$ which obey Bose statistics. The eigenvalues of the diagonal operator $b_p^+ b_p$ represent the numbers $n_p$ of quasi-particles with momentum $p$, and formula (25.10) gives the dependence of their energy on the momentum. (The quasi-particle occupation numbers are again denoted by $n_p$ to avoid confusion with the actual gas particle occupation numbers $N_p$.) This completely determines the energy spectrum of weakly excited states of the gas in question.
+
+The quantity $E_0$ is the energy of the ground state of the gas. Replacing the summation over the discrete values of $p$ (in the volume $V$) by integration over $V \dd^3p/(2\pi\hbar)^3$ and completing the calculations, we get the expression
+\[E_0 = \frac{2\pi\hbar^2 a N^2}{mV} \left[ 1 + \frac{128}{15} \sqrt{\frac{a^3 N}{\pi V}} \right]\tag{25.14}\]
+(T. D. Lee and C. N. Yang 1957). The chemical potential of the gas (at $T = 0$) is correspondingly
+\[\mu = \frac{\partial E_0}{\partial N} = \frac{4\pi\hbar^2 a N}{mV} \left[ 1 + \frac{32}{3} \sqrt{\frac{a^3 N}{\pi V}} \right].\tag{25.15}\]
+These formulae give the first two terms in an expansion in powers of $(a^3 N/V)^{1/2}$. Even the next term, however, could not be obtained by the above method. It must contain the volume as $V^{-2}$, and a quantity of that order depends on triple collisions as well as on pair collisions.
+
+For large momenta ($p \gg mu$) the quasi-particle energy (25.10) tends to $p^2/2m$, i.e.~to the kinetic energy of an individual gas particle.
+
+For small momenta ($p \ll mu$) we have $\varepsilon \approx up$. It is easy to see that the coefficient $u$ is the same as the velocity of sound in the gas, so that this expression corresponds to phonons in accordance with the general theorems in \S{}22. At $T = 0$, the free energy is equal to $E_0$; taking the leading term in the expansion of the latter, we find the pressure
+\[P = -\partial E/\partial V = 2\pi\hbar^2 a N^2/mV^2.\]
+The velocity of sound is $u = \sqrt{(\partial P/\partial \rho)}$, where $\rho = mN/V$ is the gas density; it is the same as (25.11).
+
+In the model of a Bose gas here considered, the scattering length $a$ must necessarily be positive (for a repulsive interaction between the particles). This is seen formally from the fact that imaginary terms would occur in the above formulae for the energy if $a < 0$. The thermodynamic significance of the
+% Source PDF 112
+\origpage{102}%
+condition $a > 0$ is that it is necessary to satisfy the inequality $(\partial P/\partial V)_T < 0$ in this model of a Bose gas.
+
+The statistical distribution of elementary excitations (the mean values $\bar{n}_p$ of their occupation numbers) at a non-zero temperature is given simply by the Bose distribution formula (22.2). The momentum distribution $\bar{N}_p$ of the actual gas particles can be calculated by averaging the operator $\hat{a}_p^+ \hat{a}_p$. Using (25.8) and the fact that the products $\hat{b}_{-p} \hat{b}_p$ and $\hat{b}_p^+ \hat{b}_{-p}^+$ have zero diagonal matrix elements, we get
+\[\bar{N}_p = [\bar{n}_p + L_p^2(\bar{n}_p + 1)]/(1 - L_p^2).\tag{25.16}\]
+This expression is, of course, valid only if $p \neq 0$. The number of particles with zero momentum is
+\[\bar{N}_0 = N - \sum_{p \neq 0} \bar{N}_p = N - \frac{V}{(2\pi\hbar)^3} \int \bar{N}_p \dd^3p.\tag{25.17}\]
+In particular, at absolute zero all the $n_p = 0$, and with (25.9) we obtain from (25.16) the distribution function in the form\fn{The maximum number of particles with a given momentum magnitude ($\sim p^2 N_p$) occurs for $p/\hbar \sim \sqrt{(aN/V)}$, where the change takes place from one limiting expression for $\varepsilon(p)$ to the other. This has already been mentioned in the second footnote to \S{}25.}
+\[N_p = \frac{m^2 u^4}{2\varepsilon(p)\{\varepsilon(p) + p^2/2m + mu^2\}};\tag{25.18}\]
+when $T = 0$, the mean values of $N_p$ are the same as the exact values, and the bar over the letter is therefore omitted. The non-idealness of the Bose gas naturally causes the presence of particles with non-zero momentum even at absolute zero; the integration in (25.17) with $N_p$ from (25.18) is elementary, and gives
+\[N_0 = N \left[ 1 - \frac{8}{3} \sqrt{\frac{Na^3}{\pi V}} \right].\tag{25.19}\]
+Lastly, a comment on the spectrum derived here. For small $p$, the derivative $\dd^2\varepsilon/\dd p^2 > 0$, i.e.~the curve of $\varepsilon(p)$ turns upwards from the initial tangent $\varepsilon = up$. In such a case (see \S{}34) there is an instability of the spectrum because of the possibility of spontaneous disintegration of the quasi-particles (phonons). The corresponding level width is, however, small (proportional to $p^5$ when $p$ is small) and does not affect the expressions derived in the approximations considered above.
+
+\section{The wave function of the condensate}
+
+As already mentioned in \S{}23, the appearance or disappearance of superfluidity in liquid helium takes place by a phase transition of the second kind. Such a transition always involves some qualitative change in the properties of
+% Source PDF 113
+\origpage{103}%
+the body. At the $\lambda$-point of liquid helium, this change may be described macroscopically as the appearance or disappearance of the superfluid component of the liquid. From the more profound microscopic viewpoint it is a matter of certain properties of the momentum distribution of the (actual) liquid particles: in a superfluid, a finite fraction of the particles (i.e.~a macroscopically large number of them) have exactly zero momentum; these particles form the \emph{Bose-Einstein condensate}, or simply the condensate, in momentum space. In an ideal Bose gas at $T = 0$, all its particles are in the condensate (see Part 1, \S{}62); in an almost ideal gas, almost all the particles are in the condensate. In the general case of a Bose liquid with strong interaction between the particles, the fraction of particles that are in the condensate at $T = 0$ is not close to unity.
+
+We shall show how the property of Bose-Einstein condensation is formulated in terms of $\psi$ operators. For an ideal Bose gas (a system of non-interacting bosons), the Heisenberg $\psi$ operator is written explicitly as\fn{Cf. (9.3). We assume the gas particles spinless, and so the spin suffix is omitted. In (26.1) we have also used the fact that for an ideal Bose gas at $T = 0$ the chemical potential $\mu = 0$, and so the term $-\mu t/\hbar$ in the exponents is omitted.}
+\[\Psi(t, r) = \frac{1}{\sqrt{V}} \sum_{\mathbf{p}} \hat{a}_{\mathbf{p}} \exp \left\{ \frac{\ii}{\hbar} \mathbf{p} \cdot \mathbf{r} - \frac{\ii}{\hbar} \frac{p^2}{2m} t \right\}.\tag{26.1}\]
+As explained in \S{}25, we may ignore the non-commutativity of the operators $\hat{a}_0$ and $\hat{a}_0^+$, regarding them as classical quantities. In other words, part of the $\psi$ operator (26.1) is an ordinary number, which we denote by $\mathcal{E}$:
+\[\hat{\mathcal{E}} = \hat{a}_0 / \sqrt{V}.\tag{26.2}\]
+To formulate this property of the $\psi$ operators in the general case of an arbitrary Bose liquid, we note that, since the condensate contains a macroscopically large number of particles, changing this number by 1 does not essentially affect the state of the system; we may say that the result of adding (or removing) one particle in the condensate is to convert a state of a system of $N$ particles into the ``same'' state of a system of $N \pm 1$ particles.\fn{The addition or removal of the particle is to be regarded as occurring with infinite slowness. This prevents excitation of the system by the variable field.} In particular, the ground state remains the ground state. Let $\hat{\mathcal{E}}$ and $\hat{\mathcal{E}}^+$ denote the part of the $\psi$ operators that changes the number of particles in the condensate by 1; then, by definition,
+\[\begin{aligned} \hat{\mathcal{E}} |m, N+1\rangle &= \mathcal{E} |m, N\rangle, \\ \hat{\mathcal{E}}^+ |m, N\rangle &= \mathcal{E}^* |m, N+1\rangle, \end{aligned}\]
+where the symbols $|m, N\rangle$ and $|m, N+1\rangle$ denote two ``like'' states differing only as regards the number of particles in the system, and $\mathcal{E}$ is a complex number. These statements are rigorously valid in the limit $N \rightarrow \infty$. Hence the
+% Source PDF 114
+\origpage{104}%
+definition of $\mathcal{E}$ is to be written
+\[\left. \begin{aligned} \lim_{N \rightarrow \infty} \langle m, N | \hat{\mathcal{E}} | m, N+1 \rangle &= \mathcal{E}, \\ \lim_{N \rightarrow \infty} \langle m, N+1 | \hat{\mathcal{E}}^+ | m, N \rangle &= \mathcal{E}^*; \end{aligned} \right\}\tag{26.3}\]
+the limit is taken for a given finite value of the liquid density $N/V$.
+
+If the $\psi$ operators are written as
+\[\hat{\Psi} = \hat{\mathcal{E}} + \hat{\Psi}', \quad \hat{\Psi}^+ = \hat{\mathcal{E}}^+ \hat{\Psi}'^+,\tag{26.4}\]
+their remaining part (``above the condensate'') converts the state $|m, N\rangle$ into states orthogonal to it, i.e.~the matrix elements\fn{To avoid misunderstanding, it may be mentioned again that these equations refer only to transitions between ``like'' states.}
+\[\left. \begin{aligned} \lim_{N \rightarrow \infty} \langle m, N | \hat{\Psi}' | m, N+1 \rangle &= 0, \\ \lim_{N \rightarrow \infty} \langle m, N+1 | \hat{\Psi}'^+ | m, N \rangle &= 0. \end{aligned} \right\}\tag{26.5}\]
+In the limit $N \rightarrow \infty$, the difference between the states $|m, N\rangle$ and $|m, N+1\rangle$ disappears entirely, and in this sense $\mathcal{E}$ becomes the mean value of the operator $\hat{\Psi}$ for that state. It must be emphasized that the finiteness of the limiting value is a characteristic of systems containing a condensate.
+
+The equations (26.3) complete the ``operator'' properties of $\hat{\mathcal{E}}$ and $\hat{\mathcal{E}}^+$, and they may be regarded as commuting with $\hat{\Psi}'$ and $\hat{\Psi}'^+$. In particular, the operators $\hat{\mathcal{E}}$ and $\hat{\mathcal{E}}^+$ will be replaced by $\mathcal{E}$ and $\mathcal{E}^*$ (i.e.~will behave as classical quantities) in any averaging with respect to the ground state. We must emphasize again that (because the number of particles in the condensate is macroscopic) this approximation involves neglecting only quantities with relative order of smallness $1/N$.\fn{In particular, to this accuracy we must regard as equal the matrix elements of the operators $\hat{\Psi}'$ for transitions between states differing by the same (small) number of particles in the system.}
+
+If the time dependence of the wave functions is determined by the Hamiltonian $\hat{H}' = \hat{H} - \mu \hat{N}$, then $\mathcal{E}$ is independent of time: the matrix element $\langle m, N | \mathcal{E} | m, N+1 \rangle$ is proportional to
+\[\exp \left\{ -\frac{it}{\hbar} [E(N+1) - E(N) - (N+1)\mu + N\mu] \right\},\]
+and the exponent tends to zero, since (to within a quantity $\sim 1/N$) $E(N+1) - E(N) = \mu$.
+
+In a homogeneous liquid at rest, $\mathcal{E}$ is independent also of the coordinates and is simply (with the appropriate choice of the phase of the complex quantity)
+\[\mathcal{E} = \sqrt{n_0},\tag{26.6}\]
+% Source PDF 115
+\origpage{105}%
+where $n_0$ is the number of condensate particles per unit volume of the liquid: $\hat{\Xi}^+\hat{\Xi}$ is the operator of the particle number density in the condensate, and the mean value of this operator is just $n_0$.
+
+The existence of the condensate brings about a qualitative difference in the properties of the density matrix for particles in a Bose liquid in comparison with the density matrix in an ordinary liquid. In an arbitrary state of a homogeneous Bose liquid, the density matrix is given by
+\[N\rho(\mathbf{r}_1, \mathbf{r}_2) = \langle m, N | \hat{\Psi}^+(t, \mathbf{r}_2) \hat{\Psi}(t, \mathbf{r}_1) | m, N \rangle,\tag{26.7}\]
+and this function depends only on the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$; cf.~(7.13). Substituting here the $\psi$ operators in the form (26.4) and using the properties (26.3) and (26.5), we get
+\[N\rho(\mathbf{r}_1, \mathbf{r}_2) = n_0 + N\rho'(\mathbf{r}_1, \mathbf{r}_2).\tag{26.8}\]
+The density matrix $\rho'$ ``above the condensate'' tends to zero as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$; the density matrix $\rho$ tends to the finite limit $n_0/N$. This expresses the existence of ``long-range order'' in a superfluid, which is not present in ordinary liquids; in these, we always have $\rho \rightarrow 0$ as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$. It is this symmetry property that distinguishes the superfluid and non-superfluid phases (V. L. Ginzburg and L. D. Landau 1950).
+
+The Fourier component of the density matrix determines the momentum distribution of the liquid particles by
+\[N(\mathbf{p}) = N \int \rho(\mathbf{r}) \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \dd^3x;\tag{26.9}\]
+cf.~(7.20). Substituting $\rho$ from (26.8), we obtain
+\[N(\mathbf{p}) = (2\pi)^3 n_0 \delta(\mathbf{p}) + N \int \rho'(\mathbf{r}) \e^{-\ii \mathbf{p} \cdot \mathbf{r}} \dd^3x.\tag{26.10}\]
+The delta function term corresponds to the finite probability for the particle to have exactly zero momentum.
+
+If superfluid motion takes place in the liquid, or if it is in non-uniform and non-stationary external conditions (which, however, vary considerably only over distances large in comparison with interatomic distances), the Bose-Einstein condensation again occurs, but we cannot now assert that it will occur in the state with $p = 0$. The quantity $\mathcal{E}$, again defined by (26.3), will now be a function of coordinates and time, representing the particle wave function in the condensate state. It is normalized by the condition $|\mathcal{E}|^2 = n_0$, and can therefore be expressed as
+\[\mathcal{E}(t, \mathbf{r}) = \sqrt{[n_0(t, \mathbf{r})]} \e^{-\ii \Phi(t, \mathbf{r})}.\tag{26.11}\]
+Since there is a macroscopically large number of particles in the condensate state, the wave function of this state becomes a classical macroscopic quantity.\fn{Just as the field strength of an electromagnetic wave becomes a classical quantity for large photon occupation numbers in every state (cf.~\emph{RQT}, \S{}5).}
+
+% Source PDF 116
+\origpage{106}%
+Thus there is a new characteristic of macroscopic states in a superfluid, including states of thermodynamic equilibrium.
+
+The current density calculated from the wave function (26.11) is
+\[\begin{aligned} j_{\text{cond}} &= \frac{\ii \hbar}{2m} (\mathcal{E} \nabla \mathcal{E}^* - \mathcal{E}^* \nabla \mathcal{E}) \\ &= \frac{\hbar}{m} n_0 \nabla \Phi, \end{aligned}\]
+where $m$ is the mass of a liquid particle. This has the significance of the macroscopic current density of condensate particles, and may be equated to $n_0 v_s$, where $v_s$ is the macroscopic velocity of that motion. From a comparison of the two expressions, we find
+\[v_s = (\hbar/m) \nabla \Phi.\tag{26.12}\]
+Since the motion can occur in a state of thermodynamic equilibrium (characterized by the quantity $\mathcal{E}$), it is non-dissipative, and (26.12) therefore determines the velocity of the superfluid motion. We thus arrive at the property of such motion already mentioned in \S{}23: it is a potential flow. The velocity potential $\phi$ is equal (apart from a constant factor) to the phase of the condensate wave function:
+\[\phi = (\hbar/m) \Phi.\tag{26.13}\]
+To avoid misunderstanding, however, we should emphasize that, although the condensate velocity is the same as the velocity of the superfluid component of the liquid (and although the condensate and the superfluid component appear simultaneously at the $\lambda$-point), the densities $mn_0$ of the condensate and $\rho_s$ of the superfluid component are not at all the same. The identity of these two quantities would be impossible to justify, and its incorrectness is also evident from the fact that at absolute zero the whole mass of the liquid is superfluid, whereas not all its particles are in the condensate.\fn{In practice, the density of the condensate in liquid helium seems to be only a small fraction of the total density of the liquid.}
+
+\section{Temperature dependence of the condensate density}
+
+The particle number density in the condensate is greatest at $T = 0$, and decreases with rising temperature. The limiting form of its temperature dependence as $T \rightarrow 0$ can be found by considering the fluctuations of a macroscopic quantity, the condensate wave function $\mathcal{E}$ (R. A. Ferrell, N. Menyhárd, H. Schmidt, F. Schwabl and P. Szépfalusy 1968).
+
+First, we recall that $\mathcal{E}$ is a classical quantity which corresponds to the operator $\Psi$ in the quantum-mechanical formalism. Hence, to calculate the fluctuations, we ought in principle to use that operator. However, near absolute
+% Source PDF 117
+\origpage{107}%
+zero, long-wavelength oscillations play the main part in the fluctuation spectrum of a macroscopic quantity. These oscillations in the liquid are sound waves described by the macroscopic equations of hydrodynamics, and it is therefore possible to construct an operator corresponding to $\mathcal{E}$ by independent quantization of $\mathcal{E}$.
+
+In the present case, for $\mathcal{E} = \sqrt{n_0} \exp i\Phi$, in the long-wavelength limit, the phase $\Phi$ fluctuates most strongly, and is directly related to the superfluid velocity potential by (26.13). Both $\phi$ and $\Phi$, it may be recalled, are defined only to within additive constants. The uniquely defined quantity $\sqrt{n_0}$ can therefore be expressed only in terms of the derivatives of $\Phi$, and so the Fourier components of its fluctuations will contain extra powers of the wave vector $\mathbf{k}$, i.e.~will be small when $\mathbf{k}$ is small.
+
+The relation of the phase $\Phi$ to the potential $\phi$ allows $\Phi$ to be directly related to quantities characterizing the phonon distribution in the liquid. For this purpose, we regard $\phi$, and therefore $\Phi$, as second-quantized operators, expressing $\phi$ by (24.10) in terms of the phonon creation and annihilation operators:
+\[\Phi = \sum_{\mathbf{p}} \left( \frac{mu}{2Vnp} \right)^{1/2} (\hat{c}_{\mathbf{p}} \e^{\ii \mathbf{p} \cdot \mathbf{r}/\hbar} + \hat{c}_{\mathbf{p}}^+ \e^{-\ii \mathbf{p} \cdot \mathbf{r}/\hbar});\tag{27.1}\]
+the unperturbed liquid density is written as $\rho = nm$, where $n$ is the particle number density, and the suffix 0 is omitted. According to the foregoing discussion, this means that the operator of the macroscopic quantity $\mathcal{E}$, i.e.~the long-wave part of the operator $\Psi$, can be expressed as
+\[\Psi = \sqrt{n_0} \exp i\Phi,\tag{27.2}\]
+where $n_0$ is the condensate particle density.
+
+We first apply this formula to calculate the momentum distribution of particles ``above the condensate'' in a Bose liquid (for small momenta). In the single-particle density matrix $\rho(\mathbf{r}_1, \mathbf{r}_2)$, for large distances $|\mathbf{r}_1 - \mathbf{r}_2|$, we can use the long-wave expression (27.2) for the $\psi$ operator:
+\[N\rho(\mathbf{r}_1, \mathbf{r}_2) = \langle \Psi^+(\mathbf{r}_2) \Psi(\mathbf{r}_1) \rangle \approx n_0 \langle \e^{-\ii \hat{\Phi}^+(\mathbf{r}_2)} \e^{\ii \hat{\Phi}(\mathbf{r}_1)} \rangle,\tag{27.3}\]
+where the mean value is taken with respect to the state of the liquid at a given temperature. Since the fluctuations are small, this expression is to be expanded in powers of $\Phi$, retaining only the first non-vanishing (the quadratic) terms. Since $\Phi^+ = \Phi$, we obtain
+\[N\rho(\mathbf{r}_1, \mathbf{r}_2) = n_0 - n_0 \langle \Phi^2(\mathbf{r}) \rangle + n_0 \langle \Phi(\mathbf{r}_2) \Phi(\mathbf{r}_1) \rangle.\tag{27.4}\]
+The third term tends to zero as $|\mathbf{r}_2 - \mathbf{r}_1| \rightarrow \infty$, and gives the required above-condensate part of the density matrix; the second term is independent of $\mathbf{r}$ in a homogeneous liquid, and gives a correction to the condensate density that will
+% Source PDF 118
+\origpage{108}%
+be calculated below by a somewhat different method. Using (27.1), we can write the above-condensate part as
+\[\begin{aligned} N\rho'(\mathbf{r}_1, \mathbf{r}_2) &= \frac{n_0 mu}{2Vn} \sum_p \frac{1}{p} \{ \langle \hat{c}_p^+ \hat{c}_p^- \rangle \e^{-\ii p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} + \langle \hat{c}_p^+ \hat{c}_p^- \rangle \e^{\ii p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} \} \\ &= \frac{n_0 mu}{Vn} \sum_p \frac{1}{p} \left( n_p + \frac{1}{2} \right) \e^{\ii p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar}, \end{aligned}\]
+where
+\[n_p = [e^{pu/T} - 1]^{-1}.\]
+Changing from summation to integration, we have
+\[N\rho'(\mathbf{r}_1, \mathbf{r}_2) = \frac{n_0 mu}{n} \int \frac{n_p + \frac{1}{2}}{p} \e^{\ii p \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \frac{\dd^3 p}{(2\pi\hbar)^3}.\tag{27.5}\]
+This expression applies, of course, only to the contribution from small $p$ ($\hbar/p$ large compared with interatomic distances). The integrand in (27.5) immediately gives the particle momentum distribution
+\[N(\mathbf{p}) = \frac{n_0 mu}{np} \left( n_p + \frac{1}{2} \right).\tag{27.6}\]
+When $T = 0$, this becomes
+\[N(\mathbf{p}) = n_0 mu / 2np\tag{27.7}\]
+(J. Gavoret and P. Nozières 1964); when $T \neq 0$ and $up \ll T$,
+\[N(\mathbf{p}) = n_0 mT / np^2\tag{27.8}\]
+(P. C. Hohenberg and P. C. Martin 1965).
+
+We can now determine the temperature dependence of the condensate density. By definition,
+\[n_0(T) = n - \int N(\mathbf{p}) \dd^3 p / (2\pi\hbar)^3.\tag{27.9}\]
+If we substitute (27.6) here directly, the integral diverges because of the zero-point vibrations. This is related to the invalidity of (27.6) for large $p$, and means only that we cannot calculate in such a way the value of the condensate density at $T = 0$, which must here be regarded as a given quantity. To find the required temperature dependence, we must subtract from $n_0(T)$ its value at $T = 0$; the integral is then convergent. The result is
+\[\begin{aligned} \frac{n_0(T) - n_0(0)}{n_0(0)} &= - \frac{mu}{n} \int \frac{n_p}{p} \frac{\dd^3 p}{(2\pi\hbar)^3} \\ &= - \frac{mT^2}{2\pi^2 n u \hbar^3} \int_0^\infty \frac{x \dd x}{e^x - 1} = - \frac{mT^2}{12n u \hbar^3}. \end{aligned}\tag{27.10}\]
+In the calculation we have neglected the temperature dependence of the total density of the liquid; this is legitimate, since the thermal expansion of the
+% Source PDF 119
+\origpage{109}%
+liquid (due to the excitation of phonons) is proportional to a higher power of the temperature, namely $T^4$ (cf.~Part 1, \S{}67).\fn{The formulae obtained, which are valid for any Bose liquid, are of course in agreement with those of \S{}25 for a slightly non-ideal Bose gas. In the comparison, it must be noted that for such a gas $n_0 \approx n$, and the condition for $p$ to be small is $p \ll mu \sim \hbar(an)^{1/2}$.}
+
+Finally, we may make some remarks on the methodologically important subject of a two-dimensional Bose liquid. In this case, the temperature-dependent part of the integral (27.9) diverges logarithmically for small $\mathbf{p}$, where the formula for $N(\mathbf{p})$ should have been correct. This means that in the two-dimensional case the basic assumption is incorrect, namely that there exists a condensate at non-zero temperatures. In the two-dimensional case, the condensate can exist only at $T = 0$.\fn{These statements relate also to a two-dimensional ideal Bose gas.} The position here is analogous to that of two-dimensional crystals (see Part 1, \S{}137). As with the latter the fluctuations of the atomic displacements smooth out the lattice, so the phase fluctuations eliminate the condensate. The formal analogy between the two systems is that in both cases the energy depends on quantities that can appear in it only as derivatives. In the first case these are the atomic displacement vectors, which cannot themselves appear in the energy, because the latter is invariant under displacements of the system as a whole. In the second case it is the phase of the condensate wave function, which cannot itself appear in the energy, because it is not uniquely determined. The dependence of the energy on only the gradients of these quantities is the ultimate reason for the divergence of the fluctuations.
+
+Next, we have seen in Part 1, \S{}138, that the weak (logarithmic) divergence of the fluctuations causes in a two-dimensional crystal a slow (power-function) decrease of the correlation function in the system. Similarly, in a two-dimensional Bose system the density matrix (27.3) decreases as $|\mathbf{r}_1 - \mathbf{r}_2| \rightarrow \infty$ according to a power law, and does not tend to a constant limit as in the presence of the condensate.\fn{See J. W. Kane and L. Kadanoff, \emph{Physical Review} 155, 80, 1967.} Such a system thereby differs qualitatively from an ordinary liquid, and so, in the two-dimensional case also, there can be a phase transition of the second kind between the ordinary liquid with an exponential decrease of $\rho(\mathbf{r}_1, \mathbf{r}_2)$ and a liquid with a power-law decrease.
+
+\section{Behaviour of the superfluid density near the \texorpdfstring{$\lambda$}{lambda}-point}
+
+As already mentioned in \S{}23, with increasing temperature the fraction $\rho_s/\rho$ of the superfluid density in a Bose liquid decreases, becoming zero at the $\lambda$-point of the liquid, a phase transition point of the second kind. The temperature $T_\lambda$ of this point is a function of the pressure $P$; the equation $T = T_\lambda(P)$ defines the curve of $\lambda$-points in the phase diagram in the $PT$-plane.
+
+In the general theory of phase transitions of the second kind, the change in state of the body is described by the behaviour of the order parameter, which
+% Source PDF 120
+\origpage{110}%
+characterizes its symmetry properties. For the $\lambda$-transition of a Bose liquid, the condensate wave function $\mathcal{E}$ acts as such a parameter, and describes, as explained in \S{}26, the ``long-range order'' in the liquid. The fact that $\mathcal{E}$ is complex means that the order parameter has two components, and the effective Hamiltonian of the system (see Part 1, \S{}147) depends only on $|\mathcal{E}|^2$, i.e.~is invariant under the transformation $\mathcal{E} \rightarrow \e^{\ii \alpha} \mathcal{E}$ for any real $\alpha$.
+
+The empirical results concerning the $\lambda$-transition in liquid helium seem to indicate that there is no region in which the Landau theory of phase transitions is valid: the condition in Part 1 (146.15) is not satisfied anywhere in the neighbourhood of the $\lambda$-point (i. e. anywhere in the region $|T - T_\lambda| \ll T_\lambda$). Hence, to describe the properties of this transition, we must use the fluctuation theory of phase transitions of the second kind, which makes it possible to relate the temperature dependences of various quantities.
+
+The temperature dependence of the order parameter (and therefore of the condensate density $n_0$) as $T \rightarrow T_\lambda$ is given by the critical index $\beta$ (see Part 1, \S{}148):
+\[|\mathcal{E}| = \sqrt{n_0} \propto (T_\lambda - T)^\beta.\tag{28.1}\]
+A more interesting question, however, is that of the behaviour of the superfluid density $\rho_s$. To calculate it, let us consider a liquid in which the phase $\Phi$ of the condensate wave function varies slowly in space. This means that there is in the liquid a macroscopic superfluid motion with the velocity (26.12) and accordingly with kinetic energy (per unit volume of the liquid)
+\[\frac{1}{2} \rho_s v_s^2 = \rho_s (\hbar^2 / 2m^2) (\nabla \Phi)^2.\tag{28.2}\]
+This expression may also be applied to the long-wavelength fluctuations of the order parameter. According to the hypothesis of scale invariance, the only parameter of length that determines the fluctuation picture near the transition point is the correlation radius $r_c$ of the fluctuations. This therefore determines the order of magnitude of the distances at which the fluctuational change of the phase $\Phi$ is of the order of unity; hence the mean square of the fluctuational velocity varies with temperature according to
+\[\overline{v_s^2} \propto 1/r_c^2 \propto (T_\lambda - T)^{2\alpha},\tag{28.3}\]
+where $\nu$ is the critical index of the correlation radius. On the other hand, since it is the long-wavelength fluctuations that govern the singularity of the thermodynamic quantities at the transition point, we may naturally assume that near this point the fluctuational kinetic energy (28.2) varies with temperature in the same way as the singular part of the thermodynamic potential of the liquid, i.e.~as $(T_\lambda - T)^{2-\alpha}$ (where $\alpha$ is the critical index of the specific heat $C_p$). Thus we find
+\[\rho_s \overline{v_s^2} \propto \rho_s (T_\lambda - T)^{2\alpha} \propto (T_\lambda - T)^{2-\alpha},\]
+% Source PDF 121
+\origpage{111}%
+whence $\rho_s \propto (T_\lambda - T)^{2-\alpha-2\nu}$. Lastly, with the relation $3\nu = 2 - \alpha$ (which follows from the hypothesis of scale invariance; see Part 1, \S{}149), we have
+\[\rho_s \propto (T_\lambda - T)^{(2-\alpha)/3}.\tag{28.4}\]
+This establishes the relation between the temperature dependences of $\rho_s$ and the specific heat near the $\lambda$-point (B. D. Josephson 1966).\fn{The indices $\alpha$ and $\zeta$ for liquid helium are very small, and so we have with high accuracy $\beta \approx 1/3$, and $\rho_s \propto n_0 \propto (T_\lambda - T)^{2/3}$.}
+
+\section{Quantized vortex filaments}
+
+An ordinary liquid enclosed in a cylindrical vessel rotating about its axis is carried along by friction against the vessel walls, and is ultimately caused to rotate as a whole together with the vessel. In a superfluid, only the normal component is brought into rotation; the superfluid component remains at rest, in accordance with the fact that this component cannot rotate as a whole, since this would make the superfluid motion no longer a potential flow.\fn{When the liquid rotates as a whole, the velocity $\mathbf{v} = \Omega \times \mathbf{r}$, where $\Omega$ is the angular velocity and the position vector $\mathbf{r}$ is drawn from some point on the axis. Then curl $\mathbf{v} = 2\Omega \neq 0$.}
+
+For sufficiently large rates of rotation, however, such a state becomes thermodynamically unfavourable. The condition of thermodynamic equilibrium is that the quantity
+\[E_{\mathrm{rot}} = E - \mathbf{M} \cdot \Omega\tag{29.1}\]
+is a minimum; this is the energy in a rotating coordinate frame, with $E$ and $\mathbf{M}$ the energy and angular momentum of the system in a fixed coordinate frame (see Part 1, \S{}26). The term $-\mathbf{M} \cdot \Omega$ in (29.1) causes (for sufficiently large $\Omega$) the state with $\mathbf{M} \cdot \Omega > 0$ to be thermodynamically more favourable than that with $\mathbf{M} = 0$.
+
+Thus, as the rate of rotation of the vessel increases, superfluid motion must eventually occur. The apparent contradiction between this statement and the condition for superfluid motion to be a potential flow is removed by assuming that the potential flow is lost only at certain lines of singularity in the liquid, known as \emph{vortex filaments} or \emph{vortex lines}.\fn{This assumption was proposed by L. Onsager (1949) and further developed by R. P. Feynman (1955).
+\textsuperscript{||} This statement does not apply, however, to the immediate neighbourhood of the $\lambda$-point; there, the thickness of a vortex filament is of the order of the correlation radius of the fluctuations.} The liquid executes a motion about these lines which may be called \emph{potential rotation}, since curl $\mathbf{v}_s = 0$ throughout the volume outside the lines.
+
+The vortex filaments in a liquid have a thickness of atomic dimensions, and macroscopically they must be regarded as being of infinitesimal thickness. Their existence does not contradict the expression (26.12) for the velocity, since the latter assumes that $\mathbf{v}_s$ varies sufficiently slowly in space, whereas it
+% Source PDF 122
+\origpage{112}%
+varies with arbitrarily great rapidity near a vortex filament; see (29.3) below. It also does not contradict the proof in \S{}23 that superfluid motion is a potential flow, which made use of properties of a Bose liquid energy spectrum, since a vortex filament is associated with a particular macroscopically large energy (see (29.8) below), and the state of a liquid containing a filament cannot be regarded as weakly excited.
+
+Let us first consider vortex filaments from a purely kinematic standpoint, as lines of singularity in the velocity distribution for potential flow of the liquid. Each vortex filament has a particular value $(2\pi\kappa, \text{say})$ of the velocity circulation along a closed contour round the filament:
+\[\oint \mathbf{v}_s \cdot \dd \mathbf{l} = 2\pi\kappa.\tag{29.2}\]
+This value is independent of the choice of the contour of integration: if $C_1$ and $C_2$ are two contours enclosing the vortex filament, the difference between the circulations along them is, by Stokes's theorem, equal to the flux of the vector $\nabla\times  \mathbf{v}_s$ through a surface spanning $C_1$ and $C_2$; since this surface does not meet the vortex filament, $\nabla\times  \mathbf{v}_s = 0$ at all points on it, and the integral is zero. Hence it follows also that a vortex filament cannot terminate: either it is closed or it ends at the boundary of the liquid (or, in an infinite liquid, has both ends at infinity), since the existence of a free end of a vortex filament would imply that there could be a surface spanning the contour $C$ but nowhere meeting the filament, and so the integral on the left of (29.2) would be zero.
+
+The condition (29.2) enables us to determine the velocity distribution in a liquid moving round a vortex filament. In the simplest case of a straight filament in an infinite liquid, the streamlines are circles in planes perpendicular to the filament, with centres lying on the filament. The circulation along such a curve is $2\pi rv_s$, so that
+\[v_s = \kappa/r,\tag{29.3}\]
+where $r$ is the distance from the filament. We may note that in potential rotation the velocity decreases away from the axis of rotation (the vortex filament), in contrast to rigid rotation, where the velocity increases in proportion to $r$.
+
+For a vortex filament of any shape, the velocity distribution is given by
+\[\mathbf{v}_s = \frac{1}{2}\kappa \int \dd \mathbf{l} \times \mathbf{R}/R^3,\tag{29.4}\]
+where the integration is along the filament, and $\mathbf{R}$ is the radius vector from $\dd \mathbf{l}$ to the point where the velocity is observed.\fn{This expression may be written down immediately by analogy with the familiar Biot-Savart formula for the magnetic field of line currents. The formal equivalence of the two problems is evident from a comparison of the velocity circulation (29.2) with the circulation of the magnetic field $\mathbf{H}$ round the line current $J$:
+\[\oint \mathbf{H} \cdot \dd \mathbf{l} = 4\pi J/c.\]
+One problem is obtained from the other by substituting $\mathbf{v}_s$ for $\mathbf{H}$ and $\frac{1}{2}\kappa$ for $J/c$.} At distances from the filament
+% Source PDF 123
+\origpage{113}%
+that are small compared with its radius of curvature, formula (29.4) of course reduces approximately to (29.3).
+
+As already mentioned, formulae (29.2)--(29.4) result simply from the fact that the motion of the liquid is a potential flow. The quantum nature of vortex filaments in a superfluid is shown by the fact that the constant $\kappa$ can only have values in a certain discrete series. Using (26.12) for the velocity $\mathbf{v}_s$ expressed in terms of the phase $\Phi$ of the condensate wave function, we find as its circulation
+\[\oint \mathbf{v}_s \cdot \dd \mathbf{l} = (\hbar/m) \Delta\Phi,\tag{29.5}\]
+where $\Delta\Phi$ is the change of phase on traversing the contour. Since the wave function is single-valued, its change of phase on returning to the original point must be an integral multiple of $2\pi$, and so
+\[\kappa = n\hbar/m,\tag{29.6}\]
+where $n$ is an integer. We shall see below that in fact only vortex filaments with the lowest possible circulation ($n = 1$) are thermodynamically stable. We shall therefore put
+\[\kappa = \hbar/m.\tag{29.7}\]
+Let us now determine the critical rate of rotation of the cylindrical vessel at which a vortex filament first appears. It is evident from symmetry that this filament will be along the axis of the vessel. The change in the energy of the liquid due to the appearance of the vortex filament in it is
+\[\Delta E = \int \frac{1}{2} \rho_s v_s^2 \dd V = \frac{1}{2} \rho_s L \int v_s^2 \cdot 2\pi r \dd r = L \rho_s \pi \kappa^2 \int \dd r/r,\]
+where $L$ is the length of the vessel. The integration with respect to $r$ is to be taken between the radius $R$ of the vessel and some value $r \sim a$ of the order of atomic distances, at which the macroscopic treatment ceases to be meaningful; because the integral is logarithmically divergent, its value does not depend greatly on the precise choice of $a$. Thus
+\[\Delta E = L \pi \rho_s (\hbar^2/m^2) \log(R/a);\tag{29.8}\]
+this expression is said to have logarithmic accuracy, i.e.~not only the ratio $R/a$ but also its logarithm is large.\fn{The motion round the vortex filament is in general accompanied by a change in the density of the liquid. The neglect of this change in the calculation given here is justified by the fact that the main contribution to the energy (29.8) comes (because of the logarithmic divergence of the integral) from large distances $r$, at which the density change is small. For the same reason, we may neglect the contribution to $\Delta E$ from the change in the internal energy of the liquid.} The angular momentum of the rotating liquid is
+\[M = \int \rho_s v_s r \dd V = \rho_s \kappa \int \dd V = L \pi R^2 (\hbar/m) \rho_s.\tag{29.9}\]
+% Source PDF 124
+\origpage{114}%
+The occurrence of the vortex filament is thermodynamically favourable if $\Delta E_{\mathrm{rot}} = \Delta E - M\Omega < 0$, i.e.~if
+\[\Omega > \Omega_{\text{cr}} = (\hbar/mR^2) \log(R/a).\tag{29.10}\]
+The above arguments also indicate the reason why vortex filaments with $n > 1$ in (29.6) are thermodynamically unstable: when $n = 1$ is replaced by a value $n > 1$, the energy $\Delta E$ is increased by a factor of $n^2$, and $M$ by a factor $n$, which must increase $\Delta E_{\mathrm{rot}}$.
+
+When the rate of rotation of the cylindrical vessel increases further beyond the critical value (29.10), new vortex filaments appear, and when $\Omega \gg \Omega_{\text{cr}}$ their number is very large. Their distribution over the cross-section of the vessel tends to a uniform one, and in the limit they simulate the rotation of the superfluid part of the liquid as a rigid body.\fn{This is easily seen by noting that, since the number of filaments increases in proportion to $\Omega$ (see (29.11) below), the second term in $\Delta E_{\mathrm{rot}} = \Delta E - M\Omega$ increases as $\Omega^2$, but the first term increases as $\Omega$, and may therefore be neglected when $\Omega \gg \Omega_{\text{cr}}$. Then the minimization of $\Delta E_{\mathrm{rot}}$ is equivalent to the maximization of $M$, which occurs when the liquid rotates as a rigid body.} The number of vortex filaments for a given (large) value of $\Omega$ is easily determined by the condition that the velocity circulation along a contour enclosing a large number of filaments should have a value corresponding to rotation of the liquid as a whole. If such a contour encloses unit area in the plane perpendicular to the axis of rotation, then
+\[\oint \mathbf{v}_s \cdot \dd \mathbf{l} = v \cdot 2\pi \kappa = 2\pi v \hbar/m,\]
+where $v$ is the distribution density of the vortex filaments over the cross-section of the vessel. On the other hand, when the liquid rotates as a whole, curl $\mathbf{v}_s = 2\Omega$, and this circulation is $2\Omega$. Equating the two expressions, we find
+\[v = m\Omega/\pi\hbar.\tag{29.11}\]
+The occurrence of vortex filaments to some extent eliminates the property of superfluidity. The elementary excitations that form the normal component of the liquid are then scattered by the filaments, transferring to these (and thus to the superfluid component of the liquid) a part of their momentum. This consequently implies the presence of friction between the two components of the liquid.
+
+Vortex filaments in general move about in space with the flow of the liquid. When $T = 0$ and the liquid is entirely superfluid, each element $\dd \mathbf{l}$ of the filament moves with the velocity $\mathbf{v}_s$ of the liquid at the position of that element. At non-zero temperatures, the frictional force on the filament causes it to have a velocity relative to the superfluid component.
+
+Vortex filaments formed by rotation are straight. The flow of a liquid through capillaries, slits, etc., may be accompanied by the formation of closed filaments or
+% Source PDF 125
+\origpage{115}%
+\emph{vortex rings.} These eliminate the superfluidity in flow at velocities above a certain critical value. The actual values of these \emph{critical velocities} depend on the specific conditions of the flow; they are much less than the value above which the condition (23.3) is violated.
+
+Unlike straight vortex filaments, which can remain stationary in a liquid that is at rest (far from them), vortex rings move relative to the liquid. The displacement velocity of each line element is the value of $v_r$, which results (according to (29.4)) at its position from the action of all the rest of the filament; for curved filaments this is not in general zero. Consequently, vortex rings have as a whole not only definite energies but also definite momenta, and in this sense are a special type of elementary excitations.
+
+\problems
+
+\problem Find the velocity and momentum of a circular vortex ring.
+
+\solution Each element of the ring moves with the velocity $v_r$ at a given point, and from the symmetry of a circular ring this velocity is the same at every point of it. It is therefore sufficient to determine the velocity $v_r$ at any one point $P$ of the ring due to the rest of the ring. The elements $\dd l$ of the ring and the radius vectors $\mathbf{R}$ from $\dd l$ to the point $P$ are in the plane of the ring; hence the velocity at the point $P$, given by (29.4), is perpendicular to the plane of the ring, as a result of which the ring moves without change of shape or size.
+
+Let us define the position of the element $\dd l$ by the angle $\theta$ (Fig.~3). Then
+\[\dd l = R_0 \dd \theta, \quad R = 2R_0 \sin \frac{1}{2}\theta, \quad |\dd l \times \mathbf{R}| = R \sin \frac{1}{2}\theta \cdot \dd l,\]
+\begin{figure}[htbp]
+  \centering\input{figures/fig003}
+  \caption{}\label{fig:3}
+\end{figure}
+where $R_0$ is the radius of the ring, and we find from (29.4) for the ring velocity $v$
+\[v = \frac{\kappa}{8R_0} \cdot 2 \int_0^\pi \frac{\dd \theta}{\sin \frac{1}{2}\theta}.\]
+This integral, however, is logarithmically divergent at the lower limit, and must be cut off at a value $\theta \sim a/R_0$ corresponding to atomic distances ($\sim a$) of the element $\dd l$ from the point $P$. The integral is determined, with logarithmic accuracy, by the range of values $a/R_0 \ll \theta \ll \pi$, and is
+\[\int_{-a/R_0}^{-1} \frac{2 \dd \theta}{\theta} = 2 \log \frac{R_0}{a},\]
+% Source PDF 126
+\origpage{116}%
+so that
+\[\begin{aligned} v &= (\omega/2R_0) \log(R_0/a) \\ &= (\hbar/2mR_0) \log(R_0/a). \end{aligned}\tag{1}\]
+With the same logarithmic accuracy, the energy of the vortex ring is
+\[\varepsilon = 2\pi^2 R_0 \rho_s(\hbar^2/m^2) \log(R_0/a),\tag{2}\]
+which is (29.8) with $R_0$ and $2\pi R_0$ in place of $R$ and $L$. The energy $\varepsilon$ is related to the velocity $v$ by $\dd \varepsilon/\dd p = v$, where $p$ is the momentum of the ring. Hence
+\[\begin{aligned} \dd p &= \dd \varepsilon/v \\ &= 4\pi^2 \rho_s(\hbar/m) R_0 \dd R_0 \end{aligned}\]
+(with logarithmic accuracy, the large logarithm is to be regarded as constant in the differentiation), and so
+\[p = 2\pi^2 \rho_s(\hbar/m) R_0^2.\tag{3}\]
+Formulae (2) and (3) determine the function $\varepsilon(p)$ for vortex rings in parametric form (with $R_0$ as parameter).
+
+It may be noted that, because of the logarithmic nature of the integration that leads to formula (1), this formula (with some changes of notation) remains valid also for the velocity $v$ with which any given element moves in a curved vortex ring of any shape:
+\[v = (\omega/2R_0) b \log(\lambda/a).\tag{4}\]
+Here $b$ is a unit vector perpendicular to the tangent plane at the given point on the filament (the binormal vector), $R_0$ is the radius of curvature at that point, and $\lambda$ is the characteristic distance over which the curvature of the filament varies.
+
+\problem Find the dispersion relation for small vibrations of a straight vortex filament (W. Thomson 1880).
+
+\solution We take the line of the filament as the $z$-axis, and let $r = (x, y)$ be a vector giving the displacement of points on the filament when it vibrates; $r$ is a function of $z$ and the time $t$, of the form $\exp[i(kz - \omega t)]$. The velocity of points on the filament is given by formula (4), with $\lambda$ here taken as the wavelength of the vibrations ($\lambda \sim 1/k$):
+\[v = \dd r/\dd t = -\ii \omega r = \frac{1}{2} \omega \log \frac{1}{ak} \frac{b}{R_0}.\]
+The binormal vector $b = t \times n$, where $t$ and $n$ are unit vectors along the tangent and the principal normal to the curve. According to a well-known formula of differential geometry, $\dd^2 r / \dd l^2 = n/R_0$, where $l$ is the length measured along the curve. For small vibrations, the filament is only slightly curved, and we can therefore take $l \approx z$ and $t = t_s$ (a unit vector along the $z$-axis); then
+\[b/R_0 \approx t_s \times \dd^2 r / \dd z^2 = -k^2 t_s \times r.\]
+The equation of motion of the filament is then
+\[-\ii \omega r = -\frac{1}{2} \omega k^2 t_s \times r \log(1/ak).\]
+On expansion, this gives two linear homogeneous equations for $x$ and $y$; equating the determinant to zero, we get the required relation between $\omega$ and $k$:
+\[\omega = \frac{1}{2} \omega k^2 \log(1/ak).\]
+
+% Source PDF 127
+\origpage{117}%
+\section{A vortex filament in an almost ideal Bose gas}
+
+As already mentioned, the thickness of a vortex filament in a liquid is comparable with atomic distances. An exception in this respect, however, occurs in the case of an almost ideal Bose gas. Here the ``core'' of the vortex filament, where the properties of the medium are significantly altered, has (as we shall see below) a macroscopic thickness, and its structure may be macroscopically described (V. L. Ginzburg and L. P. Pitaevskii 1958, L. P. Pitaevskii 1961, E. P. Gross 1961).
+
+Let us consider a slightly non-ideal gas at absolute zero. In such a gas, almost all the particles are in the condensate state. In terms of $\psi$ operators, this means that the ``above-condensate'' part of the operator ($\Psi'$) is small in comparison with its mean value, i.e.~in comparison with the condensate wave function $\Xi$. If we neglect this small part completely, $\Xi$ will satisfy the same ``Schrödinger equation'' (7.8) as the complete operator $\Psi$. If only pair interactions are taken into account, this equation is (for spinless particles)
+\[\ii \hbar \frac{\partial}{\partial t} \Xi(t, \mathbf{r}) = - \left( \frac{\hbar^2}{2m} \Delta + \mu \right) \Xi(t, \mathbf{r}) + \Xi(t, \mathbf{r}) \int |\Xi(t, \mathbf{r}')|^2 U(\mathbf{r} - \mathbf{r}') \dd^3x'.\tag{30.1}\]
+Regarding the function $\Xi(t, \mathbf{r}')$ as varying only slightly over atomic distances, we can replace it by $\Xi(t, \mathbf{r})$ and take it outside the integral, which then becomes $\int U(r) \dd^3x \equiv U_0$. Substituting also $\mu = nU_0$ (see (25.6); $n$ is the unperturbed value of the particle number density in the gas), we get
+\[\ii \hbar \frac{\partial \Xi}{\partial t} = -(\hbar^2/2m) \Delta \Xi + U_0 \{ \Xi |\Xi|^2 - n\Xi \}.\tag{30.2}\]
+In a stationary state, $\Xi$ is independent of the time. A straight vortex filament corresponds to a solution having the form
+\[\Xi = \sqrt{ne^i \phi(r/r_0)}, \quad r_0 = \hbar/\sqrt{(2mU_0n)},\tag{30.3}\]
+where $r$ and $\phi$ are the distance from the axis of the filament and the polar angle round the axis. The phase of this function corresponds to the value (29.7) of the circulation. The squared modulus $|\Xi|^2$ is the particle number density in the condensate; in the approximation considered, it is the same as the total density of the gas. When $r \rightarrow \infty$, this density must tend to the fixed value $n$, and therefore $f$ must tend to unity.
+
+With the dimensionless variable $\xi = r/r_0$, we find for the function $f(\xi)$ the equation
+\[\frac{1}{\xi} \frac{\dd }{\dd \xi} \left( \xi \frac{\dd f}{\dd \xi} \right) - \frac{f}{\xi^2} + f - f^3 = 0.\tag{30.4}\]
+Figure 4 shows the solution obtained by numerical integration of (30.4). When $\xi \rightarrow 0$ it tends to zero as $\xi$; when $\xi \rightarrow \infty$ it tends to unity as $1 - 1/2\xi^2$.
+
+% Source PDF 128
+\origpage{118}%
+\begin{figure}[htbp]
+  \centering\input{figures/fig004}
+  \caption{}\label{fig:4}
+\end{figure}
+The parameter $r_0$ determines the order of magnitude of the filament ``core'' radius. Using the scattering length $a$ instead of $U_0$, with $U_0 = 4\pi\hbar^2 a/m$ (6.2), we find
+\[r_0 \sim n^{-1/3}\eta^{-1/2} \gg n^{-1/3},\]
+where $\eta = an^{1/3}$ is the gaseousness parameter. This radius is therefore in fact large in comparison with interatomic distances if the gaseousness parameter is sufficiently small.
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the spectrum of elementary excitations in an almost ideal Bose gas, regarding it as the dispersion relation for small oscillations of the condensate wave function.
+
+\solution We consider small oscillations of $\mathcal{E}$ about a constant mean value $\sqrt{n}$:
+\[\mathcal{E} = \sqrt{n + A\e^{\ii (k \cdot r - \omega t)} + B^* \e^{-\ii (k \cdot r - \omega t)}},\]
+where $A$ and $B^*$ are small complex amplitudes. Substituting this expression in equation (30.2), linearizing, and separating terms with different exponential factors, we find a set of two equations:
+\[\begin{aligned} \hbar\omega A &= (p^2/2m) A + nU_0(A + B), \\ -\hbar\omega B &= (p^2/2m) B + nU_0(A + B), \end{aligned}\]
+with $p = \hbar k$. Hence, equating the determinant to zero, we have
+\[(\hbar\omega)^2 = (p^2/2m)^2 + (p^2/m) nU_0,\]
+in agreement with (25.10).
+
+\section[Green's functions in a Bose liquid]{Green's functions in a Bose liquid\protect\footnotemark}\footnotetext{In \S{}\S{}31--33 and 35, the units used have $\hbar = 1$.}
+
+The mathematical formalism of Green's functions in a Bose liquid is very similar in its structure to that for a Fermi system. Without reiterating all the arguments, we shall give here first of all the basic definitions and formulae, stressing the differences due either to the different particle statistics or to the presence of the condensate.\fn{The mathematical technique of Green's functions was first applied to Bose systems with condensate by S. T. Belyaev (1958).} As in the preceding sections of this chapter, the particles in the liquid are assumed spinless.
+
+% Source PDF 129
+\origpage{119}%
+In determining the Green's function for a Bose liquid, we must separate the condensate part of the Heisenberg $\psi$ operators by putting them in the form (26.4). The Green's function is found from the above-condensate part of the operators according to the formula
+\[G(X_1, X_2) = -\ii \langle T \Psi''(X_1) \Psi'' + (X_2) \rangle,\tag{31.1}\]
+where the angle brackets $\langle \dots \rangle$ again denote averaging with respect to the ground state of the system, and $T$ denotes the chronological product. However, in contrast to the fermion case, the interchange of $\psi$ operators to put them in the necessary order need not be accompanied by a change of sign of the product, so that, unlike (7.10),
+\[iG(X_1, X_2) = \begin{cases} \langle \Psi''(X_1) \Psi'' + (X_2) \rangle, & t_1 > t_2 \\ \langle \Psi'' + (X_2) \Psi''(X_1) \rangle, & t_1 < t_2 \end{cases}\tag{31.2}\]
+A similar mean value to (31.1) but with the complete $\psi$ operators instead of the above-condensate ones would give
+\[-\ii \langle T \Psi'(X_1) \Psi' + (X_2) \rangle = -in_0 + G(X_1, X_2),\tag{31.3}\]
+where $n_0$ is the particle number density in the condensate.\fn{As with Fermi systems, we shall consider states of a Bose system for a given value of the chemical potential $\mu$ (rather than of the number $N$). Accordingly, the difference $\hat{H}' = \hat{H} - \mu\hat{N}$ (7.1) acts as the Hamiltonian of the system. The condensate part of the $\psi$ operator is then independent of time.} In a homogeneous liquid, the function $G$ depends, of course, only on the difference $X = X_1 - X_2$.
+
+The above-condensate density matrix $\rho'$ is expressed in terms of the Green's function by
+\[N\rho'(\mathbf{r}_1, \mathbf{r}_2) = iG(t_1, \mathbf{r}_1; t_1 + 0, \mathbf{r}_2) = iG(t = -0, \mathbf{r});\tag{31.4}\]
+it will be noted that the sign is opposite to that of (7.18). In particular, for $\mathbf{r}_1 = \mathbf{r}_2$ we get from this the total above-condensate particle number density,
+\[\frac{N}{V} - n_0 = iG(t = -0, \mathbf{r} = 0);\tag{31.5}\]
+cf.~(7.19).
+
+The change to the momentum representation is made by the same formulae (7.21), (7.22). The normalization of $G(\omega, \mathbf{p})$ is expressed by
+\[\frac{N}{V} = n_0 + i \lim_{t \rightarrow -0} \int G(\omega, \mathbf{p}) \e^{-\ii \omega t} \frac{\dd \omega \dd^3 p}{(2\pi)^4};\tag{31.6}\]
+cf.~(7.24).
+
+% Source PDF 130
+\origpage{120}%
+For the Green's function of a Bose system in the momentum representation we can derive an expansion similar to the one obtained in \S{}8 for a Fermi system. Exactly analogous calculations lead first to the formula
+\[G(\omega, \mathbf{p}) = (2\pi)^3 \sum_m \left\{ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + E_0(N) - E_m(N+1) + \mu + \ii 0} - \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega - E_0(N) + E_m(N-1) + \mu - \ii 0} \right\},\tag{31.7}\]
+where
+\[A_m = |\langle 0 | \hat{\psi}'(0) | m \rangle|^2, \quad B_m = |\langle m | \hat{\psi}'(0) | 0 \rangle|^2,\]
+$\hat{\psi}'(\mathbf{r})$ being the Schrödinger above-condensate operator.\fn{Formula (31.7) corresponds to (8.7). The factor $\frac{1}{2}$ is absent here, because the particles are spinless. It should be noted that the sign of the second term in (31.7) is the opposite of that in (8.7).} To bring this expansion to the final form, we note that the excitation energies $\varepsilon_m(N)$ in a Bose system are determined as the (always positive) differences between the energies of the excited states of the system and the energy of its ground state for a constant particle number $N$. Since $E_0(N) + \mu \approx E_0(N+1)$, we therefore find that
+\[E_m(N+1) - E_0(N) - \mu \approx E_m(N+1) - E_0(N+1) = \varepsilon_m(N+1) > 0,\]
+\[E_m(N-1) - E_0(N) + \mu \approx E_m(N-1) - E_0(N-1) = \varepsilon_m(N-1) > 0. \quad |\]
+But the addition or removal of one particle changes the properties of the system only in the terms of relative order $\sim 1/N$; for a macroscopic system these terms are negligible, and so the excitation energies $\varepsilon_m(N \pm 1)$ are to be regarded as coinciding with each other and with $\varepsilon_m(N)$. Thus we have finally
+\[G(\omega, \mathbf{p}) = (2\pi)^3 \sum_m \left\{ \frac{A_m \delta_m(\mathbf{p} - \mathbf{P}_m)}{\omega - \varepsilon_m + \ii 0} - \frac{B_m \delta_m(\mathbf{p} + \mathbf{P}_m)}{\omega + \varepsilon_m - \ii 0} \right\}.\tag{31.8}\]
+By the same method as in deriving (8.14), we easily find from this that for Bose systems the imaginary part of the Green's function is always negative:
+\[\text{im } G(\omega, \mathbf{p}) < 0.\tag{31.9}\]
+The asymptotic form of the Green's function for $\omega \rightarrow \infty$ remains the same as for Fermi systems:
+\[G(\omega, \mathbf{p}) \rightarrow 1/\omega \quad \text{as} \quad |\omega| \rightarrow \infty;\tag{31.10}\]
+cf.~(8.15). In deriving this, we must use the commutation rule
+\[\hat{\Psi}(t, \mathbf{r}_1) \hat{\Psi}^+(t, \mathbf{r}_2) - \hat{\Psi}^+(t, \mathbf{r}_2) \hat{\Psi}(t, \mathbf{r}_1) = \delta(\mathbf{r}_1 - \mathbf{r}_2),\]
+in which the commutator of the operators $\hat{\Psi}$ and $\hat{\Psi}^+$ now replaces the anti-commutator.\fn{The fact that the condensate part of the $\psi$ operators is separated in the definition of $G$ is here unimportant: the constant term $-in_0$ in (31.3) corresponds in the momentum representation to the delta function $\delta(\omega)$, which does not affect (31.10).}
+
+% Source PDF 131
+\origpage{121}%
+Next, arguments similar to those in \S{}8 lead to the fundamental result that the poles of the Green's function determine the spectrum of elementary excitations
+\[G^{-1}(\varepsilon, \mathbf{p}) = 0,\tag{31.11}\]
+and only the positive roots of this equation are to be taken; the subtraction of $\mu$ from $\varepsilon$ is here unnecessary, in contrast to (8.16).
+
+Near its pole, the Green's function has the form
+\[G(\omega, \mathbf{p}) \approx Z_{\pm}/[\omega \mp \varepsilon(\mathbf{p})], \quad Z_{+} > 0, \quad Z_{-} < 0;\tag{31.12}\]
+the sign of the residue at the pole is the same as that of $\omega$, as follows from the fact that the coefficients $A_m$ and $B_m$ in (31.8) are positive. The magnitude of the residue is subject to no conditions such as (10.4) for example, for Fermi systems. Using the expression (31.12), we can easily verify (as in \S{}8) that the inequality (31.9) automatically makes the quasi-particle damping coefficients positive, i.e.~gives the necessary sign $-\text{im } \varepsilon > 0$, when the values of $\varepsilon$ move into the complex domain.
+
+The possible passage of above-condensate particles into the condensate and back has the result that, in the mathematical formalism of Green's functions for Bose systems, as well as the function (31.1), the following functions automatically appear, as we shall see in \S{}33:
+\[iF(X_1, X_2) = \langle N - 2 | T \hat{\Psi}'(X_1) \hat{\Psi}'(X_2) | N \rangle,\tag{31.13}\]
+\[\begin{aligned} iF^+(X_1, X_2) &= \langle N | T \hat{\Psi}''(X_1) \hat{\Psi}''(X_2) | N - 2 \rangle \\ &= \langle N + 2 | T \hat{\Psi}''(X_1) \hat{\Psi}''(X_2) | N \rangle, \end{aligned}\tag{31.14}\]
+where the matrix element is taken for transitions with change in the total number of particles in the system, and $|N\rangle$ denotes the ground state of the system with $N$ particles; the last equation in (31.14) is valid to within quantities $\sim 1/N$ (cf.~the fourth footnote to \S{}26). The functions $F$ and $F^+$ thus defined are called \emph{anomalous Green's functions}. We shall show that in a homogeneous liquid at rest they are equal.
+
+Like the function $G$, the functions $F$ and $F^+$ for a homogeneous liquid depend only on the difference $X = X_1 - X_2$.\fn{The fact that the function $F$ is independent of the sum of times $t_1 + t_2$ arises because the term $-\mu\hat{N}$ is included in the definition of the Hamiltonian $\hat{H}' = \hat{H} - \mu\hat{N}$. This excludes from the difference of energy eigenvalues of systems with different numbers of particles the term
+\[E(N+2) - E(N) \approx 2\partial E/\partial N = 2\mu,\]
+and correspondingly excludes the factor $\exp[-i\mu(t_1 + t_2)]$ from the matrix elements of the operator $\hat{\Psi}'_1 \hat{\Psi}'_2$.} Since interchanging $X_1$ and $X_2$ changes only the order of the operators in the product, which is in any case governed by the chronological operator, we have
+\[F(X) = F(-X).\tag{31.15}\]
+% Source PDF 132
+\origpage{122}%
+Hence it follows, of course, that in the momentum representation also $F$ is an even function of its argument:
+\[F(P) = F(-P).\tag{31.16}\]
+Next, a relation between $F$ and $F^+$ results from the following property of the Heisenberg $\psi$ operator of a liquid at rest:\fn{This property may be proved as follows. All non-zero matrix elements of the operators $a_p$ and $a_p^+$ can be defined as real quantities; see \emph{QM}, (64.7), (64.8). In this sense the operators are real, i.e.~$a_p^+ \equiv \tilde{a}_p^* = \tilde{a}_p$. ($\tilde{a}$ denotes the transposed operator; cf.~\emph{QM}, \S{}3.) The Schrödinger $\psi$ operator
+\[\hat{\psi}(\mathbf{r}) = V^{-1/2} \sum_p a_p \e^{\ii p \cdot \mathbf{r}}\]
+therefore has the property $\hat{\psi}^+(\mathbf{r}) = \tilde{\psi}(-\mathbf{r})$. Hence in turn we have the equation (31.17) for the Heisenberg operator
+\[\dot{\Psi}(t, \mathbf{r}) = \exp(\ii \hat{H}t) \hat{\psi}(\mathbf{r}) \exp(-\ii \hat{H}t),\]
+as is easily seen by noting that (for a system without spin interactions) the Hamiltonian $\hat{H}$ is real (so that $\hat{H}^+ = \tilde{\hat{H}}$) and unchanged by inversion. We must emphasize, however, that if the Hamiltonian is real, there can be no macroscopic superfluid motion in the liquid. For a Bose system with condensate, the Hamiltonian depends on a macroscopic parameter, the condensate wave function $\mathcal{E}$. In a moving liquid, this parameter is complex, and therefore the Hamiltonian also is complex (but, of course, Hermitian).}
+\[\dot{\Psi}^+(t, \mathbf{r}) = \ddot{\Psi}(-t, -\mathbf{r}).\tag{31.17}\]
+Taking, say, $t_2 > t_1$, we thus have
+\[\begin{aligned} iF^+(X_1, X_2) &= \langle N + 2 | \dot{\Psi}''(X_2) \dot{\Psi}''(X_1) | N \rangle \\ &= \langle N | \ddot{\Psi}''(X_1) \ddot{\Psi}''(X_2) | N + 2 \rangle \\ &= \langle N | \dot{\Psi}''(-X_1) \dot{\Psi}''(-X_2) | N + 2 \rangle \\ &= iF(-X_1, -X_2), \end{aligned}\]
+or $F^+(X) = F(-X)$. Using (31.15), we then obtain the required relation
+\[F^+(X) = F(X).\tag{31.18}\]
+Expressing $F(X)$ in terms of the matrix elements of the $\psi$ operators, we can derive for $F(\omega, \mathbf{p})$ an expansion similar to (31.8), and thus determine the poles of the function, but we shall not pause to do so here, merely mentioning that the poles of $F(\omega, \mathbf{p})$ coincide with those of $G(\omega, \mathbf{p})$.
+
+To conclude this section, let us calculate the Green's function $G^{(0)}$ of an ideal Bose gas. First of all, since in the ground state of such a gas all particles are in the condensate, the above-condensate particle annihilation operator $\dot{\Psi}''$ acting on the wave function of the ground state gives zero. Hence the function $G^{(0)}(t, \mathbf{r})$ is non-zero only for $t = t_1 - t_2 > 0$ (when, according to (31.2), the creation operator $\dot{\Psi}''$ acts first).
+
+% Source PDF 133
+\origpage{123}%
+Although the chemical potential $\mu = 0$ for an ideal gas, we shall not assert this here, regarding $\mu$ as a free parameter not specified beforehand; such a procedure is necessary with a view to the subsequent application of $G^{(0)}$ in the diagram technique for an arbitrary liquid, where $\mu$ acts as such a parameter. Accordingly, the operator $\Psi^{(0)}(t, \mathbf{r})$ is written as
+\[\Psi^{(0)}(t, \mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{p} \neq 0} \hat{a}_{\mathbf{p}} \exp \left[ \ii  \left( \mathbf{p} \cdot \mathbf{r} - \frac{p^2}{2m} t + \mu t \right) \right],\tag{31.19}\]
+differing from (26.1) by the term $i\mu t$ in the exponents. When this expression is substituted in the definition of $G^{(0)}$, in accordance with (31.2), we note that on averaging (i.e.~taking the diagonal matrix element) we can obtain a non-zero result only from the products $\hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^+$ and $\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}$. But, since in the ground state of the gas the occupation numbers of all particle states with $\mathbf{p} \neq 0$ are zero, we have
+\[\langle \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} \rangle = 0, \quad \langle \hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^+ \rangle = 1.\]
+Now changing in the usual way from summation over $\mathbf{p}$ to integration, we get
+\[G^{(0)}(t, \mathbf{r}) = \left\{ -\ii  \int \exp \left[ -\ii  \frac{p^2}{2m} t + i\mu t + \ii \mathbf{p} \cdot \mathbf{r} \right] \frac{\dd^3p}{(2\pi)^3} \quad \text{for } t > 0, \right\}\tag{31.20}\]
+Hence the Green's function in the momentum representation is
+\[G^{(0)}(\omega, \mathbf{p}) = -i \int_0^\infty \exp \left( -\ii  \frac{p^2}{2m} t + i\mu t + \ii \omega t \right) \dd t.\]
+The integration is effected by means of the formula
+\[\int_0^\infty \e^{\ii \omega t} \dd t = \frac{\ii}{\alpha + \ii 0},\tag{31.21}\]
+derived by including in the integrand a factor $e^{-\lambda t}$ with $\lambda > 0$ and then taking the limit as $\lambda \rightarrow 0$. Finally we have
+\[G^{(0)}(\omega, \mathbf{p}) = \left[ \omega - \frac{p^2}{2m} + \mu + \ii 0 \right]^{-1}.\tag{31.22}\]
+For an ideal gas the function $F^{(0)}(X) = 0$, as is evident from the definition (31.13), in which both operators annihilate above-condensate particles. In the momentum representation also, therefore,
+\[F^{(0)}(\omega, \mathbf{p}) = 0.\tag{31.23}\]
+This equation expresses the fact that particles appear above the condensate (at $T = 0$) only as a result of interaction.
+
+% Source PDF 134
+\origpage{124}%
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Find the Green's function of a phonon field, defined as
+\[D(X_1, X_2) \equiv D(X_1 - X_2) = -\ii \langle T \hat{\partial}'(X_1) \hat{\partial}'(X_2) \rangle,\tag{1}\]
+where the angle brackets denote averaging with respect to the ground state of the field, and $\hat{\partial}'$ is the density operator from (24.10); the chronological product is expanded by the rule (31.2).
+
+\solution When substituting (24.10) in the definition (1) we note that, since in the ground state all the phonon state occupation numbers are zero, only the mean values $\langle \hat{e}_{\mathbf{k}} \hat{e}_{\mathbf{k}}^+ \rangle = 1$ are other than zero. Then, changing from summation over $\mathbf{k}$ to integration, we obtain
+\[D(t, \mathbf{r}) = \int \frac{\rho k}{2iu} \e^{\ii (\mathbf{k} \cdot \mathbf{r} \mp ukt)} \frac{\dd^3 k}{(2\pi)^3}\]
+where the minus and plus signs in the exponent refer to $t > 0$ and $t < 0$ respectively; in the integral for $t < 0$, we have renamed the variable of integration, $\mathbf{k} \rightarrow -\mathbf{k}$. The integrand (without the factor $\e^{\ii \mathbf{k} \cdot \mathbf{r}}$) is the Fourier component of the function $D(t, \mathbf{r})$ with respect to the coordinates. Expanding with respect to time also, we find the Green's function in the momentum representation.
+\[D(\omega, \mathbf{k}) = \frac{\rho k}{2iu} \left\{ \int_0^\infty \e^{\ii (\omega - uk)t} \dd t + \int_{-\infty}^0 \e^{\ii (\omega + uk)t} \dd t \right\}.\]
+The integration is carried out by means of (31.21);
+\[D(\omega, \mathbf{k}) = \frac{\rho k}{2u} \left[ \frac{1}{\omega - uk + \ii 0} - \frac{1}{\omega + uk - \ii 0} \right] = \frac{\rho k^2}{\omega^2 - u^2 k^2 + \ii 0}.\]
+\section{The diagram technique for a Bose liquid}
+
+The diagram technique for the calculation of Green's functions in a Bose system can be set up similarly to those for Fermi systems in \S{}\S{}12 and 13. We shall again formulate the rules of this technique for systems with a pair interaction between particles, described by the operator
+\[\mathcal{V}(t) = \frac{1}{2} \int \Psi^+(t, \mathbf{r}_1) \Psi^+(t, \mathbf{r}_2) U(\mathbf{r}_1 - \mathbf{r}_2) \Psi(t, \mathbf{r}_2) \Psi(t, \mathbf{r}_1) \dd^3 x_1 \dd^3 x_2.\tag{32.1}\]
+The chief distinctive feature of Bose liquids with condensate is that all the Heisenberg $\psi$ operators must be put in the form $\Psi = \Psi' + \mathcal{E}$, where $\Psi'$ is the above-condensate part and $\mathcal{E}$ the condensate wave function, which for a liquid at rest is simply the real number $\sqrt{n_0}$.\fn{We must emphasize that, since this quantity arises from the separation into parts of the exact (Heisenberg) $\psi$ operator, $n_0$ is the exact value of the condensate density in the liquid (at $T = 0$).} After this substitution, the operator (32.1) separates into a series of terms containing from four to no operators $\Psi'$ (together with the corresponding additional number of factors $\sqrt{n_0}$).
+
+The whole discussion in \S{}12 concerning the change to the interaction representation remains valid, and the subsequent expansion of the expressions obtained is carried out by means of Wick's theorem, except that the inter%
+% Source PDF 135
+\origpage{125}%
+change of $\psi$ operators in the product being averaged does not now involve a change of sign. The difference in the form of the terms into which the operator (32.1) separates leads, however, to new elements in the Feynman diagrams. These will be described in their final form in the momentum representation.
+
+At each vertex of the diagram we again have three lines meeting: a broken line associated with the factor $-iU(Q)$, with 4-momentum $Q = (q_0, q)$, and two particle lines, one ingoing and one outgoing. Here we must distinguish condensate and above-condensate particles. The continuous lines will now correspond to above-condensate particles, and such a line (with 4-momentum $P = (\omega, p)$) is again associated with a factor $iG^{(0)}(P)$. The lines of condensate particles will be drawn as wavy lines; these have an assigned 4-momentum $P = 0$ and an associated factor $\sqrt{n_0}$.\fn{More precisely, a factor $\mathcal{E}$ is to be associated with a wavy line coming to a vertex, and a factor $\mathcal{E}^*$ with one leaving; since $\mathcal{E}$ is real, these factors are actually the same.} Thus four kinds of vertices arise:
+
+Vertices with one or two wavy lines are said to be \emph{incomplete}. At each vertex there must be ``conservation of 4-momentum''; in vertices (b) and (c), therefore, the 4-momentum of the broken line is equal to that of the continuous line, and in vertex (d) it is zero. The wavy lines are always external lines of the diagram, i.e.~are joined to it at only one end, the other end remaining free.
+
+Each diagram that occurs in the definition of the Green's function $G(P)$ has two continuous external lines with 4-momenta $P$ (ingoing and outgoing), and may also have some (even) number of external wavy lines; the total numbers of ingoing and outgoing external lines are equal in every diagram (this expresses the conservation of the total number of particles, condensate and above-condensate, in the system). As for a Fermi system, and for the same reason (see \S{}13), only those diagrams are admissible which do not separate into two (or more) disconnected parts. Unlike the case of Fermi systems, however, the diagrams in $iG$ all have the same sign, i.e.~rule 3 in \S{}13 is eliminated.
+
+Each broken line in the diagram has a complete or incomplete vertex at its two ends. These, however, cannot be two vertices of the type (32.2d): having no continuous end, such a figure cannot be attached to a Green's function diagram. They also cannot be vertices of the types (32.2d and c) or (32.2d and b): when there are three wavy external lines, the conservation of 4-momentum at the vertices would mean that the 4-momentum of the fourth external line would also be zero in such a figure, and we should have a figure with four condensate (wavy) external lines.
+
+% Source PDF 136
+\origpage{126}%
+A considerable number of diagrams in each order of perturbation theory, constructed by the above rules, are identically zero, however. This is due to the absence of above-condensate particles in the ground state of an ideal Bose gas, as is particularly clear if we trace back to the origin of the diagrams in the coordinate representation: all contractions of the form $\langle \Psi'' + \Psi' \rangle$, in which the above-condensate particle annihilation operator is to the right and acts first on the ground state, are zero; this leaves only contractions of the form $\langle \Psi' \Psi'' \rangle$.\fn{For a similar reason, some diagrams were zero for two-particle scattering in vacuum; cf.~\S{}16.}
+
+Diagrams with a closed continuous line are zero: such a line arises from a contraction $\langle \Psi'' + (t, \mathbf{r}) \Psi'(t, \mathbf{r}) \rangle$, which is the above-condensate particle density. Diagrams containing a continuous line closed by a broken line
+
+are zero: such a line arises from a contraction $\langle \Psi' + (t, \mathbf{r}_2) \Psi'(t, \mathbf{r}_1) \rangle$ of two $\psi$ operators within the same interaction operator $\mathcal{V}(t)$, in which $\Psi' +$ is to the left of $\Psi'$.
+
+Lastly, all diagrams are zero in which a closed circuit is formed by any sequence of continuous and broken lines with all the continuous lines in the same direction. Such a circuit can be represented as follows, with the time arguments of the $\psi$ operators shown at the end-points of the lines:
+
+The arguments at the ends of each broken line are the same.\fn{In the space-time representation of the diagrams, a factor $iU(X_1 - X_2)$, which contains the delta function $\delta(t_1 - t_2)$, corresponds to a broken line between points 1 and 2.} Those of the functions $G^{(0)}$ corresponding to the continuous lines are equal to the differences $t_2 - t_1$, $t_3 - t_2$, $t_4 - t_3$, $t_1 - t_4$; for each closed circuit their sum is zero, so that at least one of them is negative and the corresponding function $G^{(0)}$ is zero.
+
+The above rules relate also to the diagrams which determine the anomalous Green's function, the only difference being that both the continuous external lines must be outgoing (for $F$) or both ingoing (for $F^+$). Accordingly, in these diagrams the numbers of ingoing and outgoing wavy lines are no longer equal, but the total number of outgoing lines remains equal to the total number of ingoing ones. The 4-momentum $P$ is assigned to one of the continuous external lines, and $-P$ to the other, where $P$ is the argument of the required function $F(P)$ or $F^+(P)$;\fn{Since $F$ is an even function of its argument, the choice of sign for $P$ is here unimportant.} the sum of the 4-momenta of these two lines must be zero, by the ``law of conservation of 4-momentum'' applied to the whole diagram.
+
+% Source PDF 137
+\origpage{127}%
+The Green's functions calculated by the diagram technique contain two parameters: the chemical potential $\mu$ and the condensate density $n_0$; these parameters have also to be related to the liquid density $n = N/V$. One relation between these three quantities is given by formula (31.6), which follows immediately from the definition of the Green's function. As a second relation, we use the equation (33.11) derived below, which expresses $\mu$ explicitly in terms of the concepts of the diagram technique.
+
+\section{Self-energy functions}
+
+Let us examine more closely the structure of the diagrams for Green's functions, using the concept of the \emph{self-energy function} in the same way as was done in \S{}14 for Fermi systems: by considering the set of all diagrams (with two continuous external lines) that cannot be cut into two parts by dividing just one continuous line. In contrast to \S{}14, however, there are now various possibilities as regards the direction of the external lines in the diagrams: as well as diagrams with one ingoing and one outgoing line, there are those with two ingoing, or two outgoing, lines. Accordingly, there are self-energy parts of three kinds:
+
+(in this notation, the two suffixes to $\Sigma$ denote respectively the numbers of ingoing and outgoing continuous external lines). As well as the continuous external lines, the self-energy diagrams in general also have wavy (condensate) free ends. These are included in the definition of the self-energy function, which is represented here by a circle. We shall see later that the functions $\Sigma_{02}(P)$ and $\Sigma_{20}(P)$ are in fact the same:
+\[\Sigma_{02}(P) = \Sigma_{20}(P).\tag{33.2}\]
+We may also note at this point that, since $P$ and $-P$ occur symmetrically in the definition of these functions, they are even functions:
+\[\Sigma_{02}(P) = \Sigma_{02}(-P).\tag{33.3}\]
+As an illustration, the following are all the non-zero diagrams of the functions $\Sigma_{11}$ and $\Sigma_{02}$ in the first two orders of perturbation theory:
+
+Let us now establish the equations giving the exact functions $G$ and $F$ in terms of the self-energy functions.
+
+% Source PDF 138
+\origpage{128}%
+In terms of perturbation theory, the difference $G(P) - G^{(0)}(P)$ is expressed by a sum of an infinite number of chain diagrams
+\[\qedgraph{normal-chains}\]
+consisting of various numbers of circles joined in all possible ways by forward and backward (relative to the two outermost) arrows. Similarly, the exact function $F$ (the function $F^{(0)} \equiv 0$) is represented by a sum of chain diagrams in which the two outermost arrows have opposite directions:
+\[\qedgraph{anomalous-chains}\]
+If the end member (circle and arrow) is detached from each chain, as shown by the vertical broken line, the set of remaining diagrams with the outermost arrows in the same direction will again coincide with the exact function $G$, and the set of those with the outermost arrows in the opposite direction will coincide with the exact $F$.
+
+We shall introduce the graphical notation for these functions, of thick arrows in one or both directions
+\[\qedgraph{bose-notation}\tag{33.6}\]
+Then the foregoing assertions can be written as graphical equations consisting of skeleton diagrams:
+\[\left.\qedgraph{bose-system}\right\}\tag{33.7}\]
+Cf.~the analogous equation (14.4). In analytical form, these equations give\fn{A similar system of equations could be written for $G$ and $F^+$, differing from (33.8) only by the interchange of $\Sigma_{02}$ and $\Sigma_{20}$. Since $F=F^+$, this proves (33.2).}
+\[\left.\begin{aligned}
+G(P)&=[1+\Sigma_{11}(P)\,G(P)+\Sigma_{20}(P)\,F(P)]\,G^{(0)}(P),\\
+F(P)&=G^{(0)}(-P)[\Sigma_{11}(-P)\,F(P)+\Sigma_{02}(P)\,G(P)].
+\end{aligned}\right\}\tag{33.8}\]
+% Source PDF 139
+\origpage{129}%
+Solving these equations for $G$ and $F$ and substituting (31.22) for $G^{(0)}$, we obtain the required formulae
+\[G(P) = \frac{1}{D} \left[ \omega + \frac{P^2}{2m} - \mu + \Sigma_{11}(-P) \right], \quad F(P) = -\frac{1}{D} \Sigma_{02}(P),\tag{33.9}\]
+where
+\[D = [\Sigma_{02}(P)]^2 - \left[ \Sigma_{11}(P) - \omega - \ii 0 + \frac{P^2}{2m} - \mu \right] \left[ \Sigma_{11}(-P) + \omega - \ii 0 + \frac{P^2}{2m} - \mu \right].\tag{33.10}\]
+It must be emphasized that these relations do not depend on the internal structure of the self-energy functions, and therefore are not connected with the assumption of pair interactions between particles; they are thus valid for any Bose liquid.
+
+The energy of elementary excitations in the liquid, as a function of the momentum $\mathbf{p}$, is determined by the poles of $G$ and $F$ as functions of the variable $\omega$. For small $\mathbf{p}$, these excitations are phonons, and their energy tends to zero with $\mathbf{p}$. Hence the function (33.10) must vanish when $\mathbf{p} = 0$ and $\omega = 0$. From this we find the equation
+\[[\Sigma_{11}(0) - \mu]^2 = \Sigma_{02}^2(0).\]
+As an equation for $\mu$, it has two roots, of which we must choose
+\[\mu = \Sigma_{11}(0) - \Sigma_{02}(0).\tag{33.11}\]
+For, in the long-wave limit, the $\psi$ operator is given by (27.2), and its above-condensate part $\Psi' = \Psi - \sqrt{n_0} \approx \ii \sqrt{n_0}\Phi$, so that $\Psi'' = -\Psi'$ and $F \approx -G$; the latter equation is satisfied with the choice (33.11), when the numerators in (33.9) (in the limit $P \rightarrow 0$) differ only in sign. The equation (33.11) is the second relation (see the end of \S{}32), which, together with (31.6), enables us to express the parameters $\mu$ and $n_0$ in terms of the density $n$ of the liquid.
+
+The subsequent expansion of (33.10) in series in $\omega$ and $\mathbf{p}$ determines the form of the Green's function for small values of the arguments. Here we must take into account that the scalar functions $\Sigma_{11}$ and $\Sigma_{02}$ are expanded in powers of $\mathbf{p}^2$, and the expansion of $\Sigma_{02}$, an even function of all its arguments, contains only even powers of $\omega$ also. Putting (33.10) in the form
+\[D = \left\{ \omega - \frac{1}{2} [\Sigma_{11}(P) - \Sigma_{11}(-P)] \right\}^2 - \left\{ \frac{P^2}{2m} - \mu + \frac{1}{2} [\Sigma_{11}(P) + \Sigma_{11}(-P)] \right\}^2 + \Sigma_{02}^2(P),\]
+we can immediately conclude that the first non-vanishing terms in the expansion have the form $D = \text{constant} \times (\omega^2 - u^2 p^2 + \ii 0)$, where $u$ is a constant, which
+% Source PDF 140
+\origpage{130}%
+is clearly the velocity of sound in the liquid. Noting also that, from (33.11), the numerators in (33.9) for $\omega \rightarrow 0$ and $\mathbf{p} \rightarrow 0$ differ only in sign, we find
+\[G = -F = \frac{\text{constant}}{\omega^2 - u^2 p^2 + \ii 0}.\]
+The contour rule is determined by comparing with (31.8).
+
+The value of the constant in the numerator can be determined by calculating from this Green's function the particle momentum distribution $N(\mathbf{p})$ (for small $\mathbf{p}$) and comparing it with the known distribution (27.7). The integral
+\[N(\mathbf{p}) = i \lim_{t \rightarrow -0} \int_{-\infty}^{\infty} G(\omega, \mathbf{p}) \e^{-\ii \omega t} \frac{\dd \omega}{2\pi}\]
+(cf.~(7.23)) is calculated by closing the contour of integration by an infinite semicircle in the upper half-plane (cf.~the note at the end of \S{}7), and accordingly is determined by the residue at the pole $\omega = -up + \ii 0$. The result is $N(\mathbf{p}) = \text{constant}/2up$, and by comparison with (27.7) the constant is found to be $n_0 m u^2/n$. Thus we have finally the following expression for the Green's functions with small $\omega$ and $\mathbf{p}$:
+\[G = -F = n_0 m u^2/n(\omega^2 - u^2 p^2 + \ii 0).\tag{33.12}\]
+This function coincides (apart from a normalization coefficient) with the Green's function of the phonon field (see \S{}31, Problem)---an entirely reasonable result, since for small $\omega$ and $\mathbf{p}$ the elementary excitations in a Bose liquid are phonons.
+
+Lastly, let us show the application of the above formulae to the model (\S{}25) of an almost ideal Bose gas with pair interaction between particles. In first-order perturbation theory, $\Sigma_{11}$ and $\Sigma_{02}$ are determined by the first two diagrams (33.4) and the first diagram (33.5). Expanding these in analytical form, we find
+\[\Sigma_{11} = n_0[U_0 + U(\mathbf{p})], \quad \Sigma_{02} = n_0 U(\mathbf{p}).\]
+With the same accuracy, the condensate density $n_0$ in these formulae may be replaced by the total gas density $n$. As mentioned in \S{}25, the gas particle momenta in this model may be regarded as small, and accordingly the Fourier components $U(\mathbf{p})$ may be replaced by their value $U_0$ at $\mathbf{p} = 0$. Then
+\[\Sigma_{11} = 2nU_0, \quad \Sigma_{02} = nU_0.\tag{33.13}\]
+Substitution of these expressions in (33.11) gives $\mu = nU_0$, in agreement with (25.6). Substitution in (33.9) and (33.10) leads to the following formulae for the Green's functions:
+\[\left. \begin{aligned} G(\omega, \mathbf{p}) &= \frac{\omega + p^2/2m + nU_0}{\omega^2 - \varepsilon^2(p) + \ii 0}, \\ F(\omega, \mathbf{p}) &= \frac{-nU_0}{\omega^2 - \varepsilon^2(p) + \ii 0}, \end{aligned} \right\}\tag{33.14}\]
+% Source PDF 141
+\origpage{131}%
+where
+\[\varepsilon(p) = \left[ \left( \frac{p^2}{2m} \right)^2 + \frac{p^2}{m} nU_0 \right]^{1/2}.\]
+From the form of the denominators in these functions, it is clear that $\varepsilon(p)$ is the energy of the elementary excitations, in agreement with the result (25.10), (25.11) obtained previously by a different method.
+
+\section{Disintegration of quasi-particles}
+
+The finite lifetime (decay) of a quasi-particle in a quantum liquid may be due either to collisions with other quasi-particles or to spontaneous disintegration into two or more new quasi-particles. As the temperature $T \rightarrow 0$, the first cause of decay disappears, since the collision probability tends to zero with the quasi-particle number density, and the decay is then due only to the disintegration of quasi-particles.
+
+Let us consider the disintegration of a quasi-particle (with momentum $\mathbf{p}$) into two. If $\mathbf{q}$ is the momentum of one of the resulting quasi-particles, that of the other is $\mathbf{p} - \mathbf{q}$, and the law of conservation of energy gives the condition
+\[\varepsilon(p) = \varepsilon(q) + \varepsilon(|\mathbf{p} - \mathbf{q}|).\tag{34.1}\]
+It can happen that in some range of values of $p$ this equation is not satisfied for any $\mathbf{q}$; the quasi-particles in such a range do not decay at all (if, of course, disintegration into a larger number of quasi-particles is also impossible). As $p$ varies, decay begins at the value $p = p_c$ (disintegration threshold) for which equation (34.1) first has solutions.
+
+First of all, it should be noted that at the point $p = p_c$ the right-hand side of (34.1) has an extremum as a function of $\mathbf{q}$. For let the extremum value of the sum $\varepsilon(q) + \varepsilon(|\mathbf{p} - \mathbf{q}|)$ for a given $p$ be $E(p)$; we shall take the particular case where this is a minimum. Then, in the equation
+\[\varepsilon(p) - E(p) = \varepsilon(q) + \varepsilon(|\mathbf{p} - \mathbf{q}|) - E(p),\]
+the right-hand side is non-negative. The equation therefore certainly has no roots for values of $p$ such that $\varepsilon(p) - E(p) < 0$; a root appears only at the point $p = p_c$ for which $\varepsilon(p_c) = E(p_c)$.
+
+Putting equation (34.1) in the symmetrical form
+\[\varepsilon(p) = \varepsilon(q_1) + \varepsilon(q_2), \quad \mathbf{q}_1 + \mathbf{q}_2 = \mathbf{p},\]
+we find that the condition for an extremum of its right-hand side may be written $\partial\varepsilon/\partial\mathbf{q}_1 = \partial\varepsilon/\partial\mathbf{q}_2$, or
+\[\mathbf{v}_1 = \mathbf{v}_2,\tag{34.2}\]
+i.e.~the two quasi-particles formed at the threshold point have equal velocities. Here we may distinguish various cases (L. P. Pitaevskii 1959).
+
+% Source PDF 142
+\origpage{132}%
+(a) The quasi-particle velocity in the Bose liquid is zero for momentum $p = p_0$ corresponding to the roton minimum on the curve in Fig.~2 (\S{}22). Hence, if $\mathbf{v}_1 = \mathbf{v}_2 = 0$, the quasi-particle disintegrates at the threshold into two rotons with momenta $p_0$ and energies $\Delta$. Accordingly, the energy of the disintegrating quasi-particle is $\varepsilon(p_c) = 2\Delta$ and its momentum $p_c$ is related to $p_0$ by the condition $\mathbf{p}_c = \mathbf{p}_{01} + \mathbf{p}_{02}$, i.e.~$2p_0 \cos \theta = p_c$, where $2\theta$ is the angle between the directions of the two rotons. Hence it follows that we must always have
+\[p_c < 2p_0.\tag{34.3}\]
+(b) If the velocities are $\mathbf{v}_1 = \mathbf{v}_2 \neq 0$, and the corresponding momenta $\mathbf{q}_1$ and $\mathbf{q}_2$ are finite, the disintegration at the threshold yields two quasi-particles with collinear (parallel or antiparallel) momenta.\fn{Because of the isotropy of the liquid, the directions of the quasi-particle momentum $\mathbf{p}$ and velocity $\mathbf{v} = \partial\varepsilon/\partial\mathbf{p}$ are collinear, but they may be in either the same or opposite directions.}
+
+(c) If the velocities $\mathbf{v}_1$ and $\mathbf{v}_2$ are non-zero but one of the momenta ($\mathbf{q}_1$, say) tends to zero near the threshold, the corresponding quasi-particle is a phonon and the velocity $v_1 = u$. We then have a threshold beyond which the creation of a phonon by the quasi-particle becomes possible. At the threshold itself, the phonon energy is zero, and the quasi-particle velocity reaches that of sound (equal to $v_1 = v_2 = u$).
+
+(d) There is one special case, in which there is a disintegration of one phonon into two, the threshold being at the start of the spectrum, $p = 0$. Such a disintegration is, however, possible only for one sign of the curvature of the initial (phonon) part of the spectrum: we must have $\dd^2\varepsilon(p)/\dd p^2 > 0$, i.e.~the curve of $\varepsilon(p)$ must turn upwards from the initial tangent $\varepsilon = up$. This is easily seen by representing this part of the spectrum as
+\[\varepsilon(p) \approx up + \alpha p^3,\tag{34.4}\]
+which includes both the linear term and the next term in the expansion in powers of the small momentum.\fn{The dispersion relation for acoustic vibrations gives the squared frequency $\omega^2$ as a function of the wave vector. Accordingly, the squared phonon energy $\varepsilon^2(p)$ has a regular expansion in powers of the momentum $\mathbf{p}$; the expansion begins with a term in $\mathbf{p}^2$, and continues in powers of $\mathbf{p}^2$ because of the isotropy of the liquid. The expansion of $\varepsilon(p)$ itself therefore contains odd powers of $p$.} The equation of conservation of energy (34.1) then gives
+\[u(p - q - |\mathbf{p} - \mathbf{q}|) = -\alpha(p^3 - q^3 - |\mathbf{p} - \mathbf{q}|^3).\]
+Near the threshold, the phonon is emitted at a small angle $\theta$ to the direction of the initial quasi-particle momentum $\mathbf{p}$; on the left-hand side we have
+\[p - q - |\mathbf{p} - \mathbf{q}| \approx -\frac{pq}{p - q} (1 - \cos \theta),\tag{34.5}\]
+% Source PDF 143
+\origpage{133}%
+and on the right-hand side it is sufficient to put $|\mathbf{p} - \mathbf{q}| \approx p - q$. Then
+\[1 - \cos \theta = 3\alpha(p - q)^2.\tag{34.6}\]
+Hence it follows that necessarily $\alpha > 0$.
+
+We shall see later (\S{}35) that in cases (a) and (b) the function $\varepsilon(p)$ cannot be continued beyond the threshold, which is thus the end of the spectrum. In cases (c) and (d) the disintegration of a quasi-particle with emission of a long-wavelength phonon causes a slight decay which may be determined by means of perturbation theory.\fn{Which of these cases can actually occur in practice depends on the specific form of the quasi-particle spectrum $\varepsilon(p)$. Empirical results for liquid He\textsuperscript{4} indicate the presence (at pressures below 15 atm) of a short initial section of the phonon spectrum in which is an instability of type (d). The spectrum in liquid helium terminates at a point of type (a).}
+
+Let us calculate the decay of a phonon due to its disintegration into two phonons (case (d)). The matrix elements for this process come from the third-order terms in the Hamiltonian, given by (24.12). For a transition from the initial (\emph{i}) state with one phonon $\mathbf{p}$ to the final (\emph{f}) state with phonons $\mathbf{q}_1$ and $\mathbf{q}_2$, the matrix element of the perturbation operator is
+\[V_{fi} = \delta(\mathbf{p} - \mathbf{q}_1 - \mathbf{q}_2) \frac{3!(2\pi\hbar)^3}{2(2V)^{3/2}} \left( \frac{u}{\rho} pq_1q_2 \right)^{1/2} \left\{ 1 + \frac{\rho^2}{3u^2} \frac{\dd }{\dd \rho} \frac{u^2}{\rho} \right\};\tag{34.7}\]
+the suffix 0 of the unperturbed density $\rho_0$ is omitted. The factor $(pq_1q_2)^{1/2}$ should be noted; its smallness (in this disintegration of a long-wavelength phonon) ensures the applicability of perturbation theory.\fn{To calculate the matrix element (34.7), we must take into account that each of the phonon operators $\hat{e}_p$ and $\hat{e}_p^+$ can be taken from any of three factors $\hat{\rho}'$ and $\hat{\mathbf{v}}$; this is the reason for the factor 3!. The delta function in (34.7) arises from the integration of the factor $\exp[i(\mathbf{p} - \mathbf{q}_1 - \mathbf{q}_2) \cdot \mathbf{r}/\hbar]$. Lastly, we have used the fact that the directions of $\mathbf{p}$, $\mathbf{q}_1$ and $\mathbf{q}_2$ are almost the same.}
+
+The differential disintegration probability per unit time is given by
+\[\dd w = \frac{2\pi}{\hbar} |V_{fi}|^2 \delta(E_f - E_i) \frac{V^2 \dd^3q_1 \dd^3q_2}{(2\pi\hbar)^6};\]
+see \emph{QM}, (43.1). When (34.7) is substituted, a squared delta function appears, which is to be interpreted as\fn{The function $\delta(\mathbf{k})$ arises from the integral $\int \e^{\ii \mathbf{k} \cdot \mathbf{r}} \dd^3x/(2\pi)^3$. If the other similar integral is calculated at $\mathbf{k} = 0$ (because one delta function is already present), and the integration is taken over a finite volume $V$, we get $V/(2\pi)^3$, as is expressed by formula (34.8).}
+\[[\delta(\mathbf{p} - \mathbf{q}_1 - \mathbf{q}_2)]^2 = \frac{V}{(2\pi\hbar)^3} \delta(\mathbf{p} - \mathbf{q}_1 - \mathbf{q}_2).\tag{34.8}\]
+The remaining delta function is removed by integration over $\dd^3q_2$; putting also $E_i = up$, $E_f = u(q_1 + q_2)$, we obtain
+\[w = \frac{1}{2} \left\{ 1 + \frac{\rho^2}{3u^2} \frac{\dd }{\dd \rho} \frac{u^2}{\rho} \right\}^2 \frac{9\pi}{4\hbar p} \int pq_1(p - q_1) \delta(p - q_1 - |\mathbf{p} - \mathbf{q}_1|) \frac{\dd^3q_1}{(2\pi\hbar)^3};\]
+% Source PDF 144
+\origpage{134}%
+with independent integration over $\dd^3q_1$ and $\dd^3q_2$, the result must be halved, because of the identity of the two phonons. Finally, expressing the argument of the delta function in the form (34.5) and carrying out the integration over $\dd^3q_1 = 2\pi q_1^2 \dd q_1 \dd \cos \theta$ (in the range $q_1 \leq p$), we find the total disintegration probability
+\[w = \frac{3p^5}{320\pi \rho \hbar^4} \left\{ 1 + \frac{\rho^2}{3u^2} \frac{\dd }{\dd \rho} \frac{u^2}{\rho} \right\}^2.\tag{34.9}\]
+The phonon decay coefficient $\gamma \equiv -\text{im } \varepsilon = \frac{1}{2} \hbar w$. In particular, for an almost ideal gas, according to (25.11), $u^2/\rho \approx 4\pi\hbar^2 a/m^3$ is independent of the density. In this case
+\[\gamma = 3p^5/640\pi\hbar^3\tag{34.10}\]
+(S. T. Belyaev 1958).
+
+For phonon emission by a quasi-particle near a threshold of type (c), the form of the perturbation operator is established by considering the change in the quasi-particle energy in the sound wave. This change consists of two parts:
+\[\delta\varepsilon(\mathbf{p}) = \frac{\partial\varepsilon}{\partial\rho} \rho' + \mathbf{v} \cdot \mathbf{p}.\]
+The first term is due to the change in the density of the liquid, on which the quasi-particle energy depends as a parameter. The second term, in which $\mathbf{v}$ is the liquid velocity in the sound wave, is the change in the energy of the quasi-particle because of the macroscopic motion of the liquid; since the wavelength of the phonon emitted (near the threshold) is large compared with the wavelength of the quasi-particle, we may suppose that the latter is in a uniform flow of liquid, and the change in its energy is then determined as shown at the beginning of \S{}23. The perturbation operator is found from $\delta\varepsilon$ by replacing $\mathbf{v} = \nabla\phi$ and $\rho'$ by the second-quantized operators (24.10), and $\mathbf{p}$ by the quasi-particle momentum operator $\hat{\mathbf{p}} = -\ii \hbar\nabla$:
+\[\mathcal{V} = \frac{\partial\varepsilon}{\partial\rho} \hat{\rho}' + \frac{1}{2} (\hat{\mathbf{v}} \cdot \hat{\mathbf{p}} + \hat{\mathbf{p}} \cdot \hat{\mathbf{v}});\]
+in the second term, the product has been symmetrized in order to bring it to Hermitian form. The phonon emission probability is then calculated as previously for phonon disintegration (see Problem).
+
+\par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
+
+Determine the probability of phonon emission by a quasi-particle whose momentum $\mathbf{p}$ is close to the threshold value $p_e$ at which the quasi-particle velocity reaches that of sound.
+
+\solution The matrix element of the operator (34.11) is taken for the creation of one phonon (with momentum $\mathbf{q}$) and the simultaneous transition of the quasi-particle between
+% Source PDF 145
+\origpage{135}%
+states (plane waves) with momenta $\mathbf{p}$ and $\mathbf{p}'$. Near the threshold, the phonon momentum $q \ll p_e$, and the direction of $\mathbf{q}$ is almost the same as that of $\mathbf{p}$.\fn{We are taking the particular case where the phonon is emitted in that direction (and not the opposite one). For this to be so, $\varepsilon(p)$ near the threshold must have the form
+\[\varepsilon(p) \approx \varepsilon(p_e) + (p - p_e)u + \alpha(p - p_e)^2,\]
+with a plus sign in the linear term. From the law of conservation of energy, we easily see that phonon emission is then possible if $\alpha > 0$, and occurs when $p > p_e$; the momentum of the emitted phonon takes values in the range $0 \leq q \leq 2(p - p_e)$.} We then find
+\[V_{fi} = -i(2\pi\hbar)^3 \delta(\mathbf{p} - \mathbf{q}_1 - \mathbf{q}_2) \frac{A}{V^{3/2}} \left( \frac{qu}{2q} \right)^{1/2},\]
+where
+\[A = p_e + \left[ \frac{\rho}{u} \frac{\partial \varepsilon}{\partial \rho} \right]_{\mathbf{p} - \mathbf{p}_e}.\]
+Hence the differential phonon emission probability is
+\[\dd w = \frac{\pi qu}{\hbar \rho} A^2 \delta[\varepsilon(p) - \varepsilon(|\mathbf{p} - \mathbf{q}|) - uq] \frac{\dd^3 q}{(2\pi\hbar)^3};\]
+the delta function of momenta is removed by the integration over $\dd^3 p'$. Writing the argument of the delta function in the approximate form $-uq(1 - \cos \theta)$ and integrating over $\dd^3 q$, we obtain
+\[w = 2A^2(p - p_e)^3/3\pi q\hbar^4.\]
+\section{Properties of the spectrum near its termination point}
+
+In this section we shall consider the properties of the spectrum of a Bose liquid near the decay thresholds (thresholds of disintegration) of elementary excitations into two quasi-particles, neither of which is a phonon (cases (a) and (b) in \S{}34).\fn{The results in this section are due to L. P. Pitaevskii (1959).} In contrast to phonon-creating disintegrations, these cases do not allow the application of perturbation theory, and in order to investigate them it is necessary to elucidate the nature of the singularities of the Green's functions of the liquid at the threshold points. On the other hand, since we are interested only in these singularities, we can to a large extent schematize and thus simplify the calculations. In particular, we need not distinguish between the functions $G$ and $F$ (since their analytical properties are the same), and can proceed as if there were only one type of Green's function; taking account of the difference between $G$ and $F$ would simply produce some terms with analogous analytical properties in the equations, which would not affect the results.
+
+The fact that the relevant singularity of the Green's function is related to the disintegration (decay) of a quasi-particle into two others means, in terms of the diagram technique, that it arises from diagrams of the type
+% Source PDF 146
+\origpage{136}%
+which may be cut across two continuous lines, i.e.~which contain two-particle intermediate states. In these diagrams, there is integration with respect to the intermediate 4-momentum $Q = (q_0, \mathbf{q})$, and a decisive role (as regards the occurrence of the singularity) is played by the range of values of $Q$ and $P-Q$ with which quasi-particle decay products are formed near the threshold. The basic proposition in the theory given below is that this range of 4-momentum values is not special as regards the Green's function $G(Q)$, which has there the usual pole form
+\[G(Q) \equiv G(q_0, \mathbf{q}) \propto [q_0 - \varepsilon(q) + \ii 0]^{-1},\tag{35.2}\]
+where the function $\varepsilon(q)$ is the energy of the quasi-particles formed and has no singularity. The only physically distinctive feature of this range is that within it the quasi-particle can ``stick'' to another quasi-particle, but this process is impossible at zero temperature, because of the absence of real excitations. The only special region as regards the Green's function is the range of $P$ values (external lines in the diagrams (35.1)) near the decay threshold of the original quasi-particle.
+
+The two joining lines in the diagram (35.1) correspond to factors $G(Q)G(P-Q)$, and there is integration with respect to $Q$. Here, since only a small range of $Q$ values is important, the remaining factors in the diagram may be taken as constant in the integration and equal to their values at the threshold $Q = Q_c$.\fn{This statement needs to be made more precise. Since the factors $G(Q)G(P-Q)$ are independent of the angle $\phi$ which defines the position of the $(\mathbf{p}, \mathbf{q})$ plane. Hence the integration with respect to $\phi$ amounts to averaging the rest of the integrand with respect to $\phi$, and then $\dd^4 Q$ can be taken as $2\pi q^2 \dd q_0 \dd q \dd \cos\theta$. In this integration over $\dd^4 Q$, only a small range is important. This remark applies also to corresponding stages in the following calculations.} Thus the diagram includes a factor expressed by the integral
+\[\Pi(P) = \frac{\ii}{(2\pi)^4} \int \frac{\dd^4 Q}{[q_0 - \varepsilon(q) + \ii 0][\omega - q_0 - \varepsilon(|\mathbf{p} - \mathbf{q}|) + \ii 0]},\]
+where $P = (\omega, \mathbf{p})$. The integration with respect to $q_0$ is carried out by closing the contour of integration with an infinite semicircle in one half-plane of the complex variable $q_0$, and gives
+\[\Pi(P) = \frac{1}{(2\pi)^3} \int \frac{\dd^3 q}{\omega - \varepsilon(q) - \varepsilon(|\mathbf{p} - \mathbf{q}|) + \ii 0}.\tag{35.3}\]
+We shall return later to the study of this integral; first, we must express in terms of it the required exact function $G(P)$, summing for this purpose all diagrams of the form (35.1).
+
+For the function $G(P)$ we can write a Dyson diagram equation:
+% Source PDF 147
+\origpage{137}%
+Here the thick lines represent the exact function $iG$, and the thin lines the ``non-singular'' part of this function, determined by the set of diagrams that cannot be divided across two lines. The second term on the right of (35.4) represents the set of diagrams of the form (35.1). The white circle stands for the exact ``three-point'' vertex function, which we denote by $\Gamma(Q, P-Q, P)$; the shaded circle is its non-singular part, which excludes diagrams that can be divided across two continuous lines.\fn{The situation here is analogous to Dyson's equation in quantum electrodynamics (see \emph{RQT},\S{}104): as there, the whole required set of diagrams is obtained by applying corrections to only one of the vertex functions.} As explained previously, the integration over $\dd^4Q$ leads to the presence of a factor $\Pi(P)$, and the remaining factors in the diagram are replaced by their values at $Q = Q_c$. Thus equation (35.4) signifies that
+\[G(P) = a(P) + b(P) G(P) \Gamma_c(P) \Pi(P),\tag{35.5}\]
+where $\Gamma_c(P) = \Gamma(Q_c, P-Q_c, P)$, and $a(P), b(P)$ are some functions regular near the threshold $P = P_c$.
+
+In (35.5) there are two singular functions $G$ and $\Gamma_c$ and to express them in terms of $\Pi$ a further equation is therefore needed. This is found by noting that the exact vertex function $\Gamma$ is represented by a ``ladder'' series:
+
+similar to (17.3) for a four-point vertex function. Summation of this gives the equation
+
+(cf.~(17.4)); in analytical form, with $Q \approx Q_c$, it gives
+\[\Gamma_c(P) = c(P) + \dd (P) \Pi(P) \Gamma_c(P),\]
+where $c(P)$ and $\dd (P)$ are regular functions. Now eliminating $\Gamma_c$ from the two equations obtained, we find the required expression for the Green's function in terms of $\Pi$:
+\[G^{-1}(P) = \frac{A(P) \Pi(P)}{1 + B(P) \Pi(P)} + C(P),\tag{35.6}\]
+where $A, B$ and $C$ are functions that are likewise regular (near $P = P_c$).
+
+The subsequent calculations are different for the various types of quasi-particle disintegration.
+
+% Source PDF 148
+\origpage{138}%
+(a) \emph{Threshold for disintegration into two rotons}
+
+In this case, the energy $\varepsilon(q)$ of the particles formed near the threshold is given by (22.6), and the integral (35.3) becomes
+\[\Pi(\omega, q) = \int \left\{ \omega - 2\Delta - \frac{1}{2m^*} [(q - p_0)^2 + (|\mathbf{p} - \mathbf{q}| - p_0)^2] \right\}^{-1} \frac{\dd^3q}{(2\pi)^3}.\tag{35.7}\]
+For the integration, we use new variables $q'_z$, $q'_e$, according to the definitions
+\[q_x = (p_0 \sin \theta + q'_e) \cos \phi,\]
+\[q_y = (p_0 \sin \theta + q'_e) \sin \phi,\]
+\[q_z = p_0 \cos \theta + q'_z,\]
+the $z$-axis being in the direction of $\mathbf{p}$, and the angle $\theta$ defined by the equation $2p_0 \cos \theta = p$. Near the threshold, $q'_z$ and $q'_e$ are small, and we have with the necessary accuracy
+\[q \approx p_0 + q'_e \sin \theta + q'_z \cos \theta,\]
+\[|\mathbf{p} - \mathbf{q}| \approx p_0 + q'_e \sin \theta - q'_z \cos \theta,\]
+\[\dd^3q \approx p_0 \sin \theta \dd q'_e \dd q'_z \dd \phi.\]
+The expression in the braces in (35.7) becomes
+\[\left\{ \omega - 2\Delta - \frac{1}{m^*} (q_e^{\prime 2} \sin^2 \theta + q_z^{\prime 2} \cos^2 \theta) \right\}\]
+and after a further change of variables
+\[q'_e \sin \theta = \sqrt{m^*} \rho \cos \psi, \quad q'_z \cos \theta = \sqrt{m^*} \rho \sin \psi\]
+we find, integrating with respect to $\psi$,
+\[\Pi(\omega, \mathbf{p}) = - \frac{m^* p_0}{2\pi \cos \theta} \int \frac{\rho \dd \rho}{-\omega + 2\Delta + \rho^2}.\]
+The divergence of this integral for large $\rho$ is due only to the approximations made, and is not important; cutting off the integral at some value $\rho^2 \gg |2\Delta - \omega|$ gives a contribution only to the regular part of $\Pi$. The singular part of this function, with which we are concerned, arises from the range near the lower limit of integration, and is found to be
+\[\Pi \propto \log \frac{1}{2\Delta - \omega}.\tag{35.8}\]
+For small values of $2\Delta - \omega$, this logarithm is large; substituting (35.8) in (35.6) and expanding in inverse powers of the logarithm, we obtain
+\[G^{-1}(\omega, p) = b + c \left( \log \frac{a}{2\Delta - \omega} \right)^{-1},\]
+% Source PDF 149
+\origpage{139}%
+where $a$, $b$ and $c$ are further regular functions of $\omega$ and $\mathbf{p}$. At the threshold ($p = p_c$), the energy of the disintegrating quasi-particle is $2\Delta$. Since the energy of quasi-particles is determined by the zeros of $G^{-1}$, this means that $G^{-1}(2\Delta, p_c) = 0$, and for this we must have $b(2\Delta, p_c) = 0$. The regular function $b(\omega, p)$ is expanded in integral powers of the differences $p - p_c$ and $\omega - 2\Delta$; replacing also the regular functions $a(\omega, p)$ and $c(\omega, p)$ by their values at the threshold, we arrive at the following expression for the Green's function in the region near the threshold:
+\[G^{-1}(\omega, \mathbf{p}) = \beta \left[ p - p_c + \alpha \left( \log \frac{a}{2\Delta - \omega} \right)^{-1} \right],\tag{35.9}\]
+where $a$, $\alpha$ and $\beta$ are constants.
+
+Equating this expression to zero, we find the spectrum $\varepsilon(p)$ near the threshold. If the range in which disintegration is impossible lies at $p < p_c$, $\varepsilon < 2\Delta$, the constants $\alpha$ and $a$ must be positive, and the equation $G^{-1} = 0$ has the non-decaying solution
+\[\varepsilon = 2\Delta - a \exp \left( - \frac{\alpha}{p_c - p} \right).\tag{35.10}\]
+We see that the spectrum reaches the threshold with a horizontal tangent of infinite order. In the range $p > p_c$, however, the equation $G^{-1} = 0$ has no solutions, real or complex, with $\varepsilon \approx 2\Delta$ for $p \approx p_c$. In this sense the spectrum does not continue beyond the threshold, but terminates there.\fn{As already mentioned in the third footnote to \S{}34, the spectrum in liquid helium in fact ends at a point of this type; the curve in Fig.~2 approximates to the straight line $\varepsilon = 2\Delta$, with a horizontal tangent.}
+
+(b) \emph{Threshold for disintegration into two quasi-particles with parallel momenta.}
+
+Since at the threshold, with $p = p_c$, the expression $\varepsilon(q) + \varepsilon(|\mathbf{p} - \mathbf{q}|)$ as a function of $\mathbf{q}$ must have a minimum, its form near the threshold is
+\[\varepsilon(q) + \varepsilon(|\mathbf{p} - \mathbf{q}|) = \varepsilon_c + v_c(p - p_c) + \alpha(\mathbf{q} - \mathbf{q}_0)^2 + \beta[(\mathbf{q} - \mathbf{q}_0) \cdot \mathbf{p}_c]^2,\tag{35.11}\]
+where $\alpha$ and $\beta$ are constants, $v_c$ is the velocity of each of the quasi-particles formed by disintegration at the threshold, and $\mathbf{q}_0$ is the momentum of one of them. Substituting (35.11) in (35.3) and using new variables of integration defined by
+\[\mathbf{p} = \mathbf{q} - \mathbf{q}_0, \quad \mathbf{p} \cdot \mathbf{p}_c = \rho p_c \cos \psi,\]
+we obtain
+\[\Pi(\omega, \mathbf{p}) = \frac{1}{(2\pi)^2} \int \frac{\rho^2 \dd \rho \dd \cos \psi}{\varepsilon - \varepsilon_c - v_c(p - p_c) - \alpha \rho^2 - \beta \rho^2 p_c^2 \cos^2 \psi}.\]
+This integral has a square-root singularity at the threshold:
+\[\Pi \propto [v_c(p - p_c) - (\varepsilon - \varepsilon_c)]^{1/2}.\tag{35.12}\]
+% Source PDF 150
+\origpage{140}%
+Substituting this in (35.6), we find the Green's function near the threshold:
+\[G^{-1}(\omega, \mathbf{p}) = A(\omega, \mathbf{p}) + B(\omega, \mathbf{p})[v_c(p-p_c) - (\omega - \varepsilon_c)]^{1/2}.\]
+Since $G^{-1}(\varepsilon_c, \mathbf{p}_c) = 0$, and $A$ and $B$ are regular functions, we can expand the latter in powers of $p-p_c$ and $\omega-\varepsilon_c$, and finally obtain
+\[G^{-1} \propto [v_c(p-p_c) - (\omega - \varepsilon_c)]^{1/2} + [a(p-p_c) + b(\omega - \varepsilon_c)],\tag{35.13}\]
+where $a$ and $b$ are constants.
+
+The form of the spectrum is determined by the equation $G^{-1}(\varepsilon, \mathbf{p}) = 0$. We seek its solution in the form $\varepsilon - \varepsilon_c = v_c(p-p_c) + \text{constant} \times (p-p_c)^2$; if this exists for $p < p_c$, we must have $a+bv_c > 0$, and then
+\[\varepsilon = \varepsilon_c + v_c(p-p_c) - (a+bv_c)^2(p-p_c)^2.\tag{35.14}\]
+With the same condition at $p > p_c$, the equation $G^{-1} = 0$ has no solution with $\varepsilon \approx \varepsilon_c$ for $p \approx p_c$. Thus in this case also the spectrum terminates at the threshold.

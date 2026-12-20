@@ -1,0 +1,13 @@
+note: Running TeX ...
+note: Rerunning TeX because "ch8.out" changed ...
+note: Running xdvipdfmx ...
+note: Writing `tmp/pdfs/chapters/ch8.log` (37.6064453125 KiB)
+note: Writing `tmp/pdfs/chapters/ch8.pdf` (285.9150390625 KiB)
+note: Skipped writing 2 intermediate files (use --keep-intermediates to keep them)
+warning: chapter8:444: Overfull \hbox (21.696pt too wide) detected at line 444
+warning: chapter8:500: Overfull \hbox (102.58583pt too wide) detected at line 500
+warning: chapter8:538: Overfull \hbox (3.40381pt too wide) detected at line 538
+warning: chapter8:444: Overfull \hbox (21.696pt too wide) detected at line 444
+warning: chapter8:500: Overfull \hbox (102.58583pt too wide) detected at line 500
+warning: chapter8:538: Overfull \hbox (3.40381pt too wide) detected at line 538
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[graph]
+\foreach \y in {-.62,.62}{
+ \fermiline{-1.9}{-.65}{\y}\fermiline{-.65}{.65}{\y}\fermiline{.65}{1.9}{\y}}
+\swaplinks{.65}{.62}
+\node[above] at (-.65,.62) {$1$};\node[above] at (.65,.62) {$2$};
+\node[below] at (-.65,-.62) {$2$};\node[below] at (.65,-.62) {$1$};
+\end{tikzpicture}%

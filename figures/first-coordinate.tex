@@ -1,0 +1,7 @@
+\begin{tikzpicture}[graph]
+\fermiline{0}{1}{0}\fermiline{1}{2}{0}\tadpole{1}{0}
+\fermiline{3.4}{4.4}{0}\fermiline{4.4}{5.55}{0}\fermiline{5.55}{6.55}{0}
+\bentlink{4.4}{5.55}{55}
+\foreach \x/\k in {0/1,1/4,2/2,3.4/1,4.4/3,5.55/4,6.55/2}
+ \node[below] at (\x,-.04) {$\k$};
+\end{tikzpicture}%

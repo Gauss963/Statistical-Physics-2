@@ -1,0 +1,22 @@
+3 42 pages 14 sections 56 anchors
+] [10] [11] [12] [13] [14] [15] [16] [17] (ueuf.fd) (mt-euf.cfg)
+[18] [19] [20] [21] [22] [23] [24] [25] [26] (figures/fig006) [27] [28]
+[29] (figures/fig007) [30] (figures/fig008) [31] [32] [33] (figures/fig009)
+[34] [35] [36] [37] [38] [39] [40] [41] [42] [43] [44]
+! Missing control sequence inserted.
+<inserted text> 
+                \inaccessible 
+<to be read again> 
+                   }
+<template> }
+            $\hfil \endtemplate 
+\prim@s ->\prime \futurelet \@let@token 
+                                        \pr@m@s 
+l.1092 ...ght\} Q(\zeta_s; \mathbf{r}, \mathbf{r}'
+                                                  ) + g \bar{\mathcal{E}} \b...
+Output written on ch5.xdv (44 pages, 1234032 bytes).
+Transcript written on ch5.log.
+===============================================================================
+error: the XeTeX engine had an unrecoverable error
+caused by: halted on potentially-recoverable error as specified
+
