@@ -1,0 +1,47 @@
+<div data-bbox="89 20 120 37" data-label="Page-Header">16</div>
+<div data-bbox="378 22 658 40" data-label="Page-Header">The Normal Fermi Liquid</div>
+<div data-bbox="87 55 947 115" data-label="Text">
+<p>Assuming that the time and coordinate dependence of <math>\delta\hat{n}</math> in the wave is given by the factor <math>\exp[i(\mathbf{k}\cdot\mathbf{r}-\omega t)]</math>, we shall seek the solution of the transport equation in the form</p>
+</div>
+<div data-bbox="362 122 943 142" data-label="Equation-Block">
+<math display="block">\delta\hat{n} = \delta(\varepsilon - \varepsilon_F)\hat{v}(\mathbf{n}) e^{i(\mathbf{k}\cdot\mathbf{r}-\omega t)}. \quad (4.9)</math>
+</div>
+<div data-bbox="87 160 569 179" data-label="Text">
+<p>Then (4.8), with <math>\partial\delta\hat{\varepsilon}/\partial\mathbf{r}</math> from (4.3), becomes</p>
+</div>
+<div data-bbox="245 193 943 237" data-label="Equation-Block">
+<math display="block">(\omega - v_F\mathbf{n}\cdot\mathbf{k})\hat{v}(\mathbf{n}) = \mathbf{n}\cdot\mathbf{k} \frac{p_F^2}{(2\pi\hbar)^3} \text{tr}' \int f(\mathbf{n}, \mathbf{n}') \hat{v}(\mathbf{n}') do, \quad (4.10)</math>
+</div>
+<div data-bbox="85 248 941 287" data-label="Text">
+<p>where <math>\mathbf{n}</math> and <math>\mathbf{n}'</math> are unit vectors in the directions of <math>\mathbf{p}</math> and <math>\mathbf{p}'</math>, and the integration is over the directions of <math>\mathbf{n}'</math>.</p>
+</div>
+<div data-bbox="84 290 941 457" data-label="Text">
+<p>Let us consider (zero sound) vibrations which do not affect the spin properties of the liquid. This means that both the equilibrium distribution function and also its “perturbation” <math>\delta n</math> are independent of the spin variables. In such a wave, the change in the distribution function during the vibrations amounts to a deformation of the limiting Fermi surface (a sphere in the unperturbed distribution), which remains a sharp boundary between the occupied and unoccupied quasi-particle states. The function <math>v(\mathbf{n})</math> is the displacement (in units of energy) of this surface in a given direction <math>\mathbf{n}</math>.</p>
+</div>
+<div data-bbox="83 458 938 521" data-label="Text">
+<p>Since <math>v(\mathbf{n}')</math> is independent of the spin variables, the operation <math>\text{tr}'</math> in (4.10) applies only to <math>\hat{f}</math>. Writing <math>\hat{f}</math> in the form (2.4), we have <math>\text{tr}' \hat{f} = (2\pi^2\hbar^3/p_F\mathbf{m}^*)F(\theta)</math>. Thus the operator <math>\sigma</math> no longer appears in the equation, which now becomes</p>
+</div>
+<div data-bbox="299 532 938 556" data-label="Equation-Block">
+<math display="block">(\omega - \mathbf{k}\cdot\mathbf{v})v(\mathbf{n}) = \mathbf{k}\cdot\mathbf{v} \int F(\theta) v(\mathbf{n}') do'/4\pi. \quad (4.11)</math>
+</div>
+<div data-bbox="82 567 937 631" data-label="Text">
+<p>We take the direction of <math>\mathbf{k}</math> as the polar axis, and define the direction of <math>\mathbf{n}</math> by angles <math>\theta</math> and <math>\phi</math>. Introducing the wave propagation velocity <math>u_0 = \omega/k</math> and the notation <math>s = u_0/v_F</math>, we can write the equation in the final form</p>
+</div>
+<div data-bbox="247 643 937 666" data-label="Equation-Block">
+<math display="block">(s - \cos \theta)v(\theta, \phi) = \cos \theta \int F(\theta) v(\theta', \phi') do'/4\pi. \quad (4.12)</math>
+</div>
+<div data-bbox="82 677 935 740" data-label="Text">
+<p>This integral equation determines, in principle, the wave propagation velocity and the function <math>v(\mathbf{n}')</math> in the waves. We see at once that, for undamped vibrations (the only ones considered here), <math>s</math> must exceed unity, i.e.</p>
+</div>
+<div data-bbox="456 756 935 774" data-label="Equation-Block">
+<math display="block">u_0 &gt; v_F. \quad (4.13)</math>
+</div>
+<div data-bbox="82 786 856 807" data-label="Text">
+<p>The origin of this inequality can be understood if we rewrite (4.12) as</p>
+</div>
+<div data-bbox="299 819 708 864" data-label="Equation-Block">
+<math display="block">\tilde{v}(\theta, \phi) = \cos \theta \int F(\theta) \frac{\tilde{v}(\theta', \phi')}{s - \cos \theta'} \frac{do'}{4\pi},</math>
+</div>
+<div data-bbox="78 877 933 962" data-label="Text">
+<p>where <math>v</math> has been replaced by another unknown function <math>\tilde{v} = (s - \cos \theta)v</math>. When <math>s = \omega/kv_F &lt; 1</math>, the integrand has a pole at <math>\cos \theta' = s</math>, and in order to make the integral meaningful this pole in the plane of the complex variable <math>\cos \theta'</math> must be avoided by some definite rule. This adds an imaginary part to</p>
+</div>

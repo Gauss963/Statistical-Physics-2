@@ -1,0 +1,38 @@
+<div data-bbox="89 22 122 40" data-label="Page-Header">22</div>
+<div data-bbox="375 22 658 42" data-label="Page-Header">The Normal Fermi Liquid</div>
+<div data-bbox="89 56 946 140" data-label="Text">
+<p>The range of the actual interaction is in general the same in order of magnitude as the scattering length <math>a</math>. For the fictitious field <math>U(r)</math> which serves an auxiliary purpose, the condition for the Born approximation to be valid is <math>a \ll r_0</math>. The actual small expansion parameter in this theory is, of course, <math>ap_F/\hbar</math>.</p>
+</div>
+<div data-bbox="89 140 946 245" data-label="Text">
+<p>We shall need the relation between <math>U_0</math> and <math>a</math> not only in the first approximation (6.2), but also in the second Born approximation. To find this, we recall that, if the transition probability of the system under the action of a constant perturbation <math>\mathcal{V}</math> is given in the first approximation by the matrix element <math>V_{00}</math>, then in the second approximation <math>V_{00}</math> is replaced by</p>
+</div>
+<div data-bbox="410 258 612 300" data-label="Equation-Block">
+<math display="block">V_{00} + \sum' \frac{V_{0n}V_{n0}}{E_0 - E_n},</math>
+</div>
+<div data-bbox="89 318 946 425" data-label="Text">
+<p>where the summation is over the states (with <math>n \neq 0</math>) of the unperturbed system (see QM, §43). In the present case we have a system of two colliding particles, and the perturbation is their interaction <math>U(r)</math>. The perturbation matrix elements for transitions in which the particle momenta <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math> become <math>\mathbf{p}'_1</math> and <math>\mathbf{p}'_2</math> (with <math>\mathbf{p}_1 + \mathbf{p}_2 = \mathbf{p}'_1 + \mathbf{p}'_2</math>) are</p>
+</div>
+<div data-bbox="253 434 946 478" data-label="Equation-Block">
+<math display="block">\langle \mathbf{p}'_1 \alpha_1, \mathbf{p}'_2 \alpha_2 | U | \mathbf{p}_1 \alpha_1, \mathbf{p}_2 \alpha_2 \rangle = \frac{1}{V} \int U(r) e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} d^3x, \quad (6.3)</math>
+</div>
+<div data-bbox="89 494 946 579" data-label="Text">
+<p>where <math>\mathbf{p} = \mathbf{p}'_2 - \mathbf{p}_2 = -(\mathbf{p}'_1 - \mathbf{p}_1)</math>; since the interaction is independent of the spins, the particle spin components <math>\alpha_1</math> and <math>\alpha_2</math> are unaltered by the collision. The matrix element for zero momenta <math>U_0/V</math> plays the role of <math>V_{00}</math>. Thus, in changing from the first to the second approximation, we must replace <math>U_0</math> by</p>
+</div>
+<div data-bbox="241 595 790 641" data-label="Equation-Block">
+<math display="block">U_0 + \frac{1}{V} \sum_{\mathbf{p}'_i} \left[ \frac{p_1^2 + p_2^2 - p_1'^2 - p_2'^2}{2m} \right]^{-1} | \int U e^{-i\mathbf{p} \cdot \mathbf{r}/\hbar} d^3x |^2;</math>
+</div>
+<div data-bbox="89 656 946 741" data-label="Text">
+<p>the summation is for given <math>\mathbf{p}_1</math> and <math>\mathbf{p}_2</math>, over <math>\mathbf{p}'_i \neq \mathbf{p}_1, \mathbf{p}_2</math>. Since in our case the particle momenta are assumed small, in all the important terms in the sum we can replace the matrix elements by their values at <math>p = 0</math>. We then get the following expression for the scattering length:<sup>†</sup></p>
+</div>
+<div data-bbox="286 758 946 803" data-label="Equation-Block">
+<math display="block">a = \frac{m}{4\pi\hbar^2} \left[ U_0 + \frac{U_0^2}{V} \sum_{\mathbf{p}'_i} \frac{2m}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2} \right]. \quad (6.4)</math>
+</div>
+<div data-bbox="89 819 433 840" data-label="Text">
+<p>Hence, with the same accuracy,</p>
+</div>
+<div data-bbox="267 853 946 897" data-label="Equation-Block">
+<math display="block">U_0 = \frac{4\pi\hbar^2 a}{m} \left[ 1 - \frac{4\pi\hbar^2 a}{mV} \sum_{\mathbf{p}'_i} \frac{2m}{p_1^2 + p_2^2 - p_1'^2 - p_2'^2} \right]. \quad (6.5)</math>
+</div>
+<div data-bbox="89 913 946 965" data-label="Footnote">
+<p><sup>†</sup> In all the intermediate formulae we write the sums over discrete values of the particle momenta with the particles in a finite volume <math>V</math>; in the final calculation the summation is replaced, as usual, by integration over <math>V d^3p/(2\pi\hbar)^3</math>.</p>
+</div>

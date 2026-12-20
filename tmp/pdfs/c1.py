@@ -5,4 +5,23 @@ edit(13,(r'\int n e \dd',r'\int n\varepsilon\,\dd'),(r'\hat{s}.',r'\hat{\mathbf{
 edit(14,(r'\hat{s}, ',r'\hat{\mathbf{s}}\cdot '),('[e^{',r'[\e^{'))
 edit(15,('[e^{',r'[\e^{'))
 edit(16,(r']_p - p_F',r']_{p=p_F}'))
+edit(17,('[e^{',r'[\e^{'))
+edit(18,(r'n_{\alpha\gamma}',r'n_{\delta\gamma}'),(r'\int f(',r'\int \hat f('),(r'$f$',r'$\hat f$'),(r'$f \equiv',r'$\hat f \equiv'),(r'$f(',r'$\hat f('),(r') f(',r') \hat f('),(r'\sigma',r'\bm{\sigma}'))
+line(131,r'\[\nu(\varepsilon_F)=[2\dd\tau/\dd\varepsilon]_{\varepsilon=\varepsilon_F}=\frac{2\cdot4\pi p_F^2}{(2\pi\hbar)^3}\left(\frac{\dd p}{\dd\varepsilon}\right)_{p_F}\]')
+line(133,r'\[\nu_F=\frac{p_F^2}{\pi^2\hbar^3 v_F}=\frac{p_Fm^*}{\pi^2\hbar^3}.\tag{2.5}\]')
+edit(19,(r"\text{tr}' f",r"\text{tr}' \hat f"),(r'\sigma',r'\bm{\sigma}'),(r'\hat{s}',r'\hat{\mathbf{s}}'),(r'\theta',r'\vartheta'))
+for k in (141,143):
+ line(k,lambda s:s.replace(r'\varepsilon',r'\hat{\varepsilon}').replace(r' n(',r' \hat n(').replace(r' n \dd',r' \hat n \dd'))
+for k in (153,154,155,156):
+ line(k,lambda s:s.replace(r'\theta',r'\vartheta'))
+edit(20,(r'\overline{F(\vartheta)} \cos \vartheta',r'\overline{F(\vartheta)\cos\vartheta}'),('= =','='),(r'\varepsilon(\mathbf{p})',r'\varepsilon(p)'))
+edit(21,('= =','='),(r'4\pi f \frac',r'4\pi \bar f \frac'),(r'\frac{f}{2V}',r'\frac{\bar f}{2V}'),('The function $f$',r'The function $\hat f$'))
+edit(22,(r'\hat{e}',r'\hat{\varepsilon}'),(r'\sigma.',r'\sigma\cdot '),(r"\sigma'.",r"\sigma'\cdot "),(r'\int f',r'\int \hat f'),('$f$',r'$\hat f$'),(r'\frac{1}{2}\beta\sigma',r'\frac{1}{2}\beta g\sigma'),(r'\sigma',r'\bm{\sigma}'),(r'G(\theta)',r'G(\vartheta)'),(r'$\delta n$',r'$\delta\hat n$'),(r'}$,\fn',r'}$;\fn'))
+edit(23,('denegerate','degenerate'),(r'\chi H',r'\chi \mathbf H'),(r'\delta h ',r'\delta \hat n '),(r'\cdot H',r'\cdot \mathbf H'),('= 2H',r'= 2\mathbf H'),(r'\sigma',r'\bm{\sigma}'))
+edit(24,(r'\int f(',r'\int \hat f('),(r"\dd \mathbf{r}'",r"\dd \tau'"),(r'\hat{\mathbf{r}}',r'\hat{\dot{\mathbf r}}'),(r'\hat{\mathbf{p}}',r'\hat{\dot{\mathbf p}}'),(r'(i/\hbar)',r'(\ii/\hbar)'))
+edit(25,('1. Ya.','I. Ya.'),("'0'",chr(96)+"0'"))
+edit(26,(r'\int f(',r'\int \hat f('),(r'\mathbf{m}',r'm'),(r'\sigma',r'\bm{\sigma}'),(r'\exp[i(',r'\exp[\ii('))
+for k in (26,27):
+ page(k,lambda s:re.sub(r'(?<![\\a-zA-Z])v(?![_a-zA-Z])',r'\\nu ',s.replace(r'F(\theta)',r'F(\vartheta)').replace(r'\mathbf{v}',r'\vvec ')))
+edit(27,('+ +','+'),(r'{e^2} e^',r'{\e^2} \e^'))
 save()

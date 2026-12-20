@@ -10,7 +10,7 @@ sp=[];sections=[]
 for l in (root/'sections').read_text().splitlines():
  p,n,t=re.match(r'(\d+) §(\d+)\. (.*)',l).groups()
  sp.append(int(p));sections.append(t)
-figpages=[]
+figpages=[52,97,125,128,167,197,200,202,205,238,239,240,240,249,273,276,348,355]
 def final(s):
  s=re.sub(r"('+)(_(?:\{[^{}]+\}|[a-zA-Z0-9]))(?= *\^)",r'\2\1',s)
  s=re.sub(r"(\\mathcal\{E\}|[pv])_(\d)'_\{(\\m(?:ax|in))\}",r"\1'_{\2\,\3}",s)
