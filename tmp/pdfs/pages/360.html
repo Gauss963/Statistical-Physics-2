@@ -1,0 +1,51 @@
+<div data-bbox="78 17 120 34" data-label="Page-Header">350</div>
+<div data-bbox="346 19 657 38" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="76 52 933 94" data-label="Text">
+<p>The function <math>\mathcal{D}_{lm}</math> is obtained from (77.6) by the substitution <math>\omega \rightarrow i\zeta</math>. Carrying out the differentiation and squaring, we have</p>
+</div>
+<div data-bbox="247 106 932 172" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{lm}^2 = \frac{2\hbar^2}{r^2} e^{-2w} \left( 1 + \frac{2}{w} + \frac{5}{w^2} + \frac{6}{w^3} + \frac{3}{w^4} \right), \quad (83.15)</math>
+<math display="block">w = r\zeta \sqrt{\epsilon(i\zeta)}/c.</math>
+</div>
+<div data-bbox="74 189 933 230" data-label="Text">
+<p>Substitution of (83.15) in (83.14) gives a fairly complicated expression, but this becomes simpler in two limiting cases.</p>
+</div>
+<div data-bbox="74 231 932 293" data-label="Text">
+<p>For “small” distances (<math>r \ll \lambda_0</math>; cf. §81) the important range in the integral is <math>\zeta \sim c/\lambda_0</math>; then <math>r\zeta/c \ll 1</math>, so that we can replace the exponential factor in (83.15) by unity, and keep only the last term in the brackets. We then find</p>
+</div>
+<div data-bbox="157 307 929 367" data-label="Equation-Block">
+<math display="block">v(r) = \frac{A}{r^6}, \quad A = \frac{3\hbar T}{16\pi^3 \bar{n} b^2} \int_0^\infty \left[ \frac{\partial \epsilon(i\zeta)}{\partial \bar{n}} \right]^2 \frac{d\zeta}{\epsilon^2(i\zeta)}, \quad r \ll \lambda_0. \quad (83.16)</math>
+</div>
+<div data-bbox="74 386 526 405" data-label="Text">
+<p>The Fourier transform of this function is<sup>†</sup></p>
+</div>
+<div data-bbox="330 416 927 436" data-label="Equation-Block">
+<math display="block">v(k) = \pi^2 A k^3 / 12, \quad k\lambda_0 \gg 1. \quad (83.17)</math>
+</div>
+<div data-bbox="70 453 928 558" data-label="Text">
+<p>In the opposite case of “large” distances (<math>r \gg \lambda_0</math>) the important range in the integral is <math>\zeta \sim c/r \ll c/\lambda_0 \sim \omega_0</math>. We can therefore replace <math>\epsilon(i\zeta)</math> by its electrostatic value <math>\epsilon_0</math> and take <math>(\partial \epsilon_0 / \partial n)^2</math> outside the integral in (83.14). The integration is then elementary (and all the terms in (83.15) make contributions of the same order of magnitude). The result is</p>
+</div>
+<div data-bbox="205 568 925 610" data-label="Equation-Block">
+<math display="block">v(r) = B/r^7, \quad B = \frac{23\hbar c T}{64\pi^3 \epsilon_0^{3/2} \bar{n} b^2} \left( \frac{\partial \epsilon_0}{\partial \bar{n}} \right)^2, \quad r \gg \lambda_0. \quad (83.18)</math>
+</div>
+<div data-bbox="68 629 521 648" data-label="Text">
+<p>The Fourier transform of this function is</p>
+</div>
+<div data-bbox="270 660 924 680" data-label="Equation-Block">
+<math display="block">v(k) = -(\pi/30) B k^4 \log k \lambda_0, \quad k\lambda_0 \ll 1. \quad (83.19)</math>
+</div>
+<div data-bbox="70 710 557 731" data-label="Section-Header">
+<h4>§ 84. Operator expression for the permittivity</h4>
+</div>
+<div data-bbox="68 742 924 827" data-label="Text">
+<p>In this section we shall derive a useful expression for the permittivity of a medium in terms of the commutator of the charge density operator (P. Nozières and D. Pines 1958). This formula is analogous to Kubo’s formula, taking account of the specific nature of the electromagnetic field.</p>
+</div>
+<div data-bbox="93 857 761 879" data-label="Footnote">
+<p><sup>†</sup> By direct integration in spherical polar coordinates in <math>\mathbf{k}</math>-space, we obtain</p>
+</div>
+<div data-bbox="233 885 747 919" data-label="Equation-Block">
+<math display="block">I_v \equiv \lim_{\lambda \rightarrow +0} \int e^{i\mathbf{k} \cdot \mathbf{r} - \lambda k \cdot \mathbf{v}} \frac{d^3 k}{(2\pi)^3} = - \frac{\Gamma(\nu+2) \sin \frac{1}{2} \pi \nu}{2\pi^2 r^{\nu+3}}.</math>
+</div>
+<div data-bbox="66 927 922 958" data-label="Footnote">
+<p>The integral needed to verify (83.17) is <math>I_3</math>. The integral needed to verify (83.19) is <math>dI_v/dv</math> with <math>\nu = 4</math>.</p>
+</div>

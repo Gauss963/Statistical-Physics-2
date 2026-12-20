@@ -1,0 +1,48 @@
+<div data-bbox="89 13 142 32" data-label="Page-Header">§ 75</div>
+<div data-bbox="290 13 750 33" data-label="Page-Header"><i>Green's Function of a Photon in a Medium</i></div>
+<div data-bbox="899 13 943 30" data-label="Page-Header">317</div>
+<div data-bbox="88 48 943 110" data-label="Text">
+<p>According to Kubo's formula (see Part 1, (126.9)), the susceptibilities can be expressed in terms of the mean values of the commutators of the Heisenberg operators <math>\hat{x}_a(t, \mathbf{r})</math>:</p>
+</div>
+<div data-bbox="189 119 942 182" data-label="Equation-Block">
+<math display="block">\alpha_{ab}(\omega; \mathbf{r}, \mathbf{r}') = \frac{i}{\hbar} \int_0^\infty e^{i\omega t} \langle \hat{x}_a(t, \mathbf{r}) \hat{x}_b(0, \mathbf{r}') - \hat{x}_b(0, \mathbf{r}') \hat{x}_a(t, \mathbf{r}) \rangle dt. \quad (75.11)</math>
+</div>
+<div data-bbox="83 194 940 340" data-label="Text">
+<p>We shall now regard the components of the current vector <math>\mathbf{j}</math> as the "forces" <math>f_a</math>. Then it is seen by comparing (75.7) and (75.8) that the corresponding quantities <math>x_a</math> are the components of the vector potential <math>\mathbf{A}/c</math> of the field. A comparison of (75.11) with the definitions (75.3), (75.4) shows that the generalized susceptibilities <math>\alpha_{ab}(\omega; \mathbf{r}, \mathbf{r}')</math> are the same as the components of the tensor <math>-D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')/\hbar c^2</math>. By (75.10), this immediately gives (for non-magnetoactive media)</p>
+</div>
+<div data-bbox="358 343 938 364" data-label="Equation-Block">
+<math display="block">D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = D_{ki}^R(\omega; \mathbf{r}', \mathbf{r}). \quad (75.12)</math>
+</div>
+<div data-bbox="83 381 386 401" data-label="Text">
+<p>The relations (75.9) become</p>
+</div>
+<div data-bbox="287 411 938 456" data-label="Equation-Block">
+<math display="block">\bar{A}_{i\omega}(\mathbf{r}) = -\frac{1}{\hbar c} \int D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') j_{k\omega}(\mathbf{r}') d^3x'. \quad (75.13)</math>
+</div>
+<div data-bbox="80 473 936 578" data-label="Text">
+<p>The mean value <math>\bar{\mathbf{A}}</math> is just the vector potential of the macroscopic (fully averaged; see the beginning of this section) electromagnetic field in the medium; henceforward the bar will be omitted from <math>\bar{\mathbf{A}}</math> and the other macroscopic quantities. We now use the fact that the macroscopic field due to the classical current <math>\mathbf{j}</math> satisfies Maxwell's equation</p>
+</div>
+<div data-bbox="361 586 645 622" data-label="Equation-Block">
+<math display="block">\text{curl } \mathbf{H}_\omega = \frac{4\pi}{c} \mathbf{j}_\omega - \frac{i\omega}{c} \mathbf{D}_\omega,</math>
+</div>
+<div data-bbox="79 643 933 709" data-label="Text">
+<p>where <math>\mathbf{D}</math> is the electric induction; in the general case of an anisotropic medium, <math>\mathbf{D}_\omega</math> is related to the field <math>\mathbf{E}_\omega</math> by <math>D_{i\omega} = \varepsilon_{ik}(\omega) E_{k\omega}</math>; if the medium is inhomogeneous, the permittivity tensor is also a function of the coordinates, <math>\varepsilon_{ik}(\omega, \mathbf{r})</math>.</p>
+</div>
+<div data-bbox="105 707 686 728" data-label="Text">
+<p>In the gauge chosen for the potentials (75.1) we have</p>
+</div>
+<div data-bbox="354 741 933 763" data-label="Equation-Block">
+<math display="block">\mathbf{B}_\omega = \text{curl } \mathbf{A}_\omega, \quad \mathbf{E}_\omega = i\omega \mathbf{A}_\omega/c, \quad (75.14)</math>
+</div>
+<div data-bbox="79 776 933 820" data-label="Text">
+<p>where <math>\mathbf{B}</math> is the magnetic induction, related to the field <math>\mathbf{H}</math> by <math>B_{i\omega} = \mu_{ik} H_{k\omega}</math>.<sup>†</sup> The potential therefore satisfies the equation<sup>‡</sup></p>
+</div>
+<div data-bbox="249 833 778 855" data-label="Equation-Block">
+<math display="block">[\text{curl}_{im} (\mu^{-1}_{mn} \text{curl}_{nk}) - (\omega^2/c^2) \varepsilon_{ik}] A_{k\omega} = 4\pi j_{i\omega}/c.</math>
+</div>
+<div data-bbox="78 893 933 930" data-label="Footnote">
+<p><sup>†</sup> In macroscopic electrodynamics the mean value of the microscopic electric field is usually denoted by <math>\mathbf{E}</math>, and the mean value of the magnetic field by <math>\mathbf{B}</math>, called the magnetic induction.</p>
+</div>
+<div data-bbox="78 925 933 959" data-label="Footnote">
+<p><sup>‡</sup> Here and henceforward we use the notation <math>\text{curl}_{it} = \varepsilon_{ikt} \partial / \partial x_k</math>, where <math>\varepsilon_{ikt}</math> is the unit antisymmetrical pseudo-tensor; <math>(\text{curl } \mathbf{A})_t = \text{curl}_{it} A_t</math>.</p>
+</div>

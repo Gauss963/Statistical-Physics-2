@@ -1,0 +1,60 @@
+<div data-bbox="95 19 145 38" data-label="Page-Header">§ 72</div>
+<div data-bbox="398 19 639 38" data-label="Page-Header">The Spin Hamiltonian</div>
+<div data-bbox="906 19 949 35" data-label="Page-Header">301</div>
+<div data-bbox="95 53 950 136" data-label="Text">
+<p>A system described by the Hamiltonian (72.1) is ferromagnetic if the exchange integrals <math>J_{mn} &gt; 0</math>. Let us determine the ground-state energy of such a system, and suppose that an external magnetic field <math>\check{\phi}</math> is also present, by adding to (72.1) the operator</p>
+</div>
+<div data-bbox="419 136 950 166" data-label="Equation-Block">
+<math display="block">\mathcal{V} = -2\beta\check{\phi} \sum_m S_{mz}, \quad (72.2)</math>
+</div>
+<div data-bbox="95 180 954 244" data-label="Text">
+<p>the <math>z</math>-axis being parallel to the field. The operator <math>\Sigma S_{mz}</math> of the projection of the total spin of the system commutes both with <math>H_{exch}</math> and with <math>\mathcal{V}</math>; the states of the system may therefore be classified by the eigenvalues of this quantity.</p>
+</div>
+<div data-bbox="95 245 952 328" data-label="Text">
+<p>In the ferromagnetic case, the ground state corresponds to the greatest possible value <math>NS</math> of the total-spin projection, where <math>N</math> is the number of atoms in the system; this result is, of course, independent of the presence of an external field, which simply distinguishes the direction of the axis.</p>
+</div>
+<div data-bbox="95 328 952 413" data-label="Text">
+<p>Let <math>\chi_0</math> be the normalized spin wave function of the ground state. The maximum value <math>NS</math> of the total-spin projection can be reached only if the spin projection of every atom also has its maximum value <math>S</math>. Hence <math>\chi_0</math> is an eigenfunction of each of the operators <math>S_{nz}</math>:</p>
+</div>
+<div data-bbox="454 421 950 442" data-label="Equation-Block">
+<math display="block">S_{nz}\chi_0 = S\chi_0. \quad (72.3)</math>
+</div>
+<div data-bbox="98 454 952 497" data-label="Text">
+<p>In the following, we shall need the operators <math>S_{\pm} = S_x \pm iS_y</math>, which obey the commutation rules</p>
+</div>
+<div data-bbox="272 505 950 528" data-label="Equation-Block">
+<math display="block">S_+ S_- - S_- S_+ = 2S_z, \quad S_z S_{\pm} - S_{\pm} S_z = \pm S_{\pm}; \quad (72.4)</math>
+</div>
+<div data-bbox="98 545 567 565" data-label="Text">
+<p>see <math>QM</math>, (26.12). Their matrix elements are</p>
+</div>
+<div data-bbox="190 574 952 596" data-label="Equation-Block">
+<math display="block">\langle S_z | S_+ | S_z - 1 \rangle = \langle S_z - 1 | S_- | S_z \rangle = \sqrt{[(S+S_z)(S-S_z+1)]}; \quad (72.5)</math>
+</div>
+<div data-bbox="98 605 952 651" data-label="Text">
+<p>see <math>QM</math>, (27.12). The operator <math>S_+</math> increases by one the value of the component <math>S_z</math>, and <math>S_-</math> decreases it by one. We also write</p>
+</div>
+<div data-bbox="317 657 739 680" data-label="Equation-Block">
+<math display="block">S_m S_n = S_{mz} S_{nz} + \frac{1}{2}(S_{m+} S_{n-} + S_{m-} S_{n+})</math>
+</div>
+<div data-bbox="98 688 146 705" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="254 702 950 735" data-label="Equation-Block">
+<math display="block">\hat{H} = -\frac{1}{2} \sum_{m \neq n} J_{mn} (S_{mz} S_{nz} + S_{m-} S_{n+}) - 2\beta\check{\phi} \sum_m S_{mz}, \quad (72.6)</math>
+</div>
+<div data-bbox="98 743 954 784" data-label="Text">
+<p>using the symmetry <math>J_{mn} = J_{nm}</math> and the commutativity of operators pertaining to different atoms.</p>
+</div>
+<div data-bbox="98 784 953 847" data-label="Text">
+<p>Since the operators <math>S_{n+}</math> have matrix elements only for transitions with increase of the numbers <math>S_z</math>, for the state with the maximum values of these numbers we have</p>
+</div>
+<div data-bbox="463 846 954 867" data-label="Equation-Block">
+<math display="block">S_{n+}\chi_0 = 0, \quad (72.7)</math>
+</div>
+<div data-bbox="98 880 954 922" data-label="Text">
+<p>as is seen also from the explicit expressions for the matrix elements (72.5). Hence, when the Hamiltonian (72.6) acts on the wave function <math>\chi_0</math>, the result is</p>
+</div>
+<div data-bbox="315 928 733 961" data-label="Equation-Block">
+<math display="block">\hat{H}\chi_0 = \left\{ -\frac{1}{2} \sum_{m \neq n} J_{mn} S^2 - 2\beta\check{\phi} NS \right\} \chi_0.</math>
+</div>

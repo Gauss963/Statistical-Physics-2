@@ -1,0 +1,63 @@
+<div data-bbox="75 18 124 36" data-label="Page-Header">§ 77</div>
+<div data-bbox="231 18 780 38" data-label="Page-Header">Electromagnetic Fluctuations in an Infinite Medium</div>
+<div data-bbox="886 18 930 35" data-label="Page-Header">325</div>
+<div data-bbox="75 50 933 100" data-label="Text">
+<p>the differentiation with respect to <math>\mathbf{r}</math> is replaced by one with respect to <math>\mathbf{r}'</math>, using the fact that <math>D_{mk}^R</math> depends only on the difference <math>\mathbf{r} - \mathbf{r}'</math>. The required change in the Green's function is equal to the vector potential of the magnetic field created by this magnetic moment at the point <math>\mathbf{r}</math></p>
+</div>
+<div data-bbox="377 109 623 141" data-label="Equation-Block">
+<math display="block">A_t = \text{curl}_{tt} \left[ \frac{1}{r} m_t e^{i\omega r/s} \right];</math>
+</div>
+<div data-bbox="73 150 367 168" data-label="Text">
+<p>see <i>Fields</i>, §72, Problem 1. Thus</p>
+</div>
+<div data-bbox="240 170 754 201" data-label="Equation-Block">
+<math display="block">\delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = - \left( \text{curl}_{tt} \frac{e^{i\omega r/s}}{r} \right) \alpha_{tm} \text{curl}'_{mm} D_{mk}^R(\omega; 0, \mathbf{r}').</math>
+</div>
+<div data-bbox="73 218 467 238" data-label="Text">
+<p>Lastly, substituting <math>D_{mk}^R</math> from (77.6), we find</p>
+</div>
+<div data-bbox="272 243 930 277" data-label="Equation-Block">
+<math display="block">\delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = \hbar \left( \text{curl}_{tt} \frac{e^{i\omega r/s}}{r} \right) \alpha_{tm} \text{curl}'_{mk} \frac{e^{i\omega r'/s}}{r'}, \quad (2)</math>
+</div>
+<div data-bbox="73 291 518 310" data-label="Text">
+<p>using the fact that <math>\text{curl}_{mm} \nabla_n = e_{mkn} \nabla_k \nabla_n \equiv 0</math>.</p>
+</div>
+<div data-bbox="73 320 930 355" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the fluctuations of the electromagnetic field in the conditions of Problem 1, but assuming that the temperature of the medium is much less than that of the body.</p>
+</div>
+<div data-bbox="71 367 928 512" data-label="Text">
+<p><b>SOLUTION.</b> The field calculated in Problem 1 separates naturally, according to the two terms in the braces in (1), into zero-point fluctuations and thermal black-body radiation. The latter in turn consists of two parts; the thermal radiation of the body itself, and the field resulting from scattering of black-body radiation by the body. If the temperature of the medium is low, the second part does not appear. In solving the problem, we calculate that part separately and then subtract it from (1). Let <math>\mathbf{A}(\mathbf{r}) = \mathbf{A}^{(0)} + \mathbf{A}^{(0)}</math>, where <math>\mathbf{A}^{(0)}</math> is the fluctuational field in the absence of the body, and <math>\mathbf{A}^{(0)}</math> the field scattered by the body. At large distances, where <math>\mathbf{A}^{(0)}</math> is small, we can neglect the terms quadratic in <math>\mathbf{A}^{(0)}</math> when calculating <math>\delta(A_{tt}A_{kk})_\omega</math>. The scattering contribution is therefore</p>
+</div>
+<div data-bbox="202 519 800 540" data-label="Equation-Block">
+<math display="block">\delta^{(0)}(A_{tt}A_{kk})_\omega \approx (A_{tt}^{(0)}A_{kk}^{(0)})_\omega + (A_{tt}^{(0)}A_{kk}^{(0)})_\omega = (A_{tt}^{(0)}A_{kk}^{(0)})_\omega + (A_{kk}^{(0)}A_{tt}^{(0)})_\omega^*.</math>
+</div>
+<div data-bbox="71 550 925 600" data-label="Text">
+<p>The scattered field is again given by the formula in <i>Fields</i>, §72, but the dipole moment is now to be taken simply as that induced by the black-body radiation, <math>d_t = \alpha_{tk} A_t^{(0)}(0)</math>. Again using the Green's function in the vacuum in the absence of the body, we have</p>
+</div>
+<div data-bbox="301 604 680 636" data-label="Equation-Block">
+<math display="block">A_t^{(0)}(\mathbf{r}_1) = - \frac{\omega^2}{\hbar c^2} D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm}(\omega) A_m^{(0)}(0),</math>
+</div>
+<div data-bbox="71 646 139 661" data-label="Text">
+<p>so that</p>
+</div>
+<div data-bbox="262 661 729 692" data-label="Equation-Block">
+<math display="block">(A_{tt}^{(0)}A_{kk}^{(0)})_\omega = - \frac{\omega^2}{\hbar c^2} D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm}(A_m^{(0)}(0)) A_k^{(0)}(\mathbf{r}_2)_\omega.</math>
+</div>
+<div data-bbox="71 706 924 757" data-label="Text">
+<p>The correlation function <math>(A_{mt}^{(0)}A_{kk}^{(0)})_\omega</math> is again taken from (76.2). Since we are interested only in the thermal radiation, the zero-point oscillations in this formula are to be omitted, with the change</p>
+</div>
+<div data-bbox="280 755 709 788" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \coth \frac{\hbar\omega}{2T} = \frac{1}{e^{\hbar\omega/T} - 1} + \frac{1}{2} \rightarrow \frac{1}{e^{\hbar\omega/T} - 1}.</math>
+</div>
+<div data-bbox="71 801 924 819" data-label="Text">
+<p>The result for the contribution of scattered black-body radiation to the correlation function is</p>
+</div>
+<div data-bbox="77 828 924 879" data-label="Equation-Block">
+<math display="block">\delta^{(0)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)} [D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm} \text{im} D_{mk}^R(\omega; \mathbf{r}_2) + D_{kk}^R(\omega; \mathbf{r}_2) \alpha_{tm}^* \text{im} D_{mk}^R(\omega; \mathbf{r}_1)]. \quad (3)</math>
+</div>
+<div data-bbox="71 888 920 922" data-label="Text">
+<p>Lastly, in order to find the fluctuational field in a cold medium, we must subtract (3) from (1). A simple rearrangement using the symmetry of the tensors <math>D_{tk}</math> and <math>\alpha_{tk}</math> gives</p>
+</div>
+<div data-bbox="198 929 924 963" data-label="Equation-Block">
+<math display="block">\delta^{(T)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)} D_{tt}^R(\omega; \mathbf{r}_1) [\text{im} \alpha_{tm}(\omega)] D_{mk}^R(\omega; \mathbf{r}_2), \quad (4)</math>
+</div>

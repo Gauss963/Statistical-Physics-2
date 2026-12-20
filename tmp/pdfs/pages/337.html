@@ -1,0 +1,63 @@
+<div data-bbox="90 20 143 40" data-label="Page-Header">§ 79</div>
+<div data-bbox="218 21 817 42" data-label="Page-Header">Temperature Green's Function of a Photon in a Medium</div>
+<div data-bbox="897 21 943 39" data-label="Page-Header">327</div>
+<div data-bbox="91 55 410 76" data-label="Text">
+<p>In the classical case (<math>\hbar\omega \ll T</math>).</p>
+</div>
+<div data-bbox="438 85 943 106" data-label="Equation-Block">
+<math display="block">(\mathcal{L}^2)_\omega = 2TR(\omega). \quad (78.3)</math>
+</div>
+<div data-bbox="90 118 943 159" data-label="Text">
+<p>We must again emphasize that these formulae are entirely independent of the nature of the phenomena responsible for the dispersion of the circuit resistance.</p>
+</div>
+<div data-bbox="90 192 739 212" data-label="Section-Header">
+<h4>§ 79. Temperature Green's function of a photon in a medium</h4>
+</div>
+<div data-bbox="89 224 943 308" data-label="Text">
+<p>The temperature Green's function of a photon in a medium is constructed from the Matsubara operators of the electromagnetic field potentials in the same way as the time Green's function (75.2) is constructed from the Heisenberg operators:</p>
+</div>
+<div data-bbox="327 305 943 327" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{ik} = -\langle T_\tau \hat{A}_i^M(\tau_1, \mathbf{r}_1) \hat{A}_k^M(\tau_2, \mathbf{r}_2) \rangle. \quad (79.1)</math>
+</div>
+<div data-bbox="88 343 943 427" data-label="Text">
+<p>Here we have used the fact that, since the Schrödinger operators of the field are Hermitian, the Matsubara operators <math>\hat{A}^M</math> and <math>\hat{A}^M</math> (defined as in (37.1)) are the same. These operators, however, unlike the Heisenberg ones, are not themselves Hermitian: since the parameter <math>\tau</math> is real, we have</p>
+</div>
+<div data-bbox="217 437 800 465" data-label="Equation-Block">
+<math display="block">[\hat{A}^M(\tau, \mathbf{r})]^+ = [e^{\tau \hat{H}'/\hbar} \hat{A}(\mathbf{r}) e^{-\tau \hat{H}'/\hbar}]^+ = e^{-\tau \hat{H}'/\hbar} \hat{A}(\mathbf{r}) e^{\tau \hat{H}'/\hbar},</math>
+</div>
+<div data-bbox="88 477 119 493" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="363 492 653 514" data-label="Equation-Block">
+<math display="block">[\hat{A}^M(\tau, \mathbf{r})]^+ = \hat{A}^M(-\tau, \mathbf{r}).</math>
+</div>
+<div data-bbox="88 530 940 573" data-label="Text">
+<p>Since the function (79.1) depends only on the difference <math>\tau = \tau_1 - \tau_2</math> (cf. §37), we can write (taking, for example, <math>\tau &gt; 0</math>)</p>
+</div>
+<div data-bbox="284 580 734 627" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{D}_{ik}(\tau; \mathbf{r}_1, \mathbf{r}_2) &amp;= -\langle \hat{A}_i^M(\tau, \mathbf{r}_1) \hat{A}_k^M(0, \mathbf{r}_2) \rangle, \\ \mathcal{D}_{ik}(-\tau; \mathbf{r}_1, \mathbf{r}_2) &amp;= -\langle \hat{A}_k^M(\tau, \mathbf{r}_2) \hat{A}_i^M(0, \mathbf{r}_1) \rangle. \end{aligned}</math>
+</div>
+<div data-bbox="86 640 617 661" data-label="Text">
+<p>A comparison of these two expressions shows that</p>
+</div>
+<div data-bbox="336 670 940 691" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{ik}(-\tau; \mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ki}(\tau; \mathbf{r}_2, \mathbf{r}_1). \quad (79.2)</math>
+</div>
+<div data-bbox="111 704 870 727" data-label="Text">
+<p>The function <math>\mathcal{D}_{ik}</math> can be expanded in a Fourier series in the variable <math>\tau</math>:</p>
+</div>
+<div data-bbox="270 737 940 776" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{ik}(\tau; \mathbf{r}_1, \mathbf{r}_2) = T \sum_{s=-\infty}^{\infty} \mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) e^{-i\zeta_s \tau}, \quad (79.3)</math>
+</div>
+<div data-bbox="84 789 940 853" data-label="Text">
+<p>the "frequencies" <math>\zeta_s</math> taking values such that <math>\hbar\zeta_s = 2\pi sT</math> (because the photons obey Bose statistics; see (37.8)). For the components of this expansion, (79.2) gives the corresponding relation</p>
+</div>
+<div data-bbox="323 862 940 884" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ki}(-\zeta_s; \mathbf{r}_2, \mathbf{r}_1). \quad (79.4)</math>
+</div>
+<div data-bbox="84 895 940 936" data-label="Text">
+<p>According to the general relation (37.12), these components are related to the retarded Green's function by</p>
+</div>
+<div data-bbox="323 944 661 966" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = D_{ik}^R(i\zeta_s; \mathbf{r}_2, \mathbf{r}_1)</math>
+</div>

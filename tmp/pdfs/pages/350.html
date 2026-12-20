@@ -1,0 +1,38 @@
+<div data-bbox="93 21 138 39" data-label="Page-Header">340</div>
+<div data-bbox="363 22 675 41" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="91 55 949 138" data-label="Text">
+<p><math>\mathcal{D}_{yy}</math> and <math>\mathcal{D}_{zz}</math> are determined by equations (81.3), (81.4) with <math>\varepsilon = 1</math>, <math>w = w_3 = = (\zeta_n^2 + q^2)^{1/2}</math>. In regions 1 (<math>x &lt; 0</math>) and 2 (<math>x &gt; l</math>), they satisfy the same equations with zero on the right (since here <math>x \neq x'</math>) and with respectively <math>\varepsilon_1</math>, <math>w_1</math> and <math>\varepsilon_2</math>, <math>w_2</math> as <math>\varepsilon</math>, <math>w</math>.</p>
+</div>
+<div data-bbox="89 139 949 223" data-label="Text">
+<p>The subtraction needed according to (80.17) amounts to subtracting from all functions <math>\mathcal{D}_{ik}</math> in the gap region their values for <math>\varepsilon_1 = \varepsilon_2 = 1</math>. In particular, therefore, we can immediately omit the second term on the right of the second equation (81.5), so that in the gap region</p>
+</div>
+<div data-bbox="259 235 947 276" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{xy} = -\frac{iq}{w_3^2} \frac{d}{dx} \mathcal{D}_{yy}, \quad \mathcal{D}_{xx} = -\frac{iq}{w_3^2} \frac{d}{dx} \mathcal{D}_{yx}. \quad (81.7)</math>
+</div>
+<div data-bbox="88 294 947 525" data-label="Text">
+<p>Before going on to solve the equations, we should make one further comment. The general solution of equations (81.3) and (81.4) is <math>f^-(x-x') + f^+(x+x')</math>. Using these equations with (81.7) and the definition of the functions <math>\mathcal{D}_{ik}^E</math> and <math>\mathcal{D}_{ik}^H</math>, we can show that the parts of the Green's functions which depend on <math>x+x'</math> make no contribution to the expression (81.1) for the force. We shall not discuss this point further here, as it is already obvious from physical considerations: putting <math>x = x'</math> in a solution of the form <math>f^+(x+x')</math>, we should obtain a momentum flux in the gap that varied with the coordinate, which would contradict the law of conservation of momentum. Henceforward we shall therefore include only the expressions for the parts <math>\mathcal{D}_{ik}</math> of the Green's functions that do not depend on <math>x+x'</math>.</p>
+</div>
+<div data-bbox="114 525 817 548" data-label="Text">
+<p>Let us now determine the function <math>\mathcal{D}_{zz}</math>. It satisfies the equations</p>
+</div>
+<div data-bbox="198 560 944 628" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} (w_1^2 - d^2/dx^2) \mathcal{D}_{zz}(x, x') &amp;= 0, &amp; x &lt; 0, \\ (w_2^2 - d^2/dx^2) \mathcal{D}_{zz}(x, x') &amp;= 0, &amp; x &gt; l, \\ (w_3^2 - d^2/dx^2) \mathcal{D}_{zz}(x, x') &amp;= -4\pi\delta(x-x'), &amp; 0 &lt; x &lt; l. \end{aligned} \right\} \quad (81.8)</math>
+</div>
+<div data-bbox="89 644 250 662" data-label="Text">
+<p>Hence we find</p>
+</div>
+<div data-bbox="185 677 835 723" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{D}_{zz} &amp;= Ae^{w_1 x}, \quad x &lt; 0; &amp; \mathcal{D}_{zz} &amp;= Be^{-w_2 x}, \quad x &gt; l; \\ \mathcal{D}_{zz} &amp;= C_1 e^{w_3 x} + C_2 e^{-w_3 x} - (2\pi/w_3) e^{-w_3 |x-x'|}, \quad 0 &lt; x &lt; l. \end{aligned}</math>
+</div>
+<div data-bbox="86 739 945 825" data-label="Text">
+<p>In the last expression we have used the fact that, according to the third equation (81.8), the derivative <math>d\mathcal{D}_{zz}/dx</math> has a discontinuity of <math>4\pi</math> at <math>x = x'</math>. Determining <math>A</math>, <math>B</math>, <math>C_1</math> and <math>C_2</math> (which are functions of <math>x'</math>) from the boundary conditions that <math>\mathcal{D}_{zz}</math> and <math>d\mathcal{D}_{zz}/dx</math> are continuous, we obtain</p>
+</div>
+<div data-bbox="183 838 837 877" data-label="Equation-Block">
+<math display="block">\mathcal{D}_{zz} = \frac{4\pi}{w_3 \Delta} \cosh w_3(x-x') - \frac{2\pi}{w_3} e^{-w_3 |x-x'|}, \quad 0 &lt; x &lt; l,</math>
+</div>
+<div data-bbox="86 899 158 917" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="325 922 694 962" data-label="Equation-Block">
+<math display="block">\Delta = 1 - e^{2w_3 l} \frac{(w_1 + w_3)(w_2 + w_3)}{(w_1 - w_3)(w_2 - w_3)}.</math>
+</div>

@@ -1,0 +1,33 @@
+<div data-bbox="98 17 142 34" data-label="Page-Header">344</div>
+<div data-bbox="362 18 676 36" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="96 51 957 176" data-label="Text">
+<p>where <math>r</math> is the distance between the atoms; <math>n_1, n_2</math> are the number densities of atoms in the two bodies.<sup>†</sup> This formula agrees with London's formula in quantum mechanics, which is derived by applying ordinary perturbation theory to the dipole interaction of two atoms (see QM, §89, Problem). In making the comparison, it must be borne in mind that the imaginary part of <math>\varepsilon(\omega)</math> is related to the spectral density of "oscillator strengths" <math>f(\omega)</math> by</p>
+</div>
+<div data-bbox="361 189 688 209" data-label="Equation-Block">
+<math display="block">\omega \operatorname{im} \varepsilon(\omega) = (2\pi^2 e^2/m) nf(\omega),</math>
+</div>
+<div data-bbox="96 227 954 288" data-label="Text">
+<p>where <math>e</math> and <math>m</math> are the electron charge and mass; see ECM, §62. The oscillator strengths are expressed, in the usual manner, in terms of the squared matrix elements of the dipole moments of the atoms; see QM, (149.10).</p>
+</div>
+<div data-bbox="96 289 954 352" data-label="Text">
+<p>Let us now turn to the opposite case of "large" distances, <math>l \gg \lambda_0</math>. We shall, however, suppose that the distances are still not so large as to violate the inequality <math>lT/\hbar c \ll 1</math>.</p>
+</div>
+<div data-bbox="96 353 956 500" data-label="Text">
+<p>In (81.10) we again use a new variable of integration <math>x = 2pl\zeta/c</math>, but leave <math>p</math> and not <math>\zeta</math> as the second variable. Then <math>\varepsilon_1</math> and <math>\varepsilon_2</math> are functions of <math>i\zeta = ixc/2pl</math>. On account of the factor <math>e^x</math> in the denominators of the integrand, the important values of <math>x</math> in the integral with respect to <math>x</math> are <math>\sim 1</math>, and since <math>p \gg 1</math> the argument of <math>\varepsilon</math> for large <math>l</math> is almost zero throughout the important range of values of the variables. Accordingly, we can replace <math>\varepsilon_1</math> and <math>\varepsilon_2</math> simply by their values for <math>\zeta = 0</math>, i.e. the electrostatic permittivities <math>\varepsilon_{10}</math> and <math>\varepsilon_{20}</math>. Thus we have finally</p>
+</div>
+<div data-bbox="213 513 954 644" data-label="Equation-Block">
+<math display="block">F = \frac{\hbar c}{32\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3}{p^2} \left\{ \left[ \frac{(s_{10}+p)(s_{20}+p)}{(s_{10}-p)(s_{20}-p)} e^{x-1} \right]^{-1} + \left[ \frac{(s_{10}+p\varepsilon_{10})(s_{20}+p\varepsilon_{20})}{(s_{10}-p\varepsilon_{10})(s_{20}-p\varepsilon_{20})} e^{x-1} \right]^{-1} \right\} dp dx, \quad (82.4)</math>
+<math display="block">s_{10} = \sqrt{(\varepsilon_{10}-1+p^2)}, \quad s_{20} = \sqrt{(\varepsilon_{20}-1+p^2)}.</math>
+</div>
+<div data-bbox="96 659 956 721" data-label="Text">
+<p>The law of decrease with distance as <math>l^{-4}</math> here corresponds to the decrease of the van der Waals forces between two atoms with allowance for retardation (see below).</p>
+</div>
+<div data-bbox="96 724 954 786" data-label="Text">
+<p>Formula (82.4) reduces to a very simple expression when both bodies are metals. For metals, <math>\varepsilon(i\zeta) \rightarrow \infty</math> as <math>\zeta \rightarrow 0</math>, and we can therefore take <math>\varepsilon_0 = \infty</math>. Putting <math>\varepsilon_{10} = \varepsilon_{20} = \infty</math>, we obtain</p>
+</div>
+<div data-bbox="287 802 954 863" data-label="Equation-Block">
+<math display="block">F = \frac{\hbar c}{16\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3 dp dz}{p^2(e^x-1)} = \frac{\pi^2}{240} \frac{\hbar c}{l^4} \quad (82.5)</math>
+</div>
+<div data-bbox="94 894 956 959" data-label="Footnote">
+<p><sup>†</sup> If the potential energy of the interaction of atoms 1 and 2 is <math>U(r) = -ar^{-6}</math>, the total energy of pair interactions of all the atoms in two half-spaces separated by a gap of width <math>l</math> is <math>U_{\text{tot}} = -a \pi n_1 n_2 / 12l^4</math>. The force is <math>F = dU_{\text{tot}}/dl = a \pi n_1 n_2 / 6l^3</math>. This is the correspondence between (82.2) and (82.3).</p>
+</div>

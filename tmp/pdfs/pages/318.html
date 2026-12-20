@@ -1,0 +1,44 @@
+<div data-bbox="99 19 143 36" data-label="Page-Header">308</div>
+<div data-bbox="468 21 591 39" data-label="Page-Header">Magnetism</div>
+<div data-bbox="97 55 957 96" data-label="Text">
+<p>and <math>\epsilon(\mathbf{k})</math> is the energy of one magnon, determined by (72.13); the summation over <math>\mathbf{k}'</math> is replaced by integration over one reciprocal lattice cell.</p>
+</div>
+<div data-bbox="94 97 957 262" data-label="Text">
+<p>Thus the exact problem (for the Hamiltonian (72.1)) of the two-magnon states of the system reduces to the solution of an equation exactly similar to Schrödinger's equation for a system of two particles in the momentum representation; cf. QM, (130.4). The functions <math>\epsilon(\mathbf{k})</math> play the part of the kinetic energies of the particles, and the kernel <math>U(\mathbf{K}, \mathbf{k}, \mathbf{k}')</math> of the integral equation that of the matrix element of the energy <math>U</math> of their interaction for a transition (scattering) from states with momenta <math>\mathbf{k}_1, \mathbf{k}_2</math> to states with momenta <math>\mathbf{k}'_1, \mathbf{k}'_2</math>, where</p>
+</div>
+<div data-bbox="170 270 872 294" data-label="Equation-Block">
+<math display="block">\mathbf{k}_1 = \frac{1}{2} \mathbf{K} + \mathbf{k}, \quad \mathbf{k}_2 = \frac{1}{2} \mathbf{K} - \mathbf{k}, \quad \mathbf{k}'_1 = \frac{1}{2} \mathbf{K} + \mathbf{k}', \quad \mathbf{k}'_2 = \frac{1}{2} \mathbf{K} - \mathbf{k}'.</math>
+</div>
+<div data-bbox="94 310 613 330" data-label="Text">
+<p>Then <math>U(\mathbf{K}, \mathbf{k}, \mathbf{k}')</math> is suitably written in the form</p>
+</div>
+<div data-bbox="222 339 950 386" data-label="Equation-Block">
+<math display="block">NU(\mathbf{k}'_1, \mathbf{k}'_2; \mathbf{k}_1, \mathbf{k}_2) = A_S[J(\mathbf{k}_1) + J(\mathbf{k}_2) + J(\mathbf{k}'_1) + J(\mathbf{k}'_2)] - \frac{1}{2}[J(\mathbf{k}_1 - \mathbf{k}'_1) + J(\mathbf{k}_1 - \mathbf{k}'_2)]. \quad (73.10)</math>
+</div>
+<div data-bbox="91 398 952 565" data-label="Text">
+<p>In the general case, equation (73.8) with (73.9) is very complicated. We shall calculate only the correction to the thermodynamic quantities when <math>S \gg 1</math>. The simplicity of this case is due to the fact that the magnon energy <math>\epsilon(\mathbf{k})</math> is proportional to <math>S</math>, and the interaction <math>U</math> of the magnons is independent of <math>S</math>; for <math>S \gg 1</math>, the coefficient in (73.9) is <math>A_S \approx \frac{1}{4}</math>. Hence <math>U</math> may be regarded as a small perturbation, and the correction <math>\Omega_{\text{int}}</math> (from the magnon interaction) to the thermodynamic potential <math>\Omega</math> is given by just the mean value of <math>U</math>. By taking the "diagonal matrix element"</p>
+</div>
+<div data-bbox="201 574 947 611" data-label="Equation-Block">
+<math display="block">U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = \frac{1}{2N} [J(\mathbf{k}_1) + J(\mathbf{k}_2) - J(\mathbf{k}_1 - \mathbf{k}_2) - J(0)], \quad (73.11)</math>
+</div>
+<div data-bbox="89 632 947 692" data-label="Text">
+<p>we average over a state with given magnon quasi-momenta. The statistical averaging over the equilibrium distribution of magnons is then carried out by integration:</p>
+</div>
+<div data-bbox="225 697 946 742" data-label="Equation-Block">
+<math display="block">\Omega_{\text{int}} = \int n(\mathbf{k}_1) n(\mathbf{k}_2) U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) \frac{V^2 d^3 k_1 d^3 k_2}{(2\pi)^6}, \quad (73.12)</math>
+</div>
+<div data-bbox="87 754 822 776" data-label="Text">
+<p>where <math>n(\mathbf{k}) = [\exp(\epsilon(\mathbf{k})/T) - 1]^{-1}</math> is the Bose distribution function.</p>
+</div>
+<div data-bbox="85 776 944 861" data-label="Text">
+<p>At low temperatures, the integral is governed by the range of small <math>\mathbf{k}_1</math> and <math>\mathbf{k}_2</math>, and accordingly all the <math>\epsilon(\mathbf{k})</math> and <math>J(\mathbf{k})</math> are to be expanded in powers of <math>\mathbf{k}</math>. Then <math>\epsilon(\mathbf{k})</math> is given by the quadratic expression (72.14). Since <math>J(\mathbf{k})</math> is an even function of <math>\mathbf{k}</math>, the first terms in its expansion are also quadratic:</p>
+</div>
+<div data-bbox="391 870 625 890" data-label="Equation-Block">
+<math display="block">J(\mathbf{k}) \approx J(0) + a_{ik} k_i k_k.</math>
+</div>
+<div data-bbox="86 898 148 916" data-label="Text">
+<p>Then</p>
+</div>
+<div data-bbox="332 920 686 956" data-label="Equation-Block">
+<math display="block">U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = \frac{1}{N} a_{ik} k_i k_{2k}.</math>
+</div>

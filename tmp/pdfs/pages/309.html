@@ -1,0 +1,69 @@
+<div data-bbox="93 15 143 33" data-label="Page-Header">§ 71</div>
+<div data-bbox="227 16 817 35" data-label="Page-Header">Magnons in a Ferromagnet. Thermodynamic Quantities</div>
+<div data-bbox="902 16 949 32" data-label="Page-Header">299</div>
+<div data-bbox="93 49 800 66" data-label="Text">
+<p>we take <math>\alpha = \text{constant}</math>, and <math>M_0</math> is the value of <math>M</math> for <math>\Phi = 0</math>. The final result is</p>
+</div>
+<div data-bbox="397 75 640 108" data-label="Equation-Block">
+<math display="block">\frac{\partial M}{\partial \Phi} = \frac{T}{8\pi(\alpha M_0)^{3/2} \Phi^{1/2}}.</math>
+</div>
+<div data-bbox="93 119 508 138" data-label="Text">
+<p>Thus, under these conditions, <math>M - M_0 \propto \Phi^{1/2}</math>.</p>
+</div>
+<div data-bbox="93 151 949 183" data-label="Text">
+<p><b>PROBLEM 3.</b> Determine the dependence of the magnetization at <math>T = 0</math> on a weak external field.</p>
+</div>
+<div data-bbox="93 198 947 231" data-label="Text">
+<p><b>SOLUTION.</b> Differentiating the integral (71.11), with <math>\epsilon(\mathbf{k})</math> from (71.10), with respect to <math>\Phi</math>, we obtain</p>
+</div>
+<div data-bbox="227 229 808 265" data-label="Equation-Block">
+<math display="block">\frac{\partial M}{\partial \Phi} = \int \frac{4\pi^2 M_0^2 \beta \sin^4 \theta}{[(\alpha M_0 k^2 + 4\pi M_0 \sin^2 \theta + \Phi)(\alpha M_0 k^2 + \Phi)]^{3/2}} \frac{d^3 k}{(2\pi)^3}.</math>
+</div>
+<div data-bbox="93 275 947 339" data-label="Text">
+<p>As <math>\Phi \rightarrow 0</math>, the integral over <math>dk</math> diverges logarithmically for small <math>k</math>. Hence, with logarithmic accuracy, we can put <math>k = 0</math>, <math>\Phi = 0</math> in the first factor in the denominator, and <math>\Phi = 0</math> in the second factor, but cut off the integral below at <math>k^2 \sim \Phi/\alpha M_0</math> and above at <math>k^2 \sim 4\pi/\alpha</math>. The result is</p>
+</div>
+<div data-bbox="339 338 687 373" data-label="Equation-Block">
+<math display="block">\frac{\partial M}{\partial \Phi} = \frac{\beta}{32 \sqrt{\pi M_0 \alpha^{3/2}}} \log \frac{4\pi M_0}{\Phi}.</math>
+</div>
+<div data-bbox="93 385 822 403" data-label="Text">
+<p>In (71.10), <math>K</math> is neglected. When <math>\Phi \ll KM</math>, <math>\Phi</math> is replaced by <math>KM_0</math> in the logarithm.</p>
+</div>
+<div data-bbox="93 417 949 450" data-label="Text">
+<p><b>PROBLEM 4.</b> In the exchange approximation, determine the spatial correlation function of the fluctuations in the magnetization at distances <math>r \gg a</math>.</p>
+</div>
+<div data-bbox="93 464 946 513" data-label="Text">
+<p><b>SOLUTION.</b> The operators <math>\hat{m}_x</math> and <math>\hat{m}_y</math> satisfying the commutation rule (70.6) and expressed in terms of the magnon annihilation and creation operators have the form (in the Schrödinger representation)</p>
+</div>
+<div data-bbox="311 510 722 575" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{m}_x(\mathbf{r}) &amp;= (\beta M/V)^{1/2} \sum_{\mathbf{k}} (d_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}} + d_{\mathbf{k}}^* e^{-i\mathbf{k} \cdot \mathbf{r}}), \\ \hat{m}_y(\mathbf{r}) &amp;= i(\beta M/V)^{1/2} \sum_{\mathbf{k}} (d_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}} - d_{\mathbf{k}}^* e^{-i\mathbf{k} \cdot \mathbf{r}}). \end{aligned}</math>
+</div>
+<div data-bbox="93 590 617 607" data-label="Text">
+<p>With these operators, we calculate the correlation function</p>
+</div>
+<div data-bbox="258 614 768 634" data-label="Equation-Block">
+<math display="block">\phi_{ik}(\mathbf{r}) = \frac{1}{2} \langle \hat{m}_i(\mathbf{r}_1) \hat{m}_k(\mathbf{r}_2) + \hat{m}_k(\mathbf{r}_2) \hat{m}_i(\mathbf{r}_1) \rangle, \quad \mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2,</math>
+</div>
+<div data-bbox="89 644 944 694" data-label="Text">
+<p>the suffixes <math>i</math> and <math>k</math> taking the values <math>x</math> and <math>y</math>. Since only the products <math>\langle d_{\mathbf{k}}^* d_{\mathbf{k}} \rangle = n_{\mathbf{k}}</math> and <math>\langle d_{\mathbf{k}} d_{\mathbf{k}}^* \rangle = n_{\mathbf{k}} + 1</math> (where <math>n_{\mathbf{k}}</math> are the magnon state occupation numbers) have non-zero diagonal matrix elements, we find</p>
+</div>
+<div data-bbox="317 700 708 723" data-label="Equation-Block">
+<math display="block">\phi_{ik}(\mathbf{r}) = \delta_{ik} \int 2\beta M (n_{\mathbf{k}} + \frac{1}{2}) e^{i\mathbf{k} \cdot \mathbf{r}} d^3 k / (2\pi)^3.</math>
+</div>
+<div data-bbox="89 731 943 781" data-label="Text">
+<p>The integrand gives directly the Fourier component of the correlation function. The constant term may be omitted: it corresponds to a delta-function term in <math>\phi_{ik}(\mathbf{r})</math>, whereas the whole analysis relates only to distances <math>r \gg a</math>. Thus</p>
+</div>
+<div data-bbox="311 789 711 808" data-label="Equation-Block">
+<math display="block">\phi_{ik}(\mathbf{k}) = 2\beta M n_{\mathbf{k}} \delta_{ik} = 2\beta M [e^{\epsilon(\mathbf{k})/T} - 1]^{-1} \delta_{ik}.</math>
+</div>
+<div data-bbox="118 818 491 836" data-label="Text">
+<p>In the classical limit, when <math>\epsilon \ll T</math>, we find</p>
+</div>
+<div data-bbox="422 844 594 862" data-label="Equation-Block">
+<math display="block">\phi_{ik}(\mathbf{k}) = \delta_{ik} T / \alpha k^2.</math>
+</div>
+<div data-bbox="87 873 470 890" data-label="Text">
+<p>In a cubic ferromagnet, <math>\alpha = \text{constant}</math>, and</p>
+</div>
+<div data-bbox="336 897 679 916" data-label="Equation-Block">
+<math display="block">\phi_{ik}(\mathbf{r}) = \delta_{ik} T / 4\pi \alpha r, \quad r \gg (\beta M \alpha / T)^{1/2}.</math>
+</div>

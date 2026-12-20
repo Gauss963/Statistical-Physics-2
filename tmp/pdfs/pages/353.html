@@ -1,0 +1,42 @@
+<div data-bbox="72 19 123 38" data-label="Page-Header">§ 82</div>
+<div data-bbox="208 19 787 38" data-label="Page-Header">Forces of Molecular Interaction Between Solid Bodies</div>
+<div data-bbox="882 19 928 36" data-label="Page-Header">343</div>
+<div data-bbox="72 52 928 94" data-label="Text">
+<p>in this approximation, the lower limit of integration with respect to <math>x</math> is replaced by zero.<sup>†</sup></p>
+</div>
+<div data-bbox="72 94 928 219" data-label="Text">
+<p>In this case, the force is inversely proportional to the cube of the distance, as we should expect in accordance with the usual behaviour of the van der Waals forces between two atoms; see the next footnote. The functions <math>\epsilon(i\zeta) - 1</math> decrease monotonically with increasing <math>\zeta</math> and tend to zero. Hence the values of <math>\zeta</math> beyond some <math>\zeta_0</math> no longer contribute significantly to the integral; the condition for <math>l</math> to be small means that we must have <math>l \ll c/\zeta_0</math>.</p>
+</div>
+<div data-bbox="72 220 928 325" data-label="Text">
+<p>We shall show how the change can be made from the macroscopic formula (82.1) to the interaction of individual atoms in vacuum. To do so, we formally assume that both bodies are sufficiently rarefied. Macroscopically, this means that their permittivities are almost unity, i.e. that <math>\epsilon_1 - 1</math> and <math>\epsilon_2 - 1</math> are small. From (82.1) we then have with the necessary accuracy</p>
+</div>
+<div data-bbox="252 337 746 470" data-label="Equation-Block">
+<math display="block">\begin{aligned} F &amp;= \frac{\hbar}{64\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 e^{-x} (\epsilon_1 - 1) (\epsilon_2 - 1) dx d\zeta \\ &amp;= \frac{\hbar}{32\pi^2 l^3} \int_0^\infty [\epsilon_1(i\zeta) - 1] [\epsilon_2(i\zeta) - 1] d\zeta. \end{aligned}</math>
+</div>
+<div data-bbox="72 485 926 506" data-label="Text">
+<p>Expressing <math>\epsilon(i\zeta)</math> in terms of im <math>\epsilon(\omega)</math> on the real <math>\omega</math>-axis, by (80.18), we obtain</p>
+</div>
+<div data-bbox="198 519 924 650" data-label="Equation-Block">
+<math display="block">\begin{aligned} F &amp;= \frac{\hbar}{8\pi^4 l^3} \int_0^\infty \int_0^\infty \frac{\omega_1 \omega_2 \operatorname{im} \epsilon_1(\omega_1) \operatorname{im} \epsilon_2(\omega_2)}{(\omega_1^2 + \zeta^2)(\omega_2^2 + \zeta^2)} d\zeta d\omega_1 d\omega_2 \\ &amp;= \frac{\hbar}{16\pi^3 l^3} \int_0^\infty \int_0^\infty \frac{\operatorname{im} \epsilon_1(\omega_1) \operatorname{im} \epsilon_2(\omega_2)}{\omega_1 + \omega_2} d\omega_1 d\omega_2. \end{aligned} \quad (82.2)</math>
+</div>
+<div data-bbox="98 667 785 687" data-label="Text">
+<p>This force corresponds to an interaction of atoms with energy</p>
+</div>
+<div data-bbox="201 696 924 743" data-label="Equation-Block">
+<math display="block">U(r) = -\frac{3\hbar}{8\pi^4 n_1 n_2 r^6} \iint \frac{\operatorname{im} \epsilon_1(\omega_1) \operatorname{im} \epsilon_2(\omega_2)}{\omega_1 + \omega_2} d\omega_1 d\omega_2, \quad (82.3)</math>
+</div>
+<div data-bbox="102 765 330 783" data-label="Text">
+<p><sup>†</sup> An integral of the form</p>
+</div>
+<div data-bbox="428 785 566 835" data-label="Equation-Block">
+<math display="block">\frac{1}{2} a \int_0^\infty \frac{x^2 dx}{ae^x - 1}</math>
+</div>
+<div data-bbox="72 846 916 879" data-label="Text">
+<p>varies only slightly, from 1 to 1.2, when <math>a</math> varies from <math>\infty</math> to 1. We can therefore write (82.1) with sufficient accuracy in practice, as</p>
+</div>
+<div data-bbox="266 887 727 936" data-label="Equation-Block">
+<math display="block">F = \frac{\hbar \bar{\omega}}{8\pi^2 F}, \quad \bar{\omega} = \int_0^\infty \frac{[\epsilon_1(i\zeta) - 1][\epsilon_2(i\zeta) - 1]}{[\epsilon_1(i\zeta) + 1][\epsilon_2(i\zeta) + 1]} d\zeta.</math>
+</div>
+<div data-bbox="72 947 892 965" data-label="Text">
+<p>The quantity <math>\bar{\omega}</math> acts as a frequency characterizing the absorption spectra of the two bodies.</p>
+</div>

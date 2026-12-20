@@ -1,0 +1,50 @@
+<div data-bbox="73 8 118 25" data-label="Page-Header">282</div>
+<div data-bbox="330 9 667 27" data-label="Page-Header"><i>Electrons in the Crystal Lattice</i></div>
+<div data-bbox="73 43 930 84" data-label="Text">
+<p>are now easily calculated from the well-known matrix elements of the angular momentum, given in <math>QM</math>, (29.7)–(29.10). The calculation gives</p>
+</div>
+<div data-bbox="232 96 928 205" data-label="Equation-Block">
+<math display="block">\left. \begin{array}{l} V_{11} = V_{44} = (\beta_1 + 3\beta_2)(k_x^2 + k_y^2) + (\beta_1 + 9\beta_2)k_z^2, \\ V_{22} = V_{33} = (\beta_1 + 7\beta_2)(k_x^2 + k_y^2) + (\beta_1 + \beta_2)k_z^2, \\ V_{12} = -V_{34} = \frac{1}{2}\sqrt{3\beta_3}k_x(k_y + ik_x), \\ V_{13} = V_{24} = 2\sqrt{3\beta_2}(k_y^2 - k_x^2) + \frac{1}{2}\sqrt{3\beta_3}ik_xk_y, \\ V_{14} = V_{23} = 0. \end{array} \right\} \quad (68.4)</math>
+</div>
+<div data-bbox="70 222 928 347" data-label="Text">
+<p>The construction of the secular equation can be simplified by noting that the splitting of the level certainly cannot be complete; there must remain a twofold (Kramers) degeneracy. This means that each root <math>\lambda \equiv \varepsilon(\mathbf{k}) - \varepsilon(0)</math> of the secular equation (each eigenvalue of the matrix <math>\hat{V}</math>) is double. Thus to each eigenvalue <math>\lambda</math> there will correspond two linearly independent sets of quantities <math>\phi_n</math> (<math>n = 1, 2, 3, 4</math>), solutions of the equations</p>
+</div>
+<div data-bbox="400 355 928 387" data-label="Equation-Block">
+<math display="block">\sum_m V_{nm}\phi_m = \lambda\phi_n. \quad (68.5)</math>
+</div>
+<div data-bbox="70 401 927 463" data-label="Text">
+<p>By combining these two sets, we can therefore impose one further condition on the <math>\phi_n</math>, in particular make one of them vanish, say <math>\phi_4 = 0</math>. Then equation (68.5) with <math>n = 4</math> gives</p>
+</div>
+<div data-bbox="351 463 641 483" data-label="Equation-Block">
+<math display="block">V_{41}\phi_1 + V_{42}\phi_2 + V_{43}\phi_3 = 0.</math>
+</div>
+<div data-bbox="68 500 926 541" data-label="Text">
+<p>Substituting <math>\phi_3</math> from this in the equations with <math>n = 1</math> and <math>2</math>, we obtain two homogeneous equations in two unknowns <math>\phi_1</math> and <math>\phi_2</math>:</p>
+</div>
+<div data-bbox="200 555 787 600" data-label="Equation-Block">
+<math display="block">\begin{pmatrix} V_{11} - V_{41}V_{13}/V_{43} &amp; V_{12} - V_{42}V_{13}/V_{43} \\ V_{21} - V_{41}V_{23}/V_{43} &amp; V_{22} - V_{42}V_{23}/V_{43} \end{pmatrix} \begin{pmatrix} \phi_1 \\ \phi_2 \end{pmatrix} = \lambda \begin{pmatrix} \phi_1 \\ \phi_2 \end{pmatrix};</math>
+</div>
+<div data-bbox="66 615 925 681" data-label="Text">
+<p>the equation with <math>n = 3</math> gives nothing new. Thus the problem of the eigenvalues of the <math>4 \times 4</math> matrix is reduced to the problem for a <math>2 \times 2</math> matrix. Forming and solving its secular equation, with the values of <math>V_{mm}</math> from (68.4), we find</p>
+</div>
+<div data-bbox="202 690 783 714" data-label="Equation-Block">
+<math display="block">\lambda = \frac{1}{2}(V_{11} + V_{22}) \pm [\frac{1}{4}(V_{11} - V_{22})^2 + |V_{12}|^2 + |V_{13}|^2]^{1/2},</math>
+</div>
+<div data-bbox="68 722 171 741" data-label="Text">
+<p>or finally</p>
+</div>
+<div data-bbox="208 742 923 764" data-label="Equation-Block">
+<math display="block">\varepsilon_{1,2}(\mathbf{k}) - \varepsilon(0) = Ak^2 \pm [Bk^4 + C(k_x^2k_y^2 + k_x^2k_z^2 + k_y^2k_z^2)]^{1/2}, \quad (68.6)</math>
+</div>
+<div data-bbox="66 769 138 787" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="233 787 750 810" data-label="Equation-Block">
+<math display="block">A = \beta_1 + 5\beta_2, \quad B = 16\beta_3^2, \quad C = 3(\frac{1}{4}\beta_3^2 - 16\beta_2^2)</math>
+</div>
+<div data-bbox="66 825 923 867" data-label="Text">
+<p>(G. Dresselhaus, A. F. Kip and C. Kittel 1955). The level is split on departing from the point <math>\mathbf{k} = 0</math> in any direction.<sup>†</sup></p>
+</div>
+<div data-bbox="66 887 923 952" data-label="Footnote">
+<p><sup>†</sup> The application of perturbation theory to the states of only one degenerate level presupposes that the intervals <math>\varepsilon(\mathbf{k}) - \varepsilon(0)</math> in the resulting splitting are small in comparison with the distances of the adjacent bands, including those which are split off by the spin-orbit interaction.</p>
+</div>

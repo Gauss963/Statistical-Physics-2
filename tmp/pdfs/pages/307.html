@@ -1,0 +1,57 @@
+<div data-bbox="103 24 154 44" data-label="Page-Header">§ 71</div>
+<div data-bbox="236 24 826 45" data-label="Page-Header">Magnons in a Ferromagnet. Thermodynamic Quantities</div>
+<div data-bbox="909 24 954 43" data-label="Page-Header">297</div>
+<div data-bbox="101 59 616 79" data-label="Text">
+<p>Accordingly, the “zero-point” magnetization is</p>
+</div>
+<div data-bbox="351 86 952 111" data-label="Equation-Block">
+<math display="block">M(0) = - \int \frac{1}{2} (\partial \varepsilon / \partial \dot{\phi}) d^3k / (2\pi)^3. \quad (71.9)</math>
+</div>
+<div data-bbox="100 121 954 226" data-label="Text">
+<p>This integral diverges for large <math>k</math>, i.e. is determined mainly by the short-wavelength magnons (<math>ka \sim 1</math>), which cannot be treated macroscopically. However, the change in the magnetization under the influence of relativistic effects is determined, as we shall see, by the long-wave region of the magnon spectrum, and can be calculated by means of the formulae derived in §70.</p>
+</div>
+<div data-bbox="100 227 953 287" data-label="Text">
+<p>For simplicity, we shall consider a cubic crystal, and neglect the anisotropy constant, which is small in that case, i.e. write the magnon spectrum (70.10) in the form</p>
+</div>
+<div data-bbox="282 288 952 309" data-label="Equation-Block">
+<math display="block">\varepsilon(\mathbf{k}) = 2\beta[(bk^2 + \dot{\phi})(bk^2 + \dot{\phi} + 4\pi M \sin^2 \theta)]^{1/2}, \quad (71.10)</math>
+</div>
+<div data-bbox="98 325 953 430" data-label="Text">
+<p>where <math>b = \alpha M</math>; in this expression, the term <math>4\pi M \sin^2 \theta</math> coming from the magnetostatic energy corresponds to the relativistic effects. The required change <math>\delta M</math> in the magnetization under the influence of relativistic effects is found by subtracting from (71.9) a similar integral with <math>\varepsilon_{\text{exch}}(\mathbf{k}) = 2\beta bk^2 + 2\beta\dot{\phi}</math> in place of <math>\varepsilon(\mathbf{k})</math>:</p>
+</div>
+<div data-bbox="292 429 950 475" data-label="Equation-Block">
+<math display="block">\delta M = - \frac{1}{2} \int \frac{\partial}{\partial \dot{\phi}} [\varepsilon(\mathbf{k}) - \varepsilon_{\text{exch}}(\mathbf{k})] \frac{d^3k}{(2\pi)^3}. \quad (71.11)</math>
+</div>
+<div data-bbox="99 487 528 508" data-label="Text">
+<p>This integral is convergent for large <math>\mathbf{k}</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="98 509 950 571" data-label="Text">
+<p>In the calculation, it is convenient first to differentiate with respect to <math>M</math> at constant <math>b</math>, and the notation <math>b</math> has been used in (71.10) for this purpose. A simple rearrangement gives</p>
+</div>
+<div data-bbox="170 580 874 643" data-label="Equation-Block">
+<math display="block">\frac{\partial \delta M}{\partial M} = - \frac{4\pi^2 \beta M}{(2\pi)^3} \int_0^\pi \int_0^\infty \frac{\sin^4 \theta \cdot 2\pi k^2 dk \cdot \sin \theta d\theta}{(bk^2 + \dot{\phi})^{1/2} (bk^2 + \dot{\phi} + 4\pi M \sin^2 \theta)^{3/2}}.</math>
+</div>
+<div data-bbox="96 658 949 679" data-label="Text">
+<p>Since the integration with respect to <math>k</math> converges, it can be extended to <math>\infty</math>.</p>
+</div>
+<div data-bbox="96 680 950 720" data-label="Text">
+<p>The integral with <math>\dot{\phi} = 0</math> is easily evaluated; then, integrating with respect to <math>M</math>, we obtain</p>
+</div>
+<div data-bbox="412 721 947 741" data-label="Equation-Block">
+<math display="block">\delta M = -\sqrt{\pi} \beta / 8 \alpha^{3/2}. \quad (71.12)</math>
+</div>
+<div data-bbox="95 757 590 778" data-label="Text">
+<p>This is a very small quantity: <math>\delta M / M \sim 10^{-6}</math>.</p>
+</div>
+<div data-bbox="95 778 947 821" data-label="Text">
+<p>If the external field is large (<math>\dot{\phi} \gg 4\pi M</math>), we can neglect the term <math>4\pi M \sin^2 \theta</math> in the denominator of the integrand. The result is then</p>
+</div>
+<div data-bbox="360 830 947 851" data-label="Equation-Block">
+<math display="block">\delta M = -2\pi \beta M^{1/2} / 15 \alpha^{3/2} \dot{\phi}^{1/2}. \quad (71.13)</math>
+</div>
+<div data-bbox="98 863 600 884" data-label="Text">
+<p>When <math>\dot{\phi} \rightarrow \infty</math>, <math>\delta M</math> tends to zero, as it should.</p>
+</div>
+<div data-bbox="95 903 947 968" data-label="Footnote">
+<p><sup>†</sup> To avoid misunderstanding, we may note that the correction to the ground-state energy cannot be determined in this way: without the differentiation with respect to <math>\dot{\phi}</math>, the integral of <math>\varepsilon - \varepsilon_{\text{exch}}</math> is divergent when the long-wavelength expressions for the magnon spectrum are used.</p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="104 17 149 34" data-label="Page-Header">346</div>
+<div data-bbox="377 19 690 37" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="103 52 844 72" data-label="Text">
+<p>This force corresponds to the interaction of two atoms with energy</p>
+</div>
+<div data-bbox="411 83 962 119" data-label="Equation-Block">
+<math display="block">U(r) = -\frac{23\hbar c}{4\pi r^2} \alpha_1 \alpha_2, \quad (82.9)</math>
+</div>
+<div data-bbox="102 136 962 219" data-label="Text">
+<p>where <math>\alpha_1</math> and <math>\alpha_2</math> are the static polarizabilities of the atoms (<math>\epsilon_0 = 1 + 4\pi n\alpha</math>). Formula (82.9) agrees with the result of the calculation in quantum electrodynamics for the attraction of two atoms at sufficiently large distances, when retardation effects become important (see <i>RQT</i>, §85).</p>
+</div>
+<div data-bbox="100 220 962 368" data-label="Text">
+<p>Lastly, let us consider distances so great that <math>lT/\hbar c \gg 1</math>, the opposite inequality to that required for the effect of the temperature to be negligible. In this case only the first term in the sum (81.9) need be retained, but we cannot immediately put <math>n = 0</math> in this term, since there is an indeterminacy: the factor <math>\zeta_n^3</math> is zero, but the integral with respect to <math>p</math> diverges. This difficulty can be avoided by at first using instead of <math>p</math> a new variable of integration <math>x = 2p\zeta_n l/c</math> (so that the factor <math>\zeta_n^3</math> disappears). Then putting <math>\zeta_n = 0</math>, we obtain</p>
+</div>
+<div data-bbox="262 380 958 443" data-label="Equation-Block">
+<math display="block">F = \frac{T}{16\pi l^3} \int_0^\infty x^2 \left[ \frac{(\epsilon_{10}+1)(\epsilon_{20}+1)}{(\epsilon_{10}-1)(\epsilon_{20}-1)} e^x - 1 \right]^{-1} dx. \quad (82.10)</math>
+</div>
+<div data-bbox="99 456 959 580" data-label="Text">
+<p>Thus, at sufficiently large distances the decrease of the attractive force becomes slower, and returns to the <math>l^{-3}</math> law, but with a coefficient that depends on the temperature; all subsequent terms in the sum in (81.9) decrease exponentially with increasing <math>l</math>. The condition <math>lT/\hbar c \gg 1</math> is essentially the classicality condition (<math>\hbar\omega \ll T</math>, where <math>\omega \sim c/l</math>). It is therefore natural that the expression (82.10) does not involve <math>\hbar</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="469 594 584 609" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="127 619 813 637" data-label="Text">
+<p>Find the law of interaction of an atom with a metal wall at "large" distances.</p>
+</div>
+<div data-bbox="98 649 956 700" data-label="Text">
+<p><b>SOLUTION.</b> The interaction of an individual atom with a condensed body can be found by considering only one of the bodies (labelled 2, say) as a rarefied medium. Regarding <math>\epsilon_{20}-1</math> as small and putting <math>\epsilon_{10} = \infty</math>, we obtain from (82.4)</p>
+</div>
+<div data-bbox="280 711 956 763" data-label="Equation-Block">
+<math display="block">F = \frac{\hbar c(\epsilon_{20}-1)}{32\pi^2 l^4} \int_0^\infty x^3 e^{-x^2} dx \int_1^\infty \frac{dp}{2p^2} = \frac{3\hbar c(\epsilon_{20}-1)}{32\pi^2 l^4}. \quad (1)</math>
+</div>
+<div data-bbox="96 771 957 838" data-label="Text">
+<p>If the atom-wall interaction energy is <math>U = -aL^{-4}</math> (where <math>L</math> is the distance from the atom to the wall), the energy of interaction of atoms in a half-space separated from the wall by a gap <math>l</math> is <math>U_{\text{tot}} = -an/3l^3</math>, and the force <math>F = dU_{\text{tot}}/dl = an/l^4</math>. Thus the value found for <math>F</math> corresponds to the attraction of an individual atom to the wall with the energy</p>
+</div>
+<div data-bbox="397 842 949 860" data-label="Equation-Block">
+<math display="block">U(L) = -3\alpha_2 \hbar c / 8\pi L^4 \quad (2)</math>
+</div>
+<div data-bbox="97 867 449 885" data-label="Text">
+<p>(H. B. G. Casimir and D. Polder 1948).</p>
+</div>
+<div data-bbox="96 896 955 962" data-label="Footnote">
+<p><sup>†</sup> The formulae obtained in §§81 and 82 can be generalized to include the case where the gap between the solids is filled with a liquid and the case of a thin liquid film on a solid surface; see I. E. Dzyaloshinskii, E. M. Lifshitz and L. P. Pitaevskii, <i>Soviet Physics Uspekhi</i> 4, 153, 1961 (= <i>Advances in Physics</i> 10, 165, 1961).</p>
+</div>

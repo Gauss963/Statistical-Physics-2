@@ -1,0 +1,44 @@
+<div data-bbox="88 16 132 33" data-label="Page-Header">288</div>
+<div data-bbox="449 17 572 35" data-label="Page-Header">Magnetism</div>
+<div data-bbox="85 50 946 133" data-label="Text">
+<p>where <math>e = -|e|</math> and <math>m</math> are the electron charge and mass, and <math>g</math> the gyromagnetic ratio of the ferromagnet (cf. <i>Fields</i>, §45). On the other hand, for uniform magnetization <math>\mathbf{H}_{\text{eff}} = \mathbf{H}</math>; hence it follows that the constant coefficient in (69.4) is <math>g|e|/2mc</math>, and the equation of motion is therefore</p>
+</div>
+<div data-bbox="377 143 944 180" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{M}}{\partial t} = \frac{g|e|}{2mc} \mathbf{H}_{\text{eff}} \times \mathbf{M}, \quad (69.9)</math>
+</div>
+<div data-bbox="85 197 313 217" data-label="Text">
+<p>with <math>\mathbf{H}_{\text{eff}}</math> from (69.8).</p>
+</div>
+<div data-bbox="84 218 944 321" data-label="Text">
+<p>To form a complete set of equations, we must add Maxwell's equation relating the field <math>\mathbf{H}</math> to the distribution of the magnetization <math>\mathbf{M}</math>. The spin waves, to be discussed in §70, are low-frequency waves in the sense that <math>\omega \ll ck</math>. Under these conditions, the field is quasi-steady; the time derivatives may be neglected in Maxwell's equations, which become</p>
+</div>
+<div data-bbox="278 331 944 352" data-label="Equation-Block">
+<math display="block">\text{curl } \mathbf{H} = 0, \quad \text{div } \mathbf{B} = \text{div } (\mathbf{H} + 4\pi\mathbf{M}) = 0. \quad (69.10)</math>
+</div>
+<div data-bbox="83 365 943 489" data-label="Text">
+<p>The question may arise here of the legitimacy of varying the integral (69.5) with respect to <math>\mathbf{M}</math> with <math>\mathbf{H}</math> constant despite the fact that they are related by the second equation (69.10). The answer is that, if we put <math>\mathbf{H} = -\nabla\phi</math> (from the first equation) and calculate the variation of the integral with respect to <math>\phi</math>, it is zero by the second equation, so that the variation with respect to <math>\mathbf{H}</math> makes no contribution to <math>\delta F</math>.</p>
+</div>
+<div data-bbox="81 491 942 639" data-label="Text">
+<p>If the body is not in an external magnetic field, the field within it is due entirely to the distribution of the magnetization, and is in general of the same order as <math>\mathbf{M}</math>. In this sense, the term <math>\mathbf{H}</math> in the effective field (69.8) is a relativistic effect (the atomic magnetic moments, and therefore the spontaneous magnetization <math>\mathbf{M}</math>, are determined by the Bohr magneton <math>\beta = |e|\hbar/2mc</math>, which has <math>c</math> in the denominator). In the purely exchange approximation so far considered, therefore, the second term in (69.8) is to be omitted, and the equation of motion is</p>
+</div>
+<div data-bbox="322 648 941 688" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{M}}{\partial t} = \frac{g|e|}{2mc} \alpha_{ik} \frac{\partial^2 \mathbf{M}}{\partial x_i \partial x_k} \times \mathbf{M}. \quad (69.11)</math>
+</div>
+<div data-bbox="81 702 369 722" data-label="Text">
+<p>This equation is not linear.</p>
+</div>
+<div data-bbox="81 724 938 763" data-label="Text">
+<p>Equation (69.11) may be rewritten as the equation of continuity for the magnetic moment:</p>
+</div>
+<div data-bbox="397 769 612 808" data-label="Equation-Block">
+<math display="block">\frac{\partial M_i}{\partial t} + \frac{\partial \Pi_{il}}{\partial x_l} = 0,</math>
+</div>
+<div data-bbox="79 826 423 845" data-label="Text">
+<p>where the moment flux tensor is</p>
+</div>
+<div data-bbox="335 857 676 898" data-label="Equation-Block">
+<math display="block">\Pi_{il} = \frac{g|e|}{2mc} \alpha_{ik} \left( \mathbf{M} \times \frac{\partial \mathbf{M}}{\partial x_k} \right)_l.</math>
+</div>
+<div data-bbox="78 913 938 954" data-label="Text">
+<p>This was to be expected, since in the exchange approximation the total magnetic moment of the body is conserved.</p>
+</div>

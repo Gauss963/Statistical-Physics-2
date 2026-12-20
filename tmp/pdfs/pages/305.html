@@ -1,0 +1,45 @@
+<div data-bbox="92 22 140 41" data-label="Page-Header">§ 71</div>
+<div data-bbox="224 23 811 43" data-label="Page-Header">Magnons in a Ferromagnet. Thermodynamic Quantities</div>
+<div data-bbox="897 23 943 41" data-label="Page-Header">295</div>
+<div data-bbox="91 57 947 158" data-label="Text">
+<p>this means that at temperatures <math>T \ll T_c</math> magnons are excited with quasi-momenta <math>k \ll (T_c/\beta M\alpha)^{1/2}</math>. Using the estimate (69.7) for <math>\alpha</math> and estimating the magnetization as <math>M \sim \beta/a^3</math> (the magnetic moment per unit cell is of the order of a few times <math>\beta</math>), we find <math>ak \ll 1</math>, i.e. the condition for the results of §70 to be valid.</p>
+</div>
+<div data-bbox="89 161 944 243" data-label="Text">
+<p>The “magnon” parts of the thermodynamic quantities in a ferromagnet are calculated as the thermodynamic quantities in an ideal Bose gas with zero chemical potential. For example, the magnon part of the thermodynamic potential <math>\Omega</math> is</p>
+</div>
+<div data-bbox="298 241 942 266" data-label="Equation-Block">
+<math display="block">\Omega_{\text{mag}} = T \int \log(1 - e^{-\epsilon/T}) V d^3k/(2\pi)^3; \quad (71.2)</math>
+</div>
+<div data-bbox="89 279 942 301" data-label="Text">
+<p>see Part 1, (54.4). The magnon contribution to the internal energy is then<sup>†</sup></p>
+</div>
+<div data-bbox="359 310 942 380" data-label="Equation-Block">
+<math display="block">\begin{aligned} E_{\text{mag}} &amp;= \Omega_{\text{mag}} - T \partial \Omega_{\text{mag}} / \partial T \\ &amp;= \int \frac{\epsilon}{e^{\epsilon/T} - 1} \frac{V d^3k}{(2\pi)^3}. \end{aligned} \quad (71.3)</math>
+</div>
+<div data-bbox="88 397 942 439" data-label="Text">
+<p>The magnon contribution to the spontaneous magnetization determines its temperature dependence. It is calculated as the derivative</p>
+</div>
+<div data-bbox="261 452 760 496" data-label="Equation-Block">
+<math display="block">M_{\text{mag}} \equiv M(T) - M(0) = -\frac{1}{V} \left[ \frac{\partial \Omega_{\text{mag}}}{\partial \xi} \right]_{\xi \rightarrow 0}</math>
+</div>
+<div data-bbox="88 514 942 555" data-label="Text">
+<p>with respect to the external magnetic field; cf. <i>ECM</i>, (31.4). Differentiating the expression (71.2), we obtain</p>
+</div>
+<div data-bbox="280 564 940 609" data-label="Equation-Block">
+<math display="block">M_{\text{mag}} = - \int \left[ \frac{\partial \epsilon}{\partial \xi} \right]_{\xi \rightarrow 0} \frac{1}{e^{\epsilon/T} - 1} \frac{d^3k}{(2\pi)^3}. \quad (71.4)</math>
+</div>
+<div data-bbox="88 626 939 647" data-label="Text">
+<p>The derivative <math>-\partial \epsilon / \partial \xi</math> is the intrinsic magnetic moment of the magnon.</p>
+</div>
+<div data-bbox="86 647 940 772" data-label="Text">
+<p>Let us calculate the integrals (71.3) and (71.4) for temperatures <math>T \gg 2\pi\beta M</math>;<sup>‡</sup> then the limiting expression (71.1) may be used for the magnon spectrum. In view of the rapid convergence of the integrals, the integration may be extended over all <math>\mathbf{k}</math>-space instead of over one reciprocal lattice cell. Taking <math>\alpha</math> as constant (for cubic crystals) and replacing <math>d^3k</math> by <math>4\pi k^2 dk</math>, we get after an obvious substitution</p>
+</div>
+<div data-bbox="339 777 723 865" data-label="Equation-Block">
+<math display="block">\begin{aligned} E_{\text{mag}} &amp;= \frac{VT^{5/2}}{4\pi^2 A^{3/2}} \int_0^\infty \frac{x^{3/2} dx}{e^x - 1} \\ &amp;= VT^{5/2} \Gamma(5/2) \zeta(5/2) / 4\pi^2 A^{3/2}, \end{aligned}</math>
+</div>
+<div data-bbox="86 899 940 949" data-label="Footnote">
+<p><sup>†</sup> With the chemical potential <math>\mu = 0</math> (and therefore also <math>\Phi = N\mu = 0</math>) we have <math>E = \Phi + TS - PV = TS + \Omega</math>; the entropy <math>S = -\partial \Omega / \partial T</math>. The expression (71.3) could also, of course, be written down directly without using (71.2).</p>
+</div>
+<div data-bbox="112 947 734 965" data-label="Footnote">
+<p><sup>‡</sup> For the typical value <math>M = 2 \times 10^9</math> G, this condition gives <math>T \gg 1^\circ\text{K}</math>.</p>
+</div>

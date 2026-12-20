@@ -1,0 +1,51 @@
+<div data-bbox="91 18 143 37" data-label="Page-Header">§ 80</div>
+<div data-bbox="342 20 694 39" data-label="Page-Header">The van der Waals Stress Tensor</div>
+<div data-bbox="900 20 947 37" data-label="Page-Header">335</div>
+<div data-bbox="91 53 835 73" data-label="Text">
+<p>constructed analogously to (76.3) and (76.4). Then <math>\delta F</math> can be written</p>
+</div>
+<div data-bbox="243 83 947 126" data-label="Equation-Block">
+<math display="block">\delta F = \delta F_0 + \frac{T}{4\pi} \sum'_{s=0} \int \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \delta \varepsilon(i | \zeta_s |, \mathbf{r}) d^3x. \quad (80.11)</math>
+</div>
+<div data-bbox="91 140 948 224" data-label="Text">
+<p>We now use (80.11) to determine the forces acting in an inhomogeneous medium. The isotropy of the medium has already been assumed; we shall now suppose that it is a liquid, so that the change of state at each point (at a given temperature) can only be due to a change in the density <math>\varrho</math>.</p>
+</div>
+<div data-bbox="91 224 947 267" data-label="Text">
+<p>Let us imagine that the medium is subjected to an isothermal small deformation with displacement <math>\mathbf{u}(\mathbf{r})</math>. The corresponding change in its free energy is</p>
+</div>
+<div data-bbox="414 274 947 298" data-label="Equation-Block">
+<math display="block">\delta F = - \int \mathbf{f} \cdot \mathbf{u} d^3x, \quad (80.12)</math>
+</div>
+<div data-bbox="89 309 947 433" data-label="Text">
+<p>where <math>\mathbf{f}</math> is the volume density of the forces acting on the medium. On the other hand, the same change can be determined from (80.11) by expressing the variations <math>\delta F_0</math> and <math>\delta \varepsilon</math> in terms of the same displacement vector. Let <math>P_0(\varrho, T)</math> be the pressure without allowance for the van der Waals corrections for given values of <math>\varrho</math> and <math>T</math>; the corresponding density of volume forces is <math>\mathbf{f}_0 = -\nabla P_0</math>, so that</p>
+</div>
+<div data-bbox="401 433 622 457" data-label="Equation-Block">
+<math display="block">\delta F_0 = \int \mathbf{u} \cdot \nabla P_0 d^3x.</math>
+</div>
+<div data-bbox="89 469 946 529" data-label="Text">
+<p>Next, the change in the density is related to the displacement vector by the equation of continuity <math>\delta \varrho = -\text{div}(\varrho \mathbf{u})</math>. The change in the permittivity is therefore</p>
+</div>
+<div data-bbox="312 537 716 558" data-label="Equation-Block">
+<math display="block">\delta \varepsilon = (\partial \varepsilon / \partial \varrho) \delta \varrho = -(\partial \varepsilon / \partial \varrho) \text{div}(\varrho \mathbf{u}).</math>
+</div>
+<div data-bbox="89 570 944 631" data-label="Text">
+<p>Substituting this in (80.11), integrating by parts over the whole volume of the body, and then comparing the resulting expression for <math>\delta F</math> with (80.12), we find</p>
+</div>
+<div data-bbox="254 634 944 676" data-label="Equation-Block">
+<math display="block">\mathbf{f} = -\nabla P_0 - \frac{T}{4\pi} \sum'_{s=0} \varrho \text{grad} \left[ \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \varrho} \right]. \quad (80.13)</math>
+</div>
+<div data-bbox="88 688 944 752" data-label="Text">
+<p>This formula enables us, in particular, to determine at once the correction to the chemical potential of the body. To do so, we write the condition of mechanical equilibrium <math>\mathbf{f} = 0</math>, and use the fact that at constant temperature</p>
+</div>
+<div data-bbox="356 762 667 782" data-label="Equation-Block">
+<math display="block">dP_0(\varrho, T) = (\varrho/m) d\mu_0(\varrho, T),</math>
+</div>
+<div data-bbox="88 795 942 837" data-label="Text">
+<p>where <math>\mu_0(\varrho, T)</math> is the unperturbed chemical potential of the body (<math>m</math> being the mass of a particle). Then the condition becomes <math>\varrho \nabla \mu = 0</math>, where</p>
+</div>
+<div data-bbox="279 848 942 887" data-label="Equation-Block">
+<math display="block">\mu = \mu_0(\varrho, T) + \frac{mT}{4\pi} \sum'_{s=0} \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \varrho}. \quad (80.14)</math>
+</div>
+<div data-bbox="86 900 942 963" data-label="Text">
+<p>On the other hand, the condition for the mechanical equilibrium of any inhomogeneous body is that the chemical potential should be constant throughout the body; it is therefore clear that (80.14) gives this potential.</p>
+</div>

@@ -1,0 +1,51 @@
+<div data-bbox="112 17 163 35" data-label="Page-Header">§ 83</div>
+<div data-bbox="210 18 866 38" data-label="Page-Header">Asymptotic Behaviour of the Correlation Function in a Liquid</div>
+<div data-bbox="920 19 967 35" data-label="Page-Header">349</div>
+<div data-bbox="112 50 967 93" data-label="Text">
+<p>is the first variational derivative of the free energy with respect to the density. For the second differentiation we must vary this expression in turn, obtaining<sup>†</sup></p>
+</div>
+<div data-bbox="329 102 966 142" data-label="Equation-Block">
+<math display="block">-\frac{T}{4\pi\hbar c^2} \sum_{s=0}^{\infty} \zeta_s^2 \delta \mathcal{D}_{il}(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}}. \quad (83.9)</math>
+</div>
+<div data-bbox="139 159 650 180" data-label="Text">
+<p>The function <math>\mathcal{D}</math> itself satisfies equation (79.8):</p>
+</div>
+<div data-bbox="151 189 966 231" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial^2}{\partial x_i \partial x_i} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(i\zeta_s, \mathbf{r}) \delta_{il} \right] \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -4\pi\hbar \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'), \quad (83.10)</math>
+</div>
+<div data-bbox="112 251 752 271" data-label="Text">
+<p>and its variation gives the equation for the variation of <math>\mathcal{D}</math>:</p>
+</div>
+<div data-bbox="131 281 964 345" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial^2}{\partial x_i \partial x_i} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(i\zeta_s, \delta_{il}) \right] \delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -\frac{\zeta_s^2}{c^2} \delta \varepsilon(i\zeta_s, \mathbf{r}) \mathcal{D}(\zeta_s; \mathbf{r}, \mathbf{r}'). \quad (83.11)</math>
+</div>
+<div data-bbox="109 353 964 415" data-label="Text">
+<p>The solution of (83.11) may be written down at once by noticing that, from (83.10), the “unperturbed” function <math>\mathcal{D}_{ik}</math> is the Green’s function of this equation; hence</p>
+</div>
+<div data-bbox="150 422 917 468" data-label="Equation-Block">
+<math display="block">\delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = \frac{\zeta_s^2}{4\pi\hbar c^2} \int \delta \varepsilon(i\zeta_s, \mathbf{r}'') \mathcal{D}_{ik}(\zeta_s; \mathbf{r}'', \mathbf{r}') \mathcal{D}_{il}(\zeta_s; \mathbf{r}'', \mathbf{r}) d^3x'';</math>
+</div>
+<div data-bbox="108 480 963 523" data-label="Text">
+<p>here we have also used the fact that <math>D_{il}(\mathbf{r}, \mathbf{r}'') = D_{il}(\mathbf{r}'', \mathbf{r})</math>. Finally, substituting (83.8) here and the result in (83.9), we obtain the second variational derivative</p>
+</div>
+<div data-bbox="244 532 962 575" data-label="Equation-Block">
+<math display="block">\phi_1(r) = -\frac{T}{(4\pi\hbar c^2)^2} \sum_{s=0}^{\infty} \zeta_s^2 \left[ \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}} \right]^2 \mathcal{D}_{lm}^2(\zeta_s; \mathbf{r}_1, \mathbf{r}_2), \quad (83.12)</math>
+</div>
+<div data-bbox="107 591 962 653" data-label="Text">
+<p>with <math>r = |\mathbf{r}_1 - \mathbf{r}_2|</math>. This formula together with (83.7) gives the required general expression for the correlation function <math>v(r)</math> when <math>r \gg \hbar u/T</math> (M. P. Kemoklidze and L. P. Pitaevskii 1970).</p>
+</div>
+<div data-bbox="107 655 962 718" data-label="Text">
+<p>The condition (83.4) already assumed previously for the wave numbers is equivalent to <math>r \gg \hbar u/T</math> for the distances. If, simultaneously with this condition, we restrict the range of values of <math>r</math> by an upper limit also:</p>
+</div>
+<div data-bbox="434 728 960 749" data-label="Equation-Block">
+<math display="block">\hbar c/T \gg r \gg \hbar u/T, \quad (83.13)</math>
+</div>
+<div data-bbox="105 762 960 824" data-label="Text">
+<p>then large values of <math>s</math> are important in the sum, and the summation over discrete “frequencies” <math>\zeta_s = 2\pi T s/\hbar</math> can be replaced by integration over <math>ds = \hbar d\zeta/2\pi T</math>:</p>
+</div>
+<div data-bbox="240 830 960 890" data-label="Equation-Block">
+<math display="block">v(r) = \frac{T}{\bar{n} b^2 \hbar c^4} \int_0^{\infty} \left[ \frac{1}{4\pi} \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}} \right]^2 \zeta_s^4 \mathcal{D}_{lm}^2(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) \frac{d\zeta_s}{2\pi}. \quad (83.14)</math>
+</div>
+<div data-bbox="106 924 960 959" data-label="Footnote">
+<p><sup>†</sup> Only the function <math>\mathcal{D}_{il}</math> is varied. Varying <math>\varepsilon</math> would lead to a term of the form constant <math>\times \delta(\mathbf{r})</math> in <math>\phi(r)</math>, which does not relate to the long-range forces.</p>
+</div>

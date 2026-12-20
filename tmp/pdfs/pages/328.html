@@ -1,0 +1,41 @@
+<div data-bbox="93 16 136 33" data-label="Page-Header">318</div>
+<div data-bbox="365 18 679 37" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="91 50 949 91" data-label="Text">
+<p>Substituting <math>\mathbf{A}_w</math> in the form (75.13), we find that the function <math>D_{ik}^R</math> must satisfy the equation</p>
+</div>
+<div data-bbox="156 101 949 123" data-label="Equation-Block">
+<math display="block">[\text{curl}_{im}(\mu^{-1}_{mn} \text{curl}_{nl}) - (\omega^2/c^2) \varepsilon_{il}] D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}'). \quad (75.15)</math>
+</div>
+<div data-bbox="91 139 949 224" data-label="Text">
+<p>This equation is considerably simpler for media that are isotropic (in each volume element), where the tensors <math>\varepsilon_{ik}</math> and <math>\mu_{ik}</math> reduce to scalars. The permeability is usually close to unity, and we shall take <math>\mu = 1</math> in the rest of this section. Putting <math>\varepsilon_{ik} = \varepsilon\delta_{ik}</math> and <math>\mu_{ik} = \delta_{ik}</math>, we get the equation</p>
+</div>
+<div data-bbox="167 232 949 274" data-label="Equation-Block">
+<math display="block">\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta - \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega; \mathbf{r}) \right] D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}'). \quad (75.16)</math>
+</div>
+<div data-bbox="91 290 949 352" data-label="Text">
+<p>Thus the calculation of the retarded Green's function for an inhomogenous medium amounts to the solution of a certain differential equation (I. E. Dzyaloshinskii and L. P. Pitaevskii 1959).<sup>†</sup></p>
+</div>
+<div data-bbox="89 352 949 564" data-label="Text">
+<p>At the interfaces between different media, the components of the tensor <math>D_{ik}^R</math> must satisfy certain conditions. In equation (75.16), the second variable <math>\mathbf{r}'</math> and the second suffix <math>k</math> are not involved in the differential and algebraic operations on the tensor <math>D_{ik}^R</math>, i.e. they act only as parameters. Hence the boundary conditions are to be imposed only with respect to the coordinates <math>\mathbf{r}</math> for the function <math>D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')</math>, regarded as a vector with the suffix <math>l</math>. These conditions correspond to the requirement that the tangential components of <math>\mathbf{E}</math> and <math>\mathbf{H}</math> be continuous, as given by macroscopic electrodynamics.<sup>‡</sup> Since <math>\mathbf{E} = -\dot{\mathbf{A}}/c</math>, the role of the vector <math>\mathbf{E}</math> is here played by the derivative <math>-(1/c) \partial D_{ik}^R(t; \mathbf{r}, \mathbf{r}')/\partial t</math> or, in Fourier components,</p>
+</div>
+<div data-bbox="414 562 949 584" data-label="Equation-Block">
+<math display="block">i(\omega/c) D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}'). \quad (75.17)</math>
+</div>
+<div data-bbox="89 600 949 641" data-label="Text">
+<p>Similarly, the role of the vector <math>\mathbf{H}</math> (which is the same as <math>\mathbf{B}</math> when <math>\mu=1</math>) is played by</p>
+</div>
+<div data-bbox="414 642 949 662" data-label="Equation-Block">
+<math display="block">\text{curl}_{il} D_{ik}(\omega; \mathbf{r}, \mathbf{r}'). \quad (75.18)</math>
+</div>
+<div data-bbox="88 677 949 761" data-label="Text">
+<p>For a spatially homogenous infinite medium, the function <math>D_{ik}^R</math> depends only on the difference <math>\mathbf{r}-\mathbf{r}'</math>. For the components of the Fourier expansion with respect to this difference, the differential equation (75.16) becomes a set of algebraic equations</p>
+</div>
+<div data-bbox="255 769 949 811" data-label="Equation-Block">
+<math display="block">\frac{1}{4\pi\hbar} \left[ k_i k_l - \delta_{il} k^2 + \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega) \right] D_{ik}^R(\omega, \mathbf{k}) = \delta_{ik}. \quad (75.19)</math>
+</div>
+<div data-bbox="85 848 946 913" data-label="Footnote">
+<p><sup>†</sup> The function <math>D_{ik}^R</math> is the Green's function of Maxwell's equations in the sense familiar in mathematical physics, namely the solution of the field equations with a point source, satisfying the retardation condition. The advanced function <math>D_{ik}^A</math> satisfies the same equation with <math>\varepsilon^*</math> instead of <math>\varepsilon</math>.</p>
+</div>
+<div data-bbox="85 911 946 961" data-label="Footnote">
+<p><sup>‡</sup> The boundary conditions for the normal components of <math>\mathbf{B}</math> and <math>\mathbf{D}</math> give nothing new in this case, because in a field that varies with time as <math>e^{-i\omega t}</math> the equations <math>\text{div } \mathbf{D} = 0</math> and <math>\text{div } \mathbf{B} = 0</math> are implied by the equations <math>\text{curl } \mathbf{E} = i\omega \mathbf{B}/c</math> and <math>\text{curl } \mathbf{H} = -i\omega \mathbf{D}/c</math>.</p>
+</div>

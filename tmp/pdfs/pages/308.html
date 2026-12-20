@@ -1,0 +1,44 @@
+<div data-bbox="78 15 124 32" data-label="Page-Header">298</div>
+<div data-bbox="439 17 562 35" data-label="Page-Header">Magnetism</div>
+<div data-bbox="76 50 933 343" data-label="Text">
+<p>To conclude, we may note that, if we had attempted to investigate the temperature dependence of the magnetization in a two-dimensional ferromagnet by the same method as has been used in this section for the three-dimensional case, then (in the purely exchange approximation) we should have obtained instead of (71.6) a logarithmically divergent integral. This means that the spontaneous magnetization in a two-dimensional system with exchange interaction is actually zero for all <math>T \neq 0</math>. This is analogous to the result found in §27 for a two-dimensional Bose liquid, and in Part 1, §137, for a two-dimensional crystal. Since the energy of the system is independent of the direction of the magnetic moment, the expression for it contains only the derivatives of the vector <math>\mathbf{M}</math>; this in turn leads ultimately to the divergence of the fluctuations (in the two-dimensional case) that destroy the magnetization. The inclusion of the relativistic interactions, which depend on the direction of <math>\mathbf{M}</math>, stabilizes the fluctuations and makes possible the existence of a two-dimensional ferromagnet.</p>
+</div>
+<div data-bbox="439 375 566 391" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="76 401 930 433" data-label="Text">
+<p>PROBLEM 1. Calculate the magnon parts of the thermodynamic quantities at temperatures <math>T \ll \epsilon(0)</math>.</p>
+</div>
+<div data-bbox="75 448 928 499" data-label="Text">
+<p>SOLUTION. The important magnons are those with small quasi-momenta <math>\mathbf{k}</math> propagated in a direction where the gap is least, i.e. near <math>\theta = 0</math> or <math>\theta = \pi</math>; these two directions give equal contributions. For example, when <math>\theta</math> is small we have, with the necessary accuracy,</p>
+</div>
+<div data-bbox="360 510 642 527" data-label="Equation-Block">
+<math display="block">\epsilon(\mathbf{k}) = 2\beta KM + Ak^2 + 4\pi\beta M\theta^2,</math>
+</div>
+<div data-bbox="75 538 928 619" data-label="Text">
+<p>where <math>A = 2\beta M\alpha</math> for cubic crystals and <math>A = 2\beta M\alpha_2</math> for uniaxial crystals of the "easy axis" type. The magnon distribution at these temperatures may be taken as a Boltzmann distribution (i.e. we may neglect unity in the denominators of the integrands) and <math>\epsilon(\mathbf{k})</math> may be replaced by <math>\epsilon(0)</math> everywhere in the coefficients of the exponentials. Integrations with respect to <math>k</math> and <math>\theta</math> are extended to infinity; the result is</p>
+</div>
+<div data-bbox="214 631 786 666" data-label="Equation-Block">
+<math display="block">E_{\text{mag}} = V \frac{KT^{5/2}}{32\pi^{5/2}A^{3/2}} \exp\left(-\frac{2\beta KM}{T}\right), \quad M_{\text{mag}} = -\frac{E_{\text{mag}}}{VKM}.</math>
+</div>
+<div data-bbox="75 678 802 697" data-label="Text">
+<p>In calculating the specific heat, only the exponential factor need be differentiated:</p>
+</div>
+<div data-bbox="382 709 614 727" data-label="Equation-Block">
+<math display="block">C_{\text{mag}} = (2\beta KM/T^2) E_{\text{mag}}.</math>
+</div>
+<div data-bbox="76 736 926 770" data-label="Text">
+<p>PROBLEM 2. Determine the dependence of the magnetization on the external field with the conditions <math>\Phi \gg 4\pi M, T \gg \beta\Phi</math>.</p>
+</div>
+<div data-bbox="73 785 926 819" data-label="Text">
+<p>SOLUTION. Under these conditions, the relativistic terms may be neglected, and <math>\epsilon(\mathbf{k})</math> written in the form (70.11). Differentiating the expression (71.4), we find</p>
+</div>
+<div data-bbox="338 830 658 865" data-label="Equation-Block">
+<math display="block">\frac{\partial M}{\partial \Phi} = \frac{4\beta^2}{T} \int \frac{e^{s/T}}{(e^{s/T} - 1)^2} \frac{d^3k}{(2\pi)^3}.</math>
+</div>
+<div data-bbox="72 878 589 896" data-label="Text">
+<p>The important values of <math>\mathbf{k}</math> in the integral are small. Hence</p>
+</div>
+<div data-bbox="244 908 744 957" data-label="Equation-Block">
+<math display="block">\frac{\partial M}{\partial \Phi} \approx 4\beta^2 T \int \frac{1}{\epsilon^2} \frac{d^3k}{(2\pi)^3} = \frac{T}{2\pi^2} \int_0^\infty \frac{k^2 dk}{(\alpha k^2 M_0 + \Phi)^2},</math>
+</div>

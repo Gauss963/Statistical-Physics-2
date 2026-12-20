@@ -1,0 +1,51 @@
+<div data-bbox="103 18 147 35" data-label="Page-Header">324</div>
+<div data-bbox="374 19 683 38" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="462 63 588 78" data-label="Section-Header">PROBLEMS</div>
+<div data-bbox="100 88 959 152" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the electromagnetic field fluctuations at a large distance from a body embedded in a transparent rarefied medium with which it is thermal equilibrium; the wavelength of the radiation and the distance from the body to the point considered are large compared with the size of the body. The body has an anisotropic electric polarizability <math>\alpha_{ik}(\omega)</math>.</p>
+</div>
+<div data-bbox="98 165 957 293" data-label="Text">
+<p><b>SOLUTION.</b> The rarefied transparent medium is regarded as a vacuum. The required fluctuations are determined by the change in the vacuum Green's function due to the presence of the body; this change is small (at large distances). To calculate the change, we start from an analogy in which the vacuum function <math>D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')</math> (for a given suffix <math>k</math>) may be formally regarded as the electric field <math>E_i(\mathbf{r}, \mathbf{r}')</math> at the point <math>\mathbf{r}</math> due to a source at the point <math>\mathbf{r}'</math>. This analogy is based on the fact that the field <math>E_i(\mathbf{r}, \mathbf{r}')</math>, like its potential <math>A_i(\mathbf{r}, \mathbf{r}')</math>, satisfies for <math>\mathbf{r} \neq \mathbf{r}'</math> a similar equation to <math>D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')</math>, namely (75.16) with <math>\varepsilon = 1</math>. Let the body be at the point <math>\mathbf{r} = 0</math>. The field</p>
+</div>
+<div data-bbox="354 290 688 309" data-label="Equation-Block">
+<math display="block">E_i(0, \mathbf{r}') = D_{ik}^R(\omega; 0, \mathbf{r}') \equiv D_{ik}^R(\omega; \mathbf{r}'),</math>
+</div>
+<div data-bbox="96 319 955 401" data-label="Text">
+<p>where <math>D_{ik}^R(\omega; \mathbf{r})</math> is the Green's function in the vacuum in the absence of the body (given by (77.6) with <math>\varepsilon = 1</math>), polarizes the body and thus creates at the point <math>\mathbf{r} = 0</math> a dipole moment <math>d_i = \alpha_{ik} D_{ik}^R(\omega; 0, \mathbf{r}')</math>. The field created in turn by this dipole moment at the point <math>\mathbf{r}</math> gives the required change <math>\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')</math>. According to a formula in electrodynamics (see <i>Fields</i>, §72), the field created at the point <math>\mathbf{r}</math> by a dipole moment <math>\mathbf{d}</math> (varying with time as <math>e^{-i\omega t}</math>) is</p>
+</div>
+<div data-bbox="346 409 689 442" data-label="Equation-Block">
+<math display="block">E_i = d_i \left[ \frac{\omega^2}{c^2} \delta_{ii} + \frac{\partial^2}{\partial x_i \partial x_i} \right] \frac{e^{i\omega r/\varepsilon}}{r},</math>
+</div>
+<div data-bbox="95 456 952 490" data-label="Text">
+<p>where the distance <math>r</math> has to be large only in comparison with the size of the body, not with the wavelength. This expression may be written</p>
+</div>
+<div data-bbox="405 500 621 530" data-label="Equation-Block">
+<math display="block">E_i = -\frac{\omega^2}{\hbar c^2} D_{ii}^R(\omega; \mathbf{r}) d_i</math>
+</div>
+<div data-bbox="94 544 952 577" data-label="Text">
+<p>(the function <math>D_{ik}^R(\omega; \mathbf{r})</math> is even in <math>\mathbf{r}</math>). With the dipole moment as given above, we therefore have</p>
+</div>
+<div data-bbox="292 576 742 594" data-label="Equation-Block">
+<math display="block">\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -(\omega^2/\hbar c^2) D_{ii}^R(\omega; \mathbf{r}) \alpha_{im} D_{mk}^R(\omega; \mathbf{r}').</math>
+</div>
+<div data-bbox="93 604 950 640" data-label="Text">
+<p>The required correlation functions of the fluctuations are now found from the general formulae (76.3)–(76.6) with <math>\delta D_{ik}^R</math> instead of <math>D_{ik}^R</math>. The final result is</p>
+</div>
+<div data-bbox="209 647 950 681" data-label="Equation-Block">
+<math display="block">\delta(A_i^{(1)} A_k^{(2)})_\omega = \frac{2\omega^2}{\hbar c^2} \left\{ \frac{1}{2} + \frac{1}{e^{\hbar\omega/T} - 1} \right\} \text{im} [D_{ii}^R(\omega; \mathbf{r}_1) \alpha_{im} D_{mk}^R(\omega; \mathbf{r}_2)]. \quad (1)</math>
+</div>
+<div data-bbox="91 693 949 760" data-label="Text">
+<p>The body is at <math>\mathbf{r} = 0</math>; <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math> are two points remote from it. There is a contribution to the fluctuations not only from the imaginary part of the polarizability but also from its real part; the latter contribution may be regarded as the result of scattering by the body of black-body radiation occupying the transparent medium.</p>
+</div>
+<div data-bbox="116 771 908 790" data-label="Text">
+<p><b>PROBLEM 2.</b> The same as Problem 1, but for a body with magnetic polarizability <math>\alpha_{ik}(\omega)</math>.<sup>†</sup></p>
+</div>
+<div data-bbox="88 801 946 868" data-label="Text">
+<p><b>SOLUTION.</b> In this case we regard <math>\text{curl}_{ik} D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')</math> as the magnetic field <math>H_i(\mathbf{r}, \mathbf{r}')</math> created at the point <math>\mathbf{r}</math> by a source at the point <math>\mathbf{r}'</math>; an equation of the same form as for the function <math>D_{ik}^R</math> is satisfied not by the field <math>H_i</math> but by its potential <math>A_1</math>. This field magnetizes the body, creating at <math>\mathbf{r} = 0</math> a magnetic moment</p>
+</div>
+<div data-bbox="373 865 651 883" data-label="Equation-Block">
+<math display="block">m_i = -\alpha_{ik} \text{curl}_{im} D_{mk}^R(\omega; 0, \mathbf{r}');</math>
+</div>
+<div data-bbox="85 914 943 964" data-label="Footnote">
+<p><sup>†</sup> The presence of a magnetic polarizability does not necessarily mean that the body consists of a magnetic material; for example, we may be considering the displacement of the magnetic field from the body because of the skin effect.</p>
+</div>
