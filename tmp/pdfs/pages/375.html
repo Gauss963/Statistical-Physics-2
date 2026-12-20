@@ -1,0 +1,57 @@
+<div data-bbox="98 19 148 39" data-label="Page-Header">§ 87</div>
+<div data-bbox="315 19 727 39" data-label="Page-Header">Summation Rules for the Form Factor</div>
+<div data-bbox="912 19 957 37" data-label="Page-Header">365</div>
+<div data-bbox="98 52 957 96" data-label="Text">
+<p>same instant is the same as that of the Schrödinger operators <math>\hat{n}_k</math> and <math>\hat{n}_k</math>. The operator <math>\hat{n}_k</math> is determined by (86.9), and the required commutator is</p>
+</div>
+<div data-bbox="369 103 954 127" data-label="Equation-Block">
+<math display="block">\hat{n}_k \hat{n}_k^\dagger - \hat{n}_k^\dagger \hat{n}_k = -(i\hbar/m) k^2 N, \quad (87.1)</math>
+</div>
+<div data-bbox="98 140 521 161" data-label="Text">
+<p>where <math>m</math> is the mass of a liquid particle.<sup>†</sup></p>
+</div>
+<div data-bbox="98 161 956 203" data-label="Text">
+<p>We start from the expression for the component of the Fourier expansion of the function <math>\sigma(t, r)</math> with respect to the coordinates only:</p>
+</div>
+<div data-bbox="232 210 816 236" data-label="Equation-Block">
+<math display="block">\bar{n}\sigma(t, k) = \int e^{-ik \cdot (r_1 - r_2)} \langle \delta \hat{n}(t_1, r_1) \delta \hat{n}(t_2, r_2) \rangle d^3(x_1 - x_2).</math>
+</div>
+<div data-bbox="96 246 953 309" data-label="Text">
+<p>Since the integrand depends only on <math>r_1 - r_2</math>, we replace the integration over <math>d^3(x_1 - x_2)</math> by one over <math>d^3 x_1 d^3 x_2 / V</math>; carrying out this integration within the averaging, we obtain</p>
+</div>
+<div data-bbox="340 318 950 340" data-label="Equation-Block">
+<math display="block">\sigma(t, k) = (1/N) \langle \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) \rangle. \quad (87.2)</math>
+</div>
+<div data-bbox="96 355 950 398" data-label="Text">
+<p>We calculate the derivative <math>\partial\sigma(t, k)/\partial t</math> at <math>t = 0</math>. Since <math>\sigma(t, k)</math> depends only on the difference <math>t = t_1 - t_2</math>,</p>
+</div>
+<div data-bbox="379 407 656 449" data-label="Equation-Block">
+<math display="block">\frac{\partial\sigma(t, k)}{\partial t} = \frac{1}{2} \left( \frac{\partial\sigma}{\partial t_1} - \frac{\partial\sigma}{\partial t_2} \right)</math>
+</div>
+<div data-bbox="94 465 432 485" data-label="Text">
+<p>and, after substitution of (87.2),</p>
+</div>
+<div data-bbox="211 496 822 521" data-label="Equation-Block">
+<math display="block">\partial\sigma(t, k)/\partial t = (1/2N) \langle \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) - \delta \hat{n}_k(t_1) \delta \hat{n}_{-k}(t_2) \rangle.</math>
+</div>
+<div data-bbox="93 532 947 617" data-label="Text">
+<p>Each of the two terms here depends only on the absolute value of the vector <math>k</math>, and we therefore replace <math>k</math> by <math>-k</math> in the second term. Then, putting <math>t_1 = t_2</math>, and noting that <math>\hat{n}_{-k} = \hat{n}_k^\dagger</math>, we find that the difference in the angle brackets is equal to the commutator (87.1). Hence</p>
+</div>
+<div data-bbox="348 626 679 647" data-label="Equation-Block">
+<math display="block">[\partial\sigma(t, k)/\partial t]_{t=0} = -(i\hbar/2m)k^2.</math>
+</div>
+<div data-bbox="92 660 945 702" data-label="Text">
+<p>On the other hand, expressing <math>\sigma(t, k)</math> as a Fourier integral with respect to frequencies, we have</p>
+</div>
+<div data-bbox="140 712 894 774" data-label="Equation-Block">
+<math display="block">[\partial\sigma(t, k)/\partial t]_{t=0} = \left[ \frac{\partial}{\partial t} \int_{-\infty}^{\infty} e^{-i\omega t} \sigma(\omega, k) \frac{d\omega}{2\pi} \right]_{t=0} = -i \int_{-\infty}^{\infty} \omega \sigma(\omega, k) \frac{d\omega}{2\pi}.</math>
+</div>
+<div data-bbox="92 787 944 811" data-label="Text">
+<p>Comparison of the two expressions for the derivative gives the required relation</p>
+</div>
+<div data-bbox="386 822 943 883" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} \omega \sigma(\omega, k) \frac{d\omega}{2\pi} = \frac{\hbar k^2}{2m} \quad (87.3)</math>
+</div>
+<div data-bbox="90 910 945 960" data-label="Footnote">
+<p><sup>†</sup> The calculation of this commutator is the same as the calculation used in QM §149 in deriving the summation rule (149.5); the number of electrons <math>Z</math> is here replaced by the total number of liquid particles <math>N</math>.</p>
+</div>

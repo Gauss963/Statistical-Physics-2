@@ -1,0 +1,47 @@
+<div data-bbox="111 19 156 36" data-label="Page-Header">352</div>
+<div data-bbox="383 21 694 39" data-label="Page-Header"><i>Electromagnetic Fluctuations</i></div>
+<div data-bbox="135 54 780 74" data-label="Text">
+<p>The operator of the interaction of the system with this field is</p>
+</div>
+<div data-bbox="390 89 964 113" data-label="Equation-Block">
+<math display="block">\mathcal{V} = \int \hat{\varrho}(t, \mathbf{r}) \phi_{\text{ex}}(t, \mathbf{r}) d^3x, \quad (84.5)</math>
+</div>
+<div data-bbox="103 127 963 210" data-label="Text">
+<p>where <math>\hat{\varrho}(t, \mathbf{r})</math> is the charge density operator in the system. Comparing this expression with the general formula (75.8) and regarding <math>\phi_{\text{ex}}</math> as a “generalized force” <math>f</math>, we immediately find from formulae (75.9)–(75.11) that the Fourier components with respect to time of the mean charge density are</p>
+</div>
+<div data-bbox="175 230 895 289" data-label="Equation-Block">
+<math display="block">\bar{\varrho}_{\omega}(\mathbf{r}) = -\frac{i}{\hbar} \int_0^{\infty} \int e^{i\omega t} \langle \hat{\varrho}(t, \mathbf{r}) \hat{\varrho}(0, \mathbf{r}') - \hat{\varrho}(0, \mathbf{r}') \hat{\varrho}(t, \mathbf{r}) \rangle \phi_{\omega}^{\text{ex}}(\mathbf{r}') d^3x' dt.</math>
+</div>
+<div data-bbox="103 310 960 372" data-label="Text">
+<p>Changing also to spatial Fourier components and using the fact that, since the system is homogeneous, the mean value of the commutator depends only on <math>\mathbf{r} - \mathbf{r}'</math>, we obtain</p>
+</div>
+<div data-bbox="427 377 960 396" data-label="Equation-Block">
+<math display="block">\bar{\varrho}_{\omega \mathbf{k}} = \alpha(\omega, \mathbf{k}) \phi_{\omega \mathbf{k}}^{\text{ex}}, \quad (84.6)</math>
+</div>
+<div data-bbox="103 413 175 430" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="165 438 958 500" data-label="Equation-Block">
+<math display="block">\alpha(\omega, \mathbf{k}) = -\frac{i}{\hbar} \int_0^{\infty} \int e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{\varrho}(t, \mathbf{r}) \hat{\varrho}(0, 0) - \hat{\varrho}(0, 0) \hat{\varrho}(t, \mathbf{r}) \rangle d^3x dt. \quad (84.7)</math>
+</div>
+<div data-bbox="102 518 956 561" data-label="Text">
+<p>The mean charge density is related to the polarization vector of the medium by <math>\bar{\varrho} = -\text{div } \mathbf{P}</math> (see <i>ECM</i>, §6). Hence, for the Fourier components,</p>
+</div>
+<div data-bbox="311 578 737 597" data-label="Equation-Block">
+<math display="block">\bar{\varrho}_{\omega \mathbf{k}} = -i\mathbf{k} \cdot \mathbf{P}_{\omega \mathbf{k}} = -i(\varepsilon_I - 1) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}/4\pi.</math>
+</div>
+<div data-bbox="100 614 956 678" data-label="Text">
+<p>On the other hand, <math>\Delta\phi_{\text{ex}} = -4\pi\varrho_{\text{ex}}</math>, where <math>\varrho_{\text{ex}}</math> is the density of the charges that create the external field; the induction <math>\mathbf{D}</math> is related to this charge density by <math>\text{div } \mathbf{D} = 4\pi\varrho_{\text{ex}}</math>. From these two equations we find</p>
+</div>
+<div data-bbox="327 695 716 717" data-label="Equation-Block">
+<math display="block">\phi_{\omega \mathbf{k}}^{\text{ex}} = (4\pi/k^2) \varrho_{\omega \mathbf{k}}^{\text{ex}} = (i\varepsilon_I/k^2) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}.</math>
+</div>
+<div data-bbox="98 735 953 777" data-label="Text">
+<p>Finally, substituting these expressions in (84.6), we obtain the required expression for the longitudinal permittivity:</p>
+</div>
+<div data-bbox="369 795 952 835" data-label="Equation-Block">
+<math display="block">\frac{1}{\varepsilon_I(\omega, \mathbf{k})} = 1 + \frac{4\pi}{k^2} \alpha(\omega, \mathbf{k}). \quad (84.8)</math>
+</div>
+<div data-bbox="95 855 952 959" data-label="Text">
+<p>In (84.7) <math>\hat{\varrho}(t, \mathbf{r})</math> should be taken, strictly speaking, as the charge density operator of all particles in the system, both electrons and nuclei. Usually, however, the electrons make the principal contribution to the permittivity throughout the important range of values of <math>\omega</math> and <math>\mathbf{k}</math>; we can therefore take <math>\hat{\varrho}</math> as <math>e(\hbar - \bar{n})</math>, where <math>\hbar</math> is the electron density operator and <math>\bar{n}</math> its mean value.</p>
+</div>

@@ -1,0 +1,45 @@
+<div data-bbox="96 22 148 41" data-label="Page-Header">§ 87</div>
+<div data-bbox="340 22 707 42" data-label="Page-Header">Dynamic Form Factor of a Liquid</div>
+<div data-bbox="907 22 952 39" data-label="Page-Header">363</div>
+<div data-bbox="96 57 952 118" data-label="Text">
+<p>We shall show how the form factor of a liquid may be related to quantities occurring in the general formulation of the fluctuation-dissipation theorem (D. Pines and P. Nozières 1958).</p>
+</div>
+<div data-bbox="96 118 952 181" data-label="Text">
+<p>Let each particle in the liquid be subject to an external field which gives it the potential energy <math>U(t, \mathbf{r})</math>. Then the perturbation operator acting on the whole liquid is</p>
+</div>
+<div data-bbox="372 181 949 206" data-label="Equation-Block">
+<math display="block">\mathcal{V}(t) = \int \hat{n}(t, \mathbf{r}) U(t, \mathbf{r}) d^3x. \quad (86.17)</math>
+</div>
+<div data-bbox="96 221 950 283" data-label="Text">
+<p>Taking a Fourier expansion of all the quantities here with respect to time, we can represent the response of the system, i.e. the mean value of the density change caused by the perturbation, as</p>
+</div>
+<div data-bbox="289 293 949 319" data-label="Equation-Block">
+<math display="block">\delta\bar{n}(\omega, \mathbf{r}_1) = - \int \alpha(\omega, |\mathbf{r}_1 - \mathbf{r}_2|) U(\omega, \mathbf{r}_2) d^3x_2, \quad (86.18)</math>
+</div>
+<div data-bbox="94 332 950 396" data-label="Text">
+<p>where the function <math>\alpha(\omega, \mathbf{r})</math> acts as a generalized susceptibility. The time Fourier component of the correlation function <math>\tilde{\sigma}(t, \mathbf{r})</math> is, in the notation of the fluctuation-dissipation theorem,</p>
+</div>
+<div data-bbox="296 409 739 430" data-label="Equation-Block">
+<math display="block">\bar{n}\tilde{\sigma}(\omega, \mathbf{r}) = (\delta n(\mathbf{r}_1) \delta n(\mathbf{r}_2))_\omega, \quad \mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2.</math>
+</div>
+<div data-bbox="94 446 949 488" data-label="Text">
+<p>According to that theorem, this function is expressed in terms of the generalized susceptibility by</p>
+</div>
+<div data-bbox="319 494 946 515" data-label="Equation-Block">
+<math display="block">\bar{n}\tilde{\sigma}(\omega, \mathbf{r}) = \hbar \coth(\hbar\omega/2T) \operatorname{im} \alpha(\omega, \mathbf{r}). \quad (86.19)</math>
+</div>
+<div data-bbox="94 530 950 573" data-label="Text">
+<p>A similar formula gives the coordinate Fourier component <math>\tilde{\sigma}(\omega, k)</math> in terms of <math>\alpha(\omega, k)</math>, and then from (86.15) we find the dynamic form factor</p>
+</div>
+<div data-bbox="334 586 947 624" data-label="Equation-Block">
+<math display="block">\bar{n}\sigma(\omega, k) = \frac{2\hbar}{1 - e^{-\hbar\omega/T}} \operatorname{im} \alpha(\omega, k). \quad (86.20)</math>
+</div>
+<div data-bbox="94 644 949 751" data-label="Text">
+<p>The importance of these formulae is due mainly to the fact that they establish a relation between the dynamic form factor and a function with known general analytical properties (as regards the variable <math>\omega</math>); for the function <math>\alpha(\omega, k)</math> these properties are described in Part 1, §123. They also allow the use, in calculating the form factor, of the general formula (cf. (75.11)) whereby</p>
+</div>
+<div data-bbox="151 767 947 831" data-label="Equation-Block">
+<math display="block">\alpha(\omega, k) = \frac{i}{\hbar} \int_0^\infty \int e^{i(\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{n}(t, \mathbf{r}) \hat{n}(0, 0) - \hat{n}(0, 0) \hat{n}(t, \mathbf{r}) \rangle dt d^3x. \quad (86.21)</math>
+</div>
+<div data-bbox="94 845 949 909" data-label="Text">
+<p>Expressing the density operators in terms of the <math>\psi</math> operators (<math>n = \Psi^+ \Psi^-</math>), we can write this as a two-particle Green's function, which may be calculated by means of the diagram technique.</p>
+</div>

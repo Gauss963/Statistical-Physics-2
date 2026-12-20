@@ -1,0 +1,47 @@
+<div data-bbox="89 21 133 39" data-label="Page-Header">362</div>
+<div data-bbox="364 22 660 41" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="87 57 943 116" data-label="Text">
+<p>which is exactly analogous to (8.4); the right-hand side contains the matrix element of the Schrödinger operator <math>\delta\hat{n}(\mathbf{r})</math> taken at <math>\mathbf{r} = 0</math>. Using this formula, we write</p>
+</div>
+<div data-bbox="243 120 759 191" data-label="Equation-Block">
+<math display="block">\begin{aligned}\bar{n}\sigma(t, \mathbf{r}) &amp;= \sum_l \langle m | \delta\hat{n}(t_1, \mathbf{r}_1) | l \rangle \langle l | \delta\hat{n}(t_2, \mathbf{r}_2) | m \rangle \\ &amp;= \sum_l |\langle m | \delta\hat{n}(0) | l \rangle|^2 \exp[i(\omega_{ml}t - \mathbf{k}_{ml} \cdot \mathbf{r})].\end{aligned}</math>
+</div>
+<div data-bbox="86 211 520 229" data-label="Text">
+<p>The Fourier transform of this function is</p>
+</div>
+<div data-bbox="207 243 940 275" data-label="Equation-Block">
+<math display="block">\bar{n}\sigma(\omega, k) = (2\pi)^4 \sum_l |\langle m | \delta\hat{n}(0) | l \rangle|^2 \delta(\omega - \omega_{lm}) \delta(\mathbf{k} - \mathbf{k}_{lm}). \quad (86.12)</math>
+</div>
+<div data-bbox="85 295 940 337" data-label="Text">
+<p>The summation in these formulae is over all states of the system with a given number <math>N_m</math> of particles, since the operator <math>\delta\hat{n}</math> does not affect this number.</p>
+</div>
+<div data-bbox="85 338 940 399" data-label="Text">
+<p>If, however, we wish to express the form factor in terms of the temperature and chemical potential of the liquid, the expression (86.12) must also be averaged over the Gibbs distribution:</p>
+</div>
+<div data-bbox="92 410 938 475" data-label="Equation-Block">
+<math display="block">\bar{n}\sigma(\omega, k) = (2\pi)^4 \sum_{l, m} \exp\left(\frac{\Omega - E_m - \mu N_m}{T}\right) |\langle m | \delta\hat{n}(0) | l \rangle|^2 \delta(\omega - \omega_{lm}) \delta(\mathbf{k} - \mathbf{k}_{lm}); \quad (86.13)</math>
+</div>
+<div data-bbox="82 485 938 566" data-label="Text">
+<p><math>N_l = N_m</math> in each term of the sum. With a similar formula for <math>\sigma(-\omega, -\mathbf{k}) \equiv \sigma(-\omega, k)</math>, interchanging the summation indices <math>l</math> and <math>m</math> and putting in the exponential factor <math>E_l = E_m + \hbar\omega_{lm} = E_m + \hbar\omega</math> (because of the delta function), we find</p>
+</div>
+<div data-bbox="369 571 938 592" data-label="Equation-Block">
+<math display="block">\sigma(-\omega, k) = \sigma(\omega, k) e^{-\hbar\omega/T} \quad (86.14)</math>
+</div>
+<div data-bbox="82 604 291 625" data-label="Text">
+<p>and then, by (86.6),</p>
+</div>
+<div data-bbox="332 627 937 649" data-label="Equation-Block">
+<math display="block">\bar{\sigma}(\omega, k) = \frac{1}{2} (1 + e^{-\hbar\omega/T}) \sigma(\omega, k). \quad (86.15)</math>
+</div>
+<div data-bbox="81 665 937 707" data-label="Text">
+<p>It follows from (86.13) or (86.12) that <math>\sigma(\omega, k) \geq 0</math> for all values of the arguments. From (86.14) we have at zero temperature</p>
+</div>
+<div data-bbox="300 722 937 741" data-label="Equation-Block">
+<math display="block">\sigma(\omega, k) = 0 \quad \text{for } \omega &lt; 0, \quad T = 0. \quad (86.16)</math>
+</div>
+<div data-bbox="78 758 937 883" data-label="Text">
+<p>In the macroscopic limit (<math>N</math> and <math>V \rightarrow \infty</math> for a fixed ratio <math>N/V</math>), the “palisade” of delta functions in (86.13) is smoothed into a continuous function, but the delta-function peaks in <math>\sigma(\omega, k)</math> remain for values <math>\omega = \omega(k)</math> corresponding to non-decaying elementary excitations, as follows from arguments similar to those in §8. Such peaks occur, however, only for excitations without change in the number of particles.<sup>†</sup></p>
+</div>
+<div data-bbox="77 916 935 965" data-label="Footnote">
+<p><sup>†</sup> For example, in a Fermi liquid <math>\sigma(\omega, k)</math> has a delta-function singularity at <math>\omega = ku_0</math> (<math>u_0</math> being the velocity of zero sound), but does not have such singularities corresponding to the fermion branch of the spectrum; see §91.</p>
+</div>

@@ -1,0 +1,56 @@
+<div data-bbox="97 21 140 39" data-label="Page-Header">358</div>
+<div data-bbox="368 21 680 40" data-label="Page-Header">Electromagnetic Fluctuations</div>
+<div data-bbox="94 56 952 116" data-label="Text">
+<p>On the other hand, as <math>\mathbf{q} \rightarrow 0</math> we have a field that varies only slowly through the plasma volume. In such a field, the thermodynamic equilibrium condition holds:</p>
+</div>
+<div data-bbox="361 116 950 137" data-label="Equation-Block">
+<math display="block">\mu_a + ez_a \Phi = \text{constant} = \mu_a^{(0)}, \quad (85.17)</math>
+</div>
+<div data-bbox="92 152 950 217" data-label="Text">
+<p>where <math>\mu_a</math> is the chemical potential of particles of type <math>a</math>, and <math>\mu_a^{(0)}</math> its value in the absence of the field. From this condition we find for the change in the particle density <math>n_a</math></p>
+</div>
+<div data-bbox="335 215 697 235" data-label="Equation-Block">
+<math display="block">\delta\mu_a = (\partial\mu_a/\partial n_a)_{T,V} \delta n_a = -ez_a \Phi</math>
+</div>
+<div data-bbox="92 252 580 272" data-label="Text">
+<p>and hence for the change in the charge density</p>
+</div>
+<div data-bbox="276 283 752 313" data-label="Equation-Block">
+<math display="block">\delta\varrho = \sum_a ez_a \delta n_a = - \sum_a (ez_a)^2 (\partial n_a/\partial \mu_a)_{T,V} \Phi.</math>
+</div>
+<div data-bbox="91 329 743 350" data-label="Text">
+<p>Substituting this expression in (85.16), we obtain the equation</p>
+</div>
+<div data-bbox="395 362 946 383" data-label="Equation-Block">
+<math display="block">\Delta \Phi - \kappa^2 \Phi = -4\pi \delta(\mathbf{r}), \quad (85.18)</math>
+</div>
+<div data-bbox="89 394 143 411" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="355 414 946 444" data-label="Equation-Block">
+<math display="block">\kappa^2 = 4\pi e^2 \sum_a z_a^2 (\partial n_a/\partial \mu_a)_{T,V}. \quad (85.19)</math>
+</div>
+<div data-bbox="87 463 944 524" data-label="Text">
+<p>It is seen from (85.18) that <math>1/\kappa</math> is the Debye radius of the field screening in the plasma (cf. Part 1, §78). Finally, taking the Fourier component of each side of (85.18), we find</p>
+</div>
+<div data-bbox="400 528 620 549" data-label="Equation-Block">
+<math display="block">\Phi(\mathbf{q}) = 4\pi/(q^2 + \kappa^2),</math>
+</div>
+<div data-bbox="86 564 540 585" data-label="Text">
+<p>and a comparison of this with (85.13) gives</p>
+</div>
+<div data-bbox="392 598 941 620" data-label="Equation-Block">
+<math display="block">[\mathcal{D}(0, \mathbf{q})]_{\mathbf{q} \rightarrow 0} = -\kappa^2. \quad (85.20)</math>
+</div>
+<div data-bbox="110 635 707 656" data-label="Text">
+<p>Now integrating in (85.15) with this value of <math>\mathcal{D}</math>, we have</p>
+</div>
+<div data-bbox="248 669 939 715" data-label="Equation-Block">
+<math display="block">\langle \mathcal{V} \rangle_{\text{cor}} = -\frac{VT\kappa^4}{2(2\pi)^3} \int \frac{4\pi q^2 dq}{q^2(q^2 + \kappa^2)} = -\frac{VT\kappa^3}{8\pi}. \quad (85.21)</math>
+</div>
+<div data-bbox="79 729 937 938" data-label="Text">
+<p>First of all, we note that the integral converges at the lower limit and that the most important range is <math>q \sim \kappa</math>. For the non-degenerate ion component of the plasma, <math>\partial n_i/\partial \mu_i = n_i/T</math>; for the electrons, <math>\partial n_e/\partial \mu_e \sim n_e/\mu_e</math>. It is easily seen that, from the conditions (85.2), <math>\kappa \leq n^{1/3}</math>, and so <math>q \ll n^{1/3}</math>, i.e. <math>1/q</math> is large compared with the distances between particles. This justifies the use of the equilibrium condition (85.17). To justify the neglect of all terms in the sum in (85.15) except that with <math>s = 0</math>, we note that by (85.14) the polarization of the plasma at non-zero frequencies is described by the permittivity <math>\varepsilon_i(\omega, \mathbf{q})</math>. According to the known asymptotic formula for high frequencies, <math>\varepsilon_i(\omega) \approx 1 - 4\pi n_e e^2 / m_e \omega^2</math>, and therefore</p>
+</div>
+<div data-bbox="347 943 652 964" data-label="Equation-Block">
+<math display="block">\varepsilon_i(i | \zeta_s |) = 1 + 4\pi n_e e^2 / m_e \zeta_s^2;</math>
+</div>

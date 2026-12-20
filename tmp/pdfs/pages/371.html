@@ -1,0 +1,42 @@
+<div data-bbox="87 17 139 36" data-label="Page-Header">§ 86</div>
+<div data-bbox="330 17 704 37" data-label="Page-Header">Dynamic Form Factor of a Liquid</div>
+<div data-bbox="903 17 949 33" data-label="Page-Header">361</div>
+<div data-bbox="87 51 952 114" data-label="Text">
+<p>is called the <i>dynamic form factor</i> of the medium. Since <math>\sigma(t, r)</math> is isotropic, the form factor depends only on the magnitude of the wave vector. It follows from (86.4) that the Fourier transform of <math>\tilde{\sigma}(t, r)</math> is</p>
+</div>
+<div data-bbox="334 125 950 147" data-label="Equation-Block">
+<math display="block">\tilde{\sigma}(\omega, k) = \frac{1}{2} [\sigma(\omega, k) + \sigma(-\omega, k)]. \quad (86.6)</math>
+</div>
+<div data-bbox="87 161 952 289" data-label="Text">
+<p>The purely spatial correlation of the liquid density fluctuations is determined by (86.1) with <math>t = 0</math>: <math>\sigma(r) = \sigma(t = 0, r) = \tilde{\sigma}(t = 0, r)</math>. This function is related to <math>\nu(r)</math>, defined in Part 1 (§116) and used in §83, by <math>\sigma(r) = \nu(r) + \delta(r)</math>; the Fourier transforms are such that <math>\sigma(k) = \nu(k) + 1</math>. The function <math>\sigma(k)</math> or <math>\nu(k)</math> is called the <i>static form factor</i> of the liquid. The functions <math>\sigma(\omega, k)</math> and <math>\sigma(k)</math> are related by the integral formula</p>
+</div>
+<div data-bbox="235 297 950 360" data-label="Equation-Block">
+<math display="block">\sigma(k) = \left[ \int_{-\infty}^{\infty} \sigma(\omega, k) e^{-i\omega t} \frac{d\omega}{2\pi} \right]_{t=0} = \int_{-\infty}^{\infty} \sigma(\omega, k) \frac{d\omega}{2\pi}. \quad (86.7)</math>
+</div>
+<div data-bbox="113 377 910 399" data-label="Text">
+<p>The Schrödinger (time-independent) density operator is given by the sum</p>
+</div>
+<div data-bbox="409 409 952 444" data-label="Equation-Block">
+<math display="block">\hat{n}(\mathbf{r}) = \sum_a \delta(\mathbf{r} - \mathbf{r}_a), \quad (86.8)</math>
+</div>
+<div data-bbox="87 462 952 526" data-label="Text">
+<p>taken over all the particles in the medium; the coordinates <math>\mathbf{r}_a</math> of the particles act as parameters; cf. (24.4). We shall need the components of the Fourier expansion of this operator with respect to the coordinates:</p>
+</div>
+<div data-bbox="395 536 952 603" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{n}_{\mathbf{k}} &amp;= \int \hat{n}(\mathbf{r}) e^{-i\mathbf{k} \cdot \mathbf{r}} d^3x \\ &amp;= \sum_a e^{-i\mathbf{k} \cdot \mathbf{r}_a}. \end{aligned} \quad (86.9)</math>
+</div>
+<div data-bbox="87 621 952 663" data-label="Text">
+<p>The change to the time-dependent (Heisenberg) operator is made by the general rule</p>
+</div>
+<div data-bbox="305 665 952 687" data-label="Equation-Block">
+<math display="block">\hat{n}(t, \mathbf{r}) = \exp(i\hat{H}t/\hbar) \hat{n}(\mathbf{r}) \exp(-i\hat{H}t/\hbar), \quad (86.10)</math>
+</div>
+<div data-bbox="87 702 952 767" data-label="Text">
+<p>where <math>\hat{H}</math> is the Hamiltonian of the system. This operator may be represented by the expressions (86.8) and (86.9) with <math>\mathbf{r}_a</math> replaced by <math>\hat{\mathbf{r}}_a(t)</math>, the Heisenberg operators of the particle coordinates.</p>
+</div>
+<div data-bbox="87 767 952 935" data-label="Text">
+<p>According to the basic principles of statistical physics, the averaging <math>\langle \dots \rangle</math> can be variously interpreted, according to the thermodynamic variables in terms of which the result is to be expressed. For example, if the function <math>\sigma</math> is defined for given total energy and number of particles in the system, the averaging is taken with respect to a definite (<math>m</math>th) stationary state, i.e. from the appropriate diagonal matrix element. For a homogeneous system (a liquid), the dependence of the matrix elements of the operator <math>\delta\hat{n}(t, \mathbf{r})</math> on the time and coordinates is given by</p>
+</div>
+<div data-bbox="251 938 952 961" data-label="Equation-Block">
+<math display="block">\langle m | \delta\hat{n}(t, \mathbf{r}) | l \rangle = \langle m | \delta\hat{n}(0) | l \rangle \exp[i(\omega_{ml} t - \mathbf{k}_{ml} \cdot \mathbf{r})], \quad (86.11)</math>
+</div>

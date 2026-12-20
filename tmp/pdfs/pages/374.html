@@ -1,0 +1,51 @@
+<div data-bbox="83 17 127 34" data-label="Page-Header">364</div>
+<div data-bbox="367 20 663 39" data-label="Page-Header">Hydrodynamic Fluctuations</div>
+<div data-bbox="449 64 564 79" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="82 89 942 122" data-label="Text">
+<p>Express in terms of the dynamic form factor the probability of inelastic scattering of slow neutrons in a liquid consisting of identical atoms (G. Placzek 1952).</p>
+</div>
+<div data-bbox="82 134 944 168" data-label="Text">
+<p><b>SOLUTION.</b> According to the pseudo-potential method (see QM, §151), the scattering of slow neutrons may be described as the result of interaction with a potential energy</p>
+</div>
+<div data-bbox="393 176 942 193" data-label="Equation-Block">
+<math display="block">U(\mathbf{r}) = (2\pi^2\hbar/M) a\hbar(\mathbf{r}), \quad (1)</math>
+</div>
+<div data-bbox="82 207 942 271" data-label="Text">
+<p>where <math>\hbar(\mathbf{r})</math> is the density operator (86.8), <math>M</math> the reduced mass of the atom and the neutron, and <math>a</math> the slow neutron scattering length for a single atom, i.e. minus the limit of the scattering amplitude. The transition probability from an initial state <math>i</math> of the liquid + neutron system to a final state <math>f</math> in a range <math>dv_f</math> is</p>
+</div>
+<div data-bbox="354 273 942 322" data-label="Equation-Block">
+<math display="block">dw_{fi} = \left| \frac{1}{\hbar} \int_{-\infty}^{\infty} U_{fi}(t) dt \right|^2 dv_f; \quad (2)</math>
+</div>
+<div data-bbox="82 333 942 412" data-label="Text">
+<p>see QM, (40.5). For non-diagonal matrix elements <math>U_{fi}</math> in (1), <math>\delta\hbar</math> may be written in place of <math>\hbar</math>. The wave function of the initial state of the neutron (with momentum <math>\mathbf{p}</math> and energy <math>\epsilon</math>) is normalized to one particle in the volume <math>V</math>, and that of the final state (momentum <math>\mathbf{p}'</math> and energy <math>\epsilon'</math>) by the delta function of <math>\mathbf{p}/2\pi</math>. Then <math>dv_f = d^3p'/(2\pi\hbar)^3</math>, and the perturbation matrix element is</p>
+</div>
+<div data-bbox="318 413 694 445" data-label="Equation-Block">
+<math display="block">U_{fi}(t) = \frac{2\pi\hbar^2 a}{M\sqrt{V}} \int \delta n_{fi}(t, \mathbf{r}) e^{i(\mathbf{k}\cdot\mathbf{r}-\omega t)} d^3x,</math>
+</div>
+<div data-bbox="82 455 942 520" data-label="Text">
+<p>where <math>\hbar\mathbf{k} = \mathbf{p} - \mathbf{p}'</math>, <math>\hbar\omega = \epsilon - \epsilon'</math>, and <math>\delta n_{fi}(t, \mathbf{r})</math> is the matrix element with respect to the wave functions of the liquid. We substitute this expression in <math>dw_{fi}</math> and sum the transition probability over all possible final states of the liquid. The squared modulus of the integral is written as a double integral (over <math>dt dt' d^3x d^3x'</math>), and we use the fact that</p>
+</div>
+<div data-bbox="284 526 721 599" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum_{\mathbf{r}'} \delta n_{fi}(t, \mathbf{r}) \delta n_{fi}(t', \mathbf{r}')^* &amp;= \sum_{\mathbf{r}'} \delta n_{fi}(t', \mathbf{r}') \delta n_{fi}(t, \mathbf{r}) \\ &amp;= \langle i | \delta \hbar(t', \mathbf{r}') \delta \hbar(t, \mathbf{r}) | i \rangle \\ &amp;= \bar{n} \sigma(t' - t, \mathbf{r}' - \mathbf{r}); \end{aligned}</math>
+</div>
+<div data-bbox="80 610 942 674" data-label="Text">
+<p><math>\sigma</math> is expressed as a function of the total energy of the liquid in the state <math>i</math>. The integration over <math>d(t' - t) d^3(x' - x)</math> gives <math>\sigma(\omega, k)</math>, and a further integration (say, over <math>dt d^3x</math>) gives just the volume <math>V</math> and the total time interval <math>t</math>. Omitting the factor <math>t</math>, we obtain as the scattering probability per unit time</p>
+</div>
+<div data-bbox="366 675 942 707" data-label="Equation-Block">
+<math display="block">w = \frac{4\pi^2\hbar^2}{M^2} \bar{n} a^2 \sigma'(\omega, k) \frac{d^3p'}{(2\pi\hbar)^3}. \quad (3)</math>
+</div>
+<div data-bbox="80 721 940 754" data-label="Text">
+<p>This expression remains valid, of course, after being averaged over the Gibbs distribution, i.e. when the form factor is expressed in terms of the temperature.</p>
+</div>
+<div data-bbox="80 753 940 818" data-label="Text">
+<p>The property (86.16) of the form factor, as applied to the scattering of neutrons, expresses the fact that at <math>T = 0</math> a liquid can only gain energy, not lose it. The relation (86.14) expresses the principle of detailed balancing, since scattering processes with energy and momentum transfer (<math>\omega, \mathbf{k}</math>) and <math>(-\omega, -\mathbf{k})</math> are inverse to each other.</p>
+</div>
+<div data-bbox="80 850 530 868" data-label="Section-Header">
+<h3>§ 87. Summation rules for the form factor</h3>
+</div>
+<div data-bbox="80 880 940 920" data-label="Text">
+<p>The dynamic form factor satisfies certain integral (with respect to the frequencies <math>\omega</math>) relations called <i>summation rules</i>.</p>
+</div>
+<div data-bbox="80 922 940 963" data-label="Text">
+<p>The derivation of one of these is based on the commutation rule between the operators <math>\hat{n}_{\mathbf{k}}(t)</math> and <math>\hat{n}_{\mathbf{k}}(t)</math>. The commutator of Heisenberg operators taken at the</p>
+</div>

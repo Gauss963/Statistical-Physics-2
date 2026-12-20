@@ -1,0 +1,39 @@
+<div data-bbox="85 20 134 39" data-label="Page-Header">§ 85</div>
+<div data-bbox="392 21 627 41" data-label="Page-Header"><i>A Degenerate Plasma</i></div>
+<div data-bbox="898 22 943 40" data-label="Page-Header">357</div>
+<div data-bbox="88 56 174 73" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="374 77 943 116" data-label="Equation-Block">
+<math display="block">\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 - \mathcal{D}(\zeta_s, \mathbf{q})}. \quad (85.13)</math>
+</div>
+<div data-bbox="85 132 946 361" data-label="Text">
+<p>It is useful to regard these formulae from a somewhat different viewpoint, in order to establish the connection with the diagrams in §79. The Coulomb interaction between charges may be treated as resulting from the exchange of virtual photons. Here, however, it is more convenient to use not the gauge (75.1) but the Coulomb gauge (see <i>RQT</i>, §77), in which <math>-D_{00}</math> is the Fourier component of the Coulomb potential. The spatial part <math>D_{ik}</math> in this gauge describes the retardation and the magnetic interaction, and can be neglected in a non-relativistic plasma. We may therefore suppose that the broken lines in (85.11) correspond to the Matsubara <math>\mathcal{D}_{00}</math>, and that the function <math>\mathcal{D}</math> is just the component <math>\mathcal{D}_{00}</math> of the polarization operator. According to (79.18) we can therefore write</p>
+</div>
+<div data-bbox="335 365 687 387" data-label="Equation-Block">
+<math display="block">\mathcal{D}(\zeta_s, \mathbf{q}) = -q^2[\varepsilon_i(i|\zeta_s|, \mathbf{q}) - 1];</math>
+</div>
+<div data-bbox="87 399 943 441" data-label="Text">
+<p>it is easy to see that the longitudinal permittivity <math>\varepsilon_i</math> occurs in (79.18) when there is spatial dispersion. Substituting this expression in (85.13), we find</p>
+</div>
+<div data-bbox="355 452 943 492" data-label="Equation-Block">
+<math display="block">\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 \varepsilon_i(i|\zeta_s|, \mathbf{q})}, \quad (85.14)</math>
+</div>
+<div data-bbox="88 509 943 549" data-label="Text">
+<p>i.e. the Fourier component of the potential of a unit charge in the medium, as it should be.</p>
+</div>
+<div data-bbox="88 552 943 593" data-label="Text">
+<p>Expanding the diagram (85.11) by the general rules of the Matsubara technique, we find</p>
+</div>
+<div data-bbox="218 595 941 691" data-label="Equation-Block">
+<math display="block">\begin{aligned} \langle \mathcal{V} \rangle_{\text{cor}} &amp;= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{D}^2(\zeta_s, \mathbf{q})}{(4\pi)^2} \phi(\mathbf{q}) \Phi(\zeta_s, \mathbf{q}) \frac{d^3q}{(2\pi)^3} \\ &amp;= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{D}^2(\zeta_s, \mathbf{q})}{q^2[q^2 - \mathcal{D}(\zeta_s, \mathbf{q})]} \frac{d^3q}{(2\pi)^3}. \end{aligned} \quad (85.15)</math>
+</div>
+<div data-bbox="89 703 946 810" data-label="Text">
+<p>We shall see later that the term with <math>s = 0</math> is the most important in the sum, and the corresponding integral is governed by the region of small <math>\mathbf{q}</math>. Hence, in calculating (85.15), it is in practice sufficient to know the limiting value of <math>\mathcal{D}(0, \mathbf{q})</math> as <math>\mathbf{q} \rightarrow 0</math>. This quantity is easily determined from simple physical considerations without any direct calculation from the diagrams (85.10).</p>
+</div>
+<div data-bbox="89 810 946 935" data-label="Text">
+<p>When <math>\zeta_s = 0</math>, the function <math>\Phi(0, \mathbf{q})</math> is the Fourier transform of the potential <math>\Phi(r)</math> of the electrostatic field of a unit charge in the plasma. The unperturbed potential <math>\phi(r)</math> satisfies Poisson's equation with a delta function on the right-hand side: <math>\Delta\phi = -4\pi\delta(\mathbf{r})</math>. The equation for the potential <math>\Phi</math> perturbed by the polarization of the plasma is found by adding on the right-hand side the change <math>\delta\rho</math> in the charge density in the plasma caused by the field itself:</p>
+</div>
+<div data-bbox="397 944 943 965" data-label="Equation-Block">
+<math display="block">\Delta\Phi = -4\pi[\delta(\mathbf{r}) + \delta\rho]. \quad (85.16)</math>
+</div>
