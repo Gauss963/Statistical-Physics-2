@@ -1,0 +1,40 @@
+$9 Hydrodynamic Fluctuations in an Infinite Medium 373
+Similarly we obtain formulae for the correlation functions of the random
+stress tensor:
+(Sudt1,11) Stm(t2,¥2)) = 2T[(8itdkm+ Simei) + (S— 3 7) Sie 51m] 5(t1 —F2) 6(t1— ta).
+(88.18)
+Formulae (88.16)-(88.18) in principle solve this problem of calculating the
+hydrodynamic fluctuations in any particular case. The solution procedure is as
+follows. Regarding s,, and g as given functions of coordinates and time, we
+formally solve the linearized equations (88.6)-(88.8) for 50, dv, ..., with the
+necessary hydrodynamic boundary conditions. This gives the quantities ex-
+pressed as linear functionals of sy, and g. Correspondingly, any quantity
+quadratic in 49, dv, ... is expressed in terms of quadratic functionals of Sik
+and g, and the mean value is calculated from (88.16)-(88.18); the auxiliary
+quantities s,, and g do not appear in the result.
+We can also write out formulae (88.16)-(88.18) in Fourier components with
+respect to frequency, and we shall do this in a form which generalizes them to
+the case of quantum fluctuations. According to the general rules of the fluctua-
+tion-dissipation theorem, such a generalization is obtained by including an
+extra factor (fw/2T) coth (fiw/2T) (which is unity in the classical limit oo « T)..
+In the presence of dispersion of the viscosity and thermal conductivity, the
+quantities 7, ¢ and x are complex functions of the frequency; in the formulae
+for the fluctuations, they are replaced by the real parts of those functions:
+(Peo = 0, (88.19)
+(222)o = 645(t1—r2) RoT coth (fiw/2T) re x(w), (88.20)
+(SPs). = fiw8(r1—r2) coth (fie/2T) X
+X[(6dkm+ SimOxi— ¥ ix 51m) TE (2) +6 ixd1m Te S(co)]. (88.21)
+§ 89. Hydrodynamic fluctuations in an infinite medium
+In this section we shall consider hydrodynamic fluctuations in an infinite
+liquid at rest. This problem can, of course, be solved by the method given in
+§88. Here, however, we shall use a different method, and thus exemplify an
+alternative way of solving problems of hydrodynamic fluctuations.
+This other way employs the general theory of quasi-stationary fluctuations
+in its earlier stage, before the introduction-of the random forces. The relevant
+general formulae are as follows (see Part 1, §122).
+Let
+Xa = — PY AavXs (89.1)
+q
+be the macroscopic “equations of motion” for the set of quantities x,(¢) which
+describe the non-equilibrium state of the system (in equilibrium, all the x, = 0).
+These equations are valid if the x, are large compared with their mean fluc-

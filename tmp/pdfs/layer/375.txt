@@ -1,0 +1,33 @@
+§ 87 Summation Rules for the Form Factor 365
+same instantis the same as that of the Schridinger operators f, and 7i,. The oper-
+ator f,, is determined by (86.9), and the required commutator is
+Ay hit — Athy, = —(iti/m) IAN, (87.1)
+where m is the mass of a liquid particle.*
+We start from the expression for the component of the Fourier expansion of
+the function o(t, r) with respect to the coordinates only:
+fio(t, k) = J ew 795A (ta, 11) 8A(te, 2) (x1 — x2).
+Since the integrand depends only on ri1—r2, we replace the integration over
+@(x1— x2) by one over dx; dx2/V; carrying out this integration within the
+averaging, we obtain
+o(t, k) = (1/N) (rix(t1) OA_n(t2))- (87.2)
+We calculate the derivative do(t, k)/Ot at t = 0. Since o(t, k) depends only on
+the difference t = 4,—f,
+Go(t, k)
+ot
+and, after substitution of (87.2),
+Go(t, K)/Ot = (1/2N) (Brx(t1) 5A-x(t2) — SAu(tr) d44(t2)).
+Each of the two terms here depends only on the absolute value of the vector k,
+and we therefore replace k by —k in the second term. Then, putting t= fs, and
+noting that #_, = At, we find that the difference in the angle brackets is equal
+to the commutator (87.1). Hence
+[Oo(¢, k)/Oth.0 = —(ii/2myk2.
+On the other hand, expressing o(t, k) as a Fourier integral with respect to
+frequencies, we have
+af, do) of deo
+[do(t, K)/Otlno = Fs ) e-#tg(o, k) al, =-i [onow
+Comparison of the two expressions for the derivative gives the required relation
+r dey _ fk?
+[ exc, b> = 5, (87.3)
+t The calculation of this commutator is the same as the calculation used in QM §149 in
+deriving the summation rule (149.5); the number of electrons Z is here replaced by the total
+number of liquid particles N.

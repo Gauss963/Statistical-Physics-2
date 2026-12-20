@@ -1,0 +1,84 @@
+INDEX
+Acceptor impurity 277
+Antiferromagnetic resonance frequency 313
+Antiferromagnetism 284
+Band, energy 224, 274
+BCS model 173
+Black-body radiation 323
+Bloch
+electron 223
+functions 223
+Born approximation 21
+Bose
+branch of spectrum 18, 68-71
+gas, degenerate 98-102
+liquid 85-140
+spectrum 85
+Bose-Einstein condensate 103
+Chronological
+operator 147
+product 31
+Coherence length 158
+Collision integral 13
+Compensated metals 254
+Condensate 99-109
+Bose-Einstein 103
+Conduction
+band 275
+electrons 252
+Cooper effect 153, 219
+Correlation function in a liquid 347-50,
+368, 377-8
+Critical fields, upper and lower
+Critical velocity 115
+Crystal, electrons in (VI) 223-83
+Cyclotron mass of electron 238
+190-3
+Debye temperature 347n.
+Deformation potential 267
+De Haas-van Alphen effect 260
+Diagram technique 47
+Diamagnetic domains 266
+385
+Direct gap 275
+Dispersion relation 142
+for elementary excitations
+Donor impurity 277
+Doped semiconductor 277
+Dyson’s equation 59
+1
+“Easy axis” ferromagnet 289
+“Easy plane” ferromagnet 289
+Effective mass
+ofelectron 243
+of quasi-particle 6
+Electron-phonon interaction 266-74
+Electron trajectory 238
+Electron-type Fermi surface 253
+Energy band 224
+Exchage integrals 300
+Excitations, elementary 1
+in quantum Fermi liquid
+Excitons 274
+External lines 51
+1-7
+Fermi gas
+almost ideal, Green’s function 78-84
+degenerate 21-7, 153
+ideal, Green’s function 38-40, 144
+superfluid 157-71
+Fermi liquid
+dynamic form factor 380-3
+energy spectrum 2, 33-8
+Green’s functions 28-84, 141-4
+magnetic susceptibility 12-13
+normal (I) 1-27
+spin wavesin 19-20
+Fermi spectrum 2
+Fermi sphere 2
+Fermi surface in metals 252-5
+Ferrites 284
+Ferromagnetic resonance frequency 293
+Ferromagnetism 284
+weak 285n.
+Feynman diagram 49

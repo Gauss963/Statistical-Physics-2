@@ -1,0 +1,34 @@
+336 Electromagnetic Fluctuations
+The most complete description of the forces acting in a medium is given by
+the stress tensor 0,,, which is related to the components of the vector f by
+fi = Bon /OXx. (80.15)
+To bring the expression (80.13) to this form, we first rewrite it as
+i= mained 2 {(«- os 5) Die 9}
+EU e(r) oe Dir, ¥);
+for brevity, the arguments ¢, will not be written in the intermediate formulae.
+The first two terms already have the required form. The third term may be
+written as
+— ged [ee H+ Hq] DH”
+separating the differentiations with respect to the two arguments of the func-
+tion D,(r, r), and putting r = r’ at the end of the calculation. The calculation
+makes use of the equations (see (79.8))
+Au Due, ) =—470845(0-1),
+AgDule, ©’) = — 408 45(0—¥'),
+where
+- a
+= Ce(r) 8+ curlim CUT; = C2e(r) 8)1+ Ox, Om — bid
+The resulting equation is (with r = r’)
+i]
+£5, Di= = 252 [Dh +08) e = De
+and the final expression for the stress tensor is
+&, 1
+OK = ae x { “3 Six [ett n-e
+=
+de(ils, F)
+oe | x
+Dis 0) + es, 1) Dik i 9)
+-z 1 suDil (255 8, 1) + DCs 4, oh. (80.16)
+The formulae obtained, however, do not yet have a direct physical signifi-
+cance. The reason is that the function D,,(r, r’) tends to infinity as 1/]r—r'|
+when r’ + r, as is easily seen by means of equation (79.8). This divergence arises
+from the contribution of large wave numbers (k ~ 1/|r—r’|), and is due only

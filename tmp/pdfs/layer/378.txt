@@ -1,0 +1,45 @@
+368 Hydrodynamic Fluctuations
+PROBLEMS
+Prostem 1. Find the correlation function v(r) in a Bose liquid at distances r 2 hu/T and
+temperatures T * 7}.
+SotuTion. The required correlation function is determined by the form factor for
+k ~ i/r S T/hu « 1/a, for which the liquid has a phonon energy spectrum. When T # 0,
+o(w, k) contains a term in 6(w+ku) corresponding to phonon absorption, as well as one in
+6(co— ku) corresponding to phonon emission. The coefficients in these terms can be found
+from (86.14) and (87.3):
+ow, k) = a [1—e7 IT ]-? (6(— ku) +e-h™IT 6(w + ku)}. (a)
+Integration of this expression gives
+hk aku
+o(k) = 57 coth =r Q)
+and hence
+ak
+Wr) = f erly
+Af ku
+= —— she fed a“
+8a? mur J ek? coth ap ak.
+By completing the contour of integration with respect to k by an infinite semicircle in the upper
+half-plane of complex k, we reduce the integral to a sum of residues at the poles (which lie on the
+imaginary axis). For r >> fiu/T, the main contribution to the integral comes from the residue
+at the pole Aku/2T = in:
+GB)
+With the condition aT/fu « 1, the characteristic decay length for the function »(r) is much
+greater than the interatomic distances over which effects decay that are due to the direct inter-
+action between atoms. In formula (3), # is essentially involved, and the correlation described
+by this formula is therefore a quantum effect. In the derivation, the contribution from the
+van der Waals forces has been neglected. It follows from the results of §83 that this contribu-
+tion has a power-law form and predominates at sufficiently large distances. The distances at
+which (3) is replaced by (83.16) depend on the specific relation between the coefficients, but a
+range of applicability of formula (3) always exists at sufficiently low temperatures, since at the
+limit of this range with r ~ fu/T, according to (3) » oc T*, and according to (83.16) » o T?.
+ProsLeM 2. Find the limiting form (at large distances) of the correlation function for the
+fluctuations of the condensate wave function in a Bose superfluid (P. C. Hohenberg and P. C.
+Martin 1965).
+SoLurion. In the long-wave limit, the strongest fluctuations are those of the condensate
+wave function ®, since they involve only the relatively small energy of the macroscopic super-
+fluid motion. The corresponding contribution to the total thermodynamic potential 2 of the
+liquid (in a volume V with given T and x) is
+1 272,
+80 = f eat av = £2 f (yayrav.
+Expressing 5 as a Fourier series,
+6D = TP, e*", SG. = SBE,
+cs

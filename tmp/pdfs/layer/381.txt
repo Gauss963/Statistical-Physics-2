@@ -1,0 +1,39 @@
+§ 88 Hydrodynamic Fluctuations 371
+problems calls for the consideration of dissipative processes (viscosity and
+thermal conduction) in the liquid.
+The construction of a general theory of fluctuation phenomena in hydrody-
+namics amounts to setting up the “equations of motion” for. the fluctuat’ng
+quantities. This can be done by adding the appropriate terms to the hydrody-
+namic equations (L. D. Landau and E. M. Lifshitz 1957).
+The equations of hydrodynamics, written in the form
+80/Ot+div (ev) = 0, (88.6)
+8v; Ou OP Bor,
+2 Bp t ee a =—~ty Ox? (88.7)
+os _ 1, (0% dv,
+(sr +nvs) z Oi (ax. he) div q, (88.8)
+with no specific form of the stress tensor o;, and the heat flux vector q, simply
+express the conservation of mass, momentum and energy. In this form they
+are therefore valid for any motion, including fluctuational changes in the state
+of a liquid. Then 9, P,v, ... are to be interpreted as the sum of the values of
+Qo, Po, Vo, ... in the basic motion and their fluctuations 49, 6P, dv, ... (the
+equations can, of course, always be linearized with respect to the latter).
+The usual expressions for the stress tensor and the heat flux relate them
+respectively to the velocity gradients and the temperature gradient. When there
+are fluctuations in a liquid, there are also spontaneous local stresses and heat
+fluxes unconnected with these gradients; we denote these “random” quanti-
+ties by sy, and g. Then
+tc Q 2 . .
+on =7 (satan 3 ix div 1) +85 div v+ six, (88.9)
+q= —xvT +g, (88.10)
+where 7 and ¢ are the viscosity coefficients, and x the thermal conductivity.
+The problem now is to establish the properties of s, and g as regards their
+correlation functions. For simplicity, the arguments will be given for the nor-
+mal case in hydrodynamics, that of non-quantum fluctuations; this means that
+the frequencies of the fluctuations are assumed to satisfy the condition a « T.
+The viscosities and the thermal conductivity are assumed non-dispersive, i.e.
+independent of the fluctuation frequency.
+In the general theory of fluctuations given in Part 1, §§119-122, a discrete
+sequence of fluctuating quantities x1, x2, ..., is considered, whereas here we
+have a continuous sequence, the values of 9, P, ... at each point in the liquid.
+This unimportant difficulty is avoided by dividing the volume of the body into
+small but finite portions AV and considering certain mean values of the quan-

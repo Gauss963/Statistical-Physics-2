@@ -95,3 +95,111 @@ In terms of the quantities thus defined, the condition for the theory to be appl
 
 The effective mass determines, in particular, the entropy $S$ and the specific heat $C$ of the liquid at low temperatures. These are given by the same formula as for an ideal gas (Part 1, \S{}58), in which we need only replace the particle mass $m$ by the effective mass $m^*$:
 \[S = C = V\gamma T, \quad \gamma = m^* p_F / 3\hbar^3 = (\frac{1}{3}\pi)^{2/3} (m^* / \hbar^2) (N/V)^{1/3};\tag{1.15}\]
+% Source PDF 17
+\origpage{7}%
+because of the linear dependence on $T$, $S$ and $C$ are the same. This follows because the expression (1.6) for the entropy in terms of the distribution function is the same for a liquid and for a gas, and in the calculation of this integral only the range of momenta near $p_F$ is important, in which the quasi-particle distribution function in the liquid and the particle distribution function in the gas are given by the same expression (1.8).\fn{For liquid $\text{He}^0$ at zero pressure, $p_F/\hbar = 0.8 \times 10^8 \text{ cm}^{-1}$; $m^* = 3.1 m$ ($\text{He}^0$); $p_F$ is found from the density of the liquid, and $m^*$ from its specific heat.}
+
+Before the theory is further developed, the following remark should be made. Although this method of defining the quasi-particles in a Fermi liquid by exact analogy with the particles in a gas is the most convenient in systematically deriving the theory, the corresponding physical picture has the disadvantage of involving the unobservable filled Fermi sphere of quasi-particles. This could be eliminated by a formulation in which the elementary excitations occur only when $T \neq 0$. In such a picture, the elementary excitations are represented by quasi-particles outside the Fermi sphere and ``holes'' within it; the former are to be assigned, in the approximation corresponding to (1.12), the energy $\varepsilon = v_F(p - p_F)$, and the latter the energy $\varepsilon = v_F(p_F - p)$. The statistical distribution of each is given by the Fermi distribution formula with zero chemical potential (in accordance with the fact that the number of elementary excitations is here not constant, but is itself determined by the temperature)\fn{It will be recalled (cf.~Part 1, \S{}63) that under such conditions the number of quasi-particles $N_{qp}$ is determined by the condition for thermodynamic equilibrium: the free energy $F$ is a minimum as a function of $N_{qp}$ for given temperature and volume: $(\partial F / \partial N_{qp})_{T, F} = 0$. This derivative is, however, just the ``chemical potential of the quasi-particles''; it should not be confused with the chemical potential $\mu$ of the liquid, which is determined by the derivative of $F$ with respect to the number of actual particles $N$.}
+\[n = [e^{\varepsilon/T} + 1]^{-1}.\tag{1.16}\]
+The elementary excitations in this picture appear or disappear only in pairs, and so the total numbers of excitations with $p > p_F$ and $p < p_F$ are always the same.
+
+With this definition of the elementary excitations, their energy is certainly positive, being the excess of the energy of the excited level over that of the ground level of the system. The energy of the quasi-particles defined by (1.3) may be either positive or negative.
+
+Moreover, for a liquid at zero temperature and zero pressure, the quantity $\varepsilon_F = \mu$ is certainly negative, and the values of $\varepsilon$ close to $\varepsilon_F$ are therefore negative also. This is clear, since, when $T = 0$ and $P = 0$, $-\mu$ is a positive quantity, the limiting value of the heat of evaporation of the liquid per particle.
+
+% Source PDF 18
+\origpage{8}%
+\section{Interaction of quasi-particles}
+
+The energy of the quasi-particles, being a functional of their distribution function, varies with that function. The change of energy for a small deviation $\delta n$ of the distribution function from the step function (1.10) must be
+\[\delta \varepsilon_{\alpha\beta}(\mathbf{p}) = \int f_{\alpha\gamma, \beta\delta}(\mathbf{p}, \mathbf{p}') \delta n_{\alpha\gamma}(\mathbf{p}') \dd \tau'\tag{2.1}\]
+or, in a more symbolic form,
+\[\delta \hat{\varepsilon}(\mathbf{p}) = \text{tr}' \int f(\mathbf{p}, \mathbf{p}') \delta \hat{n}(\mathbf{p}') \dd \tau',\]
+where $\text{tr}'$ denotes the trace with respect to the pair of spin indices that correspond to the momentum $\mathbf{p}'$. The function $f$ may be called the \emph{interaction function} of the quasi-particles; in a Fermi gas, $f \equiv 0$. By definition, it represents the second variational derivative of the total energy $E$ of the liquid, and is therefore symmetrical in the variables $\mathbf{p}, \mathbf{p}'$ and the corresponding pairs of spin indices:
+\[f_{\alpha\gamma, \beta\delta}(\mathbf{p}, \mathbf{p}') = f_{\gamma\alpha, \delta\beta}(\mathbf{p}', \mathbf{p}).\tag{2.2}\]
+With the change (2.1), the energy of the quasi-particles near the surface of the Fermi sphere is given by the sum
+\[\hat{\varepsilon}(\mathbf{p}) - \varepsilon_F = v_F(p - p_F) + \text{tr}' \int f(\mathbf{p}, \mathbf{p}') \delta \hat{n}(\mathbf{p}') \dd \tau'.\tag{2.3}\]
+In particular, for thermodynamic equilibrium distributions, the second term in (2.3) gives the temperature dependence of the quasi-particle energy. The deviation $\delta \hat{n}'$ is appreciably different from zero only in a narrow band of $\mathbf{p}'$ values near the surface of the Fermi sphere, and this contains the momenta $\mathbf{p}$ of actual quasi-particles. The function $f(\mathbf{p}, \mathbf{p}')$ in (2.1) and (2.3) can therefore be replaced in practice by its value on that surface, putting $p = p' = p_F$, so that $f$ will depend only on the directions of the vectors $\mathbf{p}$ and $\mathbf{p}'$.
+
+The spin dependence of the function $f$ is due both to relativistic effects (spin-spin and spin-orbit interaction) and to the exchange interaction. The latter is the most important. When it is taken into account, the quasi-particle interaction function has (on the Fermi surface) the form
+\[(p_F m^* / \pi^2 \hbar^3) f(\mathbf{p}, \mathbf{p}') = F(\vartheta) + \sigma \cdot \sigma' G(\vartheta),\tag{2.4}\]
+where $\sigma$ and $\sigma'$ are the Pauli matrices acting on the corresponding spin indices (i.e.~corresponding to the variables $\mathbf{p}$ and $\mathbf{p}'$), and $F$ and $G$ are two functions of the angle $\vartheta$ between $\mathbf{p}$ and $\mathbf{p}'$.\fn{In explicit matrix form,
+\[(p_F m^* / \pi^2 \hbar^3) f_{\alpha\gamma, \beta\delta} = F \delta_{\alpha\beta} \delta_{\gamma\delta} + G \sigma_{\alpha\beta} \cdot \sigma_{\gamma\delta}.\tag{2.4a}\]} The form of this expression arises from a characteristic property of the exchange interaction, which is independent of the spatial orientation of the total angular momentum of the system, so that the
+% Source PDF 19
+\origpage{9}%
+two spin operators can appear in it only as a scalar product. The functions $F$ and $G$ as defined by (2.4) are dimensionless. The factor separated for this purpose on the left of (2.4) is the number of quasi-particle states on the Fermi surface per unit energy interval:
+\[v(\varepsilon_F) = [2\dd \tau/\dd \varepsilon]_{s=s_F} = \frac{2 \cdot 4\pi p_F^2}{(2\pi\hbar)^3} \left( \frac{\dd p}{\dd \varepsilon} \right)_{p_F}\]
+or
+\[v_F = p_F^2/\pi^2\hbar^3 v_F = p_F m^*/\pi^2\hbar^3.\tag{2.5}\]
+Since the trace of a Pauli matrix is zero, the second term in (2.4) vanishes when the trace $\text{tr}'$ is taken, and $\text{tr}' f$ is independent of $\sigma$ also. This in fact also happens when the spin-orbit and spin-spin interactions are taken into account. The reason is that the scalar function $\text{tr}' f$ could contain the spin operator only as the product $\hat{s} \cdot \mathbf{p} \times \mathbf{p}'$ of the two axial vectors $\hat{s}$ and $\mathbf{p} \times \mathbf{p}'$; expressions quadratic in the components of $\hat{s}$ need not be considered, since for $\text{spin } \frac{1}{2}$ they reduce to terms linear in $\hat{s}$ or independent of $\hat{s}$. But this product is not invariant under time reversal, and therefore cannot appear in the invariant quantity $\text{tr}' f$.
+
+The following notation will be convenient:
+\[f_{\alpha\gamma, \beta\gamma}(\mathbf{p}, \mathbf{p}') = \delta_{\alpha\beta} f(\mathbf{p}, \mathbf{p}'), \quad f = \frac{1}{2} \text{tr} \text{tr}' f.\tag{2.6}\]
+From the expression (2.4), we have
+\[(p_F m^*/\pi^2\hbar^3) f(\theta) = 2F(\theta).\tag{2.7}\]
+The quasi-particle interaction function satisfies a certain integral relation which follows from Galileo's principle of relativity. A direct consequence of this principle is that the momentum of the liquid per unit volume is equal to its mass flux density. The velocity of a quasi-particle is $\partial\varepsilon/\partial\mathbf{p}$, so that the quasi-particle flux is
+\[\text{tr} \int n(\partial\varepsilon/\partial\mathbf{p}) \dd \tau.\]
+Since the number of quasi-particles in the liquid is the same as the number of actual particles, it is clear that the total mass transfer by quasi-particles is found by multiplying their number flux by the actual particle mass $m$. Thus we obtain the equation
+\[\text{tr} \int \mathbf{p} n \dd \tau = \text{tr} \int m(\partial\varepsilon/\partial\mathbf{p}) n \dd \tau.\tag{2.8}\]
+Putting $n_{\alpha\beta} = n\delta_{\alpha\beta}$, $\varepsilon_{\alpha\beta} = \varepsilon\delta_{\alpha\beta}$, we vary both sides of (2.8), use (2.1), and take $f$ from (2.6):
+\[\begin{aligned} \int \mathbf{p} \delta n \dd \tau &= m \int \frac{\partial\varepsilon}{\partial\mathbf{p}} \delta n \dd \tau + m \int \frac{\partial f(\mathbf{p}, \mathbf{p}')}{\partial\mathbf{p}} n \delta n' \dd \tau \dd \tau', \\ &= m \int \frac{\partial\varepsilon}{\partial\mathbf{p}} \delta n \dd \tau - m \int f(\mathbf{p}, \mathbf{p}') \frac{\partial n'}{\partial\mathbf{p}'} \delta n \dd \tau \dd \tau', \end{aligned}\]
+% Source PDF 20
+\origpage{10}%
+where $n' \equiv n(\mathbf{p}')$; in the second integral, we have renamed the variables, and integrated by parts. Since $\delta n$ is arbitrary, this gives the required relation:
+\[\mathbf{p}/m = \partial \varepsilon / \partial \mathbf{p} - \int f(\mathbf{p}, \mathbf{p}') [\partial n(\mathbf{p}') / \partial \mathbf{p}'] \dd \tau'.\tag{2.9}\]
+For a step function $n(\mathbf{p}') = \theta(\mathbf{p}')$, the derivative $\partial n' / \partial \mathbf{p}'$ reduces to a delta function:
+\[\partial \theta(p) / \partial \mathbf{p} = -(\mathbf{p}/p) \delta(p - p_F).\tag{2.10}\]
+Substituting the function $\varepsilon(\mathbf{p})$ from (1.12) in (2.9), and then replacing the momentum $\mathbf{p} = p\mathbf{n}$ everywhere by the value $\mathbf{p}_F = p_F\mathbf{n}$ on the Fermi surface, and multiplying both sides of the equation by $\mathbf{p}_F$, we get the following relation between the mass $m$ of the actual particles and the effective mass of the quasi-particles:
+\[\frac{1}{m} = \frac{1}{m^*} + \frac{p_F}{(2\pi\hbar)^3} \int f(\theta) \cos \theta \dd o',\tag{2.11}\]
+where $\dd o'$ is the element of solid angle in the direction of $\mathbf{p}'$. If we substitute here the expression (2.7) for $f(\theta)$, this equation becomes
+\[m^*/m = 1 + \overline{F(\theta)} \cos \theta,\tag{2.12}\]
+where the bar denotes averaging over directions, i.e.~integration over $\dd o'/4\pi = = \frac{1}{2} \sin \theta \dd \theta$.
+
+Let us also calculate the compressibility of a Fermi liquid at absolute zero, i.e.~the quantity $u^2 = \partial P / \partial \rho$.\fn{When $T = 0$, $S = 0$ also, and so there is no need to distinguish the isothermal and adiabatic compressibilities. The quantity $u$ is defined by the usual expression for the velocity of sound in the liquid. It must be borne in mind, however, that at $T = 0$ ordinary sound in fact cannot be propagated in a Fermi liquid; see \S{}4.} The density of the liquid is $\rho = mN/V$, so that
+\[u^2 = -(V^2/mN) \partial P / \partial V.\]
+To calculate this derivative, it is convenient to express it in terms of the derivative of the chemical potential. Since the latter depends on $N$ and $V$ only through the ratio $N/V$, and for $T = \text{constant} = 0$ the differential $\dd \mu = V \dd P / N$, we have
+\[\frac{\partial \mu}{\partial N} = -\frac{V}{N} \frac{\partial \mu}{\partial V} = -\frac{V^2}{N^2} \frac{\partial P}{\partial V},\]
+and hence
+\[u^2 = \frac{N}{m} \frac{\partial \mu}{\partial N}.\tag{2.13}\]
+Since $\mu = \varepsilon_F$ for $T = 0$, the change $\delta \mu$ when the number of particles changes by $\delta N$ is
+\[\delta \mu = \int f(\mathbf{p}_F, \mathbf{p}') \delta n' \dd \tau' + (\partial \varepsilon_F / \partial p_F) \delta p_F.\tag{2.14}\]
+% Source PDF 21
+\origpage{11}%
+The first term here is the change of $\varepsilon(p_F)$ due to the change in the distribution function. The second term occurs because a change in the total number of particles also affects the value of the limiting momentum: from (1.1), $\delta N = = V p_F^2 \delta p_F / \pi^2 \hbar^3$. Since $\delta n'$ is appreciably different from zero only when $p' \approx p_F$, we can write, replacing $f$ in the integral by its value on the Fermi surface,
+\[\int f \delta n' \dd \tau' \approx \frac{1}{2} \int f \dd o' \int \delta n' \frac{2 \dd \tau'}{4\pi} = \frac{1}{2} 4\pi f \frac{\delta N}{4\pi V}.\]
+Substituting this expression in (2.14) and putting $\partial \varepsilon_F / \partial p_F = p_F / m^*$, we obtain
+\[\frac{\partial \mu}{\partial N} = \frac{f}{2V} + \frac{\pi^2 \hbar^3}{p_F m^* V}.\tag{2.15}\]
+Finally, with $1/m^*$ from (2.11) and again using (1.1), we have
+\[u^2 = \frac{p_F^2}{3m^2} + \frac{1}{3m} \left( \frac{p_F}{2\pi\hbar} \right)^3 \int f(\vartheta) (1 - \cos \vartheta) \dd o'.\tag{2.16}\]
+With $f(\vartheta)$ from (2.7), and using (2.12), we can put this expression in the form
+\[u^2 = \frac{p_F^2}{3mm^*} [1 + \overline{F(\vartheta)}].\tag{2.17}\]
+The function $f$ must satisfy certain conditions that result from the requirement of stability of the ground state of the liquid. This state corresponds to occupation of all quasi-particle states within the Fermi sphere, and its energy must be a minimum with respect to any small deformation of the sphere. We shall not give the calculations in full, but only the final result,\fn{See I. Ya. Pomeranchuk, \emph{Soviet Physics JETP} 8, 361, 1959.} which may be conveniently expressed by expanding the functions $F(\vartheta)$ and $G(\vartheta)$ from (2.4) in Legendre polynomials:
+\[F(\vartheta) = \sum_l (2l+1) F_l P_l(\cos \vartheta), \quad G(\vartheta) = \sum_l (2l+1) G_l P_l(\cos \vartheta);\tag{2.18}\]
+with this definition, the coefficients $F_l$ and $G_l$ are the mean values of the products $FP_l$ and $GP_l$. Then the stability conditions are the inequalities
+\[F_l + 1 > 0,\tag{2.19}\]
+\[G_l + 1 > 0.\tag{2.20}\]
+A comparison of (2.19) for $l = 1$ with the expression (2.12) for the effective mass shows that the latter is positive. The condition (2.19) for $l = 0$ ensures that (2.17) is positive.\fn{For $l = 1$, we also have the inequality $F_1 > G_1$, as shown by A. J. Leggett, \emph{Annals of Physics} 46, 76, 1968.}
+
+% Source PDF 22
+\origpage{12}%
+\section{Magnetic susceptibility of a Fermi liquid}
+
+A quasi-particle with non-zero spin has in general a magnetic moment also. For spin $\frac{1}{2}$, the operator of this moment is $\beta\sigma$ (the $z$-component of the magnetic moment is $\pm\beta$). The constant $2\beta/\hbar$ which gives the ratio of the magnetic moment of the quasi-particle to its angular momentum $\frac{1}{2}\hbar$ is equal to the corresponding constant for actual particles; clearly the value of this ratio is unchanged, whichever way the particle spins are added to the quasi-particle spin.
+
+The existence of the magnetic moment of a quasi-particle leads in turn to a paramagnetism of the liquid. The corresponding magnetic susceptibility may be calculated as follows.
+
+For a ``free'' quasi-particle, the operator of its additional energy in a magnetic field $\mathbf{H}$ would be $-\beta\sigma.\mathbf{H}$. In a Fermi liquid, however, we must take it into account that the interaction of the quasi-particles causes the energy of each of them to change, because of the changed distribution function in the magnetic field. In calculating the magnetic susceptibility, we must therefore write the quasi-particle energy change operator as
+\[\delta\hat{e} = -\beta\sigma.\mathbf{H} + \text{tr}' \int f \delta\hat{n}' \dd \tau'.\tag{3.1}\]
+The change in the distribution function is given in terms of $\delta\hat{e}$ by $\delta\hat{n} = (\partial n/\partial \epsilon) \delta\hat{e}$,\fn{In calculating the field-dependent increment $\delta n$, we may neglect the change in the chemical potential. The change in the macroscopic quantity $\mu$ in an isotropic liquid can only be quadratic in the field $\mathbf{H}$ (which is assumed to be small in the calculation of the susceptibility), whereas $\delta\hat{e}$ is of the first order in the field. Since the magnetic susceptibility of the liquid is small, we need not distinguish between the field and the induction in it.} we thus have
+\[\delta\hat{e}(\mathbf{p}) = -\beta\sigma.\mathbf{H} + \text{tr}' \int f(\mathbf{p}, \mathbf{p}') (\dd n'/\dd \epsilon') \delta\hat{e}(\mathbf{p}') \dd \tau'.\tag{3.2}\]
+We shall need the solution of this equation only on the surface of the Fermi sphere, and seek it in the form
+\[\delta\hat{e} = -\frac{1}{2}\beta\sigma.\mathbf{H},\tag{3.3}\]
+where $g$ is a constant. For a step function $n(\mathbf{p}') = \theta(p')$, we have
+\[\dd n'/\dd \epsilon' = -\delta(\epsilon' - \epsilon_F),\]
+so that the integration over $\dd p' = \dd \epsilon'/v_F$ reduces to taking the value of the integrand on the Fermi surface. Substituting $f$ from (2.4) and noting that the Pauli matrices satisfy
+\[\text{tr } \sigma = 0, \quad \text{tr}'(\sigma.\sigma')\sigma' = \frac{1}{3}\sigma \text{tr}' \sigma'.\sigma' = 2\sigma,\]
+we find
+\[g = 2 - \overline{gG(\theta)},\]
+or
+\[g = 2/[1 + \overline{G(\theta)}],\tag{3.4}\]
+where the bar again denotes averaging over directions, as in (2.12).

@@ -1,0 +1,38 @@
+362 Hydrodynamic Fluctuations
+which is exactly analogous to (8.4); the right-hand side contains the matrix ele-
+ment of the Schrédinger operator 6A(r) taken at r = 0. Using this formula, we
+write
+fot, r) = Y (m| 6A(t, rx) | 1) (1 | 6A (t2, r2) |)
+7
+= ¥ Km] 64) |)! exp [mut — Kinet].
+t
+The Fourier transform of this function is
+fo(«, k) = (2n)*S |m| A(0)|1) [2 5(—c1m) 6(K—Kim)- (86.12)
+a
+The summation in these formulae is over all states of the system with a given
+number W,,, of particles, since the operator 6A does not affect this number.
+If, however, we wish to express the form factor in terms of the temperature
+and chemical potential of the liquid, the expression (86.12) must also be aver-
+aged over the Gibbs distribution:
+ie, K) = Qn) 5) exp (“At H™=) tel 8800) 1) 8(0— On) BKK);
+im
+(86.13)
+N, = N,, in each term of the sum. With a similar formula for o(—@, —k) =
+o(—o, k), interchanging the summation indices / and m and putting in the expo-
+nential factor E, = E,,+fiw,, = E,,+fiw (because of the delta function), we
+find
+o(—c, k) = o(w, k) e-hT (86.14)
+and then, by (86.6),
+G(o, k) = 4 (1+e-!T) o(co, k). (86.15)
+It follows from (86.13) or (86.12) that o(c, k) = 0 for all values of the argu-
+ments. From (86.14) we have at zero temperature
+ow,k)=0 for w<0, T=0. (86.16)
+In the macroscopic limit (N and V + o for a fixed ratio N/V), the “palisade”
+of delta functions in (86.13) is smoothed into a continuous function, but the
+delta-function peaks in o(w, k) remain for values w = «(k) corresponding to
+non-decaying elementary excitations, as follows from arguments similar to
+those in §8. Such peaks occur, however, only for excitations without change in
+the number of particles.
+t For example, in a Fermi liquid o(@, k) has a delta-function singularity at w = kup (up
+being the velocity of zero sound), but does not have such singularities corresponding to the
+fermion branch of the spectrum: see '§91.

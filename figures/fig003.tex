@@ -1,0 +1,12 @@
+\begin{tikzpicture}[mechanics]
+\coordinate (A) at (210:2.15);
+\coordinate (P) at (90:2.15);
+\draw[track] (0,0) circle (2.15);
+\draw[Guide] (A)--(0,0)--(P) node[midway,right,text=black] {$R_0$};
+\draw[vec] (A)--(P) node[pos=.55,above left,text=black] {$\mathbf R$};
+\node[above] at (P) {$P$};
+\draw[AngleInk,Stealth-Stealth] (90:.62) arc (90:210:.62);
+\node at (150:.88) {$\vartheta$};
+\draw[FieldTeal,line width=2pt] (206:2.15) arc (206:214:2.15);
+\node[below left] at (A) {$\dd l$};
+\end{tikzpicture}

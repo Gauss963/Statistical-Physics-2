@@ -1,0 +1,30 @@
+352 Electromagnetic Fluctuations
+The operator of the interaction of the system with this field is
+D= s G(t, ¥) dex(t, 1) d8x, (84.5)
+where 6(t, r) is the charge density operator in the system. Comparing this expres-
+sion with the general formula (75.8) and regarding ¢,, as a “generalized force”
+J, we immediately find from formulae (75.9)-(75.11) that the Fourier compo-
+nents with respect to time of the mean charge density are
+alt) =~ f fence. #) 6(0, 8") — 6(0,r') 66, 1)) dC) dP’ dt,
+0
+Changing also to spatial Fourier components and using the fact that, since the
+system is homogeneous, the mean value of the commutator depends only on
+r—r’, we obtain
+Bak = (0, k) Ooh, (84.6)
+where
+ax(«, k) = =a [eors-re ¥) 6(0, 0)— 6(0, 0) (ts x)) dx dt. (84.7)
+The mean charge density is related to the polarization vector of the medium
+by @ = — div P (see ECM, §6). Hence, for the Fourier components,
+Boy =—ik- Py, =—i(e;—1) k.Eyy/40.
+On the other hand, Ad,, = —47@,,, where 9,, is the density of the charges that
+create the external field; the induction D is related to this charge density by
+div D = 4mo,,. From these two equations we find
+ak = (470/K*) Ook, = (Fei/k?) k Bax.
+Finally, substituting these expressions in (84.6), we obtain the required expres-
+sion for the longitudinal permittivity:
+ay =1 + alo, k). (84.8)
+In (84.7) 6(t,r)should be taken, strictly speaking, as the charge density operator
+of all particles in the system, both electrons and nuclei. Usually, however, the
+electrons make the principal contribution to the permittivity throughout the
+important range of values of w and k; we can therefore take 6 as e(A—i), where
+Ais the electron density operator and its mean value.

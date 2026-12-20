@@ -1,0 +1,9 @@
+\begin{tikzpicture}[mechanics]
+\foreach \y in {0,4.2} \draw[Guide] (-2.85,\y)--(2.85,\y) node[below] {$r$};
+\draw[Guide] (0,4.2)--(0,7.41) node[right] {$|\psi|^2$};
+\draw[profile,domain=-2.08:2.08,samples=121] plot (\x,{4.2+1.97*(1-1/(1+(\x/.22)^4))});
+\draw[dim] (-.41,3.85)--(.41,3.85) node[midway,below] {$\xi$};
+\draw[Guide] (0,0)--(0,2.83) node[right] {$B(r)$};
+\draw[FieldTeal,thick,domain=-2.75:2.75,samples=101] plot (\x,{2.47/(1+(\x/1.86)^4)});
+\draw[dim] (-1.66,-.41)--(1.66,-.41) node[midway,below] {$\delta$};
+\end{tikzpicture}

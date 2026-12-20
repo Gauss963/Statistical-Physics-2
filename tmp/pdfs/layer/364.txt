@@ -1,0 +1,39 @@
+354 Electromagnetic Fluctuations
+The Coulomb interaction operator of the plasma particles is
+alay [vam 2% we, atx dy, (85.3)
+2° |r—r']
+where the suffixes aand b label the different kinds of particle (electrons and var-
+ious ions); z,¢ is the charge on a particle (for electrons, z, = —1). Taking the
+¢p operators in the Matsubara representation, we obtain the interaction operator
+in that representation. The diagtam technique for calculating the mean value
+<P>) (over the Gibbs distribution) is then carried through in the usual manner
+by changing to the interaction representation for Matsubara operators; the
+resulting perturbation-theory series is an expansion of (P) in powers of e”.
+The expression (85.3) contains no “free” variables (i.e. variables over which
+there is no integration). In the diagram technique, this is expressed by the fact
+that the terms in the perturbation-theory series for (V) are represented by dia-
+grams having no free external lines. The broken lines in these diagrams, with 4-
+momenta Q = (C,, q), will be arbitrarily associated with factorst
+-$@) =—4n/q? (85.4)
+(which are independent of ¢), i.e. minus the Fourier components of the poten-
+tial o(r) of the field of a unit charge. The continuous lines must now be assigned,
+together with the 4-momentum P = (¢,, p), an additional suffix a which indi-
+cates the type of particle, and each such line is associated witha factor — Z®,(P),
+which is minus the Green’s function of the free particles a. The continuous lines
+in the diagram form closed loops, each containing sections with the same a.
+Each vertex of the diagram (a point of intersection of a broken line with con-
+tinuous lines of type a) is associated with an additional factor z,e. Each fermion
+loop contributes an extra factor of — 1. The diagrams constructed according to
+these rules give terms in the expansion of
+-@/V)\P). (85.5)
+The factor V in the denominator is the volume of the system. This factor arises
+because the integrand in each term of the series depends only on the differences
+of the coordinates, and therefore one of the integrations over d®x gives simply
+the volume V. The minus sign in (85.5) results from the determination of the
+broken lines by the rule (85.4), i.e. with the minus sign before $(q). The factor 2
+results from taking the factor + in (85.3) to the left-hand side.
+In the first order of perturbation theory, there are diagrams of two kinds:
+’
+,] (b) (): (85.6)
+t In the rest of this section we put f = 1,¢ = 1, and e (> 0) denotes the unit charge.
+(a

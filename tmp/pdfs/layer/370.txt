@@ -1,0 +1,28 @@
+CHAPTER IX
+HYDRODYNAMIC FLUCTUATIONS
+§ 86. Dynamic form factor of a liquid
+Tue correlation function of density fluctuations, discussed in Part 1, §116, is a
+particular case of a more general function which relates the density fluctuations
+not only at different points in space but also at different times. In the classical
+theory, this function is defined as the mean value
+fio(t; ¥1,82) = (Sn(t1, r1) 6n(t2, r2)), (86.1)
+where ¢ = t,—¢2; the factor 7 = N/V, the mean number density of particles, is
+taken outside the definition of o. For a homogeneous isotropic medium (a liq-
+uid or a gas) the function (86.1) depends on r; and re only through the dis-
+tance r = |r1—r2| between the two points, and this will be assumed in what
+follows.
+In the quantum theory, the corresponding function is defined by means of the
+symmetrized product of time-dependent (Heisenberg) density operators as
+R(t, r) = $ (OA(t, ¥1) SA(te, ¥2) + 5A(t2, 2) 5A(t, F1)), (86.2)
+in accordance with the general definition as in Part 1, (118.4). There are certain
+advantages in the present case, however, in using the asymmetric definition
+fio(t, r) = (8A(t1, ¥1) 57(to, r2)) (86.3)
+for which we retain the notation o(t, r).t Unlike 6(t, r), o(t, r) is not an even
+function of t; it is evident that
+G(t, r) = Holt, )+o(-4, nr). (86.4)
+The Fourier transform of the function o(t, r) with respect to time and coordi-
+nates,
+ok) = of@, k) = ff eetbra(t, r) de Bx (86.5)
+t It is this function which is a directly observable quantity, for example, in inelastic scatter-
+‘ing of neutrons in a liquid (see Problem).
+360

@@ -1,0 +1,37 @@
+§ 88 Hydrodynamic Fluctuations 369
+we obtain
+82 = VY K1dOF
+= pn VL 16M
+and hence the mean square fluctuations
+(6G, |") = Tm?/Vito,k*; (4)
+the calculations are exactly similar to those in Part 1, § 146. The contribution of these fluctu-
+ations to the one-time correlation function
+GP) = (8E 0) 5E(n))
+G(r) % NSP) 5D(r)) = Thm*/Anhte,r.
+Thus G(r) decreases by a power law at large distances. The contribution frcm fluctuations
+of the condensate density m) decreases exponentially there. The two contributions are com-
+parable at r ~ r,; at distances r« r,, they jointly follow (at temperatures near the 2-point)
+the law
+GP) oe r- 940, ©
+where ¢ is the appropriate critical index. The correlation radius r, may be defined as the dis-
+tance at which the asymptotic form (5) is replaced by (6):
+HF & @,/1.
+With the critical indices 8 and », which describe the temperature dependence of m, and r,
+according to (28.1) and (28.3), we find that
+@, © (T,-T)F—*,
+With the known relations between the critical indices a, B, v, ¢ (see Part 1, §§ 148, 149), we can
+easil y see that this result agrees with (28.4).
+§ 88. Hydrodynamic fluctuations
+In the preceding sections, we have considered density fluctuations in a liquid
+for any frequencies w and wave vectors k. Here, of course, the actual form of
+the correlation function could not be found in the general case. However, this
+can be done in the hydrodynamic limit, where the wavelength of the fluctuations
+is large compared with the characteristic microscopic dimensions (interatomic
+distances in a liquid, mean free path in a gas).
+The calculation of the one-time correlation functions of fluctuations of den-
+sity, temperature, velocity etc. in a liquid at rest calls for no special study: these
+fluctuations (in the classical or non-quantum limit) are described by the usual
+thermodynamic formulae, which are valid for any medium in thermal equilib-
+rium. The correlations between fluctuations at the same time at different points
+in space are propagated to distances of the order of interatomic distances (here
+we neglect the weak long-range van der Waals forces). But, in hydrodynamics,

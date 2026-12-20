@@ -1,0 +1,35 @@
+§ 82 Forces of Molecular Interaction Between Solid Bodies 345
+(H. B. G. Casimir 1948). This force is independent of the nature of the metals,
+a property which does not hold at small distances, where the interaction force
+depends on the behaviour of the function e(i2) for all values of ¢ and not only
+atC=0.
+Figure 18 shows a graph of the function ¢,(éo), which gives the attractive
+force between two identical insulators (¢10 = €20 = &0); formula (82.4) is
+written as
+zm fic ( &0—
+F= 240 1 (Sar 31) duleo). (82.6)
+Hlé)
+10
+0.8 AL
+0.6)
+IM
+0.4
+0.2
+o 02 04 06 O08 LK,
+Fig. 18.
+The same diagram shows the function ¢,,(¢0), which gives the attractive force
+for an insulator and a metal (10 = €0, €20 = ©), from the formulat
+2K bim(Co) (82.7)
+zm fic -
+P= 340 F etl
+In (82.4) we make the transition to the interaction of individual atoms, as was
+done above for formula (82.1). For small e9-—1, we have
+So~P © (@o—1)/2p,  so—peo © (e0—1)(—p+ 3P™),
+and the integral (82.4) becomes
+F = hoe (610 De00- 0) i Sede f AO an
+whence
+he 23
+P= x Cn? (€10— 1) (€20— 1). (82.8)
+t Ase ~ 1, the functions p, and iq, tend to 0.35 and 0.46 respectively, corresponding to
+the limiting forms (82.8) and (1) in the Problem. As &y + co, both functions tend to unity, cor
+responding to (82.5).

@@ -1,0 +1,40 @@
+§ 83 Asymptotic Behaviour of the Correlation Function in a Liquid 347
+For the interaction of an atom with an insulating wall, the same method gives
+Sfict, ey o—1
+UD) =~ ST egF1
+palo)
+with the function ¢,; shown graphically in Fig. 18. As £19 —~ 1 this function tends to the value
+23/30 = 0.77, corresponding to (82.8).
+§ 83. Asymptotic behaviour of the correlation function in a liquid
+Long-wavelength electromagnetic fluctuations lead also to certain specific
+properties of the correlation function of the density fluctuations in a homo-
+geneous liquid.
+The correlation function »(r) is determined (see Part 1, §116) in terms of the
+mean value of the product of the fluctuations of the particle number density
+n at two points in space by
+(6n(r1) dn(re)) = 760) +707), 9 r= N1—Fe. (83.1)
+The correlation function is related to the interaction between particles, and
+its asymptotic behaviour at large distances is determined by the long-range van
+der Waals part of this interaction. Hence »(r), like the van der Waals forces,
+decreases as an inverse power of the distance (J. E. Enderby, T. Gaskell and
+N. H. March 1965).
+This, of course, also affects the properties of the Fourier components of the
+correlation function v(k) = »(k). If the only forces acting between particles
+in the liquid had a range of the order of the atomic dimensions a, »(r) would
+decrease exponentially with increasing distance, the exponent being ~ r/a.”
+In terms of Fourier components this means that »(k) would be a regular function
+of ka and could be expanded in even powers of ka when ka<« 1. The long-
+range forces, however, cause the occurrence in »(k) of a term »;(k) that varies
+considerably even in the range k ~ 1/4 (not k ~ 1/a), where Ao (>>a) denotes
+characteristic wavelengths in the spectrum of the liquid. In the range ka<« 1,
+the parameter kAp may be either small or large; the function »:(k) has a sin-
+gularity in this range.
+To calculate the correlation function, we use its relation to the second varia-
+tional derivative of the free energy of the body with respect to its density. By
+definition, this derivative is the function $(r) that occurs in the expression
+6F = + s P(\t1—re|) d(r1) dn(r2) dx1 d3x2 (83.2)
+for the change in the free energy due to density fluctuations (at a given
++ The liquid under consideration is at a temperature T~ ©, where O ~ fuja is the
+“Debye temperature” of the liquid, and far from the critical point. Near the critical point, the
+correlation radius increases indefinitely (see Part 1,§§152, 153). It also increases at low temper-
+atures, and for T < @ it is of the order of fiu/T (see §87 below).

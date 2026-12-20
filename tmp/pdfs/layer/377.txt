@@ -1,0 +1,39 @@
+§ 87 Summation Rules for the Form Factor 367
+by an exponential decrease (if the contribution of the van der Waals forces is
+neglected; see §83).t
+Another summation rule can be obtained from the relation established in
+§86 between the form factor and a generalized susceptibility a(w, k). This rela-
+tion is given by (86.20), which for T = 0 (andw > 0) becomes
+fio(, k) = 2h im a(w, k). (87.7)
+According to the Kramers-Kronig formulae (see Part 1, (123.15)),
+rea (o,k) =+P [SSP
+wu a-o
+Putting here = 0, and noting that «(0, k) is real,* we get
+2f 1, doo
+«(0,k) = al _im a(o, Kan : (87.8)
+Inthe limitk — 0,
+a(0, k + 0) = (0n/Ou)r-0
+= A(07/OP)r=0. (87.9)
+This follows because, in a static weak field U varying slowly in space, the equi-
+librium condition is y+ U = constant, so that the switching-on of the external
+field is equivalent to changing the chemical potential by —U. In the limit
+k + 0, we therefore have from (86.18)
+6A = —(0n/Ou) U
+= —U fa(0, r1—re2) 4 (x1—x2)
+= —Ux(0,k = 0),
+whence (87.9) follows.
+Thus, combining the formulae (87.7)-(87.9), we find the following summation
+rule for the form factor of a liquid at T = 0:
+if do _ di
+al o(, k + 0) = (87.10)
+0
+(D. Pines and P. Noziéres 1958).
+t The correlation function (87.6) is negative (corresponding to repulsion between particles),
+unlike that of an ideal Bose gas, which is positive (see Part 1,§117). In this connection it may
+be recalled (§25) that in a slightly non-ideal Bose gas the energy spectrum has the phonon
+form only at k «< mu/h (with fi/mu > a). The corresponding distances r ~ 1/k >> fi/mu, so
+that in the transition to an ideal gas (u + 0) the range of applicability of (87.6) moves away
+to infinity.
++ The quantity a(w = 0, r) is real because of the general properties of the generalized sus-
+ceptibility. Then the Fourier component a(@ = 0, k) is real because a(w, r) is an even func-
+tion ofr.

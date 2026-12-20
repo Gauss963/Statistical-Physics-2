@@ -1,0 +1,37 @@
+370 Hydrodynamic Fluctuations
+such distances are regarded as infinitesimal. In the hydrodynamic limit, there-
+fore, the fluctuations at the same time at different points are uncorrelated. This
+statement follows formally from the additivity of a thermodynamic quantity,
+the minimum work R,j, needed to cause the fluctuation. Since the probability
+of the fluctuation is proportional to exp(—R,j,/T), by representing Ryj, aS a
+sum of terms pertaining to various physically infinitesimal volumes we find
+that the probabilities of fluctuations in these volumes are independent of one
+another.
+Using this independence, we can immediately rewrite the known formulae
+(see Part 1, §112) for the mean square fluctuations of the thermodynamic
+quantities at a given point in space as formulae for the correlation functions.
+For example, from the formula ((67)?) = T?/oc,V for the temperature fluctu-
+ations in the volume V (where g is the density, and c, the specific heat per unit
+mass of the medium), we first write
+(8T(ta)5T (5)) = (T?/0¢oV a) bab,
+where the fluctuations relate to two small volumes V, and V,. Then, as the
+volumes tend to zero, we obtaint
+(87 (r1) 8T (2) = (T?/ocv) 6(t1— Fe). (88.1)
+Similarly, we have the following formulae for the fluctuations of other ther-
+modynamic quantities :
+(80(F1) 0(r2)) = eT(Og/OP)r 6(r1—F2), (88.2)
+(8P(r1) 5P(r2)) = eT (@P/8e)s 6(r1—r2)
+= eTu?6(r1—r2), (88.3)
+(85(r1) 8s(2)) = (¢p/e) 8(t1—r2), (88.4)
+where P is the pressure and s the entropy per unit mass of the medium; the
+fluctuations of the pairs 9, T and P, s are independent. We can also write a for-
+mula for the fluctuations of the macroscopic velocity v of the liquid (which is
+zero in equilibrium):
+(6v,(01) bvx(r2)) = (T/e) dx 5(r1—F2). (88.5)
+A problem specific to hydrodynamics is that of the time correlations of the
+fluctuations, as is that of fluctuations in a moving liquid. The solution of these
+t This and subsequent formulae for one-time correlations in gases are valid for fluctuations
+with wavelengths large only in comparison with intermolecular distances but not necessarily
+with the mean free path. The latter condition is, however, required for different-time correla-
+tion functions in the hydrodynamic approximation (since the microscopic mechanism of prop=
+gation of perturbations in gases is determined by the mean free path of the particles).

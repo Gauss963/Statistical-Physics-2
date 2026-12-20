@@ -1,0 +1,38 @@
+366 Hydrodynamic Fluctuations
+(G. Placzek 1952). It must be emphasized that this is valid for all k. When the
+classical limit (f + 0) of this expression is taken, the integral on the left must
+be written as
+fr deo
+[ afo(e, b)-o(—a, «2
+¥
+ry
+and we must put, in accordance with (86.14),
+o(@, k)—o(—«, k) © (fiw/T) o(e, k).
+The factor fi then cancels on each side, leaving
+i) wo(a, oe = Tk?/2m.
+cy
+We can apply formula (87.3) to a Bose liquid at T = 0, and consider the range
+of small k. As k ~ 0, the principal contribution to the integral comes from the
+delta-function peak in the form factor o(w, k), which arises in (86.13) from tran-
+sitions creating one phonon; since there are no phonons in the ground state of the
+liquid, there are no transitions annihilating a phonon at T = 0. This term has
+the form 46(w—wuk), where fiuk is the phonon energy (wis the velocity of sound).
+Substituting it as o(«, k) in (87.3), we find the coefficient A, and the result is
+o(co, k) = (atik /mui) 8(co—uk). (87.4)
+Integration of this according to formula (86.7) gives the static form factor
+o(k) = fik/2mu (87.5)
+(R. P. Feynman 1954).t Since this formula relates to the range of small k, its
+Fourier transformation gives the asymptotic expression for the correlation func-
+tion at large r:
+vr) = —h/27?mur'; (87.6)
+this may be verified by means of the integral given in the last footnote to §83.
+At T = 0, formula (87.6) is valid at arbitrarily large distances. At low but finite
+temperatures, it is valid up to distances r ~ fiu/T, where the fluctuations cease
+to be purely quantum ones. At still greater distances, formula (87.6) is replaced
+t Formula (87.5), written in the form o(k) = 4?k*/2me(k), where e(k) is the quasi-particle
+energy, is strictly valid only as k + 0. As k increases, there are increasingly important contri-
+butions to o(£) from transitions creating several quasi-particles. If this contribution is never-
+theless neglected, we may suppose that the formula gives the relation between the form factor
+and the energy of the quasi-particles in a Bose liquid. The maximum of a at k ~ 1/a (where a
+is the interatomic distance in the liquid) corresponds to the “roton” minimum on the curve
+of e(k).

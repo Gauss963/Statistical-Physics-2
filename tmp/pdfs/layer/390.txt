@@ -1,0 +1,34 @@
+380 Hydrodynamic Fluctuations
+Applying this formula to the correlation function (Q2),,, and substituting in
+(90.1), we have
+re x(w) = an! lim eff eltor—k XT O(t, x), O(0, 0)]) dt d3x.
+The two sides of this equation contain the real parts of functions of @ that
+tend to Zero as @ - eo and have no singularity in the upper half-plane of the
+complex variable w. If the real parts of such functions are equal on the real
+axis of co, it follows that the functions themselves are equal, and we arrive at the
+final formula
+x(0) = 3 im, [| ellor—k- OT O(t, x), O00, 0)]) dt dx. (90.5)
+In order to derive the static value of the thermal conductivity, we must then also
+take the limit a + 0.
+Similarly, formula (88.21) may be transformed into an operator expression
+for the viscosity coefficients.
+If we use the total momentum flux o,, = —P6,,+0;, (with oj, from (88.9))
+then in the limit k - 0 the fluctuations of all terms except sy become zero,
+and so in this limit we can replace the correlation function (5;;.5im)te DY (01,51
+The result is
+n(@) (ten + 8imdx1— 2 on bm) +2(@) 6:81
+=+ lim i) ell (TB alt, Ds Bin(0, O)]) dt dx, (906)
+k—+o
+oO
+where 6,,(t,r) is the momentum flux density operator (H. Mori 1958). Contract-
+ing this equation with respect to the pairs of suffixes i, k and /, m or i, ] and
+&, m, we obtain separate expressions for 9¢ or for 107 +3¢ respectively.
+§ 91. Dynamic form factor of a Fermi liquid
+Formulae (87.4)-(87.6) for the form factor at T = 0 are not applicable to a
+Fermi liquid, since their derivation assumes the existence (for small w and k)
+of only the phonon branch of the spectrum of elementary excitations. The
+hydrodynamic theory of fluctuations developed in §§88 and 89 is also inappli-
+cable to a Fermi liquid. It requires the fulfilment of the condition kl < 1 (where
+lis the quasi-particle mean free path), which is certainly not satisfied in a Fermi
+liquid, since / oc T-? and tends to infinity as T -- 0. Hence the transport equa-
+tion must be used to calculate the form factor of a Fermi liquid.

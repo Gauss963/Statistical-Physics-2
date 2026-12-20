@@ -1,0 +1,34 @@
+§ 83 Asymptotic Behaviour of the Correlation Function in a Liquid 349
+is the first variational derivative of the free energy with respect to the density.
+For the second differentiation we must vary this expression in turn, obtainingt
+T St)
+— Fei x, oF8DulEs5 r,t) . (83.9)
+The function D itself satisfies equation (79.8):
+[ tn — bya +2 2 elit, 1) au] Dultes ts’) =—4nhdyd(e—r'), (83.10)
+and its variation gives the equation for the variation of D:
+2
+[ Bags ~ bunt tit) au] BDul bast, ”) =~ bolita. 8) Dust").
+(83.11)
+The solution of (83.11) may be written down at once by noticing that, from
+(83.10), the “unperturbed” function D,, is the Green’s function of this equa-
+tion; hence
+i
+8DilEs3 0, 0’) = Tah?
+[eee 0) Dubs 0, CY Dulls3 er", 0) Bx";
+here we have also used the fact that D,(r, r’) = D,(r’, r). Finally, substituting
+(83.8) here and the result in (83.9), we obtain the second variational derivative
+10) =—Peegeap Set Gp] DhalEssrs eed (8312)
+with r = |ri—re|. This formula together with (83.7) gives the required general
+expression for the correlation function v(r) when r >> fiu/T (M. P. Kemoklidze
+and L. P. Pitaevskii 1970).
+The condition (83.4) already assumed previously for the wave numbers is.
+equivalent to r >> fu/T for the distances. If, simultaneously with this condition,
+we restrict the range of values of r by an upper limit also:
+he|T > r >> fulT, (83.13)
+then large values of s are important in the sum, and the summation over
+discrete “frequencies” ¢,= 2nTs/h can be replaced by integration over
+ds = hide /2nT:
+T i= 1 de(%)
+0) = ar at | CDI E545 ¥5) 2 x (83.14)
+t Only the function Dy is varied. Varying ¢ would lead to a term of the form constant
+X6(r) in ¢(r), which does not relate to the long-range forces.

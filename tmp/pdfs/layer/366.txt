@@ -1,0 +1,34 @@
+356 Electromagnetic Fluctuations
+the order of smallness of (¢)"/e2"-* = e%. This contribution is represented
+graphically by the sum (over kinds of particle) of the skeleton diagrams
+@
+(85.8)
+i
+= ps
+ee
+o
+where the thick broken line represents the sum of the infinite set of linear
+diagrams
+oO (85)
+with various numbers of continuous loops.
+Whereas the thin broken line represents the potential ¢ of the Coulomb
+field of an isolated charge, the thick one represents the potential (which we
+denote by ©) of the field perturbed by the polarization of the surrounding
+plasma. The total contribution (85.8) therefore gives the required correlation
+part of the mean interaction energy in the plasma.
+We use the notation —D(¢,, q)/4x for the sum of simple continuous loops of
+all types of particles, and denote this quantity graphically by a white circle:
+-2=3:0>=0 (65.10)
+The argument ¢, of this function takes “even” values 6, = 2sx7, whatever the
+statistics obeyed by the particles a: by the law of conservation of frequencies at
+the vertex, this argument is equal to the difference of the frequencies of the
+two continuous lines, which is “even” for both “even” and “odd” terms.
+With the notation (85.10), the sum (85.8) is represented by one skeleton
+diagram
+~2efour [| (85.11)
+‘of
+The thick broken line itself satisfies the diagram equation
+mene = ---- + ---0-- (85.12)
+which is exactly analogous to (14.4) and (79.13). In analytical form, this equa-
+tion is
+-8(,,0) = 4-6) PED 0, @),

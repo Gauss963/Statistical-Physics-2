@@ -1,0 +1,38 @@
+§91 Dynamic Form Factor of a Fermi Liquid 381
+Here it is convenient to start from equations (86.17)-(86.20), which give the
+Telation between the form factor and the generalized susceptibility with respect
+to the action of a field U(t, r) on the liquid. In Fourier components also with
+respect to the coordinates, the definition (86.18) becomes
+87(w, k) = —a(c, k) Uy (91.1)
+We shall consider only the case T = 0. Then the dynamic form factor is ex-
+pressed in terms of a(w, k) by
+(91.2)
+fo(@, k) = | 2h ima(o, k), o>0, }
+0, o<0.
+The density perturbation 67(w, k) is calculated by means of the transport
+equation, in which the collision integral may be neglected (as T + 0). These
+calculations only differ from those for zero sound in §4 by the addition of the
+term
+U1) = Uy ebte-#-20
+in the quasi-particle energy. Correspondingly, the derivative Oe/Or (4.3) con-
+tains an added term 0U/@r = ikU, and on the left of the transport equation
+(4.8) there is a term
+—ikU .Ono/Op = ik. vU8(e— er).
+The solution of the transport equation is sought in the form
+dn(p) = drox(p) e+?”
+n= p/p. |
+rh?
+91.3)
+4nox(p) = — (€— EF) npr x), 1.3)
+This is the Fourier component of the perturbation of the quasi-particle momen-
+tum distribution. The required change in the density of the total number of
+quasi-particles (the number density of actual particles) is given by the integral
+Bi(o,X) = [Sra()-2 apa = — | a0) $C
+The definition of the function y(n) in (91.3) differs from that of »(n) in (4.9) as
+regards normalization: here, it is chosen so that formula (91.2) becomes
+fio(w, k) = im f x(n) do/4n, > 0. (91.4)
+For y(n) itself, we get the equation
+(@— ork .n) 7(n)— ork. i) F(8) x(n’) do’ /4n =—k.n.2p}/n?h?, (91.5)
+which differs on the right-hand side from (4.11).
+Equation (91.5) does not explicitly contain imaginary quantities. The pres-
+ence of an imaginary part of its solution y(n) is therefore due only to the pas-

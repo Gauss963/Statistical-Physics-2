@@ -1,0 +1,44 @@
+346 Electromagnetic Fluctuations
+This force corresponds to the interaction of two atoms with energy
+23fc
+4’
+UM =- a 102, (82.9)
+where « and a, are the static polarizabilities of the atoms (eo = 1+4snza).
+Formula (82.9) agrees with the result of the calculation in quantum electro-
+dynamics for the attraction of two atoms at sufficiently large distances, when
+retardation effects become important (see ROT, §85).
+Lastly, let us consider distances so great that /T/fic >> 1, the opposite inequal-
+ity to that required for the effect of the temperature to be negligible. In this
+case only the first term in the sum (81.9) need be retained, but we cannot
+immediately put n = 0 in this term, since there is an indeterminacy: the factor
+£3 is zero, but the integral with respect to p diverges. This difficulty can be
+avoided by at first using instead of p a new variable of integration x = 2p¢,l/c
+(so that the factor ¢3 disappears). Then putting £, = 0, we obtain
+©
+__T (€10+ 1) (€20+1) “1
+B= va | (Gar Deeny | dx. (82.10)
+0
+Thus, at sufficiently large distances the decrease of the attractive force becomes
+slower, and returns to the /-3 law, but with a coefficient that depends on the
+temperature; all subsequent terms in the sum in (81.9) decrease exponentially
+with increasing /. The condition /T/fc >> 1 is essentially the classicality condi-
+tion (fiw « T, where w ~ c/l). It is therefore natural that the expression (82.10)
+does not involve fi.*
+PROBLEM
+Find the law of interaction of an atom with a metal wall at “large” distances.
+Sovurion. The interaction of an individual atom with a condensed body can be found by
+considering only one of the bodies (labelled 2, say) as a rarefied medium. Regarding é2)—1
+as small and putting ¢49 = 0, we obtain from (82.4)
+— fic(€xp- 1) r - r dp _ _3fic(@m—1)
+Fa ee [xe dx f a a 0)
+1
+If the atom-wall interaction energy is U = —aL~‘ (where L is the distance from the atom to
+the wall), the energy of interaction of atoms in a half-space separated from the wall by a gap /
+is Uye= —an/3l?, and the force F = dU; /d! = an/I*. Thus the value found for F corre-
+‘sponds to the attraction of an individual atom to the wall with the energy
+U(L) = —3ayhc/8nL* Q
+(HB. G. Casimir and D. Polder 1948).
+t The formulae obtained in §§81 and 82 can be generalized to include the case where the
+gap between the solids is filled with a liquid and the case of a thin liquid film on a solid sur-
+face; see I. E. Dzyaloshinskii, E. M. Lifshitz and L. P. Pitaevskil, Soviet Physics Uspekhi 4,
+153, 1961 (= Advances in Physics 10, 165, 1961).

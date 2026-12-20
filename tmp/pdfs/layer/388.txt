@@ -1,0 +1,41 @@
+378 Hydrodynamic Fluctuations
+where D is the diffusion coefficient. In a weak solution, the simultaneous values of the density
+at different points are uncorrelated (just as there is no one-time correlation for the density
+of an ideal gas); the one-time correlation function is therefore
+On(ey) dries) = (Es —F9).
+Similarly to (89.25), we find
+(6n")oke = 27k? D/(w*+ k*D*),
+Here, thermal diffusion is neglected, and the fluctuations of n may therefore be treated
+independently of those of temperature.
+PROBLEM 2. Find the correlation function of pressure fluctuations in a liquid having a large
+and dispersive second viscosity ?(w) (due to slow relaxation of some parameter).
+SoLuTIon. The presence of slow relaxation processes causes a second viscosity of the form
+@) = ves (ui.—u8),
+where 7 is the relaxation time, up the equilibrium velocity of sound, and u,, the velocity of
+sound for a constant value of the relaxation parameter; see FM, §78. Equations (89.20) and
+(89.21), and therefore (89.22), are valid also in the presence of dispersion. Putting € = 0()
+and neglecting the terms arising from 7 and , we obtain after some calculation
+27 rous(u2, — ug)
+CP ok = EST ot Ge ae
+§ 90. Operator expressions for the transport coefficients
+The formulae (88.20) and (88.21) may be viewed differently by reading them
+“from right to left”, ie. by regarding them as expressions for the thermal
+conductivity and the viscosity. The correlation functions on the left may then
+be expressed, in accordance with their definition, in terms of the operators of
+certain quantities having microscopic significance; we thereby obtain the trans-
+port coefficients of the liquid, expressed in terms of these operators.
+First of all, we must note that the absence of any correlation between the
+fluctuations of the “random” energy and momentum fluxes at different points
+in space (the delta function 6(r1—r2) in (88.20) and (88.21)) is a consequence of
+the hydrodynamic approximation, which is valid only for small values of the
+wave vector. In order to express this condition explicitly, we write the formulae
+in Fourier components with respect to the spatial coordinates (which amounts
+to substituting unity for the factors 6(r1—re)) and take the limit k + 0. For
+example, formula (88.20) contracted with respect to the suffixes i and k,
+(g® .g®),, = 36(r1—F2) AeoT coth (fiw/2T) .re x(w),
+is written as
+Te x(w) =
+ho |.
+Vor tanh oF Jim, (8) (90.1)
+Itis easy to see that in this formula we can replace the “random” heat flux g by
+the total energy flux, which we shall denote by Q. The latter, as we know from

@@ -1,0 +1,32 @@
+§81 Forces of Molecular Interaction Between Solid Bodies 341
+Subtracting the value of Dz for wi = w2 = ws (and 1/4 = 0), we have finally
+4n fe
+Dn = “wed COSh w3(x—x’).
+Similarly, solving the equation for D,,, we obtain (after the subtraction)
+_ 4nws
+Dy = Pa, cosh w3(x— x’),
+Ay = 1—e2mal (e1ws+w1)(E2wst+ we)
+* (€1ws— Ww) (€2W3— Wa)
+and, using (81.7),
+Dy = Dy = — (4e0ig/24;) sinh wa(x—x'),
+D3 = — (420g? /C2w34) cosh ws(x— x’).
+Now, calculating the functions D7, and DH, and then transforming them
+in accordance with (81.2), and substituting in (81.1), we obtain
+FY --4£ 5, Joa wa xm
+Finally, changing to a new variable of integration p with q = ¢,-/(p?—1), and
+returning to ordinary units, we have as the expression for the force F on unit
+area of each of the two bodies separated by a gap of width /
+ro - 2, Se fe p [tne oxy (2282) 1)"
+(s1—p)(S2—P) G
+(sit+pe1)(s2+pe2) 2plnl ot
+* [ (Si—pes)(S2—pea) ( ¢ )- 1] hap , (1.9)
+where 51 = V(e:—1+p?), 52 = V(e2—1+p?), 6, = 2nnT/h, e1 and eg being
+functions of the imaginary frequency w = i,; in this connection it should be
+Temembered that e(if) is a positive real quantity that decreases monotonically
+from its electrostatic value e9 at C = 0 to 1 at = ot The positive values of
+F-correspond to attraction between the bodies. The integrand in each term of
+the sum (81.9) is positive, and for any given p and ¢, decreases monotonically
++ Formula (81.9) has been derived on the assumption that both bodies are isotropic. Its
+application to crystals therefore depends on neglecting the anisotropy of their permittivity.
+Although this is entirely legitimate in most cases, the anisotropy of bodies causes in general
+a specific effect, namely a torque tending to rotate the bodies relative to one another.

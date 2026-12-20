@@ -1,0 +1,41 @@
+344 Electromagnetic Fluctuations
+where r is the distance between the atoms; m, m2 are the number densities of
+atoms in the two bodies.t This formula agrees with London’s formula in quan-
+tum mechanics, which is derived by applying ordinary perturbation theory to
+the dipole interaction of two atoms (see QM, §89, Problem). In making the
+comparison, it must be borne in mind that the imaginary part of e(w) is related
+to the spectral density of “oscillator strengths” f(w) by
+@ im e(@) = (27e2/m) nf (@),
+where e and m are the electron charge and mass; see ECM, §62. The oscillator
+strengths are expressed, in the usual manner, in terms of the squared matrix
+elements of the dipole moments of the atoms; see QM, (149.10).
+Let us now turn to the opposite case of “large” distances, | >> Ao. We shall,
+however, suppose that the distances are still not so large as to violate the in-
+equality /T/fic « 1.
+In (81.10) we again use a new variable of integration x = 2pit/c, but leave
+pand not ¢ as the second variable. Then ¢; and ¢2 are functions of if = ixc/2pl.
+On account of the factor e* in the denominators of the integrand, the important
+values of x in the integral with respect to x are ~ 1, and since p > 1 the argu-
+ment of ¢ for large / is almost zero throughout the important range of values of
+the variables. Accordingly, we can replace €, and ez simply by their values for
+£ = 0, ice. the electrostatic permittivities e19 and €20. Thus we have finally
+_ fie rr x ([ (s10+-p)(S20+P) _ 4 \
+F= 320214 { i} Pe essere) “ i] |
+oi.
+(S10 +pé10)(S20+PE20) 9, +
++ [ (s10— pé10) (S20— E20) e 1] han ax,
+S10 = V/(Exo— 1+p*), S20 = /(E2o— 1+”).
+(82.4)
+The law of decrease with distance as /~4 here corresponds to the decrease of
+the van der Waals forces between two atoms with allowance for retardation
+(see below).
+Formula (82.4) reduces to a very simple expression when both bodies are
+metals. For metals, e(i£) + oo as ¢ + 0, and we can therefore take 9 = ~.
+Putting e10 = e290 = <, we obtain
+_ fe FF Bdpde — x he
+F = TnaT8 in Pea) ~ 20 F (62.5)
+:
+t If the potential energy of the interaction of atoms 1 and 2 is U(r) = —ar~®, the total
+energy of pair interactions of all the atoms in two half-spaces separated by a gap of width J
+is Uso = ~ annyn,/12L. The force is F = dUi»/dl = ann,n,/6l*. This is the correspondence
+between (82.2) and (82.3).

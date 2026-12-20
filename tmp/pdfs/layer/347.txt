@@ -1,0 +1,38 @@
+§ 80 The van der Waals Stress Tensor 337
+to the invalidity of equation (79.8) for k = a. This difficulty can be avoided by
+not making an explicit cut-off at large k. We note that the short-wavelength
+fluctuations have no connection with the effects under consideration, which
+are due to the inhomogeneity of the medium. Their contribution to the ther-
+modynamic quantities at any given point in the body is the same for a homo-
+geneous medium and for a medium that is inhomogeneous but has the same
+value of e(r) at the point. To give the formulae a definite meaning that is in fact
+independent of the nature of the cut-off, we must therefore subtract appro-
+priately. The Green’s function D,(¢,;r, 8) is to be taken as the limit of the
+difference
+jim (DiEs5 1 ¥)— Duss 0 PY), (80.17)
+where @,,, is the Green’s function of an auxiliary homogeneous infinite medium
+whose permittivity is the same as that of the actual medium at the given point r;
+this limit is not divergent. To avoid further complication of the formulae, we
+leave them in the previous form and treat D,, as denoting the difference (80.17).
+Here Po(g, 7) is the pressure in an infinite homogeneous medium for given
+values of g and 7.
+Both in formula (80.16) and in the equation (79.8) that determines the Green’s
+function D,,, the properties of the medium occur only through (it), the per-
+mittivity as a function of the imaginary frequency. In this connection it may
+be recalled that the function has a simple relation to the imaginary part of the
+permittivity for real frequencies:
+eit) = 142 f eee do (80.18)
+ff
+(see ECM, §62). We may therefore say that the only macroscopic characteristic
+that determines the van der Waals forces in a material medium is ultimately the
+imaginary part of its permittivity.
+Formula (80.16) has exactly the same form as the expression known in
+macroscopic electrodynamics for the Maxwell stress tensor in a constant
+electromagnetic field, the quadratic combinations of the components E and H
+being replaced by the corresponding functions —D% and —D#. This analogy
+is not a very profound one, however: it does not signify that for a variable
+electromagnetic field as such there is a general expression for the stress tensor
+in an absorbing medium, containing only the permittivity as a characteristic
+of the medium. In the present case we have not an arbitrary electromagnetic
+field but the thermodynamic-equilibrium intrinsic fluctuational field in the
+medium.

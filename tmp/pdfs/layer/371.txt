@@ -1,0 +1,36 @@
+§ 86 Dynamic Form Factor of a Liquid 361
+is called the dynamic form factor of the medium. Since o(t, r) is isotropic, the
+form factor depends only on the magnitude of the wave vector. It follows from
+(86.4) that the Fourier transform of 6(t, r) is
+Ge, k) = } [o(w, k)+0(—, k)]. (86.6)
+The purely spatial correlation of the liquid density fluctuations is determined
+by (86.1) with t = 0: o(r) = o(t = 0, r) = a(t = 0,r). This function is related
+to »(r), defined in Part 1 (§116) and used in §83, by o(r) = »(r)+ 6(r); the Fourier
+transforms are such that o(k) = »(k)+1. The function o(k) or »(k) is called the
+static form factor of the liquid. The functions o(w, k) and o(k) are related by the
+integral formula
+o(k) = f o(@, pent = fo, 02. (86.7)
+— t=O
+The Schrédinger (time-independent) density operator is given by the sum
+Aw) = ¥ dra), (86.8)
+@
+taken over all the particles in the medium; the coordinates r, of the particles
+act as parameters; cf. (24.4). We shall need the components of the Fourier
+expansion of this operator with respect to the coordinates:
+ry = saw emir Gx
+=Yeu, (86.9)
+The change to the time-dependent (Heisenberg) operator is made by the gen-
+eral rule
+A(t, ¥) = exp ((At/h) AK) exp (—iAt/h),} (86.10)
+where A is the Hamiltonian of the system. This operator may be represented by
+the expressions; (86.8) and (86.9) with r, replaced by f,(), the Heisenberg oper-
+ators of the particle coordinates.
+According to the basic principles of statistical physics, the averaging (...)
+can be variously interpreted, according to the thermodynamic variables in terms
+of which the result is to be expressed. For example, if the function o is defined
+for given total energy and number of particles in the system, the averaging is
+taken with respect to a definite (mth) stationary state, i.e. from the appropriate
+diagonal matrix element. For a homogeneous system (a liquid), the dependence
+of the matrix elements of the operator 5A(t, r) on the time and coordinates is
+given by
+(m| dA(t, 2) D) = Gn] 6A(0)|/) exp [i(@mit—Kmnt-¥)], (86.11)

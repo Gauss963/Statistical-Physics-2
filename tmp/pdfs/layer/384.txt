@@ -1,0 +1,36 @@
+374 Hydrodynamic Fluctuations
+tuations (but also so small that the equations of motion may be linearized).
+We can then say that similar equations are satisfied (when t > 0) by the corre-
+lation functions of the fluctuations:
+f Gaal) xA0) = =F Aas d0), > 0. (99.2)
+The initial condition for these is formed by the equations
+[(xa(#) x<(0))]:=+40 = (XaXe)s (89.3)
+where (x,x,) is the one-time correlation function, assumed known. In the range
+t < 0, the correlation functions are continued by the rule
+(xa(t) xe(0)) = £(xa(—1) x-(0)), (89.4)
+the upper sign relating to the case where x, and x, are both even or both odd
+under time reversal, and the lower sign to the case where one is even and the
+other odd. The solution of equation (89.2) with the condition (89.3) is obtained
+by means of a one-sided Fourier transformation: multiplying the equation by
+e and integrating with respect to t from 0 to oo (with integration by parts on
+the left-hand side), we obtain the equations
+Io Xaxe)? = — LP Aas (xoxo) + (Kare) (89.5)
+' bo
+for the quantities (functions of frequency)
+(xaxp)G) = fF e(xal 2xs(0)) dt. (89.6)
+Cy
+The ordinary Fourier components of the correlation function are expressed in
+terms of the quantities (89.6) by
+(rare =F et"(xel6) x0(0)) dt
+= (axB)GPE[Orax)S]*
+= (%axo)G + (xox) 2, (89.7)
+where the signs + correspond to those in (89.4).
+Proceeding to the stated problem of fluctuations in a liquid at rest, we first
+linearize the hydrodynamic equations (88.6)-(88.8) with o;, and q from (88.9)
+and (88.10) (without the final terms). Putting 9 = g0+69, v = dv, ..., and
+omitting the non-linear terms we find
+060
+at odivv = 0, (89.8)
+e dv/Ot = —VSP-+nAv+(0+4n) V divy, (89.9)
+Obs AoT; (89.10)
+“Ot” oF

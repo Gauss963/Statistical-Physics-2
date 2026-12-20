@@ -1,0 +1,38 @@
+340 Electromagnetic Fluctuations
+D,,and D,, are determined by equations (81.3), (81.4) with e = 1, w = w3 =
+= (¢2+q%)"”. In regions 1 (x < 0) and 2(x >), they satisfy the same equations
+with zero on the right (since here x + x’) and with respectively ¢1, w1 and &2,
+We as &, W.
+The subtraction needed according to (80.17) amounts to subtracting from all
+functions Dy, in the gap region their values for e, = €2 = 1. In particular,
+therefore, we can immediately omit the second term on the right of the second
+equation (81.5), so that in the gap region
+Dey = EE D yy Den =~ Dye (81.7)
+Before going on to solve the equations, we should make one further comment.
+The general solution of equations (81.3) and (81.4) is f—(x—x’')+f*(x«+~/.
+Using these equations with (81.7) and the definition of the functions Df, and
+Dt, we can show that the parts of the Green’s functions which depend on x+x'
+make no contribution to the expression (81.1) for the force. We shall not
+discuss this point further here, as it is already obvious from physical consider-
+ations: putting x = x’ in a solution of the form f*(x+.’), we should obtain a
+momentum flux in the gap that varied with the coordinate, which would
+contradict the law of conservation of momentum. Henceforward we shall
+therefore include only the expressions for the parts-Dj, of the Green’s functions
+that do not depend on x+ x’.
+Let us now determine the function ,,. It satisfies the equations
+(wi- @/dx*) D..(x, x’) = 0, x <0,
+(wi—- P/dx*) D,Ax, x') = 0, x>l, (81.8)
+(3B dx?) Di dx, x’) =—4nB(x—x),  O<x<L.
+Hence we find
+Diz = Ae, x<0; Diz = Be, x >;
+Diz = Cre" +Cre-"*— (20]ws) el ®-*!, Ox xxl.
+In the last expression we have used the fact that, according to the third equation
+(81.8), the derivative dD,,/dx has a discontinuity of 4% at x = x’. Determining
+A, B, Cy and C2 (which are functions of x’) from the boundary conditions that
+@,, and dO,,/dx are continuous, we obtain
+Dz = 1 cosh war—x)—2E eine | O<x<1,
+3
+ws
+where
+(wit+Ws)(We-+ws)
+A= 1-e™l (wiaws)(wa—Ws) *

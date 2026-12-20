@@ -1,0 +1,37 @@
+$85 A Degenerate Plasma 353
+Formulae (84.7) and (84.8) can be further transformed by expressing them
+in terms of the matrix elements of the Fourier components of the operator 6.
+To do so, we first rewrite (84.7) as
+(ow, k) = -H 2 Gx(t) 6-1e(0)— 6-1 (0) b(4)) at, (84.9)
+0
+where V is the volume of the system. The matrix elements of the Heisenberg
+operator 6,(#) are expressed in terms of those of the Schrédinger operator by
+(2(2))mn = em Or.) mine
+Expanding the product of operators by the matrix multiplication rule and inte-
+grating according to (31.21), we have finally
+1 4 1 1
+—_——_ = ———_— 2p
+ako, ky = tHe LI eno! { @—Ono +10 @+@n0+i0 |. (84.10)
+where the suffix 0 refers to the given state for which the permittivity is sought.
+§ 85. A degenerate plasma
+Let us consider a fully ionized plasma, in which the ions form a classical
+(Boltzmann) gas and the electron component is degenerate. For this, the temper-
+ature must satisfy the conditions u,.«<T < u,, ie.
+PrP my<«T S Pr8/m,., (85.1)
+where yu, and , are the chemical potentials of the electrons and ions in the
+plasma, m, and m, the electron and ion masses, n the particle number density;
+in making estimates, we do not distinguish between n, and n,. We shall also
+suppose that the plasma is almost ideal. For this to be so, the energy of the
+Coulomb interaction between two particles at a distance /~n~* apart must be
+small in comparison with their mean kinetic energy «. For ions « ~ T, and
+for electrons e ~ u, ~ n?°h2/m,. Hence we have the conditions
+me] «<n «Tle. (85.2)
+It has been shown in Part 1, §80, that under these conditions the chief source
+of corrections in the thermodynamic quantities of the plasma (as compared with
+their values for an ideal gas) is the exchange interaction of the electrons; the
+energy of this interaction (per unit volume of plasma) is ~ e2/n“*. The corre-
+lation correction (the main one in a classical plasma) is small in a degenerate
+plasma, in the ratio 7'" relative to the exchange correction, where n=
+m,e*|fnY3 <« 1, Nevertheless, its calculation for a degenerate plasma is of
+methodological interest, and affords an instructive illustration of the use of the
+diagram technique.

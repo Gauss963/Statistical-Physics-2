@@ -1,0 +1,33 @@
+§ 90 Operator Expressions for the Transport Coefficients 379
+hydrodynamics, consists of the convective energy flux and the heat flux q:
+Q = (Fe°+) ov+g © owv—x VT +8, (90.2)
+where w is the heat function per unit mass of the liquid; in the last expression,
+we omit the term containing a higher power of the fluctuation velocity v. For
+small k, however, the fluctuations of the actual physical quantities v, T, g, etc.,
+contain an extra power of k in comparison with those of the random fiuxes,
+and therefore the fluctuations of g are the same as those of Q in the limit
+k + 0. This is immediately evident from the fact that the fluxes g and sy, appear
+in the equation of motion (88.6)-(88.8) of the hydrodynamic fluctuations only as
+spatial derivatives, but the physical quantities mentioned occur also as time
+derivatives; when the Fourier components are taken, the latter quantities are
+therefore of order k/w relative to the former.
+Unlike g, the total energy flux Q has a direct mechanical significance and
+corresponds to a definite quantum-mechanical operator Q(t, r) expressible in
+terms of the operators of dynamic variables of particles in the medium. With
+the definition of the correlation functions in terms of the (Heisenberg) operators
+of the corresponding quantities, we thus arrive at the formula
+re x(w) = nF tanh BE x
+x lim [ f eltor—k- Q(t, r) (0, 0) + Q(0, 0) Q(z, x) dt d%x (90.3)
+k+oJ
+(M. S. Green 1954).
+A more useful representation of the function »(w) is, however, obtained by
+means of a formula expressing the correlation function in terms of the commu-
+tator of the corresponding operators.
+If x,(r) and x,(r) are two fluctuating quantities (equal to zero in equilibrium
+and behaving in the same way under time reversal), their correlation function
+may be written, according to (76.1) and (75.11), as
+(x xP). = coth a | elt [Za(t, ¥1), ¥o(0, F2)]) dt,
+where [...] denotes the commutator. Changing to a Fourier expansion with
+respect to the coordinates r = r1—re, we obtain
+(%eXs)ex = coth 5-20 [ f elot—k-=(E2,(t, 1), £5(0, O)]) dt dx. (90.4)
+0

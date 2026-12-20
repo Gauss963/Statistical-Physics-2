@@ -1,0 +1,35 @@
+348 Electromagnetic Fluctuations
+temperature). The Fourier component (k) = $(k) of this function is related
+to the required function »(k) by
+ok) = —2
+ng(k)
+see Part 1, (116.14). We mst o™phasize that this formula assumes the fluctua-
+tions to be classical, for which it is necessary that iw <T, where w is the
+frequency of oscillations with wave number k. With w ~ ku (where u is the
+velocity of sound in the liquid) we get the condition
+hku<T, (83.4)
+1; (83.3)
+corresponding to distances r >> ftu/T.
+The “regular” part of the function $(k), due to the short-range forces, can
+be expanded in powers of k; taking (when ka « 1) only the first term of the
+expansion and denoting it by b, we can write
+(k) = b+ o1(k), (83.5)
+where $,(k) is the “singular” part that is now of interest.t Because the van der
+Waals forces are relatively weak, $1(k) « b, and so the result of substituting
+(83.5) in (83.3) can be put in the form
+(k) = Fe -1- ar bulb). (83.6)
+Since »{k) and $(k) are linearly related, the function »(r) at large distances is
+simply
+¥(r) = — (Tb?) bx). (83.7)
+The first (k-independent) term in (83.6) corresponds to a coordinate function
+constant X 6(r) due to the short-range forces (if their range of action is regarded
+as negligible).
+To determine $3(r), we start from formula (80.11) for the variation of the
+free energy. Putting there
+Self)
+de(its, 1) = dn(r), (83.8)
+we see that the expression
+-—ar x, SDnlls; r, 0)
+a(t)
+t The constant b is expressed in terms of the thermodynamic quantities for the liquid by
+5 = (1/#(OP/On) yp; see Part 1, §152.

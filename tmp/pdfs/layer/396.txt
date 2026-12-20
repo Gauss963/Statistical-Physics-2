@@ -1,0 +1,99 @@
+386
+Fluctuations
+electromagnetic (VIII) 314-59
+electromagnetic field 319-21
+hydrodynamic 369-78
+Form factor
+dynamic 361-7, 380-3
+static 361, 366
+summation rules 364-7
+Frenkel’ exciton 276
+Gap, energy 274
+Gaseousness parameter 27
+Ginzburg-Landau
+equations 181
+parameter 182
+Green’s function 30
+advanced 143
+anomalous 121, 164
+in Bose liquid 118-27
+derivatives of 71-6
+in Fermi gas 38-40, 78-84, 144, 164-71
+in Fermi liquid 28-84, 141-4
+for interacting particles 43-6
+at non-zero temperatures (IV) 141-52
+of phonon field 124, 267
+of photon 314-9
+retarded 141, 315
+in superfluid Fermi gas 164-71
+temperature 147-52, 169-71, 327-30
+time 147
+two-particle 56-60
+Heisenberg Hamiltonian 300n.
+Helium I 92n.
+Hole 253n.
+Holes within Fermi sphere 7
+Hole trajectory 238
+Hole-type Fermi surface 253
+Impurity semiconductor 277
+Indirect gap 275
+Insulators, electron spectrum of 274-7,
+279-83
+Interaction function of quasi-particles 8
+Interaction representation 43
+Intermediate state of superconductor 190n.
+Internal lines 51
+Intrinsic semiconductor 277
+Josephson effect 204-8
+Kramers-Kronig relation 142
+Index
+A-point 92
+Landau
+damping 17n.
+sub-bands 241
+theory 18, 76
+London
+equation 175
+penetration depth 176
+superconductor 176
+Luttinger’s theorem 253
+Magnetic breakdown 237
+Magnetic flux quantum 177
+Magnetic induction 317n.
+Magnetic lattice 249
+Magnetic sub-group 249
+Magnetic sub-lattice 310
+Magnetic translation operator 248
+Magnetism (VID) 284-313
+Magnetoactive body 316
+Magnetostatic part 292
+Magnons 285
+in antiferromagnet 310-13
+in ferromagnet 289-310
+Mass
+cyclotron, of electron 238
+effective, of electron 243
+effective, of quasi-particle 6
+operator 54
+Matsubara » operators 146
+Meissner effect 175
+Metals
+electron Green’s function in 255-9
+electronic spectra of 251-5
+Mixed state of superconductor 190, 193-200
+Molecular interaction between solids 338-47
+Nominal magnetization 284, 296
+Normal current in superconductor
+Notation xi
+Number density of superconducting electrons
+173
+173
+Periodic field, electron in 223-51
+Permittivity, longitudinal and transverse 351
+Phonon-electron interaction 266-74
+Pippard case 176
+Pippard penetration depth 216
+Plasma, degenerate 353-9
+Polarization operator 329, 357
+Potential rotation 111
+Quantum of magnetic flux 177

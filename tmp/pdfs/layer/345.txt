@@ -1,0 +1,39 @@
+§ 80 The van der Waals Stress Tensor 335
+constructed analogously to (76.3) and (76.4). Then 6F can be written
+OF = Ft ¥ ( Diesen) dill. dtx. (80.11)
+We now use (80.11) to determine the forces acting in an inhomogeneous
+medium. The isotropy of the medium has already been assumed; we shall now
+suppose that it is a liquid, so that the change of state at each point (at a given
+temperature) can only be due to a change in the density g.
+Let us imagine that the medium is subjected to an isothermal small deforma-
+tion with displacement u(r). The corresponding change in its free energy is
+oF =—f f.ud*x, (80.12)
+where f is the volume density of the forces acting on the medium. On the other
+hand, the same change can be determined from (80.11) by expressing the var-
+iations 6Fo and 6¢ in terms of the same displacement vector. Let Po(e, T) be
+the pressure without allowance for the van der Waals corrections for given
+values of 9 and T; the corresponding density of volume forces is fo = —VPo,
+so that
+4Fo = f u.vPo dx.
+Next, the change in the density is related to the displacement vector by the
+equation of continuity 69 = —div (ou). The change in the permittivity is
+therefore
+de = (Ge/00) 59 = —(Ge/Ae) div (ou).
+Substituting this in (80.11), integrating by parts over the whole volume of the
+body, and then comparing the resulting expression for 6F with (80.12), we
+find
+T
+f =—VPo— a- x g grad (Dis r,
+s=0
+(80.13)
+This formula enables us, in particular, to determine at once the correction
+to the chemical potential of the body. To do so, we write the condition of me-
+chanical equilibrium f = 0, and use the fact that at constant temperature
+4P(0, T) = (g/m) duo(o, T),
+where j0(g, 7) is the unperturbed chemical potential of the body (m being the
+mass of a particle). Then the condition becomes vu = 0, where
+de
+= Molo, 7+ 20 we Pils HDs (80.14)
+On the other hand, the condition for the mechanical equilibrium of any inho-
+mogeneous body is that the chemical potential should be constant throughout
+the body; it is therefore clear that (80.14) gives this potential.

@@ -1,0 +1,38 @@
+350 Electromagnetic Fluctuations
+The function D,,, is obtained from (77.6) by the substitution » - if. Carrying
+out the differentiation and squaring, we have
+o/s .2, 5,6, 3
+Dim = re (145 tte +a)? | (83.15)
+w= rl /el(il)/c.
+Substitution of (83.15) in (83.14) gives a fairly complicated expression, but
+this becomes simpler in two limiting cases.
+For “small” distances (r « 4o; cf. §81) the important range in the integral
+is € ~ c/Ao; then r¢/c < 1, so that we can replace the exponential factor in
+(83.15) by unity, and keep only the last term in the brackets. We then find
+A ,_ aT aelity 2a
+"=> 4 = Tea {I on | Mi? "<4 (6316)
+0
+The Fourier transform of this function ist
+W(k) = 72AW/12, kg 2 1. (83.17)
+In the opposite case of “large” distances (r >> 29) the important range in
+the integral is £ ~ c/r <c/4p ~ wo. We can therefore replace (it) by its
+electrostatic value ¢9 and take (@&9/On)* outside the integral in (83.14). The
+integration is then elementary (and all the terms in (83.15) make contributions
+of the same order of magnitude). The result is
+23hcT (33)
+= 2 — —
+") = Bir’, B= ganas
+1 >> do. (83.18)
+The Fourier transform of this function is
+9(k) = —(s0/30) Bk*log kde,  klo «1. (83.19)
+§ 84. Operator expression for the permittivity
+In this section we shall derive a useful expression for the permittivity of a
+medium in terms of the commutator of the charge density operator (P. Noziéres
+and D. Pines 1958). This formula is analogous to Kubo’s formula, taking
+account of the specific nature of the electromagnetic field.
+t By direct integration in spherical polar coordinates in k-space, we obtain
+lim [ eter-ayyy @ __ PO+2)singay
+A—40 (an 2nit8
+The integral needed to verify (83.17) is Is. The integral needed to verify (83.19) is dl,|dv
+with v = 4,
+L

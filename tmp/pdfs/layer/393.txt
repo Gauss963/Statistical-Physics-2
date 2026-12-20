@@ -1,0 +1,28 @@
+§ 91 Dynamic Form Factor of a Fermi Liquid 383
+This term is the contribution to the form factor from the zero-sound branch of
+the energy spectrum of the Fermi liquid; it is exactly analogous to the phonon
+contribution (87.4) to the form factor of a Bose liquid.
+The existence of such a term does not, of course, depend on the assumption
+that Fis constant; it is a general property of a Fermi liquid in which zero sound
+can be propagated. Only the value of the constant coefficient in (91.10) depends
+on the law of interaction of quasi-particles. Equation (91.5), with zero on
+the right-hand side, is the equation of zero sound; the solution of the inhomo-
+geneous equation therefore has a pole at w/k = uo.
+It is clear from the form of (91.5) that its solution depends on the parameters
+w and k only through the ratio w/k. The dynamic form factor will therefore
+also be a function of this ratio. The static form factor
+o(k) = [ o(@, 042
+will consequently have the form
+o(k) = constant X k. (91.11)
+This means that the one-time spatial correlation function of the density fluc-
+tuations at T = 0 in a Fermi liquid obeys the law v(r) oc +~4, as in a Bose
+liquid.
+Lastly, we may note that the dynamic form factor of an ideal Fermi gas is
+obtained from (91.9) by taking the limit Fo + 0:
+o(@, k) = mw/ahnk, O0<w < kop.
+The static form factor is then
+kop
+de ik
+o(k) = [ oa, k) 5 = Cr
+0
+in agreement with the result in Part 1,§117, Problem 1.

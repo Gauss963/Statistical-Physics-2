@@ -1,0 +1,41 @@
+382 Hydrodynamic Fluctuations
+sages round poles in the integrals that arise during the process of solution.
+The rule for these passages depends on the requirement that the field U oc e~!*
+applied to the system is applied adiabatically from t = — > onwards; for this
+purpose, its frequency w must be replaced by w+i0.
+The specific form of the solution depends on the form of the quasi-particle
+interaction function F(6). We shall illustrate the process of solution and the
+Tesulting properties for the simplest example, in which F = Fo, a constant.
+In this case, the solution of equation (91.5) has the form
+y(n) = Cork .n/(vrk .n—w—i0), (91.6)
+where C is a constant. This constant is determined by substituting (91.6) back
+into (91.5), which gives
+CU+D) = 2m* pg, (91.7)
+l= k.n’vy do’
+where
+k.n’vp—@—i0 "4°
+The integrand depends only on the angle between n’ and k, and an obvious
+substitution gives
+1
+; | (hi 1,
+w= [Se =1-} slog! $t1) fo tri} (91.8)
+=-1
+where s = w/kv,; the imaginary part of the integral is determined by the rule
+(8.11).
+Substituting the function 4() from (91.6)-(91.8) in (91.4), we get the dynamic
+form factor
+m*pr. Is) 9
+SF im —7 1.9
+He TLRs) 19)
+{A. A. Abrikosov and I. M. Khalatnikov 1958). According to (91.8), this is
+non-zero for s < 1, i.e. for all w < ko,.
+If Fo > 0, zero sound can be propagated in a Fermi liquid with a velocity uo
+determined by (4.15):
+1+ Fol(so) = 0, so = uo/ UF.
+fio(w, k) =
+For values of s close to so, the expression (91.9) becomes
+constant X im 1/(s—50);
+according to the comment made above, s = w/kug is to be taken as s+i0.
+This means that o(w, k) contains also a delta-function term having the form
+constant x 6(s—so), or
+o(, k) = constant X k5(w—kuo). (91.10)

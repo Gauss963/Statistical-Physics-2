@@ -1,0 +1,37 @@
+372 Hydrodynamic Fluctuations
+tities in each portion; the change to infinitesimal volume elements is made in
+the final formulae.
+We shall take formulae (88.9) and (88.10) as the equations
+= —LveXs+Ye (88.11)
+6
+of the general theory of quasi-stationary fluctuations; see Part 1, (122.20).
+The quantities %, are taken to be the components of the tensor oj, and the
+vector q in each portion AV. Then the quantities y, are s,, and g:
+Xa ~ Ok, Vi, } (88.12)
+Ya * Siks 8+
+The significance of the thermodynamically conjugate quantities X, is deter-
+mined by means of the formula for the rate of change of the total entropy S
+of the liquid. We find in the usual way (cf. FM, §49) from (88.8)-(88.10)
+OR (0% 0% q.VT
+S= f {sr ( (as0 +) Se fav. (88.13)
+Replacing this integral by a sum over the portions AV and then comparing
+with the expression
+$= -Yaks,
+a
+we find that
+an, O% 1 ar
+X,+- or (ant oa) W, 735, WV. (88.14)
+It is now easy to find the coefficients y,,, which immediately give the required
+correlations by
+(Ya(t1) Yolte)) = (Yab+ Ya) B(t1— fa); (88.15)
+see Part 1, (122.21a).
+First of all, we note that in formulae (88.9) and (88.10) there are no terms
+which would relate o;, to the temperature gradient, or q to the velocity gra-
+dients. This means that the corresponding coefficients y,, = 0, and from (88.15)
+(Sud(ta, ¥1) Bi(t2, ¥2)) = 0, (88.16)
+ie. the values of s,, and g are uncorrelated.
+Next, the coefficients relating the values of g; to those of (AV /T?) OT /Ox, are
+zero, if these quantities are taken in different portions AV, and are yy =
+= x76,,/AV if taken in the same AV. With these values of y,,, we obtain
+from (88.15), after taking the limit 4V + 0,
+(gi(ta, 81) gx(te, F2)) = 2xT?8;,6(81— Fe) 6(t1— te). (88.17)

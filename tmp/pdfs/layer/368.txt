@@ -1,0 +1,38 @@
+358 Electromagnetic Fluctuations
+On the other hand, as q + 0 we have a field that varies only slowly through the
+plasma volume. In such a field, the thermodynamic equilibrium condition
+holds:
+Hatez,P = constant = pu, (85.17)
+where pu, is the chemical potential of particles of type a, and © its value in the
+absence of the field. From this condition we find for the change in the particle
+density n,
+Sa = (Opla/Ona)r,y bng = —ezgP
+and hence for the change in the charge density
+8g = Yi ezabna = — Y (€2a)?(OMa/OUa)r.v P.
+@ ‘
+Substituting this expression in (85.16), we obtain the equation
+AD—2D = —4n8(r), (85.18)
+with
+#2 = Ane? 22(Ona/OUa)r, v- (85.19)
+a
+Itis seen from (85.18) that 1/x is the Debye radius of the field screening in the
+plasma (cf. Part 1, §78). Finally, taking the Fourier component of each side
+of (85.18), we find
+DQ) = 4x /(q? +x"),
+and a comparison of this with (85.13) gives
+IDO, Dla 0 =—#?. (85.20)
+Now integrating in (85.15) with this value of D, we have
+_ VTA ( Ang?dq_ _ _~*VTe
+Peo =~ am | Ggete) ~~ Be (85.21)
+J
+First of all, we note that the integral converges at the lower limit and that the
+most important range is g ~ x. For the non-degenerate ion component of the
+plasma, @n;/Ou, = n,/T; for the electrons, 6n,/Ou, ~ n,/U,- It is easily seen
+that, from the conditions (85.2), x < n¥8, and so q « n, i.e. 1/q is large com-
+pared with the distances between particles. This justifies the use of the equilib-
+rium condition (85.17). To justify the neglect of all terms in the sum in (85.15)
+except that with s = 0, we note that by (85.14) the polarization of the plasma
+at non-zero frequencies is described by the permittivity ¢(c,q). According to
+the known asymptotic formula for high frequencies, ¢(cw) ~ 1—4zn,e2/m,w*,
+and therefore
+ei {0s|) = 14+4an.e2/m.02;

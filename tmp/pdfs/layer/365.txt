@@ -1,0 +1,37 @@
+§ 85 A Degenerate Plasma 355
+with all possible a and b. Those of the form (85.6a) arise from contractions of
+y operators taken at the same point in space. These diagrams correspond to the
+direct Coulomb interaction of particles a and b distributed uniformly in space;
+their contributions cancel out on summation over all pairs a, b, because the
+plasma is electrically neutral. Diagrams of the form (85.6b) arise from contrac-
+tions of y operators with different arguments, and correspond to the exchange
+interaction of particles of one type a. The calculation of this diagram leads to
+the results already obtained in Part 1, §80.
+In the next order, diagrams of the following kinds occur:
+NC
+): (_} VAS By (85.7)
+Qa
+c
+(a) (b) (c) (d) (e)
+Diagrams (85.7a, b) are corrections to (85.6a) and for the same reason cancel
+on summation over all a, b, c. Diagrams (85.7c, d) are small corrections to the
+exchange interaction energy and are of no interest here.
+Diagram (85.7e) is “anomalously large” because the corresponding integral
+diverges. This divergence occurs because the momenta q of the two broken lines
+in the diagram are the same (as is obvious from the conservation of momentum
+at the vertices). Hence the diagram contains the integral j @q/q', which diver-
+ges as 1/q when qis small.
+In subsequent approximations there occur (as well as correction diagrams).
+new “ring” diagrams with even stronger divergence. For example, the third-
+order diagram
+a
+a o.
+rn
+b Gy
+’ a fe
+with three broken lines having the same momentum q contains the integral
+fi q-° dq, which diverges as g~°. In general, the ring diagram of order n, formed
+by n continuous loops joined by n broken lines, diverges as g~"-3,
+The summation of the infinite sequence of ring diagrams leads, as we shall
+see, to an effective cut-off of the divergences at values of g of the order of small-
+ness of e; hence all these diagrams together give a contribution to (P) that is of

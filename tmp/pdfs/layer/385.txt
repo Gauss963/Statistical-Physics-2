@@ -1,0 +1,35 @@
+§ 89 Hydrodynamic Fluctuations in an Infinite Medium 375
+the suffix 0 to the constant quantities 00 etc. is omitted after the linearization.
+In equations (89.8)-(89.10) it will be convenient to divide the velocity at once
+into the potential (“longitudinal”) and rotational (“transverse”) parts v and
+v defined by
+v= Wty, (89.11)
+divv = 0, curlv¥ = 0.
+In (89.8) only the longitudinal velocity occurs:
+2 +e div = 0, (89.12)
+and (89.9) separates into the two equations
+ovo n
+SP = Lave, (89.13)
+avn 4
+=> = — i D
+ar = VOP + (e+ i n) 7 div vO. (89.14)
+The equation for the transverse velocities is independent of the other equa-
+tions. Accordingly, we also have one equation for the correlation function of its
+fluctuations:
+4 (29, £) OP(O, 0))— va of, 1) ofP(0, 0)) = 0, (89.15)
+where v = n/0 is the kinematic viscosity. Taking the one-sided Fourier trans-
+form, we obtain
+— teo( of) YPC)? — rAa(oP) PO)? = (VPC) PO),
+where the right-hand side is the one-time correlation function; or, with the
+Fourier components with respect to the coordinates,
+(0? Yo = (4? OP )i/(k?— ier).
+The one-time correlation function of the velocity fluctuations is given by (88.5);
+changing to Fourier components and separating the transverse part, we have
+(of of), = (Tle) (8ne— kik). (89.16)
+Substituting in the preceding formula, we have finally*
+2r kik, vk?
+(of Pag = 20 (of og? =F (iA) eee 9.17
+For the other variables we have a system of coupled equations (89.10),
+(89.12), (89.14). This becomes simpler, however, in the limiting cases of high
+t It is easy to see that, on integrating (89.17) with respect to w/2:,, we return to the one-time
+correlation function, as is to be expected.

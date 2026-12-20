@@ -1,0 +1,45 @@
+§ 82 Forces of Molecular Interaction Between Solid Bodies 343
+in this approximation, the lower limit of integration with respect to x is re-
+placed by zero.*
+In this case, the force is inversely proportional to the cube of the distance,
+as we should expect in accordance with the usual behaviour of the van der Waals
+forces between two atoms; see the next footnote. The functions e(if)— 1 decrease
+monotonically with increasing ¢ and tend to zero. Hence the values of ¢ be+
+yond some €o no longer contribute significantly to the integral; the condition
+for / to be small means that we must have /« c/Co.
+We shall show how the change can be made from the macroscopic formula
+(82.1) to the interaction of individual atoms in vacuum. To do so, we formally
+assume that both bodies are sufficiently rarefied. Macroscopically, this means
+that their permittivities are almost unity, i.e. that e,—1 and e,—1 are small.
+From (82.1) we then have with the necessary accuracy
+f x®e-*(e1—1)(€2—1) dx dt
+é
+h
+ae
+P= aia |
+oO
+= ple J [exG)—Mfea()— Nad,
+Expressing e(i2) in terms of im e(w) on the real w-axis, by (80.18), we obtain
+a fT i i
+Fe= mop {ff @3@2 im €1(@1) im €2(w2) dt dey devs
+0
+(@f+0?) (3+ 0?)
+@1+@2
+h im €;(@1) im é2(@
+= 4 [ i) ufos) im £202), dong, (82.2)
+0
+This force corresponds to an interaction of atoms with energy
+are .
+(0 =~ Seema? {J soe dado, 623)
+@i+o2
+t An integral of the form
+i a J x dx
+2 ae*—1
+°
+varies only slightly, from 1 to 1.2, when a@ varies from oo to 1. We can therefore write (82.1)
+with sufficient accuracy in practice, as
+F=
+Ae fF Lexit)—Mlex(i)— 11
+BaP” a= tecee ites)
+3
+The quantity & acts as a frequency characterizing the absorption spectra of the two bodies.

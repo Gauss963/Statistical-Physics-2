@@ -1,0 +1,37 @@
+§81 Forces of Molecular Interaction Between Solid Bodies 339
+For the functions D,,(£,, 4; x, x’), equations (79.8) become (with the y-axis
+parallel to the vector q)
+a? \ =— _y
+(32) D.Ax, x’) = —406(x—x’'),
+wg) Dy (x, x) +iq + Dlx, x) = — 4 8(x— x’)
+ae y%y q dx V2 +
+wD,,(x, x’) +ig dDyy(x, x')/dx = 0,
+wD(x, X')+ig dD,A(x, x')/dx = —4n8(x— x’),
+where w = (e62+q?)", e=e(il,), and x’ acts as a parameter; the components
+D,, = D,, = 0,since the equations for them prove to be homogeneous. The
+solution of this system reduces to that of the two equations
+ad?
+(ve ) Dil, x!) =—4n08(x—x'), (81.3)
+ad? 4nw?
+(3) Dos x) = — Fe x, (81.4)
+and ‘D,, and ‘D,,, are then determined as
+» ig da , }
+Drs% X) = =a Ge Dw),
+(81.5)
+iq d 4x
+D(x, x’) = — aa m Dy Ax, xe d(x — x’). f
+2
+Here it must be taken into account that, from (79.5),
+Dydt, t') = Daft’, 8), and therefore D,,(q; x, x’) = Dx(—4;3 >’, x)-
+The boundary conditions, corresponding to continuity of the tangential
+components of the electric and magnetic fields, amount to requiring the con-
+tinuity of the quantities D5,, D5, D4, D4, or, equivalently, of the quantities
+a
+Dyk, Drky Urlyr Diy curls: Dn
+Using the first equation (81.5), we find that the following quantities must be
+continuous at the boundary:
+d ed
+Dixy ye Pm Dyys Ww dx
+Dy. (81.6)
+Since we have in mind to calculate the stress tensor only in the region of the
+gap, we can immediately take 0 -= x’ < /. In the range 0 < x < / the functions

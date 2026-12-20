@@ -1,0 +1,41 @@
+§85 A Degenerate Plasma 357
+whence
+__4a
+F—-D Ena)
+It is useful to regard these formulae from a somewhat different viewpoint,
+in order to establish the connection with the diagrams in §79. The Coulomb in-
+teraction between charges may be treated as resulting from the exchange of
+virtual photons. Here, however, it is more convenient to use not the gauge
+(75.1) but the Coulomb gauge (see ROT, §77), in which — Dgo is the Fourier
+component of the Coulomb potential. The spatial part D,, in this gauge de-
+scribes the retardation and the magnetic interaction, and can be neglected in a
+non-relativistic plasma. We may therefore suppose that the broken lines in
+(85.11) correspond to the Matsubara Doo, and that the function D is just the
+component Doo of the polarization operator. According to (79.18) we can there-
+fore write
+6. @) = (85.13)
+Dbw D =—Fle|Es1, 4)— 11;
+it is easy to see that the longitudinal permittivity e, occurs in (79.18) when there
+is spatial dispersion. Substituting this expression in (85.13), we find
+4a
+90.) = eGieL@’
+(85.14)
+ie. the Fourier component of the potential of a unit charge in the medium, as
+it should be.
+Expanding the diagram (85.11) by the general rules of the Matsubara tech-
+nique, we find
+Prox =— ZT [PE gots 0 Ge
+1 Pbog 44
+=-2 | ag Bear Fe —DEnO) Cay 5.18)
+We shall see later that the term with s = 0 is the most important in the sum,
+and the corresponding integral is governed by the region of small q. Hence,
+in calculating (85.15), it is in practice sufficient to know the limiting value of
+DO,q) as q--0. This quantity is easily determined from simple physical consid-
+erations without any direct calculation from the diagrams (85.10).
+When ¢, = 0, the function ®(0, q) is the Fourier transform of the potential
+G(r) of the electrostatic field of a unit charge in the plasma. The unperturbed
+potential $(r) satisfies Poisson’s equation with a delta function on the right-
+hand side: Ag = —476(r). The equation for the potential © perturbed by the pola-
+tization of the plasma is found by adding on the right-hand side the change dg
+in the charge density in the plasma caused by the field itself:
+A® = —4z[8(r)-+ 60]. (85.16)

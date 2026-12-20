@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-2.75,0)--(2.85,0) node[below] {$p-p_F$};
+\draw[Guide] (0,0)--(0,3.65) node[right] {$\varepsilon$};
+\draw[FieldTeal] (-2.16,2.97)--(0,0)--(2.16,2.97);
+\draw[profile,domain=-1.95:1.95,samples=81] plot (\x,{sqrt(1.62+1.89*\x*\x)});
+\node[above right] at (0,1.38) {$\Delta$};
+\end{tikzpicture}

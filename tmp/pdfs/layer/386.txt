@@ -1,0 +1,38 @@
+376 Hydrodynamic Fluctuations
+or low frequencies. The reason is that the perturbations of longitudinal velocity
+and pressure are propagated in the liquid with the velocity of sound u, and those
+of entropy according to the equation of thermal conduction. The latter
+mechanism requires a time ~ 1/yk? for propagation of the perturbation toa
+distance ~ 1/k (where y= x/gc, is the thermometric conductivity of the
+medium). Hence, for frequencies that satisfy (with a given value of the wave
+number) the condition
+yea ~ ku, (89.18)
+we may suppose that only ¥ and P fluctuate at constant entropy. On the
+other hand, if
+ye ~ w« ku, (89.19)
+there are isobaric fluctuations of entropy.*
+Let us first consider the high-frequency range (89.18) and determine the
+fluctuations of pressure, for example.
+Equation (89.14), written for the correlation functions, has the form
+2 (v(t, x) 6P(0, 0)) = —grad (BP(t, r) 8P(O, 0)) +
++ (: +4 n) grad div (v(t, r) 5P(0, 0),
+and the initial condition for it is the vanishing of the one-time correlation of
+v and 8P. With a one-sided Fourier transformation with respect to time and
+a complete transformation with respect to coordinates, we hence have
+—tog(v SP)G) = —ik(SPALP— (C+ $1) K(k. VSP)G. (89.20)
+Next, in equation (89.12) we write
+_ (80 a). 1 ar
+80= (Sp) P+ (ar) a= i P-0 (Sp) %
+and 08s/t is expressed by means of (89.10) in the form
+06s x (oT
+“y= or (ap), 2°
+the term in Aéds on the right is neglected in comparison with 8s/8r, since
+wk < w. This leads to the equation
+2
+1 OOP _ xe (S AdP+e div = 0.
+s
+eo T
+oP
+t The inequality yk? < ku is always satisfied in the hydrodynamic region. For example, in
+gases u ~ vz and x ~ wl, where vz is the mean thermal velocity of the particles and / their
+mean free path. Hence the inequality yk « u is equivalent to the necessary condition k/« 1.

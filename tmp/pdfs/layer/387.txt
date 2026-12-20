@@ -1,0 +1,37 @@
+$89 Hydrodynamic Fluctuations in an Infinite Medium 377
+The corresponding equation for the correlation functions is again obtained by
+replacing 6P and v by (SP(t, r) 6P(0, 0)) and (v(t, r) &P(O, 0)) respectively;
+the initial condition is (88.3). After the Fourier transformations, this equation
+becomes
+it 2
+[5+ (3) | (OPAP-+io(k vOSPYP = oT. (89.21)
+From the two equations (89.20) and (89.21) we can find
+kK2oTuh(i+ 2yra/uk*)
+= (+) aN TOL)
+(6P®)o, = 2 re (6P*)GP = 2 re oa? Rutt iauy) (89.22)
+where
+_ 4 xueo? / OT \*
+? = Dou [¢+39+“— () | (89.23)
+is the coefficient of absorption of sound in the medium (see FM, §77), and yr
+is the part of this due to thermal conduction. The final result for frequencies
+near the values o = +ku, where the fluctuations are especially great, is
+(Pox = eTUy/[(coF ku)? +u?y?}. (89.24)
+This formula is valid when |@ ku! < uy.t
+In the low-frequency range (89.19) it is sufficient, as already mentioned, to
+consider the fluctuations of entropy, neglecting those of pressure. This means
+that in (89.10) we can put
+6T ~ (6T/Os)p 6s = (T/cp) ds,
+the specific heat c, being taken per unit mass. The required correlation function
+therefore satisfies an equation of the same type as (89.15), and the initial
+condition is (88.4). The result is
+2cp — xk*
+(65) =—
+ot (89.25)
+PROBLEMS
+Prostem 1, Find the correlation function of the fluctuations of the number of solute par-
+ticles in a weak solution.
+SoLurion. The number density 1 of solute particles satisfies the diffusion equation
+Gn/dt = D an,
+t It may be recalled (see FM, §77) that the hydrodynamic sound-absorption coefficient is
+always small in gases (the inequality 7 < k necessarily follows from the condition ki« 1), and
+is small in liquids where there is no significant dispersion of sound.

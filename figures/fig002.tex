@@ -1,0 +1,14 @@
+% Phonon and roton branches of the measured spectrum.
+\begin{tikzpicture}[mechanics,x=2.55cm,y=.435cm]
+\draw[Guide] (0,17) node[left,text=black] {$\varepsilon,\,{}^\circ\mathrm K$}
+ --(0,0)--(3.4,0) node[below right,text=black] {$p/\hbar,\,10^8\mathrm{cm}^{-1}$};
+\foreach \j in {1,...,17} {
+ \draw[Guide] (0,\j)--(.06,\j);
+ \draw[Guide] (.2*\j,0)--(.2*\j,.43);}
+\foreach \j in {1,2,3} \node[below] at (\j,0) {$\j$};
+\node[left] at (0,10) {$10$};
+\draw[profile] (0,0) .. controls (.34,7.5) and (.58,13.86) .. (1.1,13.86)
+ .. controls (1.53,13.86) and (1.59,8.7) .. (1.86,8.7)
+ .. controls (2.08,8.7) and (2.08,11.48) .. (2.32,13.85)
+ .. controls (2.5,15.69) and (2.72,16.93) .. (3,17.1);
+\end{tikzpicture}

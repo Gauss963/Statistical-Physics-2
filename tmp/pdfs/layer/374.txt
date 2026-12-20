@@ -1,0 +1,48 @@
+364 Hydrodynamic Fluctuations
+PROBLEM
+Express in terms of the dynamic form factor the probability of inelastic scattering of slow
+neutrons in a liquid consisting of identical atoms (G. Placzek 1952).
+Soxution. According to the pseudo-potential method (see QM, §151), the scattering of
+slow neutrons may be described as the result of interaction with a potential energy
+U(@®) = (2n*h/M) aA), ay
+where f(r) is the density operator (86.8), M the reduced mass of the atom and the neutron,
+and a the slow neutron scattering length for a single atom, i.e. minus the limit of the scattering
+amplitude. The transition probability from an initial state i of the liquid + neutron system to
+a final state fin a range dv,is
+° jz
+ding = |E f Up(t) a dy; 2
+see QM, (40.5). For non-diagonal matrix elements Uy in (1), 6@ may be written in place of A.
+The wave function of the initial state of the neutron (with momentum p and energy ) is nor-
+malized to one particle in the volume V, and that of the final state (momentum p’ and energy
+e’) by the delta function of p/27. Then d»;= dp’ /(27h)°, and the perturbation matrix element
+is
+2afta
+MVV
+where fik = p— p’, fiw =e — e’, and dng(t, r) is the matrix element with respect to the wave func-
+tions of the liquid. We substitute this expression in dwg and sum the transition probability
+over all possible final states of the liquid. The squared modulus of the integral is written as
+a double integral (over dt dt’d3x d?x’), and we use the fact that
+x Srig(t, B) Ong (t’, F’)* = y Snglt’, v’) Srig(t, 8)
+= (i) OA(t’, r’) dACt, F) |i)
+= fio(t’—t,r’—1);
+@ is expressed as a function of the total energy of the liquid in the state 7. The integration over
+d(t’—t)d*(x’— x) gives o(w,k), and a further integration (say, over dt d®x) gives just the volume
+Vand the total time interval t;Omitting the factor ¢, we obtain as the scattering probability per
+unit time
+Uj ft) = f Ong(t, ¥) eT—O 3x,
+fato'(w, ky SP @)
+_ 4ntht
+~ Gan
+M?
+This expression remains valid, of course, after being averaged over the Gibbs distribution, i.e.
+when the form factor is expressed in terms of the temperature.
+The property (86.16) of the form factor, as applied to the scattering of neutrons, expresses
+the fact that at T = 0a liquid can only gain energy, not lose it. The relation (86.14) expresses
+the principle of detailed balancing, since scattering processes with energy and momentum
+transfer (w, k) and (—w, —k) are inverse to each other.
+w
+§ 87. Summation rales for the form factor
+The dynamic form factor satisfies certain integral (with respect to the fre-
+quencies «) relations called summation rules.
+The derivation of one of these is based on the commutation rule between the
+operators /i,(t) and 7i,(t). The commutator of Heisenberg operators taken at the

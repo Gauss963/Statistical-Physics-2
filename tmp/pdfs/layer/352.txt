@@ -1,0 +1,41 @@
+342 Electromagnetic Fluctuations
+as / increases.t Hence F > 0 and dF/dl < 0, i.e. the bodies (separated by a
+vacuum gap) attract each other with a force that decreases monotonically with
+increasing distance.
+The general formula (81.9) is very complicated. It can be considerably sim-
+plified, however, because the influence of the temperature on the interaction force
+is usually quite unimportant.* The reason is that, because of the exponentials
+in the integrands in (81.9), only those terms are important in the sum which
+have ¢, ~ c/l or n ~ chJIT. In the case IT/ch < 1 the important values of n
+are therefore large, and in (81.9) we can change from summation to integration
+over dn = hdt/2xT. The temperature then disappears from the formula, and
+the result is
+FO = as (si—p)(S2—P) e j
+4
+f foe p {[eepentn exp (222)- Af
+i
+(s1+-pe1)(So+pe) 2ptl\_ |
++/ Rosca exp ( ‘ ) 1| } apat. (81.10)
+According to the above discussion, this is valid for distances | « ch/T, and even
+at room temperatures the distances concerned are up to about 10-4 cm
+Formula (81.10) can be considerably further simplified in two limiting cases.
+§ 82. Forces of molecular interaction between solid bodies.
+Limiting cases
+Let us first consider the limiting case of “small” distances, by which we mean
+distances small in comparison with the characteristic wavelengths 4 of the
+absorption spectra of the bodies concerned. The temperatures that may be in
+question for condensed bodies are always small compared with the fiw im-
+portant here (for example, in the visible spectrum), and the inequality IT/ch « 1
+is therefore always satisfied.
+Because of the exponential factor in the denominators of the integrand, the
+important range in the integration with respect to p is that where pll/c ~ 1.
+Here p >> 1, and therefore we can put s; ~ s2 ~ p in determining the principal
+term in the integral. In this approximation, the first term in the braces in (81.10)
+is zero. The second term, with a new variable of integration x = 2ptl/c, gives
+oft DC) 11 eat; (82.1)
+PO = F653 ) fs G-DeH)
+o
++ This is easily seen by noting that for s= +/(e— 1+ *) (and p = 1) we have the inequalities
+ep >s > pwhene > 1.
+In speaking of the influence of the temperature, we are not referring to that due simply to
+the temperature dependence of the permittivity itself.

@@ -1,0 +1,24 @@
+§ 85 A Degenerate Plasma 359
+see ECM, §59. From the conditions (85.1), (85.2), all the non-zero frequencies
+¢, = 2saT >> (n,e?/m,)'”, and for them we can therefore take e(i|¢,|) = 1, ie.
+the plasma is not polarized and D is small.
+Formula (85.21) is expressed in terms of the thermodynamic variables T, V,
+Hq. Hence the thermodynamic potential Q of the plasma can be found by direct
+integration of the equation
+(02/8e%)r, v, 4, = (P25 (85.22)
+see Part 1, (80.4). The result for the correlation part of 2 is (in ordinary units)
+_ VT ___2aVTe dna 9?
+(A. A. Vedenov 1959). According to the general theorem of small increments,
+the same formula expressed in terms of other thermodynamic variables gives.
+the correction to other thermodynamic potentials.
+For a non-degenerate plasma, all the derivatives 6n,/Ou, = n,/T, and (85.23)
+then becomes
+2/nVve
+Feor =— ae (z zine" (85.24)
+for the correction to the free energy, the same as in Part 1, (78.12).
+For strong degeneracy of the electrons in a plasma (JT « p,), the derivative
+6n,/OM, ~ Nel eK n,/T. In the sum over a in (85.23) we can then neglect the
+electron term, and return to (85.24) with the difference that the sum is taken
+only over the kinds of ion in the plasma. Thus with strong degeneracy the elec-
+trons have no influence on the screening length or on the correlation part of the
+thermodynamic quantities in the plasma.

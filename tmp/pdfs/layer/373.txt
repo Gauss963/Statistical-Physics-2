@@ -1,0 +1,32 @@
+$ 87 Dynamic Form Factor of a Liquid 363
+We shall show how the form factor of a liquid may be related to quantities
+occurring in the general formulation of the fluctuation-dissipation theorem
+(D. Pines and P. Noziéres 1958).
+Let each particle in the liquid be subject to an external field which gives it the
+potential energy U(t,r). Then the perturbation operator acting on the whole
+liquid is
+VP) = fae nUGn dx. (86.17)
+Taking a Fourier expansion of all the quantities here with respect to time, we can
+represent the response of the system, i.e. the mean value of the density change
+caused by the perturbation, as
+8ii(co, #1) = — f o(e, [r1—F2l) U(@, 2) Bx, (86.18)
+where the function (, r) acts as a generalized susceptibility. The time Fourier
+component of the correlation function &(t, r) is, in the notation of the fluctua-
+tion-dissipation theorem,
+AG(w, r) = (6n(r1) dn(r2))o, F = P1—Te
+According to that theorem, this function is expressed in terms of the generalized
+susceptibility by
+7G(@, r) = fi coth (fiw/2T) im «(a, r). (86.19)
+A similar formula gives the coordinate Fourier component 6(«, k) in terms of
+a(c, k), and then from (86.15) we find the dynamic form factor
+iio (@, k) = a im a(a, k). (86.20)
+The importance of these formulae is due mainly to the fact that they establish
+a relation between the dynamic form factor and a function with known general
+analytical properties (as regards the variable w); for the function «(«, k) these
+properties are described in Part 1, §123. They also allow the use, in calculating
+the form factor, of the general formula (cf. (75.11)) whereby
+aco, k) = 7 ( ( ellor—kn (A(t, x) (0, 0)—A(O, O) A(t, x) dt dx. (86.21)
+“3
+Expressing the density operators in terms of the y operators (n = ¥*+W), we
+can write this as a two-particle Green’s function, which may be calculated by
+means of the diagram technique.
