@@ -1,0 +1,60 @@
+<div data-bbox="77 25 127 44" data-label="Page-Header">§ 46</div>
+<div data-bbox="289 25 711 45" data-label="Page-Header">Surface Tension at Boundary of Phases</div>
+<div data-bbox="884 24 930 41" data-label="Page-Header">189</div>
+<div data-bbox="77 59 933 228" data-label="Text">
+<p>the solution of which (with the boundary conditions <math>A' = 1</math> at <math>x = -\infty</math> and <math>A = 0</math> at <math>x = \infty</math>) determines the field distribution; by virtue of (46.17), the boundary conditions (46.10) for <math>\psi</math> are then satisfied automatically. We need not actually solve (46.18), but simply verify that for <math>\kappa^2 = \frac{1}{2}</math> the equation (46.8), which has not yet been used, or equivalently its first integral (46.11), must necessarily be satisfied. Substituting (46.17) in (46.9), we obtain <math>\psi' = -\frac{1}{2}A\psi</math>; this value of <math>\psi'</math>, with <math>A'</math> from (46.17), in fact satisfies equation (46.11) identically with <math>\kappa^2 = \frac{1}{2}</math>.</p>
+</div>
+<div data-bbox="445 237 560 252" data-label="Section-Header">
+<h3>PROBLEM</h3>
+</div>
+<div data-bbox="81 268 931 301" data-label="Text">
+<p>For a superconductor with <math>\kappa \ll 1</math>, find the first field correction to the penetration depth in weak fields.</p>
+</div>
+<div data-bbox="79 317 933 383" data-label="Text">
+<p><b>SOLUTION.</b> We take the surface of the superconductor as the <math>yz</math>-plane, with the <math>z</math>-axis in the direction of the external field <math>\hat{\phi}</math>, and the <math>x</math>-axis into the body. The distribution of the field and <math>\psi</math> in the superconductor is given by equations (46.8), (46.9), which are to be solved with the boundary conditions</p>
+</div>
+<div data-bbox="329 381 670 419" data-label="Equation-Block">
+<math display="block">\begin{aligned}\psi' &amp;= 0, \quad B = A' = \hat{\phi} \quad \text{at } x = 0, \\ \psi' &amp;= 1, \quad A = 0 \quad \text{at } x = \infty;\end{aligned}</math>
+</div>
+<div data-bbox="81 431 609 448" data-label="Text">
+<p>the first of these is (45.15). We seek the solution in the form</p>
+</div>
+<div data-bbox="329 456 675 474" data-label="Equation-Block">
+<math display="block">\psi = 1 + \psi_1(x), \quad A_1 = -\hat{\phi} e^{-x} + A_1(x),</math>
+</div>
+<div data-bbox="81 485 931 519" data-label="Text">
+<p>where <math>\psi_1</math> and <math>A_1</math> are small corrections to the solution at <math>\kappa = 0</math>, which corresponds to the London decay of the field (44.13). The correction <math>\psi_1</math> is given by the equation</p>
+</div>
+<div data-bbox="384 525 624 544" data-label="Equation-Block">
+<math display="block">\psi_1'' = 2\kappa^2\psi_1 + \frac{1}{2}\kappa^2\hat{\phi}^2 e^{-2x},</math>
+</div>
+<div data-bbox="81 557 431 573" data-label="Text">
+<p>whence, with the boundary conditions,</p>
+</div>
+<div data-bbox="323 582 931 614" data-label="Equation-Block">
+<math display="block">\psi_1 = \frac{1}{8} \kappa^2 \hat{\phi}^2 e^{-2x} - \frac{1}{4\sqrt{2}} \kappa \hat{\phi}^2 e^{-\sqrt{2\kappa x}}. \quad (1)</math>
+</div>
+<div data-bbox="81 629 429 646" data-label="Text">
+<p>For <math>A_1</math> we can now write the equation</p>
+</div>
+<div data-bbox="403 653 602 671" data-label="Equation-Block">
+<math display="block">A_1'' = A_1 - 2\hat{\phi} e^{-x}\psi_1,</math>
+</div>
+<div data-bbox="81 683 933 732" data-label="Text">
+<p>and substitute for <math>\psi_1</math> only the second term in (1), which is of the first order in <math>\kappa</math>. Using the boundary condition (<math>A_1' = 0</math> when <math>\kappa = 0</math>) and neglecting where possible the higher-order terms with respect to <math>\kappa</math> in the coefficients, we find</p>
+</div>
+<div data-bbox="318 738 933 759" data-label="Equation-Block">
+<math display="block">A_1 = -\frac{1}{8} \hat{\phi}^3 [(1 + \sqrt{2\kappa}) e^{-x} - e^{-(1+\sqrt{2\kappa})x}]. \quad (2)</math>
+</div>
+<div data-bbox="81 770 933 804" data-label="Text">
+<p>This gives the corrections to the field decay within the superconductor. The effective penetration depth <math>\delta_{ett}</math> is, by definition, such that</p>
+</div>
+<div data-bbox="318 814 696 856" data-label="Equation-Block">
+<math display="block">\hat{\phi} \delta_{ett} = \int_0^\infty B(x) dx = -A(0) = \hat{\phi} - A_1(0).</math>
+</div>
+<div data-bbox="84 869 489 887" data-label="Text">
+<p>Returning to ordinary units, we find from (2)</p>
+</div>
+<div data-bbox="372 895 643 928" data-label="Equation-Block">
+<math display="block">\delta_{ett} = \delta \left[ 1 + \frac{\kappa}{4\sqrt{2}} \left( \frac{\hat{\phi}}{H_0} \right)^2 \right].</math>
+</div>

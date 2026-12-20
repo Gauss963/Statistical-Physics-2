@@ -1,0 +1,51 @@
+<div data-bbox="95 21 140 38" data-label="Page-Header">264</div>
+<div data-bbox="378 22 716 40" data-label="Page-Header">Electrons in the Crystal Lattice</div>
+<div data-bbox="95 55 950 116" data-label="Text">
+<p>where <math>m</math> is the actual mass of the electron, and the plus and minus signs in the argument of the cosine relate to minimum and maximum cross-sections respectively.<sup>†</sup></p>
+</div>
+<div data-bbox="95 118 950 157" data-label="Text">
+<p>The magnetization <math>\mathbf{M}</math> (the magnetic moment per unit volume) is calculated as the derivative<sup>‡</sup></p>
+</div>
+<div data-bbox="426 158 950 195" data-label="Equation-Block">
+<math display="block">\mathbf{M} = -\frac{1}{V} \frac{\partial \Omega}{\partial \mathbf{B}}. \quad (63.12)</math>
+</div>
+<div data-bbox="93 211 950 313" data-label="Text">
+<p>In (63.11), only the most rapidly varying factors, the cosines, are to be differentiated. Because of the anisotropy of the Fermi surface (<math>m^*</math> and <math>S_{ex}</math> depend on the direction of the field) the direction of <math>\mathbf{M}</math> is not in general the same as that of <math>\mathbf{B}</math>. For the oscillatory part of the longitudinal (along the field) magnetization we find</p>
+</div>
+<div data-bbox="168 314 950 409" data-label="Equation-Block">
+<math display="block">M_z = \sum_{ex} (-1)^{l+1} M_l \sin\left(\frac{l\hbar^2 S_{ex}}{2m\beta B} \pm \frac{1}{4}\pi\right),</math>
+<math display="block">M_l = \frac{B^{1/2}(m\beta)^{3/2} S_{ex}}{\pi^{7/2} m^* l^{3/2} \hbar} \left| \frac{\partial^2 S(\mu, k_z)}{\partial k_z^2} \right|_{ex}^{-1/2} \frac{\lambda}{\sinh \lambda} \cos \pi l m^* \xi_{ex}/m. \quad (63.13)</math>
+</div>
+<div data-bbox="91 416 950 500" data-label="Text">
+<p>The expressions (63.11) and (63.13) are complicated oscillatory functions of the magnetic field, and in general contain terms of various periodicities: terms originating from each of the extremal cross-sections of the Fermi surface have different periods with respect to the variable <math>1/B</math>, namely</p>
+</div>
+<div data-bbox="356 510 948 549" data-label="Equation-Block">
+<math display="block">\mathcal{A} \frac{1}{B} = \frac{4\pi m\beta}{\hbar^2 S_{ex}} = \frac{2\pi |e|}{c\hbar S_{ex}}. \quad (63.14)</math>
+</div>
+<div data-bbox="91 564 613 584" data-label="Text">
+<p>These periods do not depend on the temperature.</p>
+</div>
+<div data-bbox="89 586 947 690" data-label="Text">
+<p>The temperature dependence of the amplitude of the oscillations is given by the factor <math>\lambda/\sinh \lambda</math>. When <math>\lambda \gg 1</math>, the amplitudes decrease exponentially and the oscillations almost disappear. When <math>\lambda \lesssim 1</math>, the factor <math>\lambda/\sinh \lambda \sim 1</math>, and the order of magnitude of the amplitudes is determined by the remaining factors in <math>\Omega_l</math> and <math>M_l</math>; all the following estimates refer to this case.</p>
+</div>
+<div data-bbox="89 699 945 735" data-label="Footnote">
+<p><sup>†</sup> For a gas of free electrons, the Fermi surface is a sphere with radius <math>k_F = \sqrt{(2m\mu)/\hbar}</math>, <math>S_{ex} = \pi k_F^2</math>, and formula (63.11) becomes that in Part 1, (60.5).</p>
+</div>
+<div data-bbox="89 732 945 781" data-label="Footnote">
+<p><sup>‡</sup> The differentiation with respect to <math>\mathbf{B}</math> needs explaining. Formula (63.12) may be derived as follows. The change in the Hamiltonian of the system due to an infinitesimal change in the vector potential of the field is</p>
+</div>
+<div data-bbox="408 780 617 802" data-label="Equation-Block">
+<math display="block">\delta\hat{H} = - \int \hat{j} \cdot \delta \mathbf{A} dV/c,</math>
+</div>
+<div data-bbox="87 807 945 896" data-label="Text">
+<p>where <math>\hat{j}</math> is the current density operator; see QM, (115.1). The change in the thermodynamic potential <math>\Omega</math> is found by averaging <math>\delta\hat{H}</math> for given values of <math>\mu</math>, <math>T</math> and <math>V</math>. Since the quantization of the system is determined (as shown in §62) not by the exact microscopic field <math>\mathbf{H}</math> but by its macroscopic mean value <math>\mathbf{B}</math>, this means that in <math>\delta\hat{H}</math> also <math>\mathbf{A}</math> is to be taken as the vector potential of the mean field <math>\mathbf{B}</math>. The variation <math>\delta \mathbf{A}</math> can therefore be taken outside the averaging, after which</p>
+</div>
+<div data-bbox="363 898 657 919" data-label="Equation-Block">
+<math display="block">\delta\Omega = \langle \delta H \rangle = - \int \langle \hat{j} \rangle \cdot \delta \mathbf{A} dV/c.</math>
+</div>
+<div data-bbox="87 925 849 943" data-label="Text">
+<p>Now with the magnetic moment defined by <math>\langle \hat{j} \rangle = c \text{ curl } \mathbf{M}</math>, integration by parts gives</p>
+</div>
+<div data-bbox="412 946 611 966" data-label="Equation-Block">
+<math display="block">\delta\Omega = -\delta \mathbf{B} \cdot \int \mathbf{M} dV.</math>
+</div>

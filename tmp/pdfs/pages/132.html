@@ -1,0 +1,47 @@
+<div data-bbox="85 19 128 36" data-label="Page-Header">122</div>
+<div data-bbox="434 20 574 39" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="83 53 937 94" data-label="Text">
+<p>Hence it follows, of course, that in the momentum representation also <math>F</math> is an even function of its argument:</p>
+</div>
+<div data-bbox="413 107 937 127" data-label="Equation-Block">
+<math display="block">F(P) = F(-P). \quad (31.16)</math>
+</div>
+<div data-bbox="83 144 937 185" data-label="Text">
+<p>Next, a relation between <math>F</math> and <math>F^+</math> results from the following property of the Heisenberg <math>\psi</math> operator of a liquid at rest:<sup>†</sup></p>
+</div>
+<div data-bbox="373 197 937 222" data-label="Equation-Block">
+<math display="block">\dot{\Psi}^+(t, \mathbf{r}) = \ddot{\Psi}(-t, -\mathbf{r}). \quad (31.17)</math>
+</div>
+<div data-bbox="81 239 459 259" data-label="Text">
+<p>Taking, say, <math>t_2 &gt; t_1</math>, we thus have</p>
+</div>
+<div data-bbox="243 267 748 370" data-label="Equation-Block">
+<math display="block">\begin{aligned} iF^+(X_1, X_2) &amp;= \langle N + 2 | \dot{\Psi}''(X_2) \dot{\Psi}''(X_1) | N \rangle \\ &amp;= \langle N | \ddot{\Psi}''(X_1) \ddot{\Psi}''(X_2) | N + 2 \rangle \\ &amp;= \langle N | \dot{\Psi}''(-X_1) \dot{\Psi}''(-X_2) | N + 2 \rangle \\ &amp;= iF(-X_1, -X_2), \end{aligned}</math>
+</div>
+<div data-bbox="79 387 863 408" data-label="Text">
+<p>or <math>F^+(X) = F(-X)</math>. Using (31.15), we then obtain the required relation</p>
+</div>
+<div data-bbox="415 421 935 441" data-label="Equation-Block">
+<math display="block">F^+(X) = F(X). \quad (31.18)</math>
+</div>
+<div data-bbox="77 451 935 535" data-label="Text">
+<p>Expressing <math>F(X)</math> in terms of the matrix elements of the <math>\psi</math> operators, we can derive for <math>F(\omega, \mathbf{p})</math> an expansion similar to (31.8), and thus determine the poles of the function, but we shall not pause to do so here, merely mentioning that the poles of <math>F(\omega, \mathbf{p})</math> coincide with those of <math>G(\omega, \mathbf{p})</math>.</p>
+</div>
+<div data-bbox="75 535 933 662" data-label="Text">
+<p>To conclude this section, let us calculate the Green's function <math>G^{(0)}</math> of an ideal Bose gas. First of all, since in the ground state of such a gas all particles are in the condensate, the above-condensate particle annihilation operator <math>\dot{\Psi}''</math> acting on the wave function of the ground state gives zero. Hence the function <math>G^{(0)}(t, \mathbf{r})</math> is non-zero only for <math>t = t_1 - t_2 &gt; 0</math> (when, according to (31.2), the creation operator <math>\dot{\Psi}''</math> acts first).</p>
+</div>
+<div data-bbox="74 687 933 757" data-label="Footnote">
+<p><sup>†</sup> This property may be proved as follows. All non-zero matrix elements of the operators <math>a_p</math> and <math>a_p^+</math> can be defined as real quantities; see QM, (64.7), (64.8). In this sense the operators are real, i.e. <math>a_p^+ \equiv \tilde{a}_p^* = \tilde{a}_p</math>. (<math>\tilde{a}</math> denotes the transposed operator; cf. QM, §3.) The Schrödinger <math>\psi</math> operator</p>
+</div>
+<div data-bbox="389 754 620 784" data-label="Equation-Block">
+<math display="block">\hat{\psi}(\mathbf{r}) = V^{-1/2} \sum_p a_p e^{ip \cdot \mathbf{r}}</math>
+</div>
+<div data-bbox="75 792 931 828" data-label="Text">
+<p>therefore has the property <math>\hat{\psi}^+(\mathbf{r}) = \tilde{\psi}(-\mathbf{r})</math>. Hence in turn we have the equation (31.17) for the Heisenberg operator</p>
+</div>
+<div data-bbox="337 827 690 848" data-label="Equation-Block">
+<math display="block">\dot{\Psi}(t, \mathbf{r}) = \exp(i\hat{H}t) \hat{\psi}(\mathbf{r}) \exp(-i\hat{H}t),</math>
+</div>
+<div data-bbox="73 856 933 963" data-label="Text">
+<p>as is easily seen by noting that (for a system without spin interactions) the Hamiltonian <math>\hat{H}</math> is real (so that <math>\hat{H}^+ = \tilde{\hat{H}}</math>) and unchanged by inversion. We must emphasize, however, that if the Hamiltonian is real, there can be no macroscopic superfluid motion in the liquid. For a Bose system with condensate, the Hamiltonian depends on a macroscopic parameter, the condensate wave function <math>\mathcal{E}</math>. In a moving liquid, this parameter is complex, and therefore the Hamiltonian also is complex (but, of course, Hermitian).</p>
+</div>

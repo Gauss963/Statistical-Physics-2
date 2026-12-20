@@ -1,0 +1,50 @@
+<div data-bbox="91 15 136 32" data-label="Page-Header">248</div>
+<div data-bbox="349 17 687 35" data-label="Page-Header">Electrons in the Crystal Lattice</div>
+<div data-bbox="91 50 953 112" data-label="Text">
+<p>distinctive feature is, however, that the electron Hamiltonian (56.2) does lose its symmetry, because it involves not the constant field strength <math>\mathbf{H}</math> but the vector potential <math>\mathbf{A}(\mathbf{r})</math>, which depends on the coordinates and is not periodic.</p>
+</div>
+<div data-bbox="91 113 953 175" data-label="Text">
+<p>The non-invariance of the Hamiltonian naturally complicates the transformation law for wave functions under translation. We take the vector potential of the uniform field in the gauge</p>
+</div>
+<div data-bbox="441 187 953 209" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \frac{1}{2} \mathbf{H} \times \mathbf{r}, \quad (60.1)</math>
+</div>
+<div data-bbox="89 225 953 310" data-label="Text">
+<p>and let <math>\psi(\mathbf{r})</math> be an eigenfunction of the Hamiltonian <math>\hat{H}(\mathbf{r})</math>. Under a translation <math>\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}</math> (where <math>\mathbf{a}</math> is any of the basic lattice vectors), this function becomes <math>\psi(\mathbf{r} + \mathbf{a})</math>, and is then an eigenfunction of the Hamiltonian <math>\hat{H}(\mathbf{r} + \mathbf{a})</math>, which is not the same as <math>\hat{H}(\mathbf{r})</math>, because the vector potential has changed:</p>
+</div>
+<div data-bbox="329 321 703 344" data-label="Equation-Block">
+<math display="block">\mathbf{A}(\mathbf{r}) \rightarrow \mathbf{A}(\mathbf{r} + \mathbf{a}) = \mathbf{A}(\mathbf{r}) + \frac{1}{2} \mathbf{H} \times \mathbf{a}.</math>
+</div>
+<div data-bbox="91 356 951 398" data-label="Text">
+<p>To find the required transformation law, we must go back to the original Hamiltonian by the gauge transformation</p>
+</div>
+<div data-bbox="333 409 696 432" data-label="Equation-Block">
+<math display="block">\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad f = -\frac{1}{2} \mathbf{H} \times \mathbf{a} \cdot \mathbf{r}.</math>
+</div>
+<div data-bbox="89 444 948 487" data-label="Text">
+<p>The wave function is then transformed according to (56.4): <math>\psi \rightarrow \psi \exp(ief/\hbar c)</math>. Denoting the result of all these operations by <math>\hat{T}_a \psi(\mathbf{r})</math>, we thus find</p>
+</div>
+<div data-bbox="322 500 949 523" data-label="Equation-Block">
+<math display="block">\hat{T}_a \psi(\mathbf{r}) = \psi(\mathbf{r} + \mathbf{a}) \exp(\frac{1}{2} i \mathbf{r} \cdot \mathbf{h} \times \mathbf{a}), \quad (60.2)</math>
+</div>
+<div data-bbox="88 534 950 600" data-label="Text">
+<p>where <math>\mathbf{h} = |e| \mathbf{H}/\hbar c</math>; <math>\hat{T}_a</math> is called the <i>magnetic translation operator</i>. If <math>\psi(\mathbf{r})</math> is a solution of Schrödinger's equation <math>\hat{H}(\mathbf{r})\psi = \epsilon \psi</math>, then (60.2) is a solution of that equation for the same energy <math>\epsilon</math> (R. E. Peierls 1933).</p>
+</div>
+<div data-bbox="113 600 613 620" data-label="Text">
+<p>From the definition (60.2), we easily find that</p>
+</div>
+<div data-bbox="211 630 949 655" data-label="Equation-Block">
+<math display="block">\hat{T}_a \hat{T}_{\mathbf{r}'} = \hat{T}_{\mathbf{a}+\mathbf{a}'} \omega(\mathbf{a}, \mathbf{a}'), \quad \omega(\mathbf{a}, \mathbf{a}') = \exp(-\frac{1}{2} i \mathbf{h} \cdot \mathbf{a} \times \mathbf{a}'). \quad (60.3)</math>
+</div>
+<div data-bbox="88 666 946 710" data-label="Text">
+<p>When <math>\mathbf{a}</math> and <math>\mathbf{a}'</math> are interchanged, the exponent in the factor <math>\omega(\mathbf{a}, \mathbf{a}')</math> changes sign, and the operators <math>\hat{T}_a</math> and <math>\hat{T}_{\mathbf{r}'}</math> therefore do not in general commute:</p>
+</div>
+<div data-bbox="339 716 947 740" data-label="Equation-Block">
+<math display="block">\hat{T}_a \hat{T}_{\mathbf{r}'} = \hat{T}_{\mathbf{a}} \hat{T}_{\mathbf{a}'} \exp(-i \mathbf{h} \cdot \mathbf{a} \times \mathbf{a}'). \quad (60.4)</math>
+</div>
+<div data-bbox="88 750 946 857" data-label="Text">
+<p>Thus the product of two operators <math>\hat{T}_a</math> and <math>\hat{T}_{\mathbf{r}'}</math> generally differs by a phase factor from the operator <math>\hat{T}_{\mathbf{a}+\mathbf{a}'}</math>. In mathematical terms, this means that the operators <math>\hat{T}_a</math> give not an ordinary but a projective representation of the translation group; the basis of these representations is formed by the wave functions of the stationary states of a Bloch electron in a magnetic field.<sup>†</sup> The classifica-</p>
+</div>
+<div data-bbox="87 876 946 956" data-label="Footnote">
+<p><sup>†</sup> Projective representations of groups have already been met with in Part 1, §134. The projective representations of a group <math>\mathbf{G}</math> are those given by operators <math>\hat{G}</math> such that the relations between them are the same as those between the corresponding elements of <math>\mathbf{G}</math> only to within phase factors: if <math>G_1 G_2 = G_3</math>, we have for the operators <math>\hat{G}_1 \hat{G}_2 = \omega_{12} \hat{G}_3</math>, where <math>\omega_{12}</math> need only have unit modulus.</p>
+</div>

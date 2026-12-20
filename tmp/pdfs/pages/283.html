@@ -1,0 +1,52 @@
+<div data-bbox="71 19 120 38" data-label="Page-Header">§ 65</div>
+<div data-bbox="296 21 701 40" data-label="Page-Header">Effect of Electron-Phonon Interaction</div>
+<div data-bbox="883 21 930 39" data-label="Page-Header">273</div>
+<div data-bbox="71 54 930 94" data-label="Text">
+<p>factor <math>\varrho</math> in the denominator of (65.11) makes the whole expression <math>\propto 1/M</math>, we arrive at the estimate</p>
+</div>
+<div data-bbox="329 96 667 115" data-label="Equation-Block">
+<math display="block">re \delta \varepsilon \sim (\hbar\omega_D)^2/(\varepsilon - \mu) \ll \varepsilon - \mu.</math>
+</div>
+<div data-bbox="71 124 930 165" data-label="Text">
+<p>Thus in this case the correction to the spectrum is relatively small, and so the spectrum is given by</p>
+</div>
+<div data-bbox="265 173 930 194" data-label="Equation-Block">
+<math display="block">\varepsilon - \mu \approx v_F^{(0)}(p - p_F) \quad \text{for} \quad \varepsilon - \mu \gg \hbar\omega_D, \quad (65.12)</math>
+</div>
+<div data-bbox="71 202 826 224" data-label="Text">
+<p>with the “unperturbed” value <math>v_F^{(0)}</math> of the velocity on the Fermi surface.</p>
+</div>
+<div data-bbox="71 224 930 328" data-label="Text">
+<p>In the range <math>\varepsilon - \mu \ll \hbar\omega_D</math>, the logarithm in (65.11) is <math>\sim (\varepsilon - \mu)/\hbar u_k</math>, and the integral is estimated as <math>(\varepsilon - \mu)k_{\max}^2/\hbar u \sim (\varepsilon - \mu)/\hbar u a^2</math>. The whole expression (65.11) is thus proportional to <math>\varepsilon - \mu</math>, with a coefficient independent of the ion mass <math>M</math> (since the product <math>\varrho u^2</math> is independent of <math>M</math>). This means that the spectrum in that range is again of the same type:</p>
+</div>
+<div data-bbox="269 337 930 358" data-label="Equation-Block">
+<math display="block">\varepsilon - \mu \approx v_F(p - p_F) \quad \text{for} \quad \varepsilon - \mu \ll \hbar\omega_D, \quad (65.13)</math>
+</div>
+<div data-bbox="71 365 932 407" data-label="Text">
+<p>but with the velocity <math>v_F</math>, which differs from <math>v_F^{(0)}</math> by an amount of the order of <math>v_F^{(0)}</math> itself.<sup>†</sup></p>
+</div>
+<div data-bbox="71 409 930 536" data-label="Text">
+<p>Thus the Fermi-type spectrum for electrons in a metal has two different values of the velocity, <math>v_F</math> and <math>v_F^{(0)}</math>, one in the immediate neighbourhood of the Fermi surface (<math>\varepsilon - \mu \ll \hbar\omega_D</math>) and the other at <math>\varepsilon - \mu \gg \hbar\omega_D</math>. The thermodynamic properties of the metal at low temperatures (<math>T \ll \hbar\omega_D</math>) involve the parameter <math>v_F</math> from (65.13). Such phenomena as the optical properties of the metal at frequencies <math>\omega \gg \omega_D</math> are determined by the velocity <math>v_F^{(0)}</math>.</p>
+</div>
+<div data-bbox="438 567 553 583" data-label="Section-Header">
+<h2>PROBLEM</h2>
+</div>
+<div data-bbox="71 593 926 626" data-label="Text">
+<p>Determine the decay of long-wavelength (<math>k \ll p_F</math>) phonons in a metal due to their absorption by electrons.</p>
+</div>
+<div data-bbox="71 639 926 672" data-label="Text">
+<p><b>SOLUTION.</b> The correction to the Green's function of the phonons is given, according to (64.8), by</p>
+</div>
+<div data-bbox="244 669 743 710" data-label="Equation-Block">
+<math display="block">i\delta D^{-1}(K) = -(2\omega^2/\varrho^2) \int G^{(0)}(P) G^{(0)}(P - K) d^4P/(2\pi)^4,</math>
+<math display="block">P = (p_0, \mathbf{p}), \quad K = (\omega, \mathbf{k}).</math>
+</div>
+<div data-bbox="71 718 928 831" data-label="Text">
+<p>In the <math>G</math> functions, however, we must also include corrections due to the interaction of electrons with short-wavelength photons. According to the discussion in the text, these changes simply replace <math>G^{(0)}</math> by a function <math>G</math> that differs from (65.3) only in that the velocity <math>v_F^{(0)}</math> is changed to <math>v_F</math>, and the renormalization constant <math>Z</math> to another one <math>Z'</math>. For small <math>K</math>, formula (17.10) may be used for the product <math>G^{(0)}(P)G^{(0)}(P - K)</math>. The integration over <math>dp_0dp</math> reduces to the removal of the delta functions, after which there remains the integration over <math>d \cos \theta</math> (where <math>\theta</math> is the angle between <math>\mathbf{p}</math> and <math>\mathbf{k}</math>):</p>
+</div>
+<div data-bbox="255 834 729 887" data-label="Equation-Block">
+<math display="block">\delta D^{-1}(\omega, k) = -\frac{Z'^2 \omega^2 p_F^2 k}{2\pi^2 \varrho^2} \int_{-1}^1 \frac{\cos \theta d \cos \theta}{\omega - v_F k \cos \theta + i0}</math>
+</div>
+<div data-bbox="71 899 928 964" data-label="Footnote">
+<p><sup>†</sup> In these conditions, of course, the use of the first approximation of perturbation theory is not, strictly speaking, legitimate. The use of higher approximations, however, cannot alter the nature of the result: when the first-order correction becomes of the order of unity, the remaining corrections are also of that order.</p>
+</div>

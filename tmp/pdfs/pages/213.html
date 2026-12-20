@@ -1,0 +1,43 @@
+<div data-bbox="97 20 149 40" data-label="Page-Header">§ 49</div>
+<div data-bbox="236 20 816 40" data-label="Page-Header">Diamagnetic Susceptibility Above the Transition Point</div>
+<div data-bbox="907 19 956 36" data-label="Page-Header">203</div>
+<div data-bbox="97 58 127 73" data-label="Text">or</div>
+<div data-bbox="384 77 953 120" data-label="Equation-Block">
+<math display="block">\Delta F = -T \sum_q \log \frac{\pi T}{E_q + a}. \quad (49.7)</math>
+</div>
+<div data-bbox="95 138 809 158" data-label="Text">
+<p>In terms of the quantum numbers <math>n</math> and <math>p_z</math>, this expression becomes</p>
+</div>
+<div data-bbox="240 174 951 234" data-label="Equation-Block">
+<math display="block">\Delta F = -V \frac{2|e|T\tilde{\phi}}{(2\pi\hbar)^2 c} \sum_n \int_{-\infty}^{\infty} \log \frac{\pi T}{E(p_z, n + \frac{1}{2}) + a} dp_z. \quad (49.8)</math>
+</div>
+<div data-bbox="92 253 952 378" data-label="Text">
+<p>This sum diverges for large <math>E</math>, but the divergence is in fact spurious and due only to the fact that the original formula (49.1) is applicable only for slowly varying functions <math>\psi(\mathbf{r})</math>: the change in <math>\psi</math> over distances <math>\sim \xi_0</math> must be small. In terms of the eigenvalues <math>E_q</math>, this means that only <math>E_q \ll \hbar^2/m\xi_0^2</math> are allowable. Cutting off the sum over <math>n</math> at some large <math>N</math> which satisfies the condition stated, we use Poisson's formula</p>
+</div>
+<div data-bbox="310 393 726 437" data-label="Equation-Block">
+<math display="block">\sum_{n=0}^N f(n + \frac{1}{2}) \approx \int_0^N f(x) dx - \frac{1}{24} [f'(x)]_0^N;</math>
+</div>
+<div data-bbox="90 454 951 559" data-label="Text">
+<p>see Part 1, (59.10). When applied to (49.8), the integral term here is easily seen to give a contribution to the free energy that is independent of <math>\tilde{\phi}</math>; this term is not needed in calculating the magnetic susceptibility, and we shall omit it. In the second term, we can now let <math>N \rightarrow \infty</math>, so that the cut-off parameter does not appear in the result:<sup>†</sup></p>
+</div>
+<div data-bbox="335 568 722 628" data-label="Equation-Block">
+<math display="block">\Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{48\pi^2 \hbar m c^2} \int_{-\infty}^{\infty} \frac{dp_z}{a + p_z^2/4m}.</math>
+</div>
+<div data-bbox="90 648 511 668" data-label="Text">
+<p>Finally, calculation of the integral gives</p>
+</div>
+<div data-bbox="381 682 943 723" data-label="Equation-Block">
+<math display="block">\Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{24\pi\hbar c^2 \sqrt{(ma)}}. \quad (49.9)</math>
+</div>
+<div data-bbox="89 744 482 765" data-label="Text">
+<p>Hence the magnetic susceptibility is</p>
+</div>
+<div data-bbox="260 778 946 819" data-label="Equation-Block">
+<math display="block">\chi = -\frac{1}{V} \frac{\partial^2 \Delta F}{\partial \tilde{\phi}^2} = -\frac{e^2 T_c}{12\hbar c^2 (m\alpha)^{1/2} (T - T_c)^{1/2}} \quad (49.10)</math>
+</div>
+<div data-bbox="87 839 946 902" data-label="Text">
+<p>(H. Schmidt 1968, A. Schmid 1969). We see that the susceptibility increases as <math>(T - T_c)^{-1/2}</math> near the transition point. In this range, (49.10) is the principal contribution to the magnetic susceptibility of a normal metal.</p>
+</div>
+<div data-bbox="89 926 947 961" data-label="Footnote">
+<p><sup>†</sup> In the coefficient we have put <math>T \approx T_c</math>. For <math>T</math> close to <math>T_c</math>, the important values in this integral are <math>p_z \sim \sqrt{(ma)} \sim \hbar/\xi(T) \ll \hbar/\xi_0</math>, i.e. satisfy the requirement stated.</p>
+</div>

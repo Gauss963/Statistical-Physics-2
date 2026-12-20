@@ -1,0 +1,49 @@
+<div data-bbox="90 19 141 38" data-label="Page-Header">§ 63</div>
+<div data-bbox="346 20 687 41" data-label="Page-Header">The de Haas-van Alphen Effect</div>
+<div data-bbox="897 20 943 38" data-label="Page-Header">261</div>
+<div data-bbox="88 53 946 96" data-label="Text">
+<p>Let us first separate from <math>\Omega</math> the part <math>\tilde{\Omega}</math> that is an oscillatory function of the field, transforming the sum (63.3) by means of Poisson's formula:<sup>†</sup></p>
+</div>
+<div data-bbox="188 107 943 149" data-label="Equation-Block">
+<math display="block">\frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) dx + 2 \operatorname{re} \sum_{l=1}^{\infty} \int_0^{\infty} F(x) e^{2\pi i l x} dx. \quad (63.4)</math>
+</div>
+<div data-bbox="86 161 943 203" data-label="Text">
+<p>The first term in this formula when applied to (63.3) gives the non-oscillatory contribution to <math>\Omega</math>; we omit this, and write</p>
+</div>
+<div data-bbox="312 214 943 254" data-label="Equation-Block">
+<math display="block">\tilde{\Omega} = - \frac{|e| B V T}{4\pi^2 c \hbar} 2 \operatorname{re} \sum_{l=1}^{\infty} \sum_{\sigma=\pm 1} I_{l\sigma}, \quad (63.5)</math>
+</div>
+<div data-bbox="86 267 563 289" data-label="Text">
+<p>where <math>I_{l\sigma}</math> is the oscillatory part of the integral</p>
+</div>
+<div data-bbox="241 300 941 360" data-label="Equation-Block">
+<math display="block">I_{l\sigma} = \int_0^{\infty} dn \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \varepsilon_n(k_z)}{T} \right\} e^{2\pi i l n} dk_z \quad (63.6)</math>
+</div>
+<div data-bbox="84 377 572 399" data-label="Text">
+<p>and we have used the notation <math>\mu_\sigma = \mu - \sigma \beta \xi B</math>.</p>
+</div>
+<div data-bbox="111 398 599 418" data-label="Text">
+<p>For the further analysis we define the function</p>
+</div>
+<div data-bbox="354 429 939 469" data-label="Equation-Block">
+<math display="block">n(\varepsilon, k_z) = \frac{c \hbar S(\varepsilon, k_z)}{2\pi |e| B} - \frac{1}{2} \quad (63.7)</math>
+</div>
+<div data-bbox="84 486 910 508" data-label="Text">
+<p>(cf. (62.8)), and change from integration over <math>n</math> in (63.6) to integration over <math>\varepsilon</math>:</p>
+</div>
+<div data-bbox="238 520 937 580" data-label="Equation-Block">
+<math display="block">I_{l\sigma} = \int_0^{\infty} \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \varepsilon}{T} \right\} e^{2\pi i l n} \frac{\partial n}{\partial \varepsilon} dk_z d\varepsilon; \quad (63.8)</math>
+</div>
+<div data-bbox="81 595 941 659" data-label="Text">
+<p>the choice of the lower limit of integration over <math>\varepsilon</math>, which has been arbitrarily taken as zero, is immaterial, since in any case only the neighbourhood of <math>\varepsilon = \mu_\sigma</math> is important in the integral.</p>
+</div>
+<div data-bbox="79 659 937 829" data-label="Text">
+<p>Since the function <math>n(\varepsilon, k_z)</math> is large, the exponential factor in the integrand in (63.8) is a rapidly oscillating function of <math>k_z</math>. These oscillations reduce to nothing the integral with respect to <math>k_z</math>, and so the main contribution comes from the ranges of the variable <math>k_z</math> in which <math>n(\varepsilon, k_z)</math> varies least rapidly and the oscillations are therefore slowest. That is, the main contribution to the integral comes from the regions near the extrema of <math>n</math> as a function of <math>k_z</math> for any given <math>\varepsilon</math>. Let <math>k_{z, \text{ex}}(\varepsilon)</math> be one such point; near it, we calculate the integral by the saddle-point method, putting in the exponent of the exponential</p>
+</div>
+<div data-bbox="269 840 734 910" data-label="Equation-Block">
+<math display="block">n(\varepsilon, k_z) \approx n_{\text{ex}}(\varepsilon) + \frac{1}{2} \left( \frac{\partial^2 n}{\partial k_z^2} \right)_{\text{ex}} (k_z - k_{z, \text{ex}})^2,</math>
+<math display="block">n_{\text{ex}}(\varepsilon) = n(\varepsilon - k_{z, \text{ex}}(\varepsilon)),</math>
+</div>
+<div data-bbox="78 928 934 965" data-label="Footnote">
+<p><sup>†</sup> See Part 1, §60. It is not important that the term <math>F(0)</math> in the sum in (63.4) has a coefficient <math>\frac{1}{2}</math>, since only the terms with large <math>n</math> are significant in the sum (63.3).</p>
+</div>

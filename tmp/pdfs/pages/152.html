@@ -1,0 +1,44 @@
+<div data-bbox="78 17 123 34" data-label="Page-Header">142</div>
+<div data-bbox="261 18 738 37" data-label="Page-Header"><i>Green's Functions at Non-zero Temperatures</i></div>
+<div data-bbox="76 52 940 176" data-label="Text">
+<p>the integration with respect to <math>t</math> is actually taken only from 0 to <math>\infty</math>. The displacement of the variable <math>\omega</math> into the upper half-plane simply improves the convergence of such an integral. Hence the integral (36.4) defines an analytic function without singularities in the upper half-plane of <math>\omega</math>.<sup>†</sup> In the lower half-plane, where the function <math>G^R</math> is defined by analytical continuation, it has poles (see below).</p>
+</div>
+<div data-bbox="76 176 940 259" data-label="Text">
+<p>We can obtain for <math>G^R</math> an expansion similar to (8.7) for <math>G</math> at <math>T = 0</math>. Expanding the matrix element <math>\langle n | \dots | n \rangle</math> of the product of <math>\psi</math> operators by the matrix multiplication rule and expressing the matrix elements in the form (8.4), we have</p>
+</div>
+<div data-bbox="162 261 822 319" data-label="Equation-Block">
+<math display="block">iG^R(t, \mathbf{r}) = \frac{1}{2} \sum_{n, m} w_n \{ e^{-i(\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha(0) | m \rangle \langle m | \hat{\psi}_\alpha^+(0) | n \rangle \\ + e^{i(\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha^+(0) | m \rangle \langle m | \hat{\psi}_\alpha(0) | n \rangle \},</math>
+</div>
+<div data-bbox="76 331 940 436" data-label="Text">
+<p>where <math>\omega_{mn} = E'_m - E'_n</math>, <math>\mathbf{k}_{mn} = \mathbf{P}_m - \mathbf{P}_n</math>. The summation over <math>n</math> and <math>m</math> has slightly different meanings for the two terms in the braces: in the first term, the numbers of particles in the states <math>n</math> and <math>m</math> are related by <math>N_m = N_n + 1</math>, and in the second term by <math>N_m = N_n - 1</math>. In order to eliminate this difference, we interchange the suffixes <math>m</math> and <math>n</math> in the second sum. Noting also that</p>
+</div>
+<div data-bbox="211 448 790 470" data-label="Equation-Block">
+<math display="block">\langle n | \hat{\psi}_\alpha(0) | m \rangle \langle m | \hat{\psi}_\alpha^+(0) | n \rangle = | \langle n | \hat{\psi}_\alpha(0) | m \rangle |^2 \equiv A_{mn},</math>
+</div>
+<div data-bbox="74 480 480 500" data-label="Text">
+<p>we can write the whole expression as</p>
+</div>
+<div data-bbox="173 510 937 542" data-label="Equation-Block">
+<math display="block">iG^R(t, \mathbf{r}) = \frac{1}{2} \sum_{m, n} w_n e^{-i(\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} A_{mn} (1 + e^{-\omega_{mn}/T}), \quad t &gt; 0. \quad (36.5)</math>
+</div>
+<div data-bbox="74 557 937 597" data-label="Text">
+<p>Lastly, in calculating the integral (36.4) we replace <math>\omega</math> (as in §8) by <math>\omega + i0</math>, obtaining finally</p>
+</div>
+<div data-bbox="202 601 937 641" data-label="Equation-Block">
+<math display="block">G^R(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_{m, n} w_n \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\omega - \omega_{mn} + i0} (1 + e^{-\omega_{mn}/T}). \quad (36.6)</math>
+</div>
+<div data-bbox="74 655 937 696" data-label="Text">
+<p>It should be noted that all the poles of this expression lie (in accordance with the above analysis) below the real axis, in the lower half-plane of <math>\omega</math>.</p>
+</div>
+<div data-bbox="74 697 937 759" data-label="Text">
+<p>The latter property is sufficient to establish a certain relation between the real and imaginary parts of the function, called the <i>Kramers-Kronig relation</i> or the <i>dispersion relation</i>:</p>
+</div>
+<div data-bbox="272 766 937 827" data-label="Equation-Block">
+<math display="block">\operatorname{re} G^R(\omega, \mathbf{p}) = \frac{1}{\pi} P \int_{-\infty}^{\infty} \frac{\operatorname{im} G^R(u, \mathbf{p})}{u - \omega} du; \quad (36.7)</math>
+</div>
+<div data-bbox="74 842 937 883" data-label="Text">
+<p>compare the similar relation for <math>\alpha(\omega)</math> in Part 1, §123. The validity of this can also be verified directly, by separating the real and imaginary parts in (36.6)</p>
+</div>
+<div data-bbox="71 907 933 957" data-label="Footnote">
+<p><sup>†</sup> Compare the analogous discussion for the function <math>\alpha(\omega)</math> in Part 1, §123. The correspondence of the analytical properties of the functions <math>G^R</math> and <math>\alpha</math> is, of course, not due to chance. From Part 1, (126.8), <math>\alpha</math> is expressed similarly in terms of a certain operator commutator.</p>
+</div>

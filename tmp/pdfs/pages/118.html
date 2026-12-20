@@ -1,0 +1,56 @@
+<div data-bbox="67 25 112 43" data-label="Page-Header">108</div>
+<div data-bbox="417 25 559 45" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="67 60 926 102" data-label="Text">
+<p>be calculated below by a somewhat different method. Using (27.1), we can write the above-condensate part as</p>
+</div>
+<div data-bbox="142 112 846 202" data-label="Equation-Block">
+<math display="block">\begin{aligned} N\varrho'(\mathbf{r}_1, \mathbf{r}_2) &amp;= \frac{n_0 mu}{2Vn} \sum_p \frac{1}{p} \{ \langle \hat{c}_p^+ \hat{c}_p^- \rangle e^{-ip \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} + \langle \hat{c}_p^+ \hat{c}_p^- \rangle e^{ip \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} \} \\ &amp;= \frac{n_0 mu}{Vn} \sum_p \frac{1}{p} \left( n_p + \frac{1}{2} \right) e^{ip \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar}, \end{aligned}</math>
+</div>
+<div data-bbox="67 206 137 223" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="389 224 592 243" data-label="Equation-Block">
+<math display="block">n_p = [e^{pu/T} - 1]^{-1}.</math>
+</div>
+<div data-bbox="67 250 622 269" data-label="Text">
+<p>Changing from summation to integration, we have</p>
+</div>
+<div data-bbox="226 273 926 319" data-label="Equation-Block">
+<math display="block">N\varrho'(\mathbf{r}_1, \mathbf{r}_2) = \frac{n_0 mu}{n} \int \frac{n_p + \frac{1}{2}}{p} e^{ip \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \frac{d^3 p}{(2\pi\hbar)^3}. \quad (27.5)</math>
+</div>
+<div data-bbox="64 328 926 392" data-label="Text">
+<p>This expression applies, of course, only to the contribution from small <math>p</math> (<math>\hbar/p</math> large compared with interatomic distances). The integrand in (27.5) immediately gives the particle momentum distribution</p>
+</div>
+<div data-bbox="344 399 926 439" data-label="Equation-Block">
+<math display="block">N(\mathbf{p}) = \frac{n_0 mu}{np} \left( n_p + \frac{1}{2} \right). \quad (27.6)</math>
+</div>
+<div data-bbox="65 450 366 469" data-label="Text">
+<p>When <math>T = 0</math>, this becomes</p>
+</div>
+<div data-bbox="388 475 926 495" data-label="Equation-Block">
+<math display="block">N(\mathbf{p}) = n_0 mu / 2np \quad (27.7)</math>
+</div>
+<div data-bbox="65 509 737 529" data-label="Text">
+<p>(J. Gavoret and P. Nozières 1964); when <math>T \neq 0</math> and <math>up \ll T</math>,</p>
+</div>
+<div data-bbox="385 538 926 559" data-label="Equation-Block">
+<math display="block">N(\mathbf{p}) = n_0 mT / np^2 \quad (27.8)</math>
+</div>
+<div data-bbox="67 569 531 589" data-label="Text">
+<p>(P. C. Hohenberg and P. C. Martin 1965).</p>
+</div>
+<div data-bbox="62 590 923 631" data-label="Text">
+<p>We can now determine the temperature dependence of the condensate density. By definition,</p>
+</div>
+<div data-bbox="320 628 926 653" data-label="Equation-Block">
+<math display="block">n_0(T) = n - \int N(\mathbf{p}) d^3 p / (2\pi\hbar)^3. \quad (27.9)</math>
+</div>
+<div data-bbox="61 663 923 790" data-label="Text">
+<p>If we substitute (27.6) here directly, the integral diverges because of the zero-point vibrations. This is related to the invalidity of (27.6) for large <math>p</math>, and means only that we cannot calculate in such a way the value of the condensate density at <math>T = 0</math>, which must here be regarded as a given quantity. To find the required temperature dependence, we must subtract from <math>n_0(T)</math> its value at <math>T = 0</math>; the integral is then convergent. The result is</p>
+</div>
+<div data-bbox="194 799 923 911" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{n_0(T) - n_0(0)}{n_0(0)} &amp;= - \frac{mu}{n} \int \frac{n_p}{p} \frac{d^3 p}{(2\pi\hbar)^3} \\ &amp;= - \frac{mT^2}{2\pi^2 n u \hbar^3} \int_0^\infty \frac{x dx}{e^x - 1} = - \frac{mT^2}{12n u \hbar^3}. \end{aligned} \quad (27.10)</math>
+</div>
+<div data-bbox="61 923 923 965" data-label="Text">
+<p>In the calculation we have neglected the temperature dependence of the total density of the liquid; this is legitimate, since the thermal expansion of the</p>
+</div>

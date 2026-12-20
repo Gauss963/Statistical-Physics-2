@@ -1,0 +1,69 @@
+<div data-bbox="79 19 131 38" data-label="Page-Header">
+<p>§ 60</p>
+</div>
+<div data-bbox="174 19 833 38" data-label="Page-Header">
+<p>Symmetry of Electron States in a Lattice in a Magnetic Field</p>
+</div>
+<div data-bbox="891 19 937 34" data-label="Page-Header">
+<p>247</p>
+</div>
+<div data-bbox="449 63 562 78" data-label="Section-Header">
+<p>PROBLEM</p>
+</div>
+<div data-bbox="81 88 937 121" data-label="Text">
+<p>Find the quasi-classical energy levels for a particle with the quadratic dispersion relation (59.1) in a magnetic field acting in any direction.</p>
+</div>
+<div data-bbox="81 133 935 167" data-label="Text">
+<p>SOLUTION. We reduce the tensor <math>m_{ik}</math> to diagonal form, and measure energy and momentum from an extremum point, say the minimum. Then</p>
+</div>
+<div data-bbox="360 174 935 207" data-label="Equation-Block">
+<math display="block">\epsilon(\mathbf{k}) = \frac{1}{2} \hbar^2 \left( \frac{k_1^2}{m_1} + \frac{k_2^2}{m_2} + \frac{k_3^2}{m_3} \right), \quad (1)</math>
+</div>
+<div data-bbox="81 217 935 250" data-label="Text">
+<p>where <math>m_1, m_2, m_3</math> are the principal values of the tensor <math>m_{ik}</math> (and are positive quantities). Let <math>\mathbf{n}</math> be a unit vector in the direction of the field <math>\mathbf{H}</math>; then</p>
+</div>
+<div data-bbox="362 259 935 275" data-label="Equation-Block">
+<math display="block">k_z = \mathbf{n} \cdot \mathbf{k} = n_1 k_1 + n_2 k_2 + n_3 k_3, \quad (2)</math>
+</div>
+<div data-bbox="81 284 935 333" data-label="Text">
+<p>where <math>n_1, n_2, n_3</math> are the direction cosines of the field relative to the principal axes of the tensor <math>m_{ik}</math>. We have to find the area <math>S</math> of the part of the plane (2) that lies within the ellipsoid (1); it may be written as the integral</p>
+</div>
+<div data-bbox="398 336 935 356" data-label="Equation-Block">
+<math display="block">S = \int \delta(\mathbf{n} \cdot \mathbf{k} - k_z) d^3k, \quad (3)</math>
+</div>
+<div data-bbox="81 366 935 400" data-label="Text">
+<p>taken over the volume of the ellipsoid (1).<sup>†</sup> By the change of variables <math>\hbar k_i = (2\epsilon m_i)^{1/2} q_i</math>, the integral is brought to the form</p>
+</div>
+<div data-bbox="296 406 712 427" data-label="Equation-Block">
+<math display="block">S = (2\epsilon)^{3/2} \hbar^{-3} (m_1 m_2 m_3)^{1/2} \int \delta(\mathbf{v} \cdot \mathbf{q} - k_z) d^3q,</math>
+</div>
+<div data-bbox="81 434 935 483" data-label="Text">
+<p>where the vector <math>\mathbf{v}</math> in <math>\mathbf{q}</math>-space has the components <math>v_i = (2\epsilon m_i)^{1/2} n_i / \hbar</math>, and the integration is taken over the volume of the sphere <math>\mathbf{q}^2 = 1</math>. The integration is easily carried out in cylindrical polar coordinates with the axis along <math>\mathbf{v}</math>, and gives</p>
+</div>
+<div data-bbox="339 491 668 509" data-label="Equation-Block">
+<math display="block">S(\epsilon, k_z) = (2\pi/\hbar^2) m_\perp (\epsilon - \hbar^2 k_z^2 / 2m_{\parallel}),</math>
+</div>
+<div data-bbox="81 519 139 533" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="377 536 935 573" data-label="Equation-Block">
+<math display="block">\begin{aligned} m_{\parallel} &amp;= m_1 n_1^2 + m_2 n_2^2 + m_3 n_3^2, \\ m_\perp &amp;= (m_1 m_2 m_3 / m_{\parallel})^{1/2}. \end{aligned} \quad (4)</math>
+</div>
+<div data-bbox="81 586 496 603" data-label="Text">
+<p>Substituting in (58.7), we find the energy levels</p>
+</div>
+<div data-bbox="342 610 935 645" data-label="Equation-Block">
+<math display="block">\epsilon_n(k_z) = \frac{|e| \hbar H}{m_\perp c} \left( n + \frac{1}{2} \right) + \frac{\hbar^2 k_z^2}{2m_{\parallel}}. \quad (5)</math>
+</div>
+<div data-bbox="81 678 764 696" data-label="Section-Header">
+<p>§ 60. Symmetry of electron states in a lattice in a magnetic field</p>
+</div>
+<div data-bbox="81 709 935 792" data-label="Text">
+<p>In this section we shall consider the exact general properties of translational symmetry of the wave functions of a Bloch electron in a magnetic field, which do not depend on any approximation (such as the condition for the field to be weak or the quasi-classicality condition).</p>
+</div>
+<div data-bbox="81 795 935 835" data-label="Text">
+<p>The application of a uniform magnetic field does not affect the physical translational symmetry of the system, which remains spatially periodic. A</p>
+</div>
+<div data-bbox="81 864 935 960" data-label="Footnote">
+<p><sup>†</sup> Let <math>f(x, y, z) = \text{constant}</math> be a family of surfaces occupying a certain volume. The distance <math>dl</math> between two of these surfaces, infinitely close to each other, is <math>dl = df / |\nabla f|</math>, and the volume between them is <math>dV = S(f)dl</math>, where <math>S(f)</math> is the area of the surface having a given value of <math>f</math>. Multiplying the equation <math>S(f)df = |\nabla f| dV</math> by the delta function <math>\delta(f)</math> and integrating over the volume and <math>df</math>, we find the area of the surface <math>f(x, y, z) = 0</math> as <math>S(0) = \int |\nabla f| \delta(f) d^3x</math>. In our case <math>|\nabla f| = 1</math>, and this gives equation (3).</p>
+</div>

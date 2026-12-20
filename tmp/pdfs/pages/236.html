@@ -1,0 +1,50 @@
+<div data-bbox="87 19 132 37" data-label="Page-Header">226</div>
+<div data-bbox="345 21 683 40" data-label="Page-Header">Electrons in the Crystal Lattice</div>
+<div data-bbox="87 55 949 116" data-label="Text">
+<p>the electrons <math>\psi(\mathbf{r}_1, \mathbf{r}_2)</math> reduces to the product of the wave functions of the individual electrons, and is multiplied by <math>e^{i\mathbf{k}_1 \cdot \mathbf{a}} e^{i\mathbf{k}_2 \cdot \mathbf{a}}</math> on translation. Since the two forms of the factor must be same, we find that</p>
+</div>
+<div data-bbox="421 127 949 146" data-label="Equation-Block">
+<math display="block">\mathbf{k} = \mathbf{k}_1 + \mathbf{k}_2 + \mathbf{b}. \quad (55.10)</math>
+</div>
+<div data-bbox="87 160 949 222" data-label="Text">
+<p>In particular, it follows from this that, in a collision of two electrons moving in a periodic field, the sum of their quasi-momenta is conserved to within a reciprocal lattice vector:</p>
+</div>
+<div data-bbox="393 229 949 250" data-label="Equation-Block">
+<math display="block">\mathbf{k}_1 + \mathbf{k}_2 = \mathbf{k}'_1 + \mathbf{k}'_2 + \mathbf{b}. \quad (55.11)</math>
+</div>
+<div data-bbox="87 263 949 368" data-label="Text">
+<p>A further analogy between the quasi-momentum and the actual momentum is shown by determining the mean velocity of the electron. The calculation requires a knowledge of the velocity operator <math>\hat{\mathbf{v}} = \hat{\mathbf{r}}</math> in the <math>\mathbf{k}</math> representation. The operators in this representation act on the coefficients <math>c_{sk}</math> in the expansion of an arbitrary wave function in terms of the eigenfunctions <math>\psi_{sk}</math>:</p>
+</div>
+<div data-bbox="402 376 949 409" data-label="Equation-Block">
+<math display="block">\psi = \sum_s \int c_{sk} \psi_{sk} d^3k. \quad (55.12)</math>
+</div>
+<div data-bbox="110 424 667 444" data-label="Text">
+<p>Let us first find the operator <math>\hat{\mathbf{r}}</math>. We have identically</p>
+</div>
+<div data-bbox="374 453 826 537" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{r}\psi &amp;= \sum_s \int c_{sk} \mathbf{r} \psi_{sk} d^3k \\ &amp;= \sum_s \int c_{sk} \left( -i \frac{\partial \psi_{sk}}{\partial \mathbf{k}} + i e^{i\mathbf{k} \cdot \mathbf{r}} \frac{\partial u_{sk}}{\partial \mathbf{k}} \right) d^3k. \end{aligned}</math>
+</div>
+<div data-bbox="84 551 947 613" data-label="Text">
+<p>In the first term we integrate by parts, and in the second we expand the function <math>\partial u_{sk} / \partial \mathbf{k}</math>, which is periodic (like <math>u_{sk}</math>), in terms of the mutually orthogonal functions <math>u_{sk}</math> with the same <math>\mathbf{k}</math>:</p>
+</div>
+<div data-bbox="329 622 947 656" data-label="Equation-Block">
+<math display="block">\partial u_{sk} / \partial \mathbf{k} = -i \sum_s \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle u_{s'\mathbf{k}}, \quad (55.13)</math>
+</div>
+<div data-bbox="84 670 708 691" data-label="Text">
+<p>where <math>\langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle</math> are constant coefficients. We then find</p>
+</div>
+<div data-bbox="217 700 800 799" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathbf{r}\psi &amp;= \sum_s \int i\psi_{sk} \frac{\partial c_{sk}}{\partial \mathbf{k}} d^3k + \sum_{s,s'} \int c_{sk} \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle \psi_{s'\mathbf{k}} d^3k \\ &amp;= \sum_s \int \left\{ i \frac{\partial c_{sk}}{\partial \mathbf{k}} + \sum_s \langle s'\mathbf{k} | \Omega | s\mathbf{k} \rangle c_{s'\mathbf{k}} \right\} \psi_{sk} d^3k. \end{aligned}</math>
+</div>
+<div data-bbox="84 811 650 833" data-label="Text">
+<p>From the definition of the operator <math>\hat{\mathbf{r}}</math>, we must have</p>
+</div>
+<div data-bbox="374 841 632 875" data-label="Equation-Block">
+<math display="block">\mathbf{r}\psi = \sum_s \int (\hat{\mathbf{r}} c_{sk}) \psi_{sk} d^3k.</math>
+</div>
+<div data-bbox="84 889 567 909" data-label="Text">
+<p>Comparison with the above expression gives</p>
+</div>
+<div data-bbox="424 919 947 956" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{r}} = i \frac{\partial}{\partial \mathbf{k}} + \hat{\Omega}, \quad (55.14)</math>
+</div>

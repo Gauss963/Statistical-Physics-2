@@ -1,0 +1,48 @@
+<div data-bbox="91 21 140 40" data-label="Page-Header">§ 31</div>
+<div data-bbox="334 21 710 41" data-label="Page-Header">Green's Functions in a Bose Liquid</div>
+<div data-bbox="901 21 947 38" data-label="Page-Header">123</div>
+<div data-bbox="88 55 947 160" data-label="Text">
+<p>Although the chemical potential <math>\mu = 0</math> for an ideal gas, we shall not assert this here, regarding <math>\mu</math> as a free parameter not specified beforehand; such a procedure is necessary with a view to the subsequent application of <math>G^{(0)}</math> in the diagram technique for an arbitrary liquid, where <math>\mu</math> acts as such a parameter. Accordingly, the operator <math>\Psi^{(0)}(t, \mathbf{r})</math> is written as</p>
+</div>
+<div data-bbox="225 170 945 212" data-label="Equation-Block">
+<math display="block">\Psi^{(0)}(t, \mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{p} \neq 0} \hat{a}_{\mathbf{p}} \exp \left[ i \left( \mathbf{p} \cdot \mathbf{r} - \frac{p^2}{2m} t + \mu t \right) \right], \quad (31.19)</math>
+</div>
+<div data-bbox="85 224 944 347" data-label="Text">
+<p>differing from (26.1) by the term <math>i\mu t</math> in the exponents. When this expression is substituted in the definition of <math>G^{(0)}</math>, in accordance with (31.2), we note that on averaging (i.e. taking the diagonal matrix element) we can obtain a non-zero result only from the products <math>\hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^+</math> and <math>\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}</math>. But, since in the ground state of the gas the occupation numbers of all particle states with <math>\mathbf{p} \neq 0</math> are zero, we have</p>
+</div>
+<div data-bbox="362 353 652 375" data-label="Equation-Block">
+<math display="block">\langle \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}} \rangle = 0, \quad \langle \hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^+ \rangle = 1.</math>
+</div>
+<div data-bbox="85 386 941 408" data-label="Text">
+<p>Now changing in the usual way from summation over <math>\mathbf{p}</math> to integration, we get</p>
+</div>
+<div data-bbox="102 416 939 483" data-label="Equation-Block">
+<math display="block">G^{(0)}(t, \mathbf{r}) = \left\{ -i \int \exp \left[ -i \frac{p^2}{2m} t + i\mu t + i\mathbf{p} \cdot \mathbf{r} \right] \frac{d^3p}{(2\pi)^3} \quad \text{for } t &gt; 0, \right\} \quad (31.20)</math>
+</div>
+<div data-bbox="84 495 780 517" data-label="Text">
+<p>Hence the Green's function in the momentum representation is</p>
+</div>
+<div data-bbox="233 529 770 590" data-label="Equation-Block">
+<math display="block">G^{(0)}(\omega, \mathbf{p}) = -i \int_0^\infty \exp \left( -i \frac{p^2}{2m} t + i\mu t + i\omega t \right) dt.</math>
+</div>
+<div data-bbox="81 603 644 626" data-label="Text">
+<p>The integration is effected by means of the formula</p>
+</div>
+<div data-bbox="389 639 934 699" data-label="Equation-Block">
+<math display="block">\int_0^\infty e^{i\omega t} dt = \frac{i}{\alpha + i0}, \quad (31.21)</math>
+</div>
+<div data-bbox="78 714 933 758" data-label="Text">
+<p>derived by including in the integrand a factor <math>e^{-\lambda t}</math> with <math>\lambda &gt; 0</math> and then taking the limit as <math>\lambda \rightarrow 0</math>. Finally we have</p>
+</div>
+<div data-bbox="300 769 931 811" data-label="Equation-Block">
+<math display="block">G^{(0)}(\omega, \mathbf{p}) = \left[ \omega - \frac{p^2}{2m} + \mu + i0 \right]^{-1}. \quad (31.22)</math>
+</div>
+<div data-bbox="77 821 931 886" data-label="Text">
+<p>For an ideal gas the function <math>F^{(0)}(X) = 0</math>, as is evident from the definition (31.13), in which both operators annihilate above-condensate particles. In the momentum representation also, therefore,</p>
+</div>
+<div data-bbox="421 895 931 917" data-label="Equation-Block">
+<math display="block">F^{(0)}(\omega, \mathbf{p}) = 0. \quad (31.23)</math>
+</div>
+<div data-bbox="75 923 931 965" data-label="Text">
+<p>This equation expresses the fact that particles appear above the condensate (at <math>T = 0</math>) only as a result of interaction.</p>
+</div>

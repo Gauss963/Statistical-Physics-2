@@ -1,0 +1,42 @@
+<div data-bbox="92 12 141 31" data-label="Page-Header">§ 51</div>
+<div data-bbox="253 12 774 31" data-label="Page-Header">Current and Magnetic Field in a Superconductor</div>
+<div data-bbox="900 10 946 27" data-label="Page-Header">211</div>
+<div data-bbox="92 45 948 87" data-label="Text">
+<p><math>= g\mathcal{E}^{(0)} \equiv \Delta</math> in the linearized equations, where <math>\Delta</math>, the gap in the energy spectrum of the gas in the absence of the field, is a real quantity.</p>
+</div>
+<div data-bbox="117 88 600 108" data-label="Text">
+<p>The linearized equations (51.9) then become</p>
+</div>
+<div data-bbox="253 110 946 263" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \left( i\zeta_s + \frac{\Delta}{2m} + \mu \right) \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') + \Delta \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') \\ = (ie/mc) \mathbf{A}(\mathbf{r}) \cdot \nabla \mathcal{Q}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'), \\ \left( -i\zeta_s + \frac{\Delta}{2m} + \mu \right) \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') - \Delta \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') \\ = -(ie/mc) \mathbf{A}(\mathbf{r}) \cdot \nabla \overline{\mathcal{F}}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'). \end{aligned} \right\} \quad (51.12)</math>
+</div>
+<div data-bbox="92 275 948 317" data-label="Text">
+<p>Since these equations are linear in <math>\mathbf{A}</math>, it is sufficient to solve them for one Fourier component of the field, i.e.</p>
+</div>
+<div data-bbox="352 326 946 347" data-label="Equation-Block">
+<math display="block">\mathbf{A}(\mathbf{r}) = \mathbf{A}(\mathbf{k}) e^{i\mathbf{k} \cdot \mathbf{r}}, \quad \mathbf{k} \cdot \mathbf{A}(\mathbf{k}) = 0. \quad (51.13)</math>
+</div>
+<div data-bbox="92 358 946 402" data-label="Text">
+<p>With this <math>\mathbf{A}(\mathbf{r})</math>, the dependence of <math>\mathcal{Q}^{(1)}</math> and <math>\overline{\mathcal{F}}^{(1)}</math> on <math>\mathbf{r} + \mathbf{r}'</math> can be separated immediately by putting</p>
+</div>
+<div data-bbox="286 410 946 457" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') &amp;= g(\zeta_s; \mathbf{r} - \mathbf{r}') e^{i\mathbf{k} \cdot (\mathbf{r} + \mathbf{r}')/2}, \\ \overline{\mathcal{F}}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}') &amp;= f(\zeta_s; \mathbf{r} - \mathbf{r}') e^{i\mathbf{k} \cdot (\mathbf{r} + \mathbf{r}')/2}. \end{aligned} \right\} \quad (51.14)</math>
+</div>
+<div data-bbox="92 474 678 494" data-label="Text">
+<p>For example, the first equation (51.12) then becomes</p>
+</div>
+<div data-bbox="228 504 810 573" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \left[ i\zeta_s + \frac{1}{2m} \left( \nabla + \frac{1}{2} i\mathbf{k} \right)^2 + \mu \right] g(\zeta_s; \mathbf{r} - \mathbf{r}') + \Delta f(\zeta_s; \mathbf{r} - \mathbf{r}') \\ = (ie/mc) \mathbf{A}(\mathbf{k}) e^{i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')/2} \nabla \mathcal{Q}^{(0)}(\zeta_s; \mathbf{r} - \mathbf{r}'), \end{aligned} \right\}</math>
+</div>
+<div data-bbox="92 586 946 650" data-label="Text">
+<p>and similarly for the second equation. We now make a Fourier transformation of the functions <math>g</math> and <math>f</math> with respect to <math>\mathbf{r} - \mathbf{r}'</math>. We finally arrive at the following pair of algebraic equations:</p>
+</div>
+<div data-bbox="253 655 946 849" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} \left[ i\zeta_s - \frac{1}{2m} \left( \mathbf{p} + \frac{1}{2} \mathbf{k} \right)^2 + \mu \right] g(\zeta_s, \mathbf{p}) + \Delta f(\zeta_s, \mathbf{p}) \\ = -(e/mc) \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \mathcal{Q}^{(0)} \left( \zeta_s, \mathbf{p} - \frac{1}{2} \mathbf{k} \right), \\ \left[ -i\zeta_s - \frac{1}{2m} \left( \mathbf{p} + \frac{1}{2} \mathbf{k} \right)^2 + \mu \right] f(\zeta_s, \mathbf{p}) - \Delta g(\zeta_s, \mathbf{p}) \\ = (e/mc) \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \overline{\mathcal{F}}^{(0)} \left( \zeta_s, \mathbf{p} - \frac{1}{2} \mathbf{k} \right). \end{aligned} \right\} \quad (51.15)</math>
+</div>
+<div data-bbox="89 857 942 901" data-label="Text">
+<p>After some simple calculations using (42.7) and (42.8) for <math>\mathcal{Q}^{(0)}</math> and <math>\overline{\mathcal{F}}^{(0)}</math>, the solution of these equations is found to be</p>
+</div>
+<div data-bbox="253 909 942 951" data-label="Equation-Block">
+<math display="block">g(\zeta_s, \mathbf{p}) = -\frac{e}{mc} \mathbf{p} \cdot \mathbf{A}(\mathbf{k}) \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \epsilon_+^2)(\zeta_s^2 + \epsilon_-^2)}, \quad (51.16)</math>
+</div>

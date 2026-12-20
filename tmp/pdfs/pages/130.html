@@ -1,0 +1,56 @@
+<div data-bbox="93 18 136 35" data-label="Page-Header">120</div>
+<div data-bbox="440 18 580 37" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="90 52 949 114" data-label="Text">
+<p>For the Green's function of a Bose system in the momentum representation we can derive an expansion similar to the one obtained in §8 for a Fermi system. Exactly analogous calculations lead first to the formula</p>
+</div>
+<div data-bbox="186 125 946 216" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) = (2\pi)^3 \sum_m \left\{ \frac{A_m \delta(\mathbf{p} - \mathbf{P}_m)}{\omega + E_0(N) - E_m(N+1) + \mu + i0} - \frac{B_m \delta(\mathbf{p} + \mathbf{P}_m)}{\omega - E_0(N) + E_m(N-1) + \mu - i0} \right\}, \quad (31.7)</math>
+</div>
+<div data-bbox="90 227 160 243" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="258 242 777 263" data-label="Equation-Block">
+<math display="block">A_m = |\langle 0 | \hat{\psi}'(0) | m \rangle|^2, \quad B_m = |\langle m | \hat{\psi}'(0) | 0 \rangle|^2,</math>
+</div>
+<div data-bbox="89 271 949 377" data-label="Text">
+<p><math>\hat{\psi}'(\mathbf{r})</math> being the Schrödinger above-condensate operator.<sup>†</sup> To bring this expansion to the final form, we note that the excitation energies <math>\epsilon_m(N)</math> in a Bose system are determined as the (always positive) differences between the energies of the excited states of the system and the energy of its ground state for a constant particle number <math>N</math>. Since <math>E_0(N) + \mu \approx E_0(N+1)</math>, we therefore find that</p>
+</div>
+<div data-bbox="154 387 870 407" data-label="Equation-Block">
+<math display="block">E_m(N+1) - E_0(N) - \mu \approx E_m(N+1) - E_0(N+1) = \epsilon_m(N+1) &gt; 0,</math>
+</div>
+<div data-bbox="154 411 874 432" data-label="Equation-Block">
+<math display="block">E_m(N-1) - E_0(N) + \mu \approx E_m(N-1) - E_0(N-1) = \epsilon_m(N-1) &gt; 0. \quad |</math>
+</div>
+<div data-bbox="89 441 949 525" data-label="Text">
+<p>But the addition or removal of one particle changes the properties of the system only in the terms of relative order <math>\sim 1/N</math>; for a macroscopic system these terms are negligible, and so the excitation energies <math>\epsilon_m(N \pm 1)</math> are to be regarded as coinciding with each other and with <math>\epsilon_m(N)</math>. Thus we have finally</p>
+</div>
+<div data-bbox="210 534 946 578" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) = (2\pi)^3 \sum_m \left\{ \frac{A_m \delta_m(\mathbf{p} - \mathbf{P}_m)}{\omega - \epsilon_m + i0} - \frac{B_m \delta_m(\mathbf{p} + \mathbf{P}_m)}{\omega + \epsilon_m - i0} \right\}. \quad (31.8)</math>
+</div>
+<div data-bbox="89 590 949 631" data-label="Text">
+<p>By the same method as in deriving (8.14), we easily find from this that for Bose systems the imaginary part of the Green's function is always negative:</p>
+</div>
+<div data-bbox="422 641 946 661" data-label="Equation-Block">
+<math display="block">\text{im } G(\omega, \mathbf{p}) &lt; 0. \quad (31.9)</math>
+</div>
+<div data-bbox="89 671 946 712" data-label="Text">
+<p>The asymptotic form of the Green's function for <math>\omega \rightarrow \infty</math> remains the same as for Fermi systems:</p>
+</div>
+<div data-bbox="329 719 946 739" data-label="Equation-Block">
+<math display="block">G(\omega, \mathbf{p}) \rightarrow 1/\omega \quad \text{as} \quad |\omega| \rightarrow \infty; \quad (31.10)</math>
+</div>
+<div data-bbox="89 749 766 769" data-label="Text">
+<p>cf. (8.15). In deriving this, we must use the commutation rule</p>
+</div>
+<div data-bbox="246 775 777 798" data-label="Equation-Block">
+<math display="block">\hat{\Psi}(t, \mathbf{r}_1) \hat{\Psi}^+(t, \mathbf{r}_2) - \hat{\Psi}^+(t, \mathbf{r}_2) \hat{\Psi}(t, \mathbf{r}_1) = \delta(\mathbf{r}_1 - \mathbf{r}_2),</math>
+</div>
+<div data-bbox="89 806 946 849" data-label="Text">
+<p>in which the commutator of the operators <math>\hat{\Psi}</math> and <math>\hat{\Psi}^+</math> now replaces the anti-commutator.<sup>‡</sup></p>
+</div>
+<div data-bbox="89 861 946 912" data-label="Footnote">
+<p><sup>†</sup> Formula (31.7) corresponds to (8.7). The factor <math>\frac{1}{2}</math> is absent here, because the particles are spinless. It should be noted that the sign of the second term in (31.7) is the opposite of that in (8.7).</p>
+</div>
+<div data-bbox="89 910 946 960" data-label="Footnote">
+<p><sup>‡</sup> The fact that the condensate part of the <math>\psi</math> operators is separated in the definition of <math>G</math> is here unimportant: the constant term <math>-in_0</math> in (31.3) corresponds in the momentum representation to the delta function <math>\delta(\omega)</math>, which does not affect (31.10).</p>
+</div>

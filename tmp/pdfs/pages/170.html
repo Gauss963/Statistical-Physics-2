@@ -1,0 +1,60 @@
+<div data-bbox="96 20 140 38" data-label="Page-Header">160</div>
+<div data-bbox="420 20 614 39" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="401 52 954 73" data-label="Equation-Block">
+<math display="block">T_c = \gamma \Delta_0 / \pi = 0.57 \Delta_0 \quad (40.4)</math>
+</div>
+<div data-bbox="93 85 953 127" data-label="Text">
+<p>which is small in comparison with the degeneracy temperature <math>T_0 \sim \mu</math>. Then, in the first order in <math>T_c - T</math>, we obtain</p>
+</div>
+<div data-bbox="232 136 953 178" data-label="Equation-Block">
+<math display="block">\Delta = T_c \left[ \frac{8\pi^2}{7\zeta(3)} \left(1 - \frac{T}{T_c}\right) \right]^{1/2} = 3.06 T_c \sqrt{\left(1 - \frac{T}{T_c}\right)}. \quad (40.5)</math>
+</div>
+<div data-bbox="93 189 953 231" data-label="Text">
+<p>It remains to calculate the thermodynamic quantities for the gas. Let us first consider the region of low temperatures.</p>
+</div>
+<div data-bbox="119 231 953 253" data-label="Text">
+<p>To find the specific heat in this region, it is simplest to start from the formula</p>
+</div>
+<div data-bbox="327 267 714 299" data-label="Equation-Block">
+<math display="block">\delta E = \sum_{\mathbf{p}} \varepsilon(\delta n_{\mathbf{p}+} + \delta n_{\mathbf{p}-}) = 2 \sum_{\mathbf{p}} \varepsilon \delta n_{\mathbf{p}}</math>
+</div>
+<div data-bbox="93 312 951 377" data-label="Text">
+<p>for the change in the total energy when the quasi-particle occupation numbers vary. Dividing by <math>\delta T</math> and changing from summation to integration, we obtain the specific heat</p>
+</div>
+<div data-bbox="369 378 658 438" data-label="Equation-Block">
+<math display="block">C = V \frac{mp_F}{\pi^2 \hbar^3} \int_{-\infty}^{\infty} \varepsilon \frac{\partial n}{\partial T} d\eta.</math>
+</div>
+<div data-bbox="91 452 950 496" data-label="Text">
+<p>When <math>T \ll \Delta</math>, the quasi-particle distribution function <math>n \approx e^{-\varepsilon/T}</math>, and the quasi-particle energy <math>\varepsilon \approx \Delta_0 + \eta^2/2\Delta_0</math>; a simple integration gives</p>
+</div>
+<div data-bbox="369 505 950 543" data-label="Equation-Block">
+<math display="block">C = V \frac{\sqrt{2mp_F \Delta_0^{5/2}}}{\pi^{3/2} \hbar^3 T^{3/2}} e^{-\Delta_0/T}. \quad (40.6)</math>
+</div>
+<hr/>
+<div data-bbox="89 596 330 613" data-label="Text">
+<p>integrated by parts, giving</p>
+</div>
+<div data-bbox="330 614 700 665" data-label="Equation-Block">
+<math display="block">2I_1 = -\log \frac{1}{2} u + \frac{1}{2} \int_0^{\infty} \frac{\log x}{\cosh^2 \frac{1}{2} x} dx.</math>
+</div>
+<div data-bbox="89 674 943 707" data-label="Text">
+<p>The integral is equal to <math>2 \log(\pi/2\gamma)</math>, where <math>\log \gamma = C = 0.577</math> is Euler's constant; thus <math>2I_1 = \log(\pi/\gamma u)</math>.</p>
+</div>
+<div data-bbox="117 707 869 725" data-label="Text">
+<p>The integral <math>I_2</math> is zero when <math>u = 0</math>. The first term of its expansion in powers of <math>u^2</math> is</p>
+</div>
+<div data-bbox="341 740 688 790" data-label="Equation-Block">
+<math display="block">I_2 = -\frac{1}{4} u^2 \int_0^{\infty} \frac{dx}{x} \left( \frac{1}{x} \tanh \frac{1}{2} x \right).</math>
+</div>
+<div data-bbox="89 796 334 814" data-label="Text">
+<p>Substituting the expansion</p>
+</div>
+<div data-bbox="332 820 694 853" data-label="Equation-Block">
+<math display="block">\tanh \frac{1}{2} x = 4x \sum_{n=0}^{\infty} [\pi^2(2n+1)^2 + x^2]^{-1},</math>
+</div>
+<div data-bbox="89 865 547 884" data-label="Text">
+<p>derived as in the second footnote to §42, we obtain</p>
+</div>
+<div data-bbox="193 898 851 947" data-label="Equation-Block">
+<math display="block">2I_2 = 4u^2 \sum_{n=0}^{\infty} \int_0^{\infty} \frac{dx}{[(2n+1)^2 \pi^2 + x^2]^2} = \frac{u^2}{\pi^2} \sum_{n=0}^{\infty} (2n+1)^{-3} = u^2 \frac{7\zeta(3)}{8\pi^2}.</math>
+</div>

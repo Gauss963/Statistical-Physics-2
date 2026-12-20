@@ -1,0 +1,59 @@
+<div data-bbox="94 19 139 37" data-label="Page-Header">150</div>
+<div data-bbox="283 19 760 38" data-label="Page-Header"><i>Green's Functions at Non-zero Temperatures</i></div>
+<div data-bbox="93 53 949 96" data-label="Text">
+<p>We substitute this expression in the definition (37.3) of the Green's function; taking the particular case <math>\tau_1 &gt; \tau_2</math>, we find</p>
+</div>
+<div data-bbox="131 103 906 129" data-label="Equation-Block">
+<math display="block">\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\text{tr} \{ \hat{w} \hat{\sigma}^{-1}(\tau_1, 0) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, 0) \hat{\sigma}^{-1}(\tau_2, 0) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \};</math>
+</div>
+<div data-bbox="93 144 949 165" data-label="Text">
+<p>the arguments <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math> are omitted, for brevity. Noting that, when <math>\tau_1 &gt; \tau_2 &gt; \tau_3</math>,</p>
+</div>
+<div data-bbox="349 178 683 227" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{\sigma}(\tau_1, \tau_3) &amp;= \hat{\sigma}(\tau_1, \tau_2) \hat{\sigma}(\tau_2, \tau_3), \\ \hat{\sigma}(\tau_2, \tau_1) &amp;\hat{\sigma}^{-1}(\tau_3, \tau_1) = \hat{\sigma}(\tau_2, \tau_3), \end{aligned}</math>
+</div>
+<div data-bbox="93 242 203 259" data-label="Text">
+<p>we obtain</p>
+</div>
+<div data-bbox="93 263 947 306" data-label="Equation-Block">
+<math display="block">\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\text{tr} \left\{ \hat{w} \hat{\sigma}^{-1} \left( \frac{1}{T}, 0 \right) \left[ \hat{\sigma} \left( \frac{1}{T}, \tau_1 \right) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, \tau_2) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \right] \right\}.</math>
+</div>
+<div data-bbox="93 322 949 364" data-label="Text">
+<p>The factors in the square brackets are already in order of increasing <math>\tau</math> from right to left. We can therefore write</p>
+</div>
+<div data-bbox="261 377 947 403" data-label="Equation-Block">
+<math display="block">\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\text{tr} \{ \hat{w} \hat{\sigma}^{-1} [T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}] \}, \quad (38.5)</math>
+</div>
+<div data-bbox="93 416 161 434" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="433 437 590 457" data-label="Equation-Block">
+<math display="block">\hat{\sigma} \equiv \hat{\sigma}(1/T, 0).</math>
+</div>
+<div data-bbox="93 475 949 514" data-label="Text">
+<p>It is easily verified that in this form the expression remains valid for <math>\tau_1 &lt; \tau_2</math> also.</p>
+</div>
+<div data-bbox="93 516 949 599" data-label="Text">
+<p>In contrast to (12.12), equation (38.5) contains an extra (Gibbs) factor, and the averaging is over states of a system of interacting particles. We shall show that these two differences cancel out, and a complete analogy with (12.14) exists. To do so, we use the formula</p>
+</div>
+<div data-bbox="386 609 947 633" data-label="Equation-Block">
+<math display="block">e^{-\tau \hat{H}'} = e^{-\tau \hat{H}'_0} \hat{\sigma}(\tau, 0), \quad (38.6)</math>
+</div>
+<div data-bbox="93 649 949 712" data-label="Text">
+<p>which is obtained by substituting (38.1) in (38.4) and then comparing the resulting expression with the definition of <math>\hat{\Psi}^M</math> (37.1). By means of (38.6) we can substitute in (38.5)</p>
+</div>
+<div data-bbox="347 719 660 742" data-label="Equation-Block">
+<math display="block">e^{-\tau \hat{H}'/T} \hat{\sigma}^{-1}(1/T, 0) = e^{-\hat{H}'_0/T}.</math>
+</div>
+<div data-bbox="93 758 949 801" data-label="Text">
+<p>The factor <math>e^{\Omega/T}</math> is taken outside the trace, moved from the numerator to the denominator, and put in the form</p>
+</div>
+<div data-bbox="296 810 721 834" data-label="Equation-Block">
+<math display="block">e^{-\Omega/T} = \text{tr} e^{-\hat{H}'/T} = \text{tr} e^{-\hat{H}'_0/T} \hat{\sigma}(1/T, 0).</math>
+</div>
+<div data-bbox="93 850 949 912" data-label="Text">
+<p>Lastly, multiplying the numerator and denominator by <math>\exp(\Omega_0/T)</math>, where <math>\Omega_0</math> is the thermodynamic potential of an ideal gas for the same values of <math>\mu, T</math> and <math>V</math>, we find</p>
+</div>
+<div data-bbox="273 918 947 959" data-label="Equation-Block">
+<math display="block">\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = - \frac{1}{\langle \hat{\sigma} \rangle_0} \langle T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma} \rangle_0, \quad (38.7)</math>
+</div>

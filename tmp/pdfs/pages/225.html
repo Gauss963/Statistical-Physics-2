@@ -1,0 +1,45 @@
+<div data-bbox="84 21 134 40" data-label="Page-Header">§ 52</div>
+<div data-bbox="225 21 791 42" data-label="Page-Header">Penetration of Magnetic Field Into a Superconductor</div>
+<div data-bbox="894 21 940 40" data-label="Page-Header">215</div>
+<div data-bbox="83 56 940 243" data-label="Text">
+<p>The boundary conditions on this equation depend, however, on the physical properties of the metal surface as regards electrons incident on it. The simplest case is that of mirror reflection of electrons from the surface. It is evident that, with this law of reflection, the problem of a half-space is equivalent to that of an infinite medium in which the field <math>A(x)</math> is distributed symmetrically on either side of the plane <math>x = 0</math>: <math>A(x) = A(-x)</math>. The derivative <math>A'(x)</math>, an odd function of <math>x</math>, is discontinuous at <math>x = 0</math>, changing sign as <math>x</math> passes through zero. Thus the condition <math>B = A' = \frac{1}{2}</math> on the surface of the half-space corresponds in the infinite-medium problem to the condition</p>
+</div>
+<div data-bbox="373 253 935 273" data-label="Equation-Block">
+<math display="block">A'(+0) - A'(-0) = 2\frac{1}{2}. \quad (52.2)</math>
+</div>
+<div data-bbox="83 281 933 323" data-label="Text">
+<p>We multiply (52.1) by <math>e^{-ikx}</math> and integrate with respect to <math>x</math> from <math>-\infty</math> to <math>\infty</math>. On the left-hand side, we write</p>
+</div>
+<div data-bbox="122 330 898 375" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} A'' e^{-ikx} dx = \int_{-\infty}^0 (A' e^{-ikx})' dx + \int_0^{\infty} (A' e^{-ikx})' dx + ik \int_{-\infty}^{\infty} A' e^{-ikx} dx.</math>
+</div>
+<div data-bbox="81 388 933 430" data-label="Text">
+<p>The first two integrals together give <math>-2\frac{1}{2}</math>, and in the third integral we can simply integrate by parts, since <math>A(x)</math> itself is continuous at <math>x = 0</math>. The result is</p>
+</div>
+<div data-bbox="374 439 634 460" data-label="Equation-Block">
+<math display="block">2\frac{1}{2} + k^2 A(k) = 4\pi j(k)/c,</math>
+</div>
+<div data-bbox="80 473 933 555" data-label="Text">
+<p>where <math>A(k)</math> and <math>j(k)</math> are the Fourier components of the functions <math>A(x)</math> and <math>j(x)</math> defined through all space. They are related by <math>j(k) = -Q(k) A(k)</math>, where <math>Q(k)</math> is given by the formulae derived in §51. Thus we have for the Fourier components of the field</p>
+</div>
+<div data-bbox="368 557 933 596" data-label="Equation-Block">
+<math display="block">A(k) = -\frac{2\frac{1}{2}}{k^2 + 4\pi Q(k)/c}. \quad (52.3)</math>
+</div>
+<div data-bbox="105 608 518 630" data-label="Text">
+<p>The penetration depth <math>\delta</math> is defined as<sup>†</sup></p>
+</div>
+<div data-bbox="311 644 933 704" data-label="Equation-Block">
+<math display="block">\delta = \frac{1}{\frac{1}{2}} \int_{-\infty}^{\infty} B(x) dx = -\frac{A(x=0)}{\frac{1}{2}}. \quad (52.4)</math>
+</div>
+<div data-bbox="78 717 930 758" data-label="Text">
+<p>Expressing <math>A(x=0)</math> in terms of the Fourier components <math>A(k)</math> and substituting the latter from (52.3), we have</p>
+</div>
+<div data-bbox="232 771 930 832" data-label="Equation-Block">
+<math display="block">\delta = -\frac{1}{\frac{1}{2}} \int_{-\infty}^{\infty} A(k) \frac{dk}{2\pi} = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{dk}{k^2 + 4\pi Q(|k|)/c}. \quad (52.5)</math>
+</div>
+<div data-bbox="78 844 930 929" data-label="Text">
+<p>The important range of values of <math>k</math> in this integral is that for which <math>k^2 \sim 4\pi Q/c</math>. In the London case (when <math>\delta_L \gg \frac{1}{2}</math>), these values are small in the sense that <math>k\frac{1}{2} \ll 1</math>. Here <math>Q(k)</math> is given by the expression (51.8), which is independent of <math>k</math>, and the integration in (52.5) leads, of course, to the value <math>\delta = \delta_L</math>.</p>
+</div>
+<div data-bbox="103 944 757 963" data-label="Footnote">
+<p><sup>†</sup> When the field decays exponentially, this definition agrees with (44.13).</p>
+</div>

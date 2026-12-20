@@ -1,0 +1,51 @@
+<div data-bbox="62 20 113 40" data-label="Page-Header">§ 38</div>
+<div data-bbox="169 20 804 40" data-label="Page-Header">The Diagram Technique for Temperature Green's Functions</div>
+<div data-bbox="871 20 917 36" data-label="Page-Header">149</div>
+<div data-bbox="62 54 917 179" data-label="Text">
+<p>to determine the energy spectrum of the system), we must construct an analytic function equal to <math>Q(\zeta, \mathbf{p})</math> at the points <math>\omega = i\zeta</math>, and having no singularity in the upper half-plane of <math>\omega</math>. This procedure is unique if we add the requirement that <math>G^R(\omega, \mathbf{p}) \rightarrow 0</math> as <math>|\omega| \rightarrow \infty</math>; see (36.11). Nevertheless, in specific cases such an analytical continuation may involve some difficulties. It is, however, unnecessary in calculating the thermodynamic quantities.</p>
+</div>
+<div data-bbox="62 180 916 221" data-label="Text">
+<p>For example, to calculate the potential <math>\Omega</math>, we can start from the expression for the density matrix averaged over the Gibbs distribution,</p>
+</div>
+<div data-bbox="283 229 916 250" data-label="Equation-Block">
+<math display="block">N_{\varrho\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = \pm Q_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_1 + 0, \mathbf{r}_2), \quad (37.14)</math>
+</div>
+<div data-bbox="62 264 916 306" data-label="Text">
+<p>which is evident from the definition (37.2); cf. (7.17). Putting <math>\mathbf{r}_2 = \mathbf{r}_1</math> and summing over <math>\alpha = \beta</math>, we find as the density of the system</p>
+</div>
+<div data-bbox="229 315 914 360" data-label="Equation-Block">
+<math display="block">\frac{N}{V} = \pm T_\tau \sum_{s=-\infty}^{\infty} \left[ \int Q(\zeta, \mathbf{p}) e^{-i\kappa_\tau s} \frac{d^3p}{(2\pi)^3} \right]_{\tau \rightarrow -\infty}. \quad (37.15)</math>
+</div>
+<div data-bbox="62 369 916 412" data-label="Text">
+<p>This expression determines <math>N</math> as a function of <math>\mu</math>, <math>T</math> and <math>V</math>, and <math>\Omega(\mu, T, V)</math> is then calculated by integrating the equation <math>N = -\partial\Omega/\partial\mu</math>.</p>
+</div>
+<div data-bbox="62 444 738 464" data-label="Section-Header">
+<h3>§ 38. The diagram technique for temperature Green's functions</h3>
+</div>
+<div data-bbox="62 476 916 581" data-label="Text">
+<p>The diagram technique for calculating the temperature Green's function <math>Q</math> is established in a similar way to that in §§12 and 13 for the time function <math>G</math>. The fact that the definition of the Matsubara <math>\psi</math> operators (37.1) differs from that of the Heisenberg operators only in the formal replacement of <math>it</math> by <math>\tau</math> enables us to make considerable use of direct analogy.</p>
+</div>
+<div data-bbox="62 582 916 645" data-label="Text">
+<p>First of all, let us define the Matsubara operators in the interaction representation; they differ from (37.1) in that the exact Hamiltonian <math>\hat{H}'</math> is replaced by the free-particle Hamiltonian <math>\hat{H}'_0</math>:</p>
+</div>
+<div data-bbox="268 652 914 675" data-label="Equation-Block">
+<math display="block">\hat{\Psi}_{0\alpha}^M(\tau, \mathbf{r}) = \exp(\tau \hat{H}'_0) \hat{\Psi}_\alpha(\mathbf{r}) \exp(-\tau \hat{H}'_0). \quad (38.1)</math>
+</div>
+<div data-bbox="62 683 914 726" data-label="Text">
+<p>The relation between the operators <math>\hat{\Psi}_{0\alpha}^M</math> and <math>\hat{\Psi}_\alpha^M</math> is given by the Matsubara <math>S</math>-matrix, constructed similarly to (12.8):</p>
+</div>
+<div data-bbox="290 733 914 778" data-label="Equation-Block">
+<math display="block">\hat{\sigma}(\tau_2, \tau_1) = T_\tau \exp \left\{ - \int_{\tau_1}^{\tau_2} \mathcal{V}_0(\tau) d\tau \right\}, \quad (38.2)</math>
+</div>
+<div data-bbox="62 782 132 800" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="310 803 914 825" data-label="Equation-Block">
+<math display="block">\mathcal{V}_0(\tau) = \exp(\tau \hat{H}'_0) \mathcal{V} \exp(-\tau \hat{H}'_0) \quad (38.3)</math>
+</div>
+<div data-bbox="62 837 916 941" data-label="Text">
+<p>is the interaction operator in that representation. But, whereas in §12 the relation between <math>\hat{\Psi}</math> and <math>\hat{\Psi}_0</math> was established with the initial condition that the interaction was "switched on" at <math>t = -\infty</math>, the "initial" condition must now be that <math>\hat{\Psi}^M</math> and <math>\hat{\Psi}_0^M</math> are the same at <math>\tau = 0</math>. Accordingly, we have instead of (12.11)</p>
+</div>
+<div data-bbox="303 942 914 965" data-label="Equation-Block">
+<math display="block">\hat{\Psi}_\alpha^M(\tau) = \hat{\sigma}^{-1}(\tau, 0) \hat{\Psi}_{0\alpha}^M(\tau) \hat{\sigma}(\tau, 0). \quad (38.4)</math>
+</div>

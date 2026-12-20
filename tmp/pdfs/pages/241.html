@@ -1,0 +1,60 @@
+<div data-bbox="61 20 112 40" data-label="Page-Header">§ 55</div>
+<div data-bbox="326 20 661 39" data-label="Page-Header">An Electron in a Periodic Field</div>
+<div data-bbox="871 20 917 37" data-label="Page-Header">231</div>
+<div data-bbox="63 54 920 101" data-label="Text">
+<p>limits of this well on either side; it may be either an odd or an even function of <math>x</math>. The correct wave function in the zero-order approximation for the motion of a particle in a periodic field is the sum</p>
+</div>
+<div data-bbox="331 103 919 137" data-label="Equation-Block">
+<math display="block">\psi_k(x) = C \sum_{n=-\infty}^{\infty} e^{ikan} \psi_0(x-an), \quad (1)</math>
+</div>
+<div data-bbox="63 149 919 183" data-label="Text">
+<p>where <math>C</math> is a normalization constant; the displacement <math>x \rightarrow x+a</math> multiplies this function by <math>e^{ika}</math>, as it should.</p>
+</div>
+<div data-bbox="90 183 344 199" data-label="Text">
+<p>Schrödinger's equations are</p>
+</div>
+<div data-bbox="342 207 647 246" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_k'' + (2m/\hbar^2)[\varepsilon(k) - U(x)] \psi_k &amp;= 0, \\ \psi_0'' + (2m/\hbar^2)[\varepsilon_0 - U(x)] \psi_0 &amp;= 0; \end{aligned}</math>
+</div>
+<div data-bbox="63 257 920 307" data-label="Text">
+<p>we multiply the former by <math>\psi_0</math>, the latter by <math>\psi_k</math>, subtract corresponding terms, and integrate with respect to <math>x</math> from <math>-\frac{1}{2}a</math> to <math>\frac{1}{2}a</math> (Fig. 13). Since the products <math>\psi_0(x)\psi_0(x-an)</math> with <math>n \neq 0</math> are everywhere negligible, we have</p>
+</div>
+<div data-bbox="369 311 597 355" data-label="Equation-Block">
+<math display="block">\int_{-a/2}^{a/2} \psi_k(x) \psi_0(x) dx \approx C.</math>
+</div>
+<div data-bbox="63 362 180 378" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="341 377 712 399" data-label="Equation-Block">
+<math display="block">\varepsilon(k) - \varepsilon(0) = (\hbar^2/2mC) [\psi_0'\psi_k - \psi_0\psi_k']_{-a/2}^{a/2}.</math>
+</div>
+<div data-bbox="65 410 916 447" data-label="Text">
+<p>At <math>x = \frac{1}{2}a</math>, only the terms with <math>n = 0</math> and 1 need be retained in the sum (1); <math>\psi_0(-\frac{1}{2}a) = \pm\psi_0(\frac{1}{2}a)</math>, according as the function <math>\psi_0(x)</math> is even or odd:</p>
+</div>
+<div data-bbox="357 457 623 500" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_k(\frac{1}{2}a) &amp;= C\psi_0(\frac{1}{2}a) (1 \pm e^{ika}), \\ \psi_k'(\frac{1}{2}a) &amp;= C\psi_0'(\frac{1}{2}a) (1 \mp e^{ika}); \end{aligned}</math>
+</div>
+<div data-bbox="65 510 920 530" data-label="Text">
+<p>similarly, when <math>x = -\frac{1}{2}a</math>, only the terms with <math>n = 0</math> and <math>-1</math> need be retained. The result is</p>
+</div>
+<div data-bbox="293 539 690 559" data-label="Equation-Block">
+<math display="block">\varepsilon(k) - \varepsilon_0 = \pm(2\hbar^2/m) \psi_0(\frac{1}{2}a) \psi_0'(\frac{1}{2}a) \cos ka.</math>
+</div>
+<div data-bbox="67 571 286 587" data-label="Text">
+<p>Here we must substitute</p>
+</div>
+<div data-bbox="251 593 720 685" data-label="Equation-Block">
+<math display="block">\begin{aligned} \psi_0(\frac{1}{2}a) &amp;= \left[ \frac{m\omega}{2\pi p(\frac{1}{2}a)} \right]^{1/2} \exp \left[ -\frac{1}{\hbar} \int_{x_0}^{a/2} |p(x)| dx \right], \\ \psi_0'(\frac{1}{2}a) &amp;= \frac{p(\frac{1}{2}a)}{\hbar} \psi_0(\frac{1}{2}a), \end{aligned}</math>
+</div>
+<div data-bbox="65 699 920 734" data-label="Text">
+<p>where <math>\omega</math> is the classical frequency of oscillations of the particle in the well, and <math>x_0</math> is the turning point, corresponding to the energy <math>\varepsilon_0</math>. The final result is</p>
+</div>
+<div data-bbox="338 741 639 760" data-label="Equation-Block">
+<math display="block">\varepsilon(k) - \varepsilon_0 = \pm(\hbar\omega/\pi) \sqrt{D} \cos ka,</math>
+</div>
+<div data-bbox="337 771 636 826" data-label="Equation-Block">
+<math display="block">D = \exp \left[ -\frac{4}{\hbar} \int_{x_0}^{a/2} |p(x)| dx \right].</math>
+</div>
+<div data-bbox="65 838 920 887" data-label="Text">
+<p>Thus each energy level <math>\varepsilon_0</math> for the motion of a particle in an isolated well is broadened into a band with small width <math>2\hbar\omega\sqrt{D}/\pi</math>, dependent on the transmission coefficient of the potential barrier between the two wells.</p>
+</div>

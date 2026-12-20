@@ -1,0 +1,54 @@
+<div data-bbox="62 17 114 36" data-label="Page-Header">§ 37</div>
+<div data-bbox="319 19 654 39" data-label="Page-Header">Temperature Green's Functions</div>
+<div data-bbox="872 19 919 36" data-label="Page-Header">147</div>
+<div data-bbox="62 52 919 156" data-label="Text">
+<p>where <math>T_\tau</math> is the "<math>\tau</math>-chronological operator", which places the operators from right to left in order of increasing <math>\tau</math> (with change of sign when operators are interchanged for Fermi systems); the brackets <math>\langle \dots \rangle</math> denote averaging over the Gibbs distribution. This averaging may be written explicitly if the definition (37.2) is expressed as</p>
+</div>
+<div data-bbox="128 165 919 205" data-label="Equation-Block">
+<math display="block">Q_{\alpha\beta} = -\text{tr} \{ \hat{w} T_\tau \Psi_\alpha^M(\tau_1, \mathbf{r}_1) \hat{\Psi}_\beta^M(\tau_2, \mathbf{r}_2) \}, \quad \hat{w} = \exp \left( \frac{\Omega - \hat{H}'}{T} \right), \quad (37.3)</math>
+</div>
+<div data-bbox="62 221 917 283" data-label="Text">
+<p>where <math>\text{tr}</math> denotes the sum of all the diagonal matrix elements. This is called a <i>temperature Green's function</i>, in contrast to the "ordinary" function <math>G</math>, called in this connection a <i>time Green's function</i>.</p>
+</div>
+<div data-bbox="62 284 917 367" data-label="Text">
+<p>Like <math>G_{\alpha\beta}</math>, <math>Q_{\alpha\beta}</math> for a non-ferromagnetic system in the absence of an external magnetic field reduces to a scalar: <math>Q_{\alpha\beta} = Q_{\alpha\beta}</math>. For a spatially homogeneous system, its dependence on <math>\mathbf{r}_1</math> and <math>\mathbf{r}_2</math> again reduces to a dependence on the difference <math>\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2</math>.</p>
+</div>
+<div data-bbox="62 368 917 410" data-label="Text">
+<p>It is also easily seen that, by its definition (37.3), <math>Q</math> depends only on the difference <math>\tau = \tau_1 - \tau_2</math>. For example, let <math>\tau_1 &lt; \tau_2</math>; then<sup>†</sup></p>
+</div>
+<div data-bbox="150 428 820 467" data-label="Equation-Block">
+<math display="block">Q = \pm \frac{1}{(2)} e^{Q/T} \text{tr} \{ e^{-\hat{H}'/T} e^{\tau_2 \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_2) e^{-(\tau_2 + \tau_1) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) e^{-\tau_1 \hat{H}'} \},</math>
+</div>
+<div data-bbox="62 486 619 506" data-label="Text">
+<p>or, with a cyclic interchange of factors in the trace,</p>
+</div>
+<div data-bbox="161 517 909 556" data-label="Equation-Block">
+<math display="block">Q = \pm \frac{1}{(2)} e^{Q/T} \text{tr} \{ e^{-(1/T + \tau) \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) e^{\tau \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau &lt; 0, \quad (37.4)</math>
+</div>
+<div data-bbox="62 571 581 590" data-label="Text">
+<p>which makes evident the truth of the statement.</p>
+</div>
+<div data-bbox="87 593 736 612" data-label="Text">
+<p>The variable <math>\tau</math> in practice takes values only in a finite range</p>
+</div>
+<div data-bbox="389 626 912 646" data-label="Equation-Block">
+<math display="block">-1/T \leq \tau \leq 1/T. \quad (37.5)</math>
+</div>
+<div data-bbox="62 663 913 705" data-label="Text">
+<p>The values of <math>Q(\tau)</math> for <math>\tau &lt; 0</math> and <math>\tau &gt; 0</math> are related in a simple manner. When <math>\tau = \tau_1 - \tau_2 &gt; 0</math>, we find, similarly to the derivation of (37.4),</p>
+</div>
+<div data-bbox="108 719 780 809" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q &amp;= -\frac{1}{(2)} e^{Q/T} \text{tr} \{ e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) \} \\ &amp;= -\frac{1}{(2)} e^{Q/T} \text{tr} \{ e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau &gt; 0, \end{aligned}</math>
+</div>
+<div data-bbox="62 823 423 844" data-label="Text">
+<p>and comparison with (37.4) gives</p>
+</div>
+<div data-bbox="308 856 914 878" data-label="Equation-Block">
+<math display="block">Q(\tau) = \mp Q(\tau + 1/T), \quad \tau &lt; 0; \quad (37.6)</math>
+</div>
+<div data-bbox="62 890 912 911" data-label="Text">
+<p>from (37.5), the argument of the function on the right is positive when <math>\tau &lt; 0</math>.</p>
+</div>
+<div data-bbox="62 930 912 963" data-label="Footnote">
+<p><sup>†</sup> The factor 2 in parentheses applies to Fermi systems; it is to be replaced by 1 for Bose systems.</p>
+</div>

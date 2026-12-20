@@ -1,0 +1,48 @@
+<div data-bbox="87 19 137 38" data-label="Page-Header">§ 62</div>
+<div data-bbox="292 19 734 38" data-label="Page-Header"><i>Green's Function of Electrons in a Metal</i></div>
+<div data-bbox="898 19 944 35" data-label="Page-Header">257</div>
+<div data-bbox="85 53 420 73" data-label="Text">
+<p>instead of (8.7) the expansion</p>
+</div>
+<div data-bbox="169 74 946 120" data-label="Equation-Block">
+<math display="block">G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) = \sum_{m, \mathbf{k}} \left\{ \frac{\chi_{\alpha m \mathbf{k}}^{(+)}(\mathbf{r}_1) \chi_{\beta m \mathbf{k}}^{(+)*}(\mathbf{r}_2)}{\omega + \mu - \epsilon_{m \mathbf{k}}^{(+)} + i0} + \frac{\chi_{\alpha m \mathbf{k}}^{(-)}(\mathbf{r}_1) \chi_{\beta m \mathbf{k}}^{(-)*}(\mathbf{r}_2)}{\omega + \mu - \epsilon_{m \mathbf{k}}^{(-)} - i0} \right\}, \quad (62.3)</math>
+</div>
+<div data-bbox="85 128 944 169" data-label="Text">
+<p>with the same notation <math>\epsilon^{(+)}</math> and <math>\epsilon^{(-)}</math> as previously, and the change <math>\mathbf{k} \rightarrow -\mathbf{k}</math> in the second term.</p>
+</div>
+<div data-bbox="85 171 946 255" data-label="Text">
+<p>The presence of non-decaying one-particle elementary excitations near the Fermi surface of a metal has the result that, when <math>\epsilon</math> is near <math>\mu</math>, the energy of the state depends only on <math>\mathbf{k}</math>. For such states the function <math>G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2)</math> has a pole at <math>\omega = \epsilon(\mathbf{k}) - \mu</math>. Near the pole, it has the form</p>
+</div>
+<div data-bbox="274 262 944 301" data-label="Equation-Block">
+<math display="block">G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) = \frac{\chi_{\alpha \mathbf{k}}(\mathbf{r}_1) \chi_{\beta \mathbf{k}}^*(\mathbf{r}_2)}{\omega + \mu - \epsilon(\mathbf{k}) + i0 \cdot \text{sgn } \omega}. \quad (62.4)</math>
+</div>
+<div data-bbox="85 311 944 353" data-label="Text">
+<p>When there is degeneracy with respect to spin, we must also sum over the two spin states.</p>
+</div>
+<div data-bbox="85 354 944 416" data-label="Text">
+<p>The determination of the energy spectrum from the Green's function reduces, in principle, to an eigenvalue problem for a certain linear integro-differential operator.</p>
+</div>
+<div data-bbox="83 417 944 586" data-label="Text">
+<p>The basic ideas of the diagram technique in coordinate space remain the same in this case as for an ordinary Fermi liquid. In particular, with the self-energy function <math>\Sigma_{\alpha\beta}(t, \mathbf{r}_1, \mathbf{r}_2)</math> as the sum of the set of diagrams determined in §14, we can write the Green's function <math>G_{\alpha\beta}(t, \mathbf{r}_1, \mathbf{r}_2)</math> as the series (14.3), which is summed as the diagram equation (14.4). The thin continuous line in these diagrams represents the Green's function <math>G_{\alpha\beta}^{(0)}(t, \mathbf{r}_1 - \mathbf{r}_2)</math> of free electrons that interact neither with one another nor with the lattice. According to (9.6), this function satisfies the equation</p>
+</div>
+<div data-bbox="231 594 784 635" data-label="Equation-Block">
+<math display="block">\left( i \frac{\partial}{\partial t} + \frac{\Delta_1}{2m} + \mu \right) G_{\alpha\beta}^{(0)}(t, \mathbf{r}_1 - \mathbf{r}_2) = \delta_{\alpha\beta} \delta(t) \delta(\mathbf{r}_1 - \mathbf{r}_2).</math>
+</div>
+<div data-bbox="85 644 944 686" data-label="Text">
+<p>Applying the operator <math>(\dots)</math> to the left of (14.4) and then changing to Fourier components with respect to time, we obtain the required equation</p>
+</div>
+<div data-bbox="162 692 943 741" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\omega + \mu + \Delta_1/2m) G_{\alpha\beta}(\omega; \mathbf{r}_1, \mathbf{r}_2) - \int \Sigma_{\alpha\gamma}(\omega; \mathbf{r}_1, \mathbf{r}') G_{\gamma\beta}(\omega; \mathbf{r}', \mathbf{r}_2) d^3x' \\ = \delta_{\alpha\beta} \delta(\mathbf{r}_1 - \mathbf{r}_2). \end{aligned} \quad (62.5)</math>
+</div>
+<div data-bbox="83 751 946 878" data-label="Text">
+<p>Near the pole of <math>G</math> (with respect to the variable <math>\omega</math>) the right-hand side of the equation may be omitted, leaving a homogeneous integro-differential equation whose eigenvalues determine the energy spectrum of the system. The suffix <math>\beta</math> and the variable <math>\mathbf{r}_2</math> are not affected by any operations here, i.e. they act as unimportant parameters in the equation. To determine the spectrum, we can therefore use the equation<sup>†</sup></p>
+</div>
+<div data-bbox="115 882 943 906" data-label="Equation-Block">
+<math display="block">(\omega + \mu + \Delta_1/2m) \chi_{\alpha}(\mathbf{r}) - \int \Sigma_{\alpha\gamma}(\omega; \mathbf{r}, \mathbf{r}') \chi_{\gamma}(\mathbf{r}') d^3x' \equiv (\omega - \hat{L}) \chi(\mathbf{r}) = 0. \quad (62.6)</math>
+</div>
+<div data-bbox="85 915 944 950" data-label="Footnote">
+<p><sup>†</sup> For a microscopically homogeneous Fermi liquid, this equation in the momentum representation reduces to (14.13):</p>
+</div>
+<div data-bbox="398 946 631 963" data-label="Equation-Block">
+<math display="block">\omega + \mu = \epsilon^{(0)}(\mathbf{p}) + \Sigma(\omega, \mathbf{p}).</math>
+</div>

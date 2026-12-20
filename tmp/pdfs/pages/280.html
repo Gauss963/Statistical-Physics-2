@@ -1,0 +1,59 @@
+<div data-bbox="67 19 113 36" data-label="Page-Header">270</div>
+<div data-bbox="324 19 663 38" data-label="Page-Header">Electrons in the Crystal Lattice</div>
+<div data-bbox="67 64 733 104" data-label="Section-Header">
+<h3>§ 65. Effect of the electron-phonon interaction on the electron spectrum in a metal</h3>
+</div>
+<div data-bbox="67 116 925 157" data-label="Text">
+<p>Let us consider the influence of the electron-phonon interaction on the energy spectrum of electrons in a metal.<sup>†</sup></p>
+</div>
+<div data-bbox="67 157 925 220" data-label="Text">
+<p>It has been shown in §14 that for a Fermi-type spectrum the correction to the dispersion relation <math>\epsilon(\mathbf{p})</math> (in comparison with the spectrum of a system of free fermions) is</p>
+</div>
+<div data-bbox="325 219 925 238" data-label="Equation-Block">
+<math display="block">\delta\epsilon(\mathbf{p}) = \Sigma(\epsilon - \mu, \mathbf{p}) - \Sigma(0, \mathbf{p}), \quad (65.1)</math>
+</div>
+<div data-bbox="67 255 925 340" data-label="Text">
+<p>where <math>\Sigma = [G^{(0)}]^{-1} - G^{-1}</math> is the self-energy function. In the present case, the correction is due to the interaction with phonons, and the “unperturbed” spectrum is that which takes account of the “direct” interaction of the particles (electrons). According to (64.6)<sup>‡</sup>,</p>
+</div>
+<div data-bbox="69 347 925 372" data-label="Equation-Block">
+<math display="block">\Sigma(P) = -\delta G^{-1} = \delta G / [G^{(0)}]^2 = i(w^2/\varrho^2) \int G^{(0)}(P-K) D^{(0)}(K) d^4K / (2\pi)^4, \quad (65.2)</math>
+</div>
+<div data-bbox="67 382 925 424" data-label="Text">
+<p>but <math>G^{(0)}</math> must now be taken as the Green’s function for electrons interacting with one another. Near its pole, such a function has the form</p>
+</div>
+<div data-bbox="187 432 925 454" data-label="Equation-Block">
+<math display="block">G^{(0)}(\epsilon - \mu, \mathbf{p}) = Z[\epsilon - \mu - v_F^{(0)}(p - p_F) + i0. \text{sgn}(\epsilon - \mu)]^{-1}; \quad (65.3)</math>
+</div>
+<div data-bbox="67 467 925 507" data-label="Text">
+<p>see (10.2). The superscript (0) to <math>v_F</math> denotes that this quantity does not yet include the effect of the electron-phonon interaction.</p>
+</div>
+<div data-bbox="67 508 925 550" data-label="Text">
+<p>Our object is now to obtain an estimate of the quantity (65.1), i.e. of the integral</p>
+</div>
+<div data-bbox="67 561 925 605" data-label="Equation-Block">
+<math display="block">\delta\epsilon = \frac{iw^2}{\varrho^2} \int \{G^{(0)}(\epsilon - \mu - \omega, \mathbf{p} - \mathbf{k}) - G^{(0)}(-\omega, \mathbf{p} - \mathbf{k})\} D^{(0)}(\omega, \mathbf{k}) d^4K / (2\pi)^4. \quad (65.4)</math>
+</div>
+<div data-bbox="67 615 925 698" data-label="Text">
+<p>It will be seen from the subsequent calculations that the main contribution to this integral comes from the range in which the momentum <math>\mathbf{p} - \mathbf{k}</math> and the energy <math>\epsilon - \omega</math> (like <math>\mathbf{p}</math> and <math>\epsilon</math>) lie within the Fermi surface, i.e. <math>k \ll p_F</math>, <math>\omega \ll \mu</math>. For this reason we can take (65.3) as the functions <math>G^{(0)}</math>.</p>
+</div>
+<div data-bbox="67 699 925 782" data-label="Text">
+<p>In spherical polar coordinates in <math>\mathbf{k}</math>-space, with the polar axis parallel to <math>\mathbf{p}</math>, we have <math>d^4K = 2\pi k^2 dk d\omega d \cos \theta</math>, where <math>\theta</math> is the angle between <math>\mathbf{k}</math> and <math>\mathbf{p}</math>. Instead of <math>\cos \theta</math> we use the variable <math>p_1 = |\mathbf{p} - \mathbf{k}|</math>; since <math>p_1^2 = p^2 + k^2 - 2pk \cos \theta</math>, we have</p>
+</div>
+<div data-bbox="241 782 740 803" data-label="Equation-Block">
+<math display="block">d^4K = 2\pi k^2 dk d\omega p_1 dp_1/pk \approx 2\pi k dk d\omega dp_1,</math>
+</div>
+<div data-bbox="67 818 297 838" data-label="Text">
+<p>putting <math>p_1 \approx p \approx p_F</math>.</p>
+</div>
+<div data-bbox="92 838 925 857" data-label="Text">
+<p>In the integrand in (65.4), only the factor in the braces depends on <math>p_1</math>; it is</p>
+</div>
+<div data-bbox="130 862 878 909" data-label="Equation-Block">
+<math display="block">\{\dots\} = -(\epsilon - \mu) Z[\epsilon - \mu - \omega - v_F^{(0)}(p_1 - p_F) + i0. \text{sgn}(\epsilon - \mu - \omega)]^{-1} \times \times [-\omega - v_F^{(0)}(p_1 - p_F) - i0. \text{sgn} \omega]^{-1}.</math>
+</div>
+<div data-bbox="92 927 621 944" data-label="Footnote">
+<p><sup>†</sup> The results in this section are due to A. B. Migdal (1958).</p>
+</div>
+<div data-bbox="92 943 506 960" data-label="Footnote">
+<p><sup>‡</sup> In the intermediate formulae, we put <math>h = 1</math>.</p>
+</div>

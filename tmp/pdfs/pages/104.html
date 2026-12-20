@@ -1,0 +1,56 @@
+<div data-bbox="71 16 103 32" data-label="Page-Header">94</div>
+<div data-bbox="422 16 563 35" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="69 49 926 83" data-label="Text">
+<p><b>PROBLEM 2.</b> Find the dispersion relation <math>\varepsilon_{\text{imp}}(\mathbf{p})</math> for impurity particles in a moving superfluid if its form <math>\varepsilon_{\text{imp}}^{(0)}(p)</math> in a liquid at rest is known (J. Bardeen, G. Baym and D. Pines 1967).</p>
+</div>
+<div data-bbox="69 96 926 160" data-label="Text">
+<p><b>SOLUTION.</b> After the addition to the liquid at rest (<math>T = 0</math>) of an impurity atom with mass <math>m</math> and momentum <math>\mathbf{p}_0</math>, the energy and momentum of the liquid, in the coordinate system in which it was originally at rest, are <math>E_0 = \varepsilon_{\text{imp}}^{(0)}(p_0)</math>, <math>\mathbf{P}_0 = \mathbf{p}_0</math>. In coordinates such that the liquid is moving with velocity <math>\mathbf{v}</math>, we have from (23.1)</p>
+</div>
+<div data-bbox="228 169 766 190" data-label="Equation-Block">
+<math display="block">E = \varepsilon_{\text{imp}}^{(0)}(p_0) + \mathbf{p}_0 \cdot \mathbf{v} + \frac{1}{2}(M+m)v^2, \quad \mathbf{P} = \mathbf{p}_0 + (M+m)\mathbf{v}.</math>
+</div>
+<div data-bbox="69 201 924 235" data-label="Text">
+<p>Hence we see that the changes of energy and momentum of the moving liquid when an impurity atom is added to it are</p>
+</div>
+<div data-bbox="279 243 708 265" data-label="Equation-Block">
+<math display="block">\varepsilon_{\text{imp}} = \varepsilon_{\text{imp}}^{(0)}(p_0) + \mathbf{p}_0 \cdot \mathbf{v} + \frac{1}{2}mv^2, \quad \mathbf{p} = \mathbf{p}_0 + m\mathbf{v}.</math>
+</div>
+<div data-bbox="69 275 447 294" data-label="Text">
+<p>Expressing <math>\varepsilon_{\text{imp}}</math> in terms of <math>\mathbf{p}</math>, we find</p>
+</div>
+<div data-bbox="326 298 664 319" data-label="Equation-Block">
+<math display="block">\varepsilon_{\text{imp}}(\mathbf{p}) = \varepsilon_{\text{imp}}^{(0)}(\mathbf{p} - m\mathbf{v}) + \mathbf{p} \cdot \mathbf{v} - \frac{1}{2}mv^2.</math>
+</div>
+<div data-bbox="71 328 924 349" data-label="Text">
+<p>For small <math>\mathbf{v}</math>, as far as the first-order terms, with a spectrum <math>\varepsilon_{\text{imp}}^{(0)}(p)</math> of the form (23.9), we have</p>
+</div>
+<div data-bbox="326 358 674 394" data-label="Equation-Block">
+<math display="block">\varepsilon_{\text{imp}}(\mathbf{p}) = \frac{p^2}{2m_{\text{imp}}^*} + \mathbf{v} \cdot \mathbf{p} \left( 1 - \frac{m}{m_{\text{imp}}^*} \right).</math>
+</div>
+<div data-bbox="69 425 341 444" data-label="Section-Header">
+<h2>§ 24. Phonons in a liquid</h2>
+</div>
+<div data-bbox="69 456 926 540" data-label="Text">
+<p>When we go from the classical picture of sound waves to the quantum concept of phonons, the hydrodynamic quantities (density, velocity of the liquid, etc.) are replaced by operators that can be expressed in terms of the phonon annihilation and creation operators <math>\hat{c}_k</math>, <math>\hat{c}_k^+</math>. We shall derive such expressions.</p>
+</div>
+<div data-bbox="69 540 926 687" data-label="Text">
+<p>First, we recall that, in the classical description of a sound wave, the density of the liquid undergoes small oscillations whose frequencies and wave vectors are related by <math>\omega = uk</math>. The velocity <math>\mathbf{v}</math> of the liquid is a quantity of the same order of smallness as the variable part <math>\varrho' = \varrho - \varrho_0</math> of the density (where <math>\varrho_0</math> is the equilibrium value of the density). The motion of the liquid in the wave is a potential flow, i.e. it can be described by a scalar velocity potential <math>\phi</math> which determines the velocity according to</p>
+</div>
+<div data-bbox="445 702 924 722" data-label="Equation-Block">
+<math display="block">\mathbf{v} = \nabla\phi. \quad (24.1)</math>
+</div>
+<div data-bbox="69 737 920 780" data-label="Text">
+<p>The velocity and the density are related by the equation of continuity <math>\partial\varrho'/\partial t = -\text{div}(\varrho\mathbf{v}) \approx -\varrho_0 \text{div} \mathbf{v}</math>, or</p>
+</div>
+<div data-bbox="402 786 924 807" data-label="Equation-Block">
+<math display="block">\partial\varrho'/\partial t = -\varrho_0 \Delta\phi. \quad (24.2)</math>
+</div>
+<div data-bbox="69 823 806 844" data-label="Text">
+<p>The energy of the liquid in the sound wave is given by the integral</p>
+</div>
+<div data-bbox="333 854 924 880" data-label="Equation-Block">
+<math display="block">E = \int \left( \frac{1}{2} \varrho_0 \mathbf{v}^2 + u^2 \varrho'^2 / 2\varrho_0 \right) d^3x. \quad (24.3)</math>
+</div>
+<div data-bbox="69 893 924 956" data-label="Text">
+<p>The first term in the integrand is the kinetic energy density, and the second the internal energy density, of the liquid; both are quadratic in the small quantities <math>\mathbf{v}</math> and <math>\varrho'</math>.</p>
+</div>

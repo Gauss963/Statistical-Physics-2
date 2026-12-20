@@ -1,0 +1,44 @@
+<div data-bbox="95 19 137 36" data-label="Page-Header">168</div>
+<div data-bbox="420 20 613 39" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="92 54 949 115" data-label="Text">
+<p>pole of the Green's function, is given by <math>\epsilon(p)</math>, and we recover the result (39.20). We also see that the energy gap <math>\Delta</math> and the modulus of the condensate wave function for the motion of pairs as a whole are proportional to each other.</p>
+</div>
+<div data-bbox="92 116 949 199" data-label="Text">
+<p>The expression (41.17) for <math>G(P)</math> is, however, not yet complete, since the manner of passing round the poles has not been defined. That is, the imaginary part of <math>G</math> is not yet determined; it contains the delta function <math>\delta(\omega \pm \epsilon)</math>, and therefore disappears on multiplication by <math>\omega^2 - \epsilon^2</math> in (41.15).</p>
+</div>
+<div data-bbox="92 200 949 283" data-label="Text">
+<p>When <math>T = 0</math>, the rule for passing round the poles is established by direct comparison of (41.17) with the expansion (8.7): in terms with positive and negative poles, the variable is to be replaced by <math>\omega + i0</math> and <math>\omega - i0</math> respectively; then (41.17) becomes</p>
+</div>
+<div data-bbox="289 286 945 377" data-label="Equation-Block">
+<math display="block">\begin{aligned} G(\omega, \mathbf{p}) &amp;= \frac{u_p^2}{\omega - \epsilon(p) + i0} + \frac{v_p^2}{\omega + \epsilon(p) - i0} \\ &amp;= \frac{\omega + \eta_p}{(\omega - \epsilon + i0)(\omega + \epsilon - i0)}. \end{aligned} \quad (41.18)</math>
+</div>
+<div data-bbox="114 391 879 411" data-label="Text">
+<p>Now expressing <math>F^+</math> by means of the second equation (41.14), we find</p>
+</div>
+<div data-bbox="305 420 945 461" data-label="Equation-Block">
+<math display="block">F^+(\omega, \mathbf{p}) = \frac{-g\mathcal{E}^*}{(\omega - \epsilon + i0)(\omega + \epsilon - i0)}. \quad (41.19)</math>
+</div>
+<div data-bbox="87 472 289 490" data-label="Text">
+<p>But, by definition,</p>
+</div>
+<div data-bbox="259 494 942 555" data-label="Equation-Block">
+<math display="block">i\mathcal{E}^* \equiv F^+(X = 0) = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} F^+(P) \frac{d\omega d^3p}{(2\pi)^4}. \quad (41.20)</math>
+</div>
+<div data-bbox="84 567 942 651" data-label="Text">
+<p>Substituting (41.19), we integrate with respect to <math>\omega</math> by closing the contour with an infinite semicircle in the upper half-plane, and so express the integral in terms of the residue at the pole <math>\omega = \epsilon</math>. Then, after cancelling <math>\mathcal{E}^*</math>, we find equation (39.16) for <math>\Delta_0</math>.</p>
+</div>
+<div data-bbox="82 651 942 775" data-label="Text">
+<p>When <math>T \neq 0</math>, it is somewhat more complicated to determine the imaginary part of the Green's functions. To construct <math>G(\omega, \mathbf{p})</math> with the correct analytical properties with respect to the variable <math>\omega</math>, we first write down the retarded function <math>G^R(\omega, \mathbf{p})</math>; it must be analytic in the upper half-plane, and is therefore obtained from (41.17) by the substitution <math>\omega \rightarrow \omega + i0</math>. The imaginary part of this function is</p>
+</div>
+<div data-bbox="304 777 709 800" data-label="Equation-Block">
+<math display="block">\operatorname{im} G^R = -\pi[u_p^2\delta(\omega - \epsilon) + v_p^2\delta(\omega + \epsilon)].</math>
+</div>
+<div data-bbox="82 809 938 852" data-label="Text">
+<p>The imaginary part of the required function <math>G</math> is found from this by means of (36.14), which gives</p>
+</div>
+<div data-bbox="226 861 776 908" data-label="Equation-Block">
+<math display="block">\begin{aligned} \operatorname{im} G(\omega, \mathbf{p}) &amp;= \tanh(\omega/2T) \operatorname{im} G^R(\omega, \mathbf{p}) \\ &amp;= -(1 - 2n_p)\pi[u_p^2\delta(\omega - \epsilon) - v_p^2\delta(\omega + \epsilon)], \end{aligned}</math>
+</div>
+<div data-bbox="79 918 937 962" data-label="Text">
+<p>where <math>n_p</math> is the Fermi distribution function (39.14); by using this formula, we change from averaging with respect to a given stationary state of the system</p>
+</div>

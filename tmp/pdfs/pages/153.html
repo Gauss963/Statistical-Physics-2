@@ -1,0 +1,48 @@
+<div data-bbox="74 15 126 34" data-label="Page-Header">§ 36</div>
+<div data-bbox="264 15 740 34" data-label="Page-Header"><i>Green's Functions at Non-zero Temperatures</i></div>
+<div data-bbox="886 14 933 30" data-label="Page-Header">143</div>
+<div data-bbox="74 48 933 90" data-label="Text">
+<p>through the use of (8.11). It may also be noted that the latter formula allows (36.7) to be rewritten as</p>
+</div>
+<div data-bbox="315 99 931 159" data-label="Equation-Block">
+<math display="block">G^R(\omega, \mathbf{p}) = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\varrho(u, \mathbf{p})}{u - \omega - i0} du, \quad (36.8)</math>
+</div>
+<div data-bbox="74 173 145 190" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="176 199 819 232" data-label="Equation-Block">
+<math display="block">\varrho(u, \mathbf{p}) = -4\pi^4 \sum_{m, n} w_n A_{mn} \delta(u - \omega_{mn}) \delta(\mathbf{p} - \mathbf{k}_{mn}) (1 + e^{-\omega_{mn}/T}).</math>
+</div>
+<div data-bbox="74 245 330 266" data-label="Text">
+<p>For real <math>\omega</math>, <math>\varrho = \text{im } G^R</math>.</p>
+</div>
+<div data-bbox="74 267 933 498" data-label="Text">
+<p>The representation (36.8) acquires a deeper significance if we take the "macroscopic limit" <math>V \rightarrow \infty</math> (for a given ratio <math>N/V</math>). In this limit, the poles <math>\omega_{mn}</math> coalesce, and <math>\varrho(u)</math> becomes non-zero for all <math>u</math>, and is not just a sum of delta functions at discrete points. Then formula (36.8) determines <math>G^R(\omega)</math> directly in the upper half-plane of <math>\omega</math> and on the real axis. To determine <math>G^R(\omega)</math> in the lower half-plane of <math>\omega</math>, it is necessary to make an analytical continuation of the integral, and this requires the contour of integration to be deformed in such a way that it always passes below the point <math>u = \omega</math>. Here <math>G^R(\omega)</math> may have singularities in the lower half-plane (at a finite distance from the real axis), and the contour of integration is then "pinched" between the pole <math>u = \omega</math> and the singularity of the numerator.</p>
+</div>
+<div data-bbox="100 500 671 519" data-label="Text">
+<p>The <i>advanced Green's function</i> is defined similarly by</p>
+</div>
+<div data-bbox="107 532 927 579" data-label="Equation-Block">
+<math display="block">iG_{\alpha\beta}^A(X_1, X_2) = \begin{cases} 0, &amp; t_1 &gt; t_2, \\ -\langle \dot{\Psi}_\alpha(X_1) \dot{\Psi}_\beta^+(X_2) + \dot{\Psi}_\beta^+(X_2) \dot{\Psi}_\alpha(X_1) \rangle, &amp; t_1 &lt; t_2. \end{cases} \quad (36.9)</math>
+</div>
+<div data-bbox="74 594 930 679" data-label="Text">
+<p>The function <math>G^A(\omega, \mathbf{p})</math> in the momentum representation is an analytical function of the variable <math>\omega</math>, without singularities in the lower half-plane. Its expansion differs from (36.6) by a change of sign of <math>i0</math> in the denominators. This means that on the real axis <math>G^A(\omega) = G^{R*}(\omega)</math>, and throughout the <math>\omega</math>-plane</p>
+</div>
+<div data-bbox="397 691 929 711" data-label="Equation-Block">
+<math display="block">G^A(\omega^*) = G^{R*}(\omega). \quad (36.10)</math>
+</div>
+<div data-bbox="74 728 712 750" data-label="Text">
+<p>As <math>\omega \rightarrow \infty</math>, <math>G^R</math> and <math>G^A</math> tend to zero in the same way as <math>G</math>:</p>
+</div>
+<div data-bbox="317 762 927 782" data-label="Equation-Block">
+<math display="block">G^R, G^A \rightarrow 1/\omega \quad \text{as} \quad |\omega| \rightarrow \infty. \quad (36.11)</math>
+</div>
+<div data-bbox="74 800 929 883" data-label="Text">
+<p>The coefficient unity in this asymptotic expression is determined (see the derivation of (8.15)) by the discontinuity of the function at <math>t_2 = t_1</math>, which is independent of temperature and is the same for all three functions <math>G^R</math>, <math>G^A</math>, <math>G</math>, as is clear from their definitions.</p>
+</div>
+<div data-bbox="74 884 929 925" data-label="Text">
+<p>To establish the relation between the functions <math>G^R</math> and <math>G^A</math> thus defined and the ordinary Green's function</p>
+</div>
+<div data-bbox="299 937 927 959" data-label="Equation-Block">
+<math display="block">iG_{\alpha\beta}(X_1, X_2) = \langle T \dot{\Psi}_\alpha(X_1) \dot{\Psi}_\beta^+(X_2) \rangle, \quad (36.12)</math>
+</div>

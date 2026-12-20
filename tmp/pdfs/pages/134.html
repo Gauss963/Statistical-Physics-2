@@ -1,0 +1,48 @@
+<div data-bbox="78 15 122 32" data-label="Page-Header">124</div>
+<div data-bbox="428 16 568 35" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="445 64 560 79" data-label="Section-Header">PROBLEM</div>
+<div data-bbox="104 89 596 106" data-label="Text">
+<p>Find the Green's function of a phonon field, defined as</p>
+</div>
+<div data-bbox="287 114 933 132" data-label="Equation-Block">
+<math display="block">D(X_1, X_2) \equiv D(X_1 - X_2) = -i\langle T \hat{\partial}'(X_1) \hat{\partial}'(X_2) \rangle, \quad (1)</math>
+</div>
+<div data-bbox="78 143 933 176" data-label="Text">
+<p>where the angle brackets denote averaging with respect to the ground state of the field, and <math>\hat{\partial}'</math> is the density operator from (24.10); the chronological product is expanded by the rule (31.2).</p>
+</div>
+<div data-bbox="78 188 933 238" data-label="Text">
+<p><b>SOLUTION.</b> When substituting (24.10) in the definition (1) we note that, since in the ground state all the phonon state occupation numbers are zero, only the mean values <math>\langle \hat{e}_{\mathbf{k}} \hat{e}_{\mathbf{k}}^\dagger \rangle = 1</math> are other than zero. Then, changing from summation over <math>\mathbf{k}</math> to integration, we obtain</p>
+</div>
+<div data-bbox="350 247 663 279" data-label="Equation-Block">
+<math display="block">D(t, \mathbf{r}) = \int \frac{\varrho k}{2iu} e^{i(\mathbf{k} \cdot \mathbf{r} \mp ukt)} \frac{d^3 k}{(2\pi)^3}</math>
+</div>
+<div data-bbox="78 292 933 372" data-label="Text">
+<p>where the minus and plus signs in the exponent refer to <math>t &gt; 0</math> and <math>t &lt; 0</math> respectively; in the integral for <math>t &lt; 0</math>, we have renamed the variable of integration, <math>\mathbf{k} \rightarrow -\mathbf{k}</math>. The integrand (without the factor <math>e^{i\mathbf{k} \cdot \mathbf{r}}</math>) is the Fourier component of the function <math>D(t, \mathbf{r})</math> with respect to the coordinates. Expanding with respect to time also, we find the Green's function in the momentum representation.</p>
+</div>
+<div data-bbox="256 373 746 426" data-label="Equation-Block">
+<math display="block">D(\omega, \mathbf{k}) = \frac{\varrho k}{2iu} \left\{ \int_0^\infty e^{i(\omega - uk)t} dt + \int_{-\infty}^0 e^{i(\omega + uk)t} dt \right\}.</math>
+</div>
+<div data-bbox="78 439 527 457" data-label="Text">
+<p>The integration is carried out by means of (31.21);</p>
+</div>
+<div data-bbox="203 465 797 500" data-label="Equation-Block">
+<math display="block">D(\omega, \mathbf{k}) = \frac{\varrho k}{2u} \left[ \frac{1}{\omega - uk + i0} - \frac{1}{\omega + uk - i0} \right] = \frac{\varrho k^2}{\omega^2 - u^2 k^2 + i0}.</math>
+</div>
+<div data-bbox="78 531 567 550" data-label="Section-Header">
+<h3>§ 32. The diagram technique for a Bose liquid</h3>
+</div>
+<div data-bbox="78 562 933 645" data-label="Text">
+<p>The diagram technique for the calculation of Green's functions in a Bose system can be set up similarly to those for Fermi systems in §§12 and 13. We shall again formulate the rules of this technique for systems with a pair interaction between particles, described by the operator</p>
+</div>
+<div data-bbox="142 653 933 679" data-label="Equation-Block">
+<math display="block">\mathcal{V}(t) = \frac{1}{2} \int \Psi^+(t, \mathbf{r}_1) \Psi^+(t, \mathbf{r}_2) U(\mathbf{r}_1 - \mathbf{r}_2) \Psi(t, \mathbf{r}_2) \Psi(t, \mathbf{r}_1) d^3 x_1 d^3 x_2. \quad (32.1)</math>
+</div>
+<div data-bbox="74 689 933 815" data-label="Text">
+<p>The chief distinctive feature of Bose liquids with condensate is that all the Heisenberg <math>\psi</math> operators must be put in the form <math>\Psi = \Psi' + \mathcal{E}</math>, where <math>\Psi'</math> is the above-condensate part and <math>\mathcal{E}</math> the condensate wave function, which for a liquid at rest is simply the real number <math>\sqrt{n_0}</math>.<sup>†</sup> After this substitution, the operator (32.1) separates into a series of terms containing from four to no operators <math>\Psi'</math> (together with the corresponding additional number of factors <math>\sqrt{n_0}</math>).</p>
+</div>
+<div data-bbox="74 816 933 878" data-label="Text">
+<p>The whole discussion in §12 concerning the change to the interaction representation remains valid, and the subsequent expansion of the expressions obtained is carried out by means of Wick's theorem, except that the inter-</p>
+</div>
+<div data-bbox="74 907 933 956" data-label="Footnote">
+<p><sup>†</sup> We must emphasize that, since this quantity arises from the separation into parts of the exact (Heisenberg) <math>\psi</math> operator, <math>n_0</math> is the exact value of the condensate density in the liquid (at <math>T = 0</math>).</p>
+</div>

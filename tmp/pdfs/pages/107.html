@@ -1,0 +1,42 @@
+<div data-bbox="68 21 119 40" data-label="Page-Header">§ 24</div>
+<div data-bbox="382 21 600 40" data-label="Page-Header">Phonons in a Liquid</div>
+<div data-bbox="892 21 926 37" data-label="Page-Header">97</div>
+<div data-bbox="68 55 926 159" data-label="Text">
+<p>cf. the relevant comment for the <math>\psi</math> operators at the beginning of §9. The density operator <math>\hat{\varrho}'(t, \mathbf{r})</math> must be related to <math>\hat{\phi}(t, \mathbf{r})</math> by (24.2), and is therefore given by a similar sum with factors <math>iA_{\mathbf{k}}\varrho_0k/u</math> in place of <math>A_{\mathbf{k}}</math>. The factors <math>A_{\mathbf{k}}</math> must then be determined so as to satisfy the commutation rule (24.7). This gives the following final expressions:</p>
+</div>
+<div data-bbox="179 166 924 256" data-label="Equation-Block">
+<math display="block">\begin{aligned}\hat{\phi}(t, \mathbf{r}) &amp;= \sum_{\mathbf{k}} \left( \frac{\hbar u}{2V\varrho_0k} \right)^{1/2} \left( \hat{c}_{\mathbf{k}} e^{i(\mathbf{k} \cdot \mathbf{r} - ukt)} + \hat{c}_{\mathbf{k}}^\dagger e^{-i(\mathbf{k} \cdot \mathbf{r} - ukt)} \right), \\ \hat{\varrho}'(t, \mathbf{r}) &amp;= \sum_{\mathbf{k}} i \left( \frac{\varrho_0\hbar k}{2Vu} \right)^{1/2} \left( \hat{c}_{\mathbf{k}} e^{i(\mathbf{k} \cdot \mathbf{r} - ukt)} - \hat{c}_{\mathbf{k}}^\dagger e^{-i(\mathbf{k} \cdot \mathbf{r} - ukt)} \right).\end{aligned} \quad (24.10)</math>
+</div>
+<div data-bbox="68 269 924 310" data-label="Text">
+<p>For, on substituting these expressions on the left of (24.7) and using (24.8), we obtain the required delta function:</p>
+</div>
+<div data-bbox="167 323 830 417" data-label="Equation-Block">
+<math display="block">\begin{aligned}&amp;-i\hbar \frac{1}{V} \sum_{\mathbf{k}} (\hat{c}_{\mathbf{k}}\hat{c}_{\mathbf{k}}^\dagger - \hat{c}_{\mathbf{k}}^\dagger\hat{c}_{\mathbf{k}}) e^{i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')} \\ &amp;= -\frac{i\hbar}{V} \sum_{\mathbf{k}} e^{i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')} \rightarrow -\frac{i\hbar}{V} \int e^{i\mathbf{k} \cdot (\mathbf{r} - \mathbf{r}')} \frac{V d^3k}{(2\pi)^3} = -i\hbar\delta(\mathbf{r} - \mathbf{r}').\end{aligned}</math>
+</div>
+<div data-bbox="66 431 924 473" data-label="Text">
+<p>It is also easy to see that the Hamiltonian of the liquid, obtained by substituting <math>\hat{\mathbf{v}} = \nabla\hat{\phi}</math> and <math>\hat{\varrho}'</math> in place of <math>\mathbf{v}</math> and <math>\varrho'</math> in the integral (24.3), has the form</p>
+</div>
+<div data-bbox="368 483 618 519" data-label="Equation-Block">
+<math display="block">\hat{H} = \sum_{\mathbf{k}} u\hbar k (\hat{c}_{\mathbf{k}}^\dagger \hat{c}_{\mathbf{k}} + \frac{1}{2}),</math>
+</div>
+<div data-bbox="66 532 924 575" data-label="Text">
+<p>as it should; its eigenvalues are <math>\sum u\hbar k (n_{\mathbf{k}} + \frac{1}{2})</math>, in accordance with the concept of phonons having energies <math>\varepsilon = u\hbar k</math>.</p>
+</div>
+<div data-bbox="66 575 924 617" data-label="Text">
+<p>The expression (24.3) for the energy of a liquid in a sound wave consists of the first (after the zero-order) terms in an expansion of the exact expression</p>
+</div>
+<div data-bbox="351 627 630 652" data-label="Equation-Block">
+<math display="block">E = \int [\frac{1}{2} \varrho \mathbf{v}^2 + \varrho e(\varrho)] d^3x,</math>
+</div>
+<div data-bbox="64 663 921 728" data-label="Text">
+<p>where <math>e(\varrho)</math> is the internal energy of the liquid per unit mass. This integral, with <math>\mathbf{v}</math> and <math>\varrho</math> replaced by the operators <math>\hat{\mathbf{v}} = \nabla\hat{\phi}</math> and <math>\hat{\varrho} = \varrho_0 + \hat{\varrho}'</math> with <math>\hat{\phi}</math> and <math>\hat{\varrho}'</math> from (24.10), acts as the exact Hamiltonian of the liquid:</p>
+</div>
+<div data-bbox="340 737 921 762" data-label="Equation-Block">
+<math display="block">\hat{H} = \int [\frac{1}{2} \hat{\mathbf{v}} \cdot \varrho \hat{\mathbf{v}} + \hat{\varrho} e(\hat{\varrho})] d^3x; \quad (24.11)</math>
+</div>
+<div data-bbox="62 771 921 899" data-label="Text">
+<p>the kinetic energy operator is written in the symmetrized form <math>\frac{1}{2} \hat{\mathbf{v}} \cdot \varrho \hat{\mathbf{v}}</math>, so as to be Hermitian. Here it is important that <math>\varrho</math> and <math>\phi</math> are canonically conjugate “generalized coordinates and momenta” in terms of which the Hamiltonian must be expressed. This is seen from the fact that the commutation rule (24.7) satisfied by the operators (24.10) is exact; the smallness of the oscillations is nowhere used in deriving it.</p>
+</div>
+<div data-bbox="62 899 921 963" data-label="Text">
+<p>The terms of higher (third, etc.) degree in the expansion of this Hamiltonian represent the anharmonicity of the sound vibrations, or in terms of the phonon picture describe the interaction of phonons. They have non-zero</p>
+</div>

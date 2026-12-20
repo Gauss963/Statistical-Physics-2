@@ -1,0 +1,53 @@
+<div data-bbox="81 13 125 30" data-label="Page-Header">100</div>
+<div data-bbox="443 13 584 32" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="78 47 933 194" data-label="Text">
+<p>The integral <math>U_0</math> in (25.5) has still to be expressed in terms of a real physical quantity, the scattering length <math>a</math>. In the second-order terms, this can be done directly from the formula (6.2): <math>U_0 = 4\pi\hbar^2 a/m</math>. In the first term, however, the more exact formula (6.5) is needed, which takes account of the second Born approximation in the scattering amplitude. Here we are considering the collision of two particles in the condensate, and accordingly in the sum in (6.5) we must put <math>\mathbf{p}_1 = \mathbf{p}_2 = 0</math>, <math>\mathbf{p}'_1 = -\mathbf{p}'_2 \equiv \mathbf{p}</math>, so that</p>
+</div>
+<div data-bbox="295 207 706 248" data-label="Equation-Block">
+<math display="block">U_0 = \frac{4\pi\hbar^2 a}{m} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right).</math>
+</div>
+<div data-bbox="77 268 596 287" data-label="Text">
+<p>Substitution in (25.5) gives for the Hamiltonian</p>
+</div>
+<div data-bbox="140 301 928 391" data-label="Equation-Block">
+<math display="block">\begin{aligned} \hat{H} = &amp; \frac{2\pi\hbar^2 a}{m} \frac{N^2}{V} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right) \\ &amp; + \frac{2\pi\hbar^2 a}{m} \frac{N}{V} \sum_{\mathbf{p} \neq 0} (\hat{a}_{\mathbf{p}} \hat{a}_{-\mathbf{p}} + \hat{a}_{\mathbf{p}}^\dagger \hat{a}_{-\mathbf{p}}^\dagger + 2\hat{a}_{\mathbf{p}}^\dagger \hat{a}_{\mathbf{p}}) + \sum_{\mathbf{p}} \frac{p^2}{2m} \hat{a}_{\mathbf{p}}^\dagger \hat{a}_{\mathbf{p}}. \end{aligned} \quad (25.7)</math>
+</div>
+<div data-bbox="75 412 929 477" data-label="Text">
+<p>To determine the energy levels, we must bring the Hamiltonian to diagonal form; this is done by a suitable linear transformation of the operators <math>\hat{a}_{\mathbf{p}}</math>, <math>\hat{a}_{\mathbf{p}}^\dagger</math>. With new operators <math>\hat{b}_{\mathbf{p}}</math> and <math>\hat{b}_{\mathbf{p}}^\dagger</math> defined by</p>
+</div>
+<div data-bbox="276 487 720 509" data-label="Equation-Block">
+<math display="block">\hat{a}_{\mathbf{p}} = u_{\mathbf{p}} \hat{b}_{\mathbf{p}} + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^\dagger, \quad \hat{a}_{\mathbf{p}}^\dagger = u_{\mathbf{p}} \hat{b}_{\mathbf{p}}^\dagger + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}},</math>
+</div>
+<div data-bbox="74 525 848 545" data-label="Text">
+<p>and the requirement that they satisfy the same commutation relations</p>
+</div>
+<div data-bbox="289 557 709 579" data-label="Equation-Block">
+<math display="block">\hat{b}_{\mathbf{p}} \hat{b}_{-\mathbf{p}} - \hat{b}_{\mathbf{p}}^\dagger \hat{b}_{\mathbf{p}} = 0, \quad \hat{b}_{\mathbf{p}} \hat{b}_{\mathbf{p}}^\dagger - \hat{b}_{\mathbf{p}}^\dagger \hat{b}_{\mathbf{p}} = \delta_{\mathbf{p}\mathbf{p}}.</math>
+</div>
+<div data-bbox="72 593 927 635" data-label="Text">
+<p>as the <math>\hat{a}_{\mathbf{p}}</math> and <math>\hat{a}_{\mathbf{p}}^\dagger</math> (it is easily seen that for this, we must have <math>u_{\mathbf{p}}^2 - v_{\mathbf{p}}^2 = 1</math>), we can write the linear transformation as</p>
+</div>
+<div data-bbox="269 649 926 691" data-label="Equation-Block">
+<math display="block">\hat{a}_{\mathbf{p}} = \frac{\hat{b}_{\mathbf{p}} + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^\dagger}{\sqrt{(1 - L_{\mathbf{p}}^2)}}, \quad \hat{a}_{\mathbf{p}}^\dagger = \frac{\hat{b}_{\mathbf{p}}^\dagger + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}}{\sqrt{(1 - L_{\mathbf{p}}^2)}}. \quad (25.8)</math>
+</div>
+<div data-bbox="72 708 912 752" data-label="Text">
+<p>The quantity <math>L_{\mathbf{p}}</math> is to be defined so as to eliminate from the Hamiltonian the non-diagonal terms <math>\hat{b}_{\mathbf{p}} \hat{b}_{-\mathbf{p}}</math> and <math>\hat{b}_{\mathbf{p}}^\dagger \hat{b}_{-\mathbf{p}}^\dagger</math>. A simple calculation gives</p>
+</div>
+<div data-bbox="318 764 926 807" data-label="Equation-Block">
+<math display="block">L_{\mathbf{p}} = \frac{1}{mu^2} \left\{ \varepsilon(p) - \frac{p^2}{2m} - mu^2 \right\}, \quad (25.9)</math>
+</div>
+<div data-bbox="70 815 264 833" data-label="Text">
+<p>with the notation</p>
+</div>
+<div data-bbox="351 833 924 854" data-label="Equation-Block">
+<math display="block">\varepsilon(p) = [u^2 p^2 + (p^2/2m)^2]^{1/2}, \quad (25.10)</math>
+</div>
+<div data-bbox="376 868 924 889" data-label="Equation-Block">
+<math display="block">u = (4\pi\hbar^2 a N/m^2 V)^{1/2}. \quad (25.11)</math>
+</div>
+<div data-bbox="70 902 341 921" data-label="Text">
+<p>The Hamiltonian is then</p>
+</div>
+<div data-bbox="355 923 924 955" data-label="Equation-Block">
+<math display="block">\hat{H} = E_0 + \sum_{\mathbf{p} \neq 0} \varepsilon(p) \hat{b}_{\mathbf{p}}^\dagger \hat{b}_{\mathbf{p}}, \quad (25.12)</math>
+</div>

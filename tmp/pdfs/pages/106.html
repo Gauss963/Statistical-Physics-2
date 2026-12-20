@@ -1,0 +1,47 @@
+<div data-bbox="88 19 120 36" data-label="Page-Header">96</div>
+<div data-bbox="439 19 580 38" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="88 53 950 115" data-label="Text">
+<p>The commutation rule for the operators <math>\hat{q}</math> and <math>\hat{v}</math> is determined by the requirement that the expression (24.6) is obtained for the commutator of <math>\hat{q}</math> and <math>\hat{v}</math>. It is easily verified that for this to be so we must put</p>
+</div>
+<div data-bbox="303 128 722 148" data-label="Equation-Block">
+<math display="block">\hat{v}(\mathbf{r}) \hat{q}(\mathbf{r}') - \hat{q}(\mathbf{r}') \hat{v}(\mathbf{r}) = -i\hbar(\nabla\delta(\mathbf{r} - \mathbf{r}')),</math>
+</div>
+<div data-bbox="88 165 950 228" data-label="Text">
+<p>using the obvious commutativity of the operators <math>\hat{q}(\mathbf{r})</math> and <math>\hat{q}(\mathbf{r}')</math>. Lastly, putting <math>\hat{v}(\mathbf{r}) = \nabla\hat{\phi}(\mathbf{r})</math>, we find the commutation rule for the density and velocity potential operators:</p>
+</div>
+<div data-bbox="301 233 950 257" data-label="Equation-Block">
+<math display="block">\hat{\phi}(\mathbf{r}) \hat{q}'(\mathbf{r}') - \hat{q}'(\mathbf{r}') \hat{\phi}(\mathbf{r}) = -i\hbar\delta(\mathbf{r} - \mathbf{r}'); \quad (24.7)</math>
+</div>
+<div data-bbox="88 273 950 357" data-label="Text">
+<p>here we must of course replace <math>\hat{q}</math> by the operator <math>\hat{q}' = \hat{q} - \varrho_0</math> of the variable part of the density. The rule (24.7) is analogous to that for the particle coordinate and momentum operators; in this sense, <math>\varrho'</math> and <math>\phi</math> here act as canonically conjugate generalized “coordinates” and “momenta”.</p>
+</div>
+<div data-bbox="88 357 950 461" data-label="Text">
+<p>Having used the expressions (24.4) and (24.5) to establish the rule (24.7), we can now write the operators <math>\hat{\phi}</math> and <math>\hat{q}'</math> in the second-quantization representation (i.e. express them in terms of the phonon annihilation and creation operators), with the requirement that they satisfy the rule (24.7). To do so, we write</p>
+</div>
+<div data-bbox="285 463 740 504" data-label="Equation-Block">
+<math display="block">\hat{\phi}(\mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} (A_{\mathbf{k}}\hat{c}_{\mathbf{k}} e^{i\mathbf{k} \cdot \mathbf{r}} + A_{\mathbf{k}}^*\hat{c}_{\mathbf{k}}^\dagger e^{-i\mathbf{k} \cdot \mathbf{r}})</math>
+</div>
+<div data-bbox="88 519 950 597" data-label="Text">
+<p>with coefficients <math>A_{\mathbf{k}}</math> as yet undetermined; the summation is over all values of the wave vector that occur for a liquid with large but finite volume <math>V</math>.<sup>†</sup> The operators <math>\hat{c}_{\mathbf{k}}</math> and <math>\hat{c}_{\mathbf{k}}^\dagger</math> satisfy the Bose commutation rules</p>
+</div>
+<div data-bbox="402 608 950 629" data-label="Equation-Block">
+<math display="block">\hat{c}_{\mathbf{k}}\hat{c}_{\mathbf{k}'}^\dagger - \hat{c}_{\mathbf{k}'}^\dagger\hat{c}_{\mathbf{k}} = \delta_{\mathbf{k}\mathbf{k}'}. \quad (24.8)</math>
+</div>
+<div data-bbox="88 646 950 686" data-label="Text">
+<p>For subsequent reference, the non-zero matrix elements of these operators are</p>
+</div>
+<div data-bbox="281 686 950 708" data-label="Equation-Block">
+<math display="block">\langle n_{\mathbf{k}} - 1 | \hat{c}_{\mathbf{k}} | n_{\mathbf{k}} \rangle = \langle n_{\mathbf{k}} | \hat{c}_{\mathbf{k}}^\dagger | n_{\mathbf{k}} - 1 \rangle = \sqrt{n_{\mathbf{k}}}, \quad (24.9)</math>
+</div>
+<div data-bbox="88 725 730 745" data-label="Text">
+<p>where <math>n_{\mathbf{k}}</math> are the occupation numbers of the phonon states.</p>
+</div>
+<div data-bbox="88 745 950 808" data-label="Text">
+<p>We shall later need, however, not the Schrödinger operator <math>\hat{\phi}(\mathbf{r})</math> but the Heisenberg operator <math>\hat{\phi}(t, \mathbf{r})</math>. This is obtained from <math>\hat{\phi}(\mathbf{r})</math> by simply including the factors <math>\exp(\pm i\omega t)</math> with frequencies <math>\omega = uk</math> in each term of the sum</p>
+</div>
+<div data-bbox="218 818 801 860" data-label="Equation-Block">
+<math display="block">\hat{\phi}(t, \mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} (A_{\mathbf{k}}\hat{c}_{\mathbf{k}} e^{i(\mathbf{k} \cdot \mathbf{r} - kut)} + A_{\mathbf{k}}^*\hat{c}_{\mathbf{k}}^\dagger e^{-i(\mathbf{k} \cdot \mathbf{r} - kut)});</math>
+</div>
+<div data-bbox="88 892 950 956" data-label="Footnote">
+<p><sup>†</sup> Unlike the <math>\psi</math> operators of particles, the operator of the real quantity <math>\phi</math> is Hermitian and contains both phonon creation and phonon annihilation operators. This property (like the corresponding property of the field operators in quantum electrodynamics) is due to the non-conservation of the number of “particles” in the phonon field.</p>
+</div>

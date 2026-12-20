@@ -1,0 +1,47 @@
+<div data-bbox="88 20 131 37" data-label="Page-Header">196</div>
+<div data-bbox="408 20 602 39" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="86 54 938 94" data-label="Text">
+<p>of <b>A</b> by Stokes's theorem into an integral over a surface spanning the contour <math>C</math>, we find</p>
+</div>
+<div data-bbox="351 92 938 117" data-label="Equation-Block">
+<math display="block">\int \mathbf{B} \cdot d\mathbf{f} + \delta^2 \oint \text{curl } \mathbf{B} \cdot d\mathbf{l} = \phi_0, \quad (48.5)</math>
+</div>
+<div data-bbox="86 131 683 150" data-label="Text">
+<p>and a similar transformation of the second integral gives</p>
+</div>
+<div data-bbox="346 161 938 186" data-label="Equation-Block">
+<math display="block">\int (\mathbf{B} + \delta^2 \text{curl curl } \mathbf{B}) \cdot d\mathbf{f} = \phi_0; \quad (48.6)</math>
+</div>
+<div data-bbox="85 201 940 347" data-label="Text">
+<p>on the right we have written the lowest possible (non-zero) value, corresponding to a phase increase of only <math>2\pi</math>. If the contour <math>C</math> passes at distances <math>r \gg \delta</math> from the filament, where the field and the currents may be regarded as zero, the second integral in (48.5) may be omitted, and we see that <math>\phi_0</math> is equal to the total flux of the induction concentrated around the isolated vortex filament. The filament axis itself is a line singularity, a passage around which alters the phase of the wave function.</p>
+</div>
+<div data-bbox="86 349 938 389" data-label="Text">
+<p>Since the equation (48.6) must be satisfied for any contour <math>C</math> that satisfies the conditions stated, it shows that we must have</p>
+</div>
+<div data-bbox="294 402 938 423" data-label="Equation-Block">
+<math display="block">\mathbf{B} + \delta^2 \text{curl curl } \mathbf{B} = \mathbf{B} - \delta^2 \Delta \mathbf{B} = \phi_0 \delta(\mathbf{r}), \quad (48.7)</math>
+</div>
+<div data-bbox="84 440 940 563" data-label="Text">
+<p>where <math>\mathbf{r}</math> is the two-dimensional position vector in the plane of cross-section of the vortex filament. Writing the right-hand side of this equation as a delta function signifies that distances <math>\sim \xi</math> are here regarded as zero. In all space except the line <math>\mathbf{r} = 0</math>, equation (48.7) is the same as the London equation (44.11), but to describe the vortex filament we need a solution with a singularity at <math>r = 0</math>.</p>
+</div>
+<div data-bbox="84 566 940 714" data-label="Text">
+<p>The field distribution at distances <math>r</math> from the axis in the range <math>\delta \gg r \gg \xi</math> can be found directly from (48.5). We take as the contour <math>C</math> a circle of radius <math>r</math> in this range. The flux of induction through this contour, the first term on the left of (48.5), is only a small part of the total magnetic flux, in the ratio <math>\sim (r/\delta)^2</math>; it will be neglected. In the second term, <math>d\mathbf{l}</math> is an element of length of the circle; since the vector <math>\mathbf{B}</math> is along the <math>z</math>-axis (in cylindrical polar coordinates with the axis along the filament) and depends only on <math>r</math>, we have</p>
+</div>
+<div data-bbox="256 727 764 748" data-label="Equation-Block">
+<math display="block">\mathbf{l} \cdot (\nabla \times \mathbf{B}) = (\mathbf{l} \times \nabla) \cdot \mathbf{B} = -\partial B_z / \partial r = -dB/dr,</math>
+</div>
+<div data-bbox="84 765 862 785" data-label="Text">
+<p>where <math>\mathbf{l}</math> is a unit tangent vector to the circle. Thus we obtain the equation</p>
+</div>
+<div data-bbox="334 798 938 819" data-label="Equation-Block">
+<math display="block">\mathbf{l} \cdot \text{curl } \mathbf{B} = -dB/dr = \phi_0 / 2\pi r \delta^2, \quad (48.8)</math>
+</div>
+<div data-bbox="84 821 170 839" data-label="Text">
+<p>whence</p>
+</div>
+<div data-bbox="308 842 938 879" data-label="Equation-Block">
+<math display="block">B(r) = \frac{\phi_0}{2\pi r \delta^2} \log \frac{\delta}{r}, \quad \xi \ll r \ll \delta. \quad (48.9)</math>
+</div>
+<div data-bbox="84 897 942 959" data-label="Text">
+<p>Because of the logarithmic dependence, the upper limit of integration (at which we should have <math>B \approx 0</math>) may be taken equal to the upper limit of the range of distances <math>r</math> under consideration.</p>
+</div>

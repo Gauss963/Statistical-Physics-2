@@ -1,0 +1,53 @@
+<div data-bbox="63 19 106 36" data-label="Page-Header">156</div>
+<div data-bbox="415 19 607 38" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="63 53 923 115" data-label="Text">
+<p>In equilibrium, the quasi-particle occupation numbers are independent of the spin direction and are given by the Fermi distribution formula (with zero chemical potential; cf. the last footnote to §1):</p>
+</div>
+<div data-bbox="320 134 923 155" data-label="Equation-Block">
+<math display="block">n_{p+} = n_{p-} \equiv n_p = [e^{s/T} + 1]^{-1}. \quad (39.14)</math>
+</div>
+<div data-bbox="63 172 923 214" data-label="Text">
+<p>Changing also from summation to integration over <math>p</math>-space, we can write this equation in the form</p>
+</div>
+<div data-bbox="312 220 923 264" data-label="Equation-Block">
+<math display="block">\frac{1}{2} g \int \frac{1 - 2n_p}{\sqrt{(\Delta^2 + \eta_p^2)}} \frac{d^3p}{(2\pi\hbar)^3} = 1. \quad (39.15)</math>
+</div>
+<div data-bbox="63 277 923 340" data-label="Text">
+<p>Let us now analyse the relations obtained above. We shall see that <math>\Delta</math> plays a basic role in the theory of spectra of the type under consideration. We shall first calculate its value <math>\Delta_0</math> for <math>T = 0</math>.</p>
+</div>
+<div data-bbox="63 340 923 382" data-label="Text">
+<p>When <math>T = 0</math> there are no quasi-particles, so that <math>n_p = 0</math> and equation (39.15) becomes</p>
+</div>
+<div data-bbox="326 382 923 426" data-label="Equation-Block">
+<math display="block">\frac{g}{2(2\pi\hbar)^3} \int \frac{4\pi p^2 dp}{\sqrt{(\Delta_0^2 + \eta_p^2)}} = 1. \quad (39.16)</math>
+</div>
+<div data-bbox="63 439 923 502" data-label="Text">
+<p>We may note immediately that this equation certainly could not have a solution for <math>\Delta_0</math> if <math>g &lt; 0</math>, i.e. in the case of repulsion, since the two sides would then have opposite signs.</p>
+</div>
+<div data-bbox="63 503 926 587" data-label="Text">
+<p>The main contribution to the integral in (39.16) comes from the range of momenta where <math>\Delta_0 \ll |v_F| |p_F - p| \ll v_F p_F \sim \mu</math>, and the integral is logarithmic; the smallness of <math>\Delta_0</math> relative to <math>\mu</math> is confirmed by the result. Cutting off the logarithmic integral at some <math>\eta = \bar{\epsilon} \sim \mu</math>, we have<sup>†</sup></p>
+</div>
+<div data-bbox="161 605 827 652" data-label="Equation-Block">
+<math display="block">\int \frac{p^2 dp}{[\Delta_0^2 + v_F^2(p_F - p)^2]^{1/2}} \approx \frac{p_F^2}{v_F} \int \frac{d\eta}{(\Delta_0^2 + \eta^2)^{1/2}} \approx \frac{2p_F^2}{v_F} \cdot \log \frac{\bar{\epsilon}}{\Delta_0}.</math>
+</div>
+<div data-bbox="63 658 141 676" data-label="Text">
+<p>Hence</p>
+</div>
+<div data-bbox="332 677 923 698" data-label="Equation-Block">
+<math display="block">(gmp_F/2\pi^2\hbar^3) \log(\bar{\epsilon}/\Delta_0) = 1, \quad (39.17)</math>
+</div>
+<div data-bbox="63 706 96 722" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="214 723 923 744" data-label="Equation-Block">
+<math display="block">\Delta_0 = \bar{\epsilon} \exp(-2\pi^2\hbar^3/gmp_F) = \bar{\epsilon} \exp(-\pi\hbar/2p_F |a|). \quad (39.18)</math>
+</div>
+<div data-bbox="63 774 460 795" data-label="Text">
+<p>This expression may also be written</p>
+</div>
+<div data-bbox="369 805 923 826" data-label="Equation-Block">
+<math display="block">\Delta_0 = \bar{\epsilon} \exp(-2/gv_F), \quad (39.19)</math>
+</div>
+<div data-bbox="63 847 923 960" data-label="Footnote">
+<p><sup>†</sup> When <math>p \gg p_F</math>, <math>\eta_p \propto p^2</math>, and the integral (39.16) as written diverges as <math>p</math>. In reality, however, this divergence is spurious, and is eliminated by renormalizing the relation between the constant <math>g</math> (i.e. the scattering length <math>a</math>) and the interaction potential, as in §§6 and 25. A consistent performance of this quite complicated calculation allows us to determine also the proportionality factor between the cut-off parameter <math>\bar{\epsilon}</math> and the chemical potential <math>\mu</math>: <math>\bar{\epsilon} = (2/e)^{1/3} \mu = 0.49\mu</math> (L. P. Gor'kov and T. K. Melik-Barkhudarov, <i>Soviet Physics JETP</i> 13, 1018, 1961).</p>
+</div>

@@ -1,0 +1,51 @@
+<div data-bbox="78 12 129 31" data-label="Page-Header">§ 24</div>
+<div data-bbox="404 14 621 33" data-label="Page-Header">Phonons in a Liquid</div>
+<div data-bbox="900 16 936 32" data-label="Page-Header">95</div>
+<div data-bbox="77 48 937 172" data-label="Text">
+<p>The subsequent quantization procedure could be carried out in an exactly similar way to that for phonons in solid crystals (see Part 1, §72). We shall take a somewhat different route, however, which illustrates some instructive points of methodology. Let us first consider the liquid density and velocity operators expressed in terms of microscopic variables, the coordinates of the particles.</p>
+</div>
+<div data-bbox="77 174 935 213" data-label="Text">
+<p>In the classical theory, the density <math>\varrho</math> and the mass flow density <math>\mathbf{j}</math> of the liquid can be written as sums</p>
+</div>
+<div data-bbox="261 227 739 258" data-label="Equation-Block">
+<math display="block">\varrho(\mathbf{r}) = \sum_a m_a \delta(\mathbf{r}_a - \mathbf{r}), \quad \mathbf{j}(\mathbf{r}) = \sum_a \mathbf{p}_a \delta(\mathbf{r}_a - \mathbf{r}),</math>
+</div>
+<div data-bbox="77 272 935 376" data-label="Text">
+<p>taken over all the particles, where <math>\mathbf{r}_a</math> and <math>\mathbf{p}_a</math> are the position vectors and momenta of the particles. The integrals of these functions over any volume give the total mass and total momentum of the liquid in that volume. When we go to quantum theory, these functions are replaced by the corresponding operators. The density operator has the same form:</p>
+</div>
+<div data-bbox="381 389 933 419" data-label="Equation-Block">
+<math display="block">\hat{\varrho}(\mathbf{r}) = \sum_a m_a \delta(\mathbf{r}_a - \mathbf{r}); \quad (24.4)</math>
+</div>
+<div data-bbox="77 434 409 454" data-label="Text">
+<p>the current density operator is</p>
+</div>
+<div data-bbox="297 465 933 496" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{j}}(\mathbf{r}) = \frac{1}{2} \sum_a \{ \hat{\mathbf{p}}_a \delta(\mathbf{r}_a - \mathbf{r}) + \delta(\mathbf{r}_a - \mathbf{r}) \hat{\mathbf{p}}_a \}, \quad (24.5)</math>
+</div>
+<div data-bbox="77 504 760 526" data-label="Text">
+<p>where <math>\hat{\mathbf{p}}_a = -i\hbar \nabla_a</math> is the momentum operator of the particle.<sup>†</sup></p>
+</div>
+<div data-bbox="77 524 934 629" data-label="Text">
+<p>Let us find the commutation rule for the operators <math>\hat{\mathbf{j}}(\mathbf{r})</math> and <math>\hat{\varrho}(\mathbf{r}')</math> taken at points <math>\mathbf{r}</math> and <math>\mathbf{r}'</math>: for brevity, we may consider just one term in the sums (24.4) and (24.5), since the operators corresponding to different particles commute. In the expansion of the commutator, the operators of the form <math>\delta(\mathbf{r}_1 - \mathbf{r}) \nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}')</math> are transformed as follows:</p>
+</div>
+<div data-bbox="149 643 850 665" data-label="Equation-Block">
+<math display="block">\delta(\mathbf{r}_1 - \mathbf{r}) \nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}') = \delta(\mathbf{r}_1 - \mathbf{r}) (\nabla \delta(\mathbf{r} - \mathbf{r}')) + \delta(\mathbf{r}_1 - \mathbf{r}) \delta(\mathbf{r}_1 - \mathbf{r}') \nabla_1,</math>
+</div>
+<div data-bbox="77 680 934 744" data-label="Text">
+<p>where in the first term <math>(\nabla \delta(\mathbf{r} - \mathbf{r}'))</math> denotes simply the gradient of the delta function; because of the presence of the factor <math>\delta(\mathbf{r}_1 - \mathbf{r})</math>, we can replace <math>(\nabla_1 \delta(\mathbf{r}_1 - \mathbf{r}'))</math> by <math>(\nabla \delta(\mathbf{r} - \mathbf{r}'))</math> in that term. The result is</p>
+</div>
+<div data-bbox="287 755 933 779" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{j}}(\mathbf{r}) \hat{\varrho}(\mathbf{r}') - \hat{\varrho}(\mathbf{r}') \hat{\mathbf{j}}(\mathbf{r}) = -i\hbar \hat{\varrho}(\nabla \delta(\mathbf{r} - \mathbf{r}')). \quad (24.6)</math>
+</div>
+<div data-bbox="101 793 830 816" data-label="Text">
+<p>Now, instead of <math>\hat{\mathbf{j}}</math>, we use the liquid velocity operator <math>\hat{\mathbf{v}}</math>, defined by</p>
+</div>
+<div data-bbox="411 825 580 850" data-label="Equation-Block">
+<math display="block">\hat{\mathbf{j}} = \frac{1}{2} (\hat{\varrho} \hat{\mathbf{v}} + \hat{\mathbf{v}} \hat{\varrho}).</math>
+</div>
+<div data-bbox="75 873 933 941" data-label="Footnote">
+<p><sup>†</sup> For simplicity, let the system consist of only one particle. Averaging the operator <math>\hat{\varrho}(\mathbf{r}) = m \delta(\mathbf{r}_1 - \mathbf{r})</math> over the state with wave function <math>\psi(\mathbf{r}_1)</math> gives <math>\int \psi^*(\mathbf{r}_1) \hat{\varrho} \psi(\mathbf{r}_1) d^3 \mathbf{x}_1 = m |\psi(\mathbf{r})|^2</math>, as it should. Similarly, averaging the operator <math>\hat{\mathbf{j}}(\mathbf{r})</math> gives the correct expression for the current density,</p>
+</div>
+<div data-bbox="343 938 654 956" data-label="Footnote">
+<p><math>(\hbar/2i) \{ \psi^*(\mathbf{r}) \nabla \psi(\mathbf{r}) - \psi(\mathbf{r}) \nabla \psi^*(\mathbf{r}) \}.</math></p>
+</div>

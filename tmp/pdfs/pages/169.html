@@ -1,0 +1,63 @@
+<div data-bbox="79 20 130 40" data-label="Page-Header">§ 40</div>
+<div data-bbox="224 21 777 42" data-label="Page-Header"><i>A Superfluid Fermi Gas. Thermodynamic Properties</i></div>
+<div data-bbox="889 22 933 40" data-label="Page-Header">159</div>
+<div data-bbox="79 65 690 86" data-label="Section-Header">
+<p>§ 40. <b>A superfluid Fermi gas. Thermodynamic properties</b></p>
+</div>
+<div data-bbox="78 97 933 159" data-label="Text">
+<p>We shall begin the study of the thermodynamic properties of a superfluid Fermi gas by calculating the temperature dependence of the energy gap. Rewriting (39.15) as</p>
+</div>
+<div data-bbox="296 158 716 203" data-label="Equation-Block">
+<math display="block">-1 + \frac{1}{2} g \int \frac{d^3p}{\varepsilon(2\pi\hbar)^3} = g \int \frac{n_p d^3p}{\varepsilon(2\pi\hbar)^3},</math>
+</div>
+<div data-bbox="75 217 933 301" data-label="Text">
+<p>we note that the integral on the left differs from that for <math>T = 0</math> only in that <math>\Delta_0</math> is replaced by <math>\Delta</math>. Hence, using (39.17), we see that the left-hand side is <math>(gp_F m/2\pi^2\hbar^3) \log(\Delta_0/\Delta)</math>. On the right we substitute <math>n_p</math> from (39.14) and change to integration over <math>dp = d\eta/v_F</math>:</p>
+</div>
+<div data-bbox="287 310 927 371" data-label="Equation-Block">
+<math display="block">\log \frac{\Delta_0}{\Delta} = \int_{-\infty}^{\infty} \frac{d\eta}{\varepsilon(e^{\varepsilon/T} + 1)} \equiv 2I(\Delta/T), \quad (40.1)</math>
+</div>
+<div data-bbox="73 372 143 390" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="258 395 735 455" data-label="Equation-Block">
+<math display="block">I(u) = \int_0^{\infty} \frac{dx}{\sqrt{(x^2 + u^2)[\exp\sqrt{(x^2 + u^2)} + 1]}};</math>
+</div>
+<div data-bbox="71 464 926 503" data-label="Text">
+<p>on account of the rapid convergence of the integral, the limits of integration can be extended to <math>\pm \infty</math>.</p>
+</div>
+<div data-bbox="94 505 845 527" data-label="Text">
+<p>At low temperatures (<math>T \ll \Delta_0</math>) the integral is easily<sup>†</sup> calculated to give</p>
+</div>
+<div data-bbox="330 535 924 557" data-label="Equation-Block">
+<math display="block">\Delta = \Delta_0[1 - \sqrt{(2\pi T/\Delta_0)} e^{-\Delta_0/T}]. \quad (40.2)</math>
+</div>
+<div data-bbox="69 565 924 607" data-label="Text">
+<p>Near the transition point, <math>\Delta</math> is small, and the leading terms in the expansion of the integral <math>I(\Delta/T)</math> give<sup>‡</sup></p>
+</div>
+<div data-bbox="258 616 924 639" data-label="Equation-Block">
+<math display="block">\log(\Delta_0/\Delta) = \log(\pi T/\gamma\Delta) + 7\zeta(3) \Delta^2/8\pi^2 T^2. \quad (40.3)</math>
+</div>
+<div data-bbox="71 644 690 665" data-label="Text">
+<p>Hence, first of all, we see that <math>\Delta</math> is zero at a temperature</p>
+</div>
+<div data-bbox="98 677 719 697" data-label="Text">
+<p><sup>†</sup> For large <math>u</math>, the first term in the expansion of <math>I(u)</math> in powers of <math>1/u</math> is</p>
+</div>
+<div data-bbox="322 704 655 779" data-label="Equation-Block">
+<math display="block">I(u) \approx \int_0^{\infty} \frac{dx}{u} \exp \left[ -u \left( 1 + \frac{x^2}{2u^2} \right) \right] \\ = (\pi/2u)^{1/2} e^{-u}.</math>
+</div>
+<div data-bbox="94 786 872 807" data-label="Text">
+<p><sup>‡</sup> To expand the integral <math>I(u)</math> when <math>u \rightarrow 0</math>, we add to and subtract from it the integral</p>
+</div>
+<div data-bbox="271 812 693 863" data-label="Equation-Block">
+<math display="block">I_1 = \frac{1}{2} \int_0^{\infty} \left( \frac{1}{\sqrt{(x^2 + u^2)}} - \frac{1}{x} \tanh \frac{1}{2} x \right) dx.</math>
+</div>
+<div data-bbox="64 865 282 884" data-label="Text">
+<p>Then <math>I = I_1 + I_2</math>, where</p>
+</div>
+<div data-bbox="189 894 783 943" data-label="Equation-Block">
+<math display="block">I_2 = \frac{1}{2} \int_0^{\infty} \left( \frac{1}{x} \tanh \frac{1}{2} x - \frac{1}{\sqrt{(x^2 + u^2)}} \tanh \frac{1}{2} \sqrt{(x^2 + u^2)} \right) dx.</math>
+</div>
+<div data-bbox="94 948 920 970" data-label="Text">
+<p>In <math>I_1</math>, the first term in the integrand is integrated by elementary means, and the second is</p>
+</div>

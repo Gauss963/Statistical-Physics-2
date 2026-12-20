@@ -1,0 +1,47 @@
+<div data-bbox="67 14 112 31" data-label="Page-Header">212</div>
+<div data-bbox="392 15 584 33" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="66 48 923 87" data-label="Text">
+<p>where <math>\varepsilon_{\pm} = \varepsilon(\mathbf{p} \pm \frac{1}{2}\mathbf{k})</math>, <math>\eta_{\pm} = \eta(\mathbf{p} \pm \frac{1}{2}\mathbf{k})</math>; the function <math>f(\zeta, \mathbf{p})</math> will not be needed below.</p>
+</div>
+<div data-bbox="66 90 923 130" data-label="Text">
+<p>Let us now calculate the current. To do so, we start from the expression for the current density operator in the second-quantization representation:<sup>†</sup></p>
+</div>
+<div data-bbox="237 145 741 182" data-label="Equation-Block">
+<math display="block">\mathbf{j} = \frac{ie}{2m} [(\nabla \Psi_{\alpha}^+) \Psi_{\alpha} - \Psi_{\alpha}^+ (\nabla \Psi_{\alpha})] - \frac{e^2}{mc} \mathbf{A} \Psi_{\alpha}^+ \Psi_{\alpha}.</math>
+</div>
+<div data-bbox="66 199 923 303" data-label="Text">
+<p>To change to the Matsubara representation of this operator, the Heisenberg operators <math>\Psi</math>, <math>\Psi^+</math> are to be replaced by the Matsubara operators <math>\Psi^M</math>, <math>\hat{\Psi}^M</math>. Using the definition of the Green's function (37.2), we find that the current density (the diagonal matrix element of the operator <math>\mathbf{j}</math>, averaged over the Gibbs distribution) may be written</p>
+</div>
+<div data-bbox="146 318 921 353" data-label="Equation-Block">
+<math display="block">\mathbf{j}(\mathbf{r}) = 2 \frac{ie}{2m} [(\nabla' - \nabla) \mathcal{Q}(\tau, \mathbf{r}; \tau', \mathbf{r}')]_{\mathbf{r}'=\mathbf{r}, \tau'=\tau+0} - (e^2/mc) \mathbf{A}(\mathbf{r}) n, \quad (51.17)</math>
+</div>
+<div data-bbox="66 373 921 395" data-label="Text">
+<p>where <math>n</math> is the particle number density; the factor 2 comes from <math>\mathcal{Q}_{\alpha\alpha} = 2\mathcal{Q}</math>.</p>
+</div>
+<div data-bbox="66 395 921 477" data-label="Text">
+<p>When we substitute <math>\mathcal{Q} = \mathcal{Q}^{(0)} + \mathcal{Q}^{(1)}</math> in (51.17), the term in <math>\mathcal{Q}^{(0)}</math> disappears: for a homogeneous isotropic system, <math>\mathcal{Q}^{(0)}(\mathbf{r} - \mathbf{r}')</math> is even, and its derivative is zero for <math>\mathbf{r} - \mathbf{r}' = 0</math>. Taking a Fourier expansion with respect to <math>\tau - \tau'</math>, we obtain</p>
+</div>
+<div data-bbox="167 479 774 521" data-label="Equation-Block">
+<math display="block">\mathbf{j}(\mathbf{r}) = \frac{ie}{m} T \sum_{s=-\infty}^{\infty} [(\nabla' - \nabla) \mathcal{Q}^{(1)}(\zeta_s; \mathbf{r}, \mathbf{r}')]_{\mathbf{r}'=\mathbf{r}} - \frac{e^2 n}{mc} \mathbf{A}(\mathbf{r}),</math>
+</div>
+<div data-bbox="66 539 733 560" data-label="Text">
+<p>and on substituting <math>\mathbf{A}(\mathbf{r})</math> and <math>\mathcal{Q}^{(1)}</math> from (51.13) and (51.14),</p>
+</div>
+<div data-bbox="255 569 741 614" data-label="Equation-Block">
+<math display="block">\mathbf{j}(\mathbf{k}) = \frac{2eT}{m} \sum_{s=-\infty}^{\infty} \int \text{pg}(\zeta_s, \mathbf{p}) \frac{d^3p}{(2\pi)^3} - \frac{ne^2}{mc} \mathbf{A}(\mathbf{k}).</math>
+</div>
+<div data-bbox="66 631 921 695" data-label="Text">
+<p>When <math>g(\zeta, \mathbf{p})</math> is substituted here from (51.16), it is convenient to use at the same time the fact that the vectors <math>\mathbf{j}(\mathbf{k})</math> and <math>\mathbf{A}(\mathbf{k})</math> are transverse and to average over directions of <math>\mathbf{p}_{\perp}</math> in a plane perpendicular to <math>\mathbf{k}</math>, using the formula</p>
+</div>
+<div data-bbox="300 704 682 729" data-label="Equation-Block">
+<math display="block">\overline{p_{\perp} i p_{\perp} k} = \frac{1}{2} p^2 \sin^2 \theta (\delta_{ik} - k_i k_k / k^2),</math>
+</div>
+<div data-bbox="66 744 921 787" data-label="Text">
+<p>where <math>\theta</math> is the angle between <math>\mathbf{k}</math> and <math>\mathbf{p}</math>. We thus obtain the following expression for the function <math>Q(\mathbf{k})</math> which determines the relation between <math>\mathbf{j}(\mathbf{k})</math> and <math>\mathbf{A}(\mathbf{k})</math>:</p>
+</div>
+<div data-bbox="96 798 921 890" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} Q(\mathbf{k}) &amp;= \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty} \int p^2 \sin^2 \theta \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \varepsilon_+^2)(\zeta_s^2 + \varepsilon_-^2)} \frac{d^3p}{(2\pi)^3} + \frac{ne^2}{mc}, \\ \varepsilon_{\pm}^2 &amp;= \eta_{\pm}^2 + \Delta^2, \quad \eta_{\pm} = \frac{1}{2m} \left( \mathbf{p} \pm \frac{1}{2} \mathbf{k} \right)^2 - \mu. \end{aligned} \right\} \quad (51.18)</math>
+</div>
+<div data-bbox="66 906 923 956" data-label="Footnote">
+<p><sup>†</sup> See QM, §115. The term giving the contribution to the current from the particle spin is here omitted. For a non-ferromagnetic system, in which the Green's function <math>\mathcal{Q}_{\alpha\beta} = \mathcal{Q} \delta_{\alpha\beta}</math>, this term gives zero on averaging.</p>
+</div>

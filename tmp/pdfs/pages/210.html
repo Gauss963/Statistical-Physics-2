@@ -1,0 +1,68 @@
+<div data-bbox="92 12 137 30" data-label="Page-Header">200</div>
+<div data-bbox="421 12 614 31" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="92 46 437 62" data-label="Text">
+<p>The volume in tegral is transformed to</p>
+</div>
+<div data-bbox="385 67 946 97" data-label="Equation-Block">
+<math display="block">F_{\text{tms}} = (\delta^2/8\pi) \int_{f_1+f_2} \mathbf{B} \times \text{curl } \mathbf{B} \cdot d\mathbf{f}, \quad (1)</math>
+</div>
+<div data-bbox="92 107 946 175" data-label="Text">
+<p>taken over the cylindrical surfaces <math>f_1</math> and <math>f_2</math> (of small radius <math>r_0</math>: <math>\xi \ll r_0 \ll \delta</math>) embracing the cores of the filaments. When <math>d \gg \xi</math>, the filament fields are additive, i.e. <math>\mathbf{B} = \mathbf{B}_1 + \mathbf{B}_2</math>. The filament interaction energy is then given by the part of the integral (1) that depends on both <math>\mathbf{B}_1</math> and <math>\mathbf{B}_2</math>:</p>
+</div>
+<div data-bbox="223 177 742 198" data-label="Equation-Block">
+<math display="block">L\varepsilon_{12} = (\delta^2/8\pi) \left\{ \int \mathbf{B}_2 \times \text{curl } \mathbf{B}_1 \cdot d\mathbf{f}_1 + \int \mathbf{B}_1 \times \text{curl } \mathbf{B}_2 \cdot d\mathbf{f}_2 \right\};</math>
+</div>
+<div data-bbox="92 205 944 240" data-label="Text">
+<p>the integrals of the form <math>\int \mathbf{B}_2 \times \text{curl } \mathbf{B}_1 \cdot d\mathbf{f}_2</math> tend to zero with <math>r_0</math>. Using (48.8) and (48.10), we now find</p>
+</div>
+<div data-bbox="289 238 741 270" data-label="Equation-Block">
+<math display="block">\varepsilon_{12} = 2 \frac{\delta^2}{8\pi} 2\pi r_0 \frac{\phi_0}{2\pi r_0 \delta^2} B(d) = \frac{\phi_0^2}{8\pi^2 \delta^2} K_0(d/\delta).</math>
+</div>
+<div data-bbox="90 285 383 303" data-label="Text">
+<p>In particular, at distances <math>d \gg \delta</math>,</p>
+</div>
+<div data-bbox="383 303 942 335" data-label="Equation-Block">
+<math display="block">\varepsilon_{12} = \frac{\phi_0^2}{2^{7/2} \pi^{3/2} \delta^2} (\delta/d)^{1/2} e^{-d/\delta}. \quad (2)</math>
+</div>
+<div data-bbox="90 350 944 415" data-label="Text">
+<p><b>PROBLEM 2.</b> Determine the dependence of the mean (over the cross-section of a cylindrical sample) magnetic induction <math>\vec{B}</math> on the external field <math>\mathfrak{S}</math> in the mixed state when the vortex filaments are at distances <math>d \gg \delta</math> apart, forming (in the cross-section of the sample) a lattice of equilateral triangles.</p>
+</div>
+<div data-bbox="90 427 942 478" data-label="Text">
+<p><b>SOLUTION.</b> The area of an equilateral triangle is <math>\sqrt{3}d^2/4</math> (where <math>d</math> is the length of a side), and the number of filaments is half the number of triangles in the lattice (<math>N</math> triangles have <math>3N</math> vertices, but each vertex in the lattice belongs to six triangles that meet there); hence <math>\nu = 2/\sqrt{3}d^2</math>.</p>
+</div>
+<div data-bbox="116 476 844 493" data-label="Text">
+<p>The thermodynamic potential <math>f</math> per unit volume of the body in the mixed state is</p>
+</div>
+<div data-bbox="334 501 672 535" data-label="Equation-Block">
+<math display="block">f = f_* - \frac{\phi_0}{4\pi} \nu (-H_{e1} + \mathfrak{S}) + \frac{1}{2} \sum_{i,k} \varepsilon_{ik}</math>
+</div>
+<div data-bbox="89 548 942 628" data-label="Text">
+<p>where the second term corresponds to the expression (48.1) with <math>H_{e1}</math> from (48.2); in the third term, <math>\varepsilon_{12}</math> is the energy of interaction of two filaments, and the summation is over all filaments passing through a unit area. Because of the exponential decrease of <math>\varepsilon_{12}</math> when <math>d \gg \delta</math>, it is sufficient to consider only pairs of neighbouring filaments. In the triangular lattice, each filament has six nearest neighbours, so that</p>
+</div>
+<div data-bbox="353 638 672 672" data-label="Equation-Block">
+<math display="block">\frac{1}{2} \sum_{i,k} \varepsilon_{ik} = 6 \cdot \frac{1}{2} \sum_i \varepsilon_{i1} = 3\nu \varepsilon_{12}(d).</math>
+</div>
+<div data-bbox="89 684 485 701" data-label="Text">
+<p>Substituting <math>\varepsilon_{12}</math> from (2), Problem 1, we find</p>
+</div>
+<div data-bbox="277 710 754 744" data-label="Equation-Block">
+<math display="block">f = f_* + \frac{\phi_0}{2\sqrt{3}d\delta^2} \left[ -\frac{\mathfrak{S} - H_{e1}}{a^2} + \frac{3\phi_0}{2\sqrt{(2\pi)\delta^2}} \frac{e^{-a}}{a^{\delta/2}} \right],</math>
+</div>
+<div data-bbox="84 756 940 790" data-label="Text">
+<p>where <math>a = d/\delta</math>. The dependence of <math>a</math> on <math>\mathfrak{S}</math> is determined by the condition for the function <math>f(a)</math> to be a minimum, which gives</p>
+</div>
+<div data-bbox="365 792 940 825" data-label="Equation-Block">
+<math display="block">\mathfrak{S} - H_{e1} = \frac{3\phi_0}{4\sqrt{(2\pi)\delta^2}} \sqrt{a} e^{-a}; \quad (3)</math>
+</div>
+<div data-bbox="87 837 937 857" data-label="Text">
+<p>he term of higher order in <math>1/a \ll 1</math> is omitted. This equation, together with <math>\vec{B} = \nu \phi_0</math>, i.e.</p>
+</div>
+<div data-bbox="397 862 591 881" data-label="Equation-Block">
+<math display="block">a = (2\phi_0/\sqrt{3}\delta^2 \vec{B})^{1/2},</math>
+</div>
+<div data-bbox="87 890 940 923" data-label="Text">
+<p>gives the required dependence <math>\vec{B}(\mathfrak{S})</math>. As <math>\mathfrak{S} \rightarrow H_{e1}</math>, the derivative <math>d\vec{B}/d\mathfrak{S}</math> tends to infinity according to</p>
+</div>
+<div data-bbox="359 921 666 955" data-label="Equation-Block">
+<math display="block">\frac{d\vec{B}}{d\mathfrak{S}} \propto \frac{1}{\mathfrak{S} - H_{e1}} \log^{-3} \frac{1}{\mathfrak{S} - H_{e1}}.</math>
+</div>

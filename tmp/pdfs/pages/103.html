@@ -1,0 +1,51 @@
+<div data-bbox="89 12 140 31" data-label="Page-Header">§ 23</div>
+<div data-bbox="453 12 593 32" data-label="Page-Header">Superfluidity</div>
+<div data-bbox="915 12 949 28" data-label="Page-Header">93</div>
+<div data-bbox="89 47 949 171" data-label="Text">
+<p>whose number is equal to the number of impurity atoms, and whose energy <math>\varepsilon_{\text{imp}}(p)</math> is a definite function of the momentum. In thermal equilibrium, the energy of these quasi-particles is concentrated near the lowest minimum of the function <math>\varepsilon_{\text{imp}}(p)</math>. In practice, we are concerned with the <math>\text{He}^3</math> isotope impurity, and empirical results show that this minimum is at <math>p = 0</math>; near that point, the quasi-particle energy is</p>
+</div>
+<div data-bbox="405 177 946 197" data-label="Equation-Block">
+<math display="block">\varepsilon_{\text{imp}}(p) = p^2/2m_{\text{imp}}^*, \quad (23.9)</math>
+</div>
+<div data-bbox="89 206 884 229" data-label="Text">
+<p>with the effective mass <math>m_{\text{imp}}^*</math> equal to 2.8 times the mass of the <math>\text{He}^3</math> atom.</p>
+</div>
+<div data-bbox="89 228 946 312" data-label="Text">
+<p>Impurity quasi-particles interact with phonons and rotons when they collide with these, and therefore belong to the normal part of the liquid. Because of their low concentration, their thermal distribution is of the Boltzmann type, and their contribution to <math>\varrho_n</math>, determined from (23.6), is</p>
+</div>
+<div data-bbox="313 322 944 363" data-label="Equation-Block">
+<math display="block">(\varrho_n)_{\text{imp}} = \frac{N_{\text{imp}}}{V} \frac{\bar{p}^2}{3T} = \frac{N_{\text{imp}}}{V} m_{\text{imp}}^*, \quad (23.10)</math>
+</div>
+<div data-bbox="89 376 789 398" data-label="Text">
+<p>where <math>N_{\text{imp}}/V</math> is the number of impurity atoms per unit volume.</p>
+</div>
+<div data-bbox="449 417 575 433" data-label="Section-Header">
+<h3>PROBLEMS</h3>
+</div>
+<div data-bbox="87 439 943 472" data-label="Text">
+<p><b>PROBLEM 1.</b> Find the limiting temperature dependence of the surface tension coefficient <math>\alpha</math> of liquid helium near absolute zero (K. R. Atkins 1953).</p>
+</div>
+<div data-bbox="87 487 942 568" data-label="Text">
+<p><b>SOLUTION.</b> The coefficient <math>\alpha</math> is the free energy per unit area of the liquid surface; see Part 1, (154.6). It is calculated from Part 1, (64.1), in which the frequencies <math>\omega_\alpha</math> now relate to surface vibrations. In the two-dimensional case, the change from summation to integration (over the wave vectors of the vibrations) is effected by including a factor <math>d^2k/(2\pi)^2</math> or <math>2\pi k dk/(2\pi)^2</math>. Integration by parts gives</p>
+</div>
+<div data-bbox="332 570 678 627" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha &amp;= \alpha_0 + T \int \log(1 - e^{-\hbar\omega/T}) k dk/2\pi \\ &amp;= \alpha_0 - \frac{\hbar}{4\pi} \int \frac{k^2 d\omega}{e^{\hbar\omega/T} - 1}, \end{aligned}</math>
+</div>
+<div data-bbox="85 641 940 692" data-label="Text">
+<p>where <math>\alpha_0</math> is the surface tension at <math>T = 0</math>. At sufficiently low temperatures, only vibrations with low frequencies (i.e. long wavelengths) are important. Such vibrations are hydrodynamic capillary waves, for which <math>\omega^2 = \alpha k^3/\varrho \approx \alpha_0 k^3/\varrho</math> (where <math>\varrho</math> is the density of the liquid). Hence</p>
+</div>
+<div data-bbox="324 702 687 753" data-label="Equation-Block">
+<math display="block">\alpha = \alpha_0 - \frac{\hbar}{4\pi} \left( \frac{\varrho}{\alpha_0} \right)^{2/3} \int_0^\infty \frac{\omega^{4/3} d\omega}{e^{\hbar\omega/T} - 1};</math>
+</div>
+<div data-bbox="83 768 937 802" data-label="Text">
+<p>since the integral converges rapidly, the upper limit may be replaced by infinity. The calculation of the integral (see the note in Part 1, §58) gives</p>
+</div>
+<div data-bbox="339 806 669 863" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha &amp;= \alpha_0 - \frac{T^{7/3} \varrho^{2/3}}{4\pi \hbar^{4/3} \alpha_0^{2/3}} \Gamma(7/3) \zeta(7/3) \\ &amp;= \alpha_0 - 0.13 T^{7/3} \varrho^{2/3} / \hbar^{4/3} \alpha_0^{2/3}. \end{aligned}</math>
+</div>
+<div data-bbox="83 870 936 904" data-label="Text">
+<p>This applies to liquid <math>\text{He}^4</math> at temperatures so low that the whole mass of the liquid may be regarded as superfluid.<sup>†</sup></p>
+</div>
+<div data-bbox="83 921 936 955" data-label="Footnote">
+<p><sup>†</sup> In a Fermi liquid (liquid <math>\text{He}^3</math>) capillary waves of the type considered (like volume waves of ordinary sound) do not exist, since the viscosity increases without limit as <math>T \rightarrow 0</math>.</p>
+</div>

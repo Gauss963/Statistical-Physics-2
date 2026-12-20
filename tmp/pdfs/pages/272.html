@@ -1,0 +1,47 @@
+<div data-bbox="108 22 152 40" data-label="Page-Header">262</div>
+<div data-bbox="365 22 701 40" data-label="Page-Header">Electrons in the Crystal Lattice</div>
+<div data-bbox="108 55 964 97" data-label="Text">
+<p>and in the non-exponential factors taking the value at <math>k_z = k_{z, \text{ex}}</math>. The result is that each of the extrema contributes to the integral the term</p>
+</div>
+<div data-bbox="161 105 913 164" data-label="Equation-Block">
+<math display="block">\int_0^\infty \log \left\{ 1 + \exp \left( \frac{\mu_\sigma - \varepsilon}{T} \right) \right\} \frac{dn_{\text{ex}}}{d\varepsilon} \cdot \frac{1}{\sqrt{l}} \left| \frac{\partial^2 n}{\partial k_z^2} \right|_{\text{ex}}^{-1/2} \exp \left\{ 2\pi i l n_{\text{ex}} \pm \frac{1}{4} i \pi \right\} d\varepsilon.</math>
+</div>
+<div data-bbox="108 173 964 256" data-label="Text">
+<p>The replacement of <math>\partial n(\varepsilon, k_z)/\partial \varepsilon</math> by <math>dn_{\text{ex}}/d\varepsilon</math> is legitimate, since at the extremum <math>\partial n/\partial k_z = 0</math>. The plus and minus signs in the exponent refer respectively to the cases where <math>k_{z, \text{ex}}</math> is a minimum and a maximum of <math>n(\varepsilon, k_z)</math>.<sup>†</sup> We transform this expression by integration by parts, with</p>
+</div>
+<div data-bbox="281 264 786 300" data-label="Equation-Block">
+<math display="block">\frac{dn_{\text{ex}}}{d\varepsilon} \exp(2\pi i l n_{\text{ex}}) d\varepsilon = \frac{1}{2\pi i l} d \exp(2\pi i l n_{\text{ex}}(\varepsilon))</math>
+</div>
+<div data-bbox="108 311 964 376" data-label="Text">
+<p>and using the fact that the slowly varying function <math>|\partial^2 n/\partial k_z^2|_{\text{ex}}</math> need not be differentiated. The integrated term does not give an oscillatory dependence on the field; omitting it, we have</p>
+</div>
+<div data-bbox="232 384 964 446" data-label="Equation-Block">
+<math display="block">I_{l\sigma} = \sum_{\text{ex}} \frac{e^{\pm i \pi/4}}{2\pi i T^{3/2}} \int_0^\infty \frac{\exp(2\pi i l n_{\text{ex}}) d\varepsilon}{\left[ 1 + \exp \left( \frac{\varepsilon - \mu_\sigma}{T} \right) \right] |\partial^2 n/\partial k_z^2|_{\text{ex}}^{1/2}}, \quad (63.9)</math>
+</div>
+<div data-bbox="110 458 964 500" data-label="Text">
+<p>where the summation is over all the extrema (whose significance is further discussed below).</p>
+</div>
+<div data-bbox="110 500 964 605" data-label="Text">
+<p>The factor <math>\exp(2\pi i l n_{\text{ex}})</math> in the numerator of the integrand is a rapidly oscillating function of <math>\varepsilon</math>. These oscillations reduce to nothing the integral with respect to <math>\varepsilon</math> everywhere except in the region <math>\varepsilon - \mu_\sigma \sim T</math>, where the denominator varies rapidly. The function <math>n_{\text{ex}}(\varepsilon)</math> itself varies smoothly in this region, and may therefore be represented as</p>
+</div>
+<div data-bbox="354 608 714 629" data-label="Equation-Block">
+<math display="block">n_{\text{ex}}(\varepsilon) \approx n_{\text{ex}}(\mu_\sigma) + n'_{\text{ex}}(\mu_\sigma)(\varepsilon - \mu_\sigma);</math>
+</div>
+<div data-bbox="110 637 964 702" data-label="Text">
+<p>the factor <math>|\partial^2 n/\partial k_z^2|_{\text{ex}}^{-1/2}</math> is simply replaced by its value at <math>\varepsilon = \mu_\sigma</math>. Then, changing from integration with respect to <math>\varepsilon</math> to one with respect to <math>x = (\varepsilon - \mu_\sigma)/T</math> and replacing the lower limit <math>-\mu_\sigma/T</math> by <math>-\infty</math> (since <math>\mu/T \gg 1</math>), we obtain<sup>‡</sup></p>
+</div>
+<div data-bbox="227 705 842 748" data-label="Equation-Block">
+<math display="block">I_{l\sigma} = - \sum_{\text{ex}} \frac{\exp[2\pi i l n_{\text{ex}}(\mu_\sigma) \pm \frac{1}{4} i \pi]}{2^{l/2} |\partial^2 n/\partial k_z^2|_{\text{ex}, \mu_\sigma}^{1/2}} \sinh^{-1}[2\pi^2 l T n'_{\text{ex}}(\mu_\sigma)].</math>
+</div>
+<div data-bbox="113 754 967 806" data-label="Footnote">
+<p><sup>†</sup> The saddle-point integral of the form <math>\int e^{i \alpha x} dz</math> is calculated by putting <math>z = u e^{i \pi/4}</math> or <math>z = u e^{-i \pi/4}</math> for <math>a &gt; 0</math> or <math>a &lt; 0</math>, after which the integration with respect to <math>u</math> extends from <math>-\infty</math> to <math>\infty</math>.</p>
+</div>
+<div data-bbox="141 805 442 822" data-label="Footnote">
+<p><sup>‡</sup> We use the value of the integral</p>
+</div>
+<div data-bbox="381 827 694 877" data-label="Equation-Block">
+<math display="block">I \equiv \int_{-\infty}^{\infty} \frac{e^{i \alpha z}}{e^{\alpha} + 1} dz = - \frac{i \pi}{\sinh \pi \alpha}.</math>
+</div>
+<div data-bbox="113 882 968 960" data-label="Footnote">
+<p>This formula may be derived by considering the integral along a closed contour in the complex <math>z</math>-plane, consisting of the real axis, the straight line <math>\text{im } z = 2\pi</math>, and two "sides" at infinity; to ensure convergence on the latter, the real parameter <math>\alpha</math> is replaced by <math>\alpha - i0</math>. The integral along this contour is determined by the residue at the pole <math>z = i\pi</math>, whence we find <math>I - e^{-2\pi i \alpha} I = -2\pi i e^{-\pi \alpha}</math>.</p>
+</div>

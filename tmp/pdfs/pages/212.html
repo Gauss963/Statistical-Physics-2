@@ -1,0 +1,50 @@
+<div data-bbox="95 14 140 31" data-label="Page-Header">202</div>
+<div data-bbox="425 16 618 35" data-label="Page-Header">Superconductivity</div>
+<div data-bbox="94 49 952 90" data-label="Text">
+<p>In the present case, the expansion is to be made with respect to the eigenfunctions of the “Schrödinger’s equation”</p>
+</div>
+<div data-bbox="350 103 952 144" data-label="Equation-Block">
+<math display="block">\frac{1}{4m} \left( -i\hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi = E\psi, \quad (49.3)</math>
+</div>
+<div data-bbox="94 160 952 286" data-label="Text">
+<p>corresponding to the Hamiltonian (49.1). It has been mentioned in §47 that this equation is formally identical with Schrödinger’s equation for the motion of a particle (with mass <math>2m</math> and charge <math>2e</math>) in a uniform magnetic field. Its eigenfunctions are labelled by one discrete (<math>n</math>) and two continuous (<math>p_x, p_z</math>) quantum numbers, the eigenvalues depending only on <math>n</math> and <math>p_z</math> (the <math>z</math>-axis is in the direction of <math>\hat{\mathbf{y}}</math>) and being given by</p>
+</div>
+<div data-bbox="290 297 952 319" data-label="Equation-Block">
+<math display="block">E(n + \frac{1}{2}, p_z) = (n + \frac{1}{2}) |e| \hbar \hat{y} / mc + p_z^2 / 4m; \quad (49.4)</math>
+</div>
+<div data-bbox="94 335 950 379" data-label="Text">
+<p>the number of different eigenfunctions for a given <math>n</math> with <math>p_z</math> in the range <math>dp_z</math> and any possible <math>p_x</math> is</p>
+</div>
+<div data-bbox="392 376 653 396" data-label="Equation-Block">
+<math display="block">[V \cdot 2 |e| \hat{y} / (2\pi\hbar)^2 c] dp_z</math>
+</div>
+<div data-bbox="92 404 258 424" data-label="Text">
+<p>(see QM, §112).</p>
+</div>
+<div data-bbox="92 424 947 466" data-label="Text">
+<p>For brevity, we shall denote the set of numbers <math>n, p_z, p_x</math> by one symbol <math>q</math>, and write the expansion of the function <math>\psi(\mathbf{r})</math> as</p>
+</div>
+<div data-bbox="431 478 949 512" data-label="Equation-Block">
+<math display="block">\psi = \sum_q c_q \psi_q(\mathbf{r}), \quad (49.5)</math>
+</div>
+<div data-bbox="90 528 950 592" data-label="Text">
+<p>where <math>c_q = c'_q + ic''_q</math> are arbitrary complex coefficients and the eigenfunctions are assumed normalized by the condition <math>\int |\psi_q|^2 dV = 1</math> (with integration over the volume of the metal).</p>
+</div>
+<div data-bbox="90 593 947 656" data-label="Text">
+<p>Substitution of the expansion (49.5) in (49.1) allows, first of all, a change from integration over the volume to summation over <math>q</math>: integrating the first term by parts, we can bring (49.1) to the form</p>
+</div>
+<div data-bbox="234 669 797 715" data-label="Equation-Block">
+<math display="block">\Delta F[\psi] = \int \left\{ \psi^* \frac{1}{4m} \left( -i\hbar \nabla - \frac{2e}{c} \mathbf{A} \right)^2 \psi + \psi^* a \psi \right\} dV.</math>
+</div>
+<div data-bbox="88 730 947 793" data-label="Text">
+<p>Substituting (49.5) here and noting that each of the functions <math>\psi_q</math> satisfies equation (49.3) with <math>E = E_q</math> and that the eigenfunctions with different <math>q</math> are orthogonal, we find</p>
+</div>
+<div data-bbox="374 796 947 831" data-label="Equation-Block">
+<math display="block">\Delta F[\psi] = \sum_q |c_q|^2 (E_q + a). \quad (49.6)</math>
+</div>
+<div data-bbox="87 847 947 910" data-label="Text">
+<p>The functional integration in (49.2) denotes integration over all <math>dc'_q dc''_q</math>. After the substitution of (49.6), the integrations over all these variables separate, giving</p>
+</div>
+<div data-bbox="366 912 656 955" data-label="Equation-Block">
+<math display="block">\exp(-\Delta F/T) = \prod_q \frac{\pi T}{E_q + a}</math>
+</div>

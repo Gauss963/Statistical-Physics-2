@@ -1,0 +1,39 @@
+<div data-bbox="78 16 127 34" data-label="Page-Header">§ 51</div>
+<div data-bbox="248 17 770 36" data-label="Page-Header">Current and Magnetic Field in a Superconductor</div>
+<div data-bbox="885 17 933 33" data-label="Page-Header">213</div>
+<div data-bbox="78 50 933 132" data-label="Text">
+<p>The integrals and the sum as written here are formally divergent. Although these divergences are actually spurious, the calculation must be made with caution: until the divergence is removed, the result may depend on the order of integration and summation.</p>
+</div>
+<div data-bbox="78 133 933 215" data-label="Text">
+<p>This difficulty can be avoided by making use of the obvious fact that <math>Q = 0</math> when <math>\Delta = 0</math>: in a normal metal there is no superconductivity current. We therefore do not alter the result by subtracting from (51.18) the same expression with <math>\Delta = 0</math>:</p>
+</div>
+<div data-bbox="194 219 930 312" data-label="Equation-Block">
+<math display="block">Q(\mathbf{k}) = \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty} \int p^2 \sin^2 \theta \left\{ \frac{(i\zeta_s + \eta_+)(i\zeta_s + \eta_-) + \Delta^2}{(\zeta_s^2 + \epsilon_+^2)(\zeta_s^2 + \epsilon_-^2)} - \frac{1}{(i\zeta_s - \eta_+)(i\zeta_s - \eta_-)} \right\} \frac{d^3 p}{(2\pi)^3}. \quad (51.19)</math>
+</div>
+<div data-bbox="78 322 930 364" data-label="Text">
+<p>This expression is satisfactorily convergent, and the integration and summation can be performed in any order.</p>
+</div>
+<div data-bbox="78 365 931 450" data-label="Text">
+<p>First of all, let us note that the relevant values of <math>\mathbf{k}</math> are small in the sense that <math>k \ll p_F</math>; this inequality simply expresses the fact that the characteristic distances over which the field and current vary in a superconductor are large in comparison with the distances between the particles, i.e. with <math>\sim 1/p_F</math>.</p>
+</div>
+<div data-bbox="78 450 930 492" data-label="Text">
+<p>In (51.19), we first integrate with respect to <math>p</math>. The integral comes mainly from a narrow range of momenta near the Fermi surface, <math>|p - p_F| \sim k</math>. In this range,</p>
+</div>
+<div data-bbox="226 500 770 522" data-label="Equation-Block">
+<math display="block">\eta_{\pm} \approx \eta \pm \frac{1}{2} v_F k \cos \theta \approx v_F (p - p_F) \pm \frac{1}{2} v_F k \cos \theta;</math>
+</div>
+<div data-bbox="76 533 930 725" data-label="Text">
+<p>the factor <math>p^2</math> in the integrand may be replaced by <math>p_F^2</math>, and integration over <math>d^3 p</math> by one over <math>2\pi m p_F d\eta d \cos \theta</math>. The integral over <math>d\eta</math> of the second term in the braces in (51.19) is then zero: the contour of integration can be closed by an infinite semicircle in the complex <math>\eta</math>-plane, and the integral vanishes because both poles of the integrand are in the same half-plane (upper or lower, depending on the sign of <math>\zeta_s</math>). The integration over <math>d\eta</math> in the first term in (51.19) is elementary, and this leaves only the integral with respect to <math>x = \cos \theta</math>. With the density <math>n</math> from the equation <math>p_F^3 = 3\pi^2 n</math>, we have as the final result (in ordinary units)</p>
+</div>
+<div data-bbox="160 726 928 817" data-label="Equation-Block">
+<math display="block">Q(\mathbf{k}) = \frac{3\pi T n e^2}{4mc} \sum_{s=-\infty}^{\infty} \int_{-1}^1 \frac{\Delta^2 (1-x^2) dx}{[\zeta_s^2 + \Delta^2 + (\frac{1}{2} \hbar v_F k x)^2] [\zeta_s^2 + \Delta^2]^{1/2}}, \quad \left. \begin{aligned} \zeta_s &amp;= (2s+1)\pi T \end{aligned} \right\} \quad (51.20)</math>
+</div>
+<div data-bbox="76 827 666 849" data-label="Text">
+<p>(J. Bardeen, L. N. Cooper and J. R. Schrieffer 1957).<sup>†</sup></p>
+</div>
+<div data-bbox="76 849 930 912" data-label="Text">
+<p>In the limit of small <math>k</math> (<math>k\xi_0 \ll 1</math>, where <math>\xi_0 \sim \hbar v_F/\Delta_0 \sim \hbar v_F/T_c</math> is the coherence length), it can be shown that (51.20) reduces to the London expression (51.8), which is independent of <math>k</math>, but we shall not pause to prove this.</p>
+</div>
+<div data-bbox="76 924 930 957" data-label="Footnote">
+<p><sup>†</sup> The derivation given here, using the temperature Green's functions, is due to A. A. Abrikosov and L. P. Gor'kov (1958).</p>
+</div>

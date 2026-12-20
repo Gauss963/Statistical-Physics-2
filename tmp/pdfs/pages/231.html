@@ -1,0 +1,42 @@
+<div data-bbox="100 18 153 37" data-label="Page-Header">§ 54</div>
+<div data-bbox="235 18 817 38" data-label="Page-Header">Cooper Effect for Non-zero Orbital Angular Momenta</div>
+<div data-bbox="908 18 952 34" data-label="Page-Header">221</div>
+<div data-bbox="100 52 953 93" data-label="Text">
+<p>Expanding the diagrams (54.3) by the rules given in §38 and cancelling the spin factors, we obtain for <math>\mathcal{U}</math> the integral equation</p>
+</div>
+<div data-bbox="228 105 952 219" data-label="Equation-Block">
+<math display="block">\begin{aligned} \mathcal{U}(\mathbf{p}_3, -\mathbf{p}_3; \mathbf{p}_1, -\mathbf{p}_1) \\ + T \sum_{s=-\infty}^{\infty} \int U(\mathbf{p}_3 - \mathbf{q}) \mathcal{Q}^{(0)}(\zeta_s, \mathbf{q}) \mathcal{Q}^{(0)}(-\zeta_s, -\mathbf{q}) \times \\ \times \mathcal{U}(\mathbf{q}, -\mathbf{q}; \mathbf{p}_1, -\mathbf{p}_1) \frac{d^3q}{(2\pi)^3} = U(\mathbf{p}_1 - \mathbf{p}_3). \end{aligned} \quad (54.4)</math>
+</div>
+<div data-bbox="98 240 952 366" data-label="Text">
+<p>In the sum and integrals here, small values of the discrete variable <math>\zeta_s</math> are important, and values of <math>\mathbf{q}</math> near the Fermi surface (see below). Hence we can put <math>\zeta_s = 0</math> and <math>\mathbf{q} = p_F</math> in the factors <math>U</math> and <math>\mathcal{U}</math> in the integrand. The vectors <math>\mathbf{p}_1</math> and <math>\mathbf{p}_3</math> are also on the Fermi surface. Thus the functions <math>\mathcal{U}</math> and <math>U</math> in (54.4) will each depend on only one independent variable, the angle between any two of the three vectors <math>\mathbf{p}_1</math>, <math>\mathbf{p}_3</math> and <math>\mathbf{q}</math> on the Fermi surface.</p>
+</div>
+<div data-bbox="98 366 950 409" data-label="Text">
+<p>Equation (54.4) can now be solved by expanding <math>U</math> and <math>\mathcal{U}</math> in series of Legendre polynomials:</p>
+</div>
+<div data-bbox="330 412 950 503" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} U(\vartheta) &amp;= \sum_{l=0}^{\infty} (2l+1) a_l P_l(\cos \vartheta), \\ \mathcal{U}(\vartheta) &amp;= \sum_{l=0}^{\infty} (2l+1) \mathcal{U}_l P_l(\cos \vartheta), \end{aligned} \right\} \quad (54.5)</math>
+</div>
+<div data-bbox="96 519 949 561" data-label="Text">
+<p>where <math>\vartheta</math> is any of the angles mentioned. Substituting these expansions in (54.4) and integrating by the addition theorem for spherical harmonics, we find</p>
+</div>
+<div data-bbox="419 572 949 593" data-label="Equation-Block">
+<math display="block">\mathcal{U}_l(1+a_l \Pi) = a_l, \quad (54.6)</math>
+</div>
+<div data-bbox="96 604 167 622" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="208 625 949 671" data-label="Equation-Block">
+<math display="block">\Pi = T \sum_{s=-\infty}^{\infty} |\mathcal{Q}^{(0)}(\zeta_s, \mathbf{q})|^2 \frac{d^3q}{(2\pi)^3} = \frac{T}{(2\pi)^3} \sum_{s=-\infty}^{\infty} \int \frac{d^3q}{\zeta_s^2 + \eta_q^2}; \quad (54.7)</math>
+</div>
+<div data-bbox="94 683 947 727" data-label="Text">
+<p>the function <math>\mathcal{Q}^{(0)}</math> is taken from (37.13), and <math>\eta_q = q^2/2m - \mu \approx v_F(q - p_F)</math>. According to the summation formula (42.10),</p>
+</div>
+<div data-bbox="360 739 949 784" data-label="Equation-Block">
+<math display="block">\Pi = \frac{1}{2(2\pi)^3} \int \tanh \frac{\eta_q}{2T} \frac{d^3q}{\eta_q}. \quad (54.8)</math>
+</div>
+<div data-bbox="94 802 947 886" data-label="Text">
+<p>The divergence of the integral over <math>dq = d\eta/v_F</math> at the upper limit is spurious (cf. the last footnote to §39), and the integral must be cut off at some <math>\eta_i \approx \bar{\varepsilon}_i</math>.<sup>†</sup> As <math>T \rightarrow 0</math>, however, the integral diverges logarithmically at the lower limit also, i.e. behaves as <math>\log(1/T)</math>.</p>
+</div>
+<div data-bbox="94 910 947 960" data-label="Footnote">
+<p><sup>†</sup> Because of the rapid convergence of the sum over <math>s</math> in (54.7), only small values of <math>\zeta_s</math> are actually important, and the logarithmic form of the integral over <math>dq</math> justifies the assumption that <math>q</math> is close to <math>p_F</math>.</p>
+</div>
