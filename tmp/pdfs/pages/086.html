@@ -1,0 +1,47 @@
+<div data-bbox="63 23 97 41" data-label="Page-Header">76</div>
+<div data-bbox="238 23 739 43" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="63 58 923 99" data-label="Text">
+<p>Consequently, for example, the identities (19.9) and (19.13), on the Fermi surface, take the form</p>
+</div>
+<div data-bbox="192 112 923 156" data-label="Equation-Block">
+<math display="block">i \int \Gamma_{\beta\beta}^\omega, \alpha\beta(P_F, Q) \{G^2(Q)\}_\omega \frac{d^4Q}{(2\pi)^4} = \left(1 - \frac{1}{Z}\right) \delta_{\alpha\beta}, \quad (19.16)</math>
+</div>
+<div data-bbox="192 168 923 213" data-label="Equation-Block">
+<math display="block">i \int \Gamma_{\beta\beta}^k, \alpha\beta(P_F, Q) \{G^2(Q)\}_k \frac{d^4Q}{(2\pi)^4} = \left(1 - \frac{v_F}{Z} \frac{dp_F}{d\mu}\right) \delta_{\alpha\beta}. \quad (19.17)</math>
+</div>
+<div data-bbox="63 244 750 284" data-label="Section-Header">
+<h3>§ 20. Derivation of the relation between the limiting momentum and the density</h3>
+</div>
+<div data-bbox="63 296 926 380" data-label="Text">
+<p>The relations derived in the preceding sections provide a consistent proof of the fundamental proposition in the Landau theory of the Fermi liquid: the relation between the limiting momentum <math>p_F</math> and the density <math>N/V</math> of the liquid is given by the same formula (1.1) as for an ideal gas.</p>
+</div>
+<div data-bbox="63 380 924 442" data-label="Text">
+<p>The idea of the proof is to calculate independently the changes in <math>N</math> and <math>p_F</math> due to an infinitesimal change in the chemical potential <math>\mu</math>, and then to compare them.</p>
+</div>
+<div data-bbox="63 443 923 485" data-label="Text">
+<p>According to (7.24), the total number of particles in a given volume <math>V</math>, as a function of the chemical potential, is given by the integral</p>
+</div>
+<div data-bbox="191 494 923 539" data-label="Equation-Block">
+<math display="block">N = -2iV \lim_t \int_{t \rightarrow -\infty} G(P) e^{-ip_0 t} \frac{d^4P}{(2\pi)^4}, \quad P = (p_0, \mathbf{p}). \quad (20.1)</math>
+</div>
+<div data-bbox="63 553 290 571" data-label="Text">
+<p>Hence the derivative</p>
+</div>
+<div data-bbox="312 578 923 624" data-label="Equation-Block">
+<math display="block">\frac{1}{V} \frac{dN}{d\mu} = -2i \int \frac{\partial G(P)}{\partial \mu} \frac{d^4P}{(2\pi)^4}. \quad (20.2)</math>
+</div>
+<div data-bbox="63 632 924 697" data-label="Text">
+<p>Since this integral converges for large <math>p_0</math> (<math>\partial G / \partial \mu \propto 1/p_0^2</math> when <math>|p_0| \rightarrow \infty</math>), the factor <math>e^{-ip_0 t}</math> may be omitted from the integrand. After substitution of <math>\partial G / \partial \mu</math> from the identity (19.13) summed over <math>\alpha = \beta</math>, we find</p>
+</div>
+<div data-bbox="93 705 890 752" data-label="Equation-Block">
+<math display="block">\frac{1}{V} \frac{dN}{d\mu} = -2i \int \{G^2(P)\}_k \frac{d^4P}{(2\pi)^4} + \int \{G^2(P)\}_k \Gamma^k(P, Q) \{G^2(Q)\}_k \frac{d^4P d^4Q}{(2\pi)^8},</math>
+</div>
+<div data-bbox="63 764 926 827" data-label="Text">
+<p>where we have put <math>\Gamma = \Gamma_{\alpha\gamma, \alpha\gamma}</math> for brevity. The object of the calculation is now to express the right-hand side of this equation in terms of an integral over the Fermi surface only.</p>
+</div>
+<div data-bbox="63 826 928 870" data-label="Text">
+<p>First, we replace <math>\Gamma^k</math> in the second integral from (17.17), with <math>S_F</math> in place of <math>Q_F</math>:</p>
+</div>
+<div data-bbox="63 870 926 966" data-label="Equation-Block">
+<math display="block">\frac{1}{V} \frac{dN}{d\mu} = 2i \int \{G^2(P)\}_k \frac{d^4P}{(2\pi)^4} + \int \{G^2(P)\}_k \Gamma^\omega(P, Q) \{G^2(Q)\}_k \frac{d^4P d^4Q}{(2\pi)^8} - \frac{p_F^2 Z^2}{v_F (2\pi)^3} \int \{G^2(P)\}_k \Gamma_{\alpha\alpha}^\omega(P, S_F) \Gamma_{\alpha\gamma}^k(S_F, Q) \{G^2(Q)\}_k \frac{d^4P d^4Q do_S}{(2\pi)^8}. \quad (20.3)</math>
+</div>

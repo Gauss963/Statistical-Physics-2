@@ -1,0 +1,41 @@
+<div data-bbox="65 21 98 38" data-label="Page-Header">82</div>
+<div data-bbox="238 21 739 39" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="63 56 923 180" data-label="Text">
+<p>so that the two poles of the integrand are again in different half-planes of <math>q_0</math>. When the second term from (21.13) is substituted, only the factor <math>G_0(Q)</math> depends on <math>q_0</math>; the integration with respect to <math>q_0</math> is carried out by means of formula (7.23) and gives <math>N^{(0)}(\mathbf{q})</math>, the particle distribution function in an ideal gas, i.e. the step function <math>\theta(\mathbf{q})</math>. The result, when the contributions from all diagrams (21.1a)–(21.1d) are collected, is</p>
+</div>
+<div data-bbox="288 193 920 213" data-label="Equation-Block">
+<math display="block">\Sigma(\omega, \mathbf{p}) = (2\pi/m) n(\mu) a + \Sigma^{(2)}(\omega, \mathbf{p}), \quad (21.15)</math>
+</div>
+<div data-bbox="63 229 133 246" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="110 257 917 420" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Sigma^{(2)}(\omega, \mathbf{p}) &amp;= \left( \frac{4\pi a}{m} \right)^2 \int \left\{ \frac{[1 - \theta(\mathbf{p}') - \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}')][\theta(\mathbf{q}) - \theta(\mathbf{p}')]}{\omega + \mu + \frac{1}{2m} [q^2 - p'^2 - (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \right. \\ &amp;\quad \left. - P \frac{2m\theta(\mathbf{q})}{p^2 + q^2 - p'^2 + (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2} \right\} \frac{d^3q d^3p'}{(2\pi)^6}; \end{aligned} \quad (21.16)</math>
+</div>
+<div data-bbox="62 437 917 479" data-label="Text">
+<p>the factor <math>\theta(\mathbf{q}) - \theta(\mathbf{p}')</math> in the numerator of the first term in the integrand replaces <math>-\text{sgn}(q - p_F)</math> with the condition (21.14).</p>
+</div>
+<div data-bbox="62 479 917 520" data-label="Text">
+<p>First, we note that <math>\Sigma</math> has an imaginary part. It is separated from (21.16) by means of the rule (8.11), and is</p>
+</div>
+<div data-bbox="65 534 917 653" data-label="Equation-Block">
+<math display="block">\begin{aligned} \text{im } \Sigma(\omega, \mathbf{p}) &amp;= - \left( \frac{4\pi a}{m} \right)^2 \pi \int \{ \theta(\mathbf{q})[1 - \theta(\mathbf{p}')][1 - \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}')] \\ &amp;\quad + [1 - \theta(\mathbf{q})] \theta(\mathbf{p}') \theta(\mathbf{p} + \mathbf{q} - \mathbf{p}') \} \delta \left[ \omega + \mu + \frac{1}{2m} (q^2 - p'^2 - (\mathbf{p} + \mathbf{q} - \mathbf{p}')^2) \right] \frac{d^3q d^3p'}{(2\pi)^6}; \end{aligned} \quad (21.17)</math>
+</div>
+<div data-bbox="62 666 877 687" data-label="Text">
+<p>the expression in the braces is transformed using the fact that <math>\theta^2(\mathbf{p}) \equiv \theta(\mathbf{p})</math>.</p>
+</div>
+<div data-bbox="87 687 917 708" data-label="Text">
+<p>The quasi-particle energy spectrum is calculated, according to (14.13), as</p>
+</div>
+<div data-bbox="236 723 917 764" data-label="Equation-Block">
+<math display="block">\varepsilon(\mathbf{p}) = \frac{p^2}{2m} + \frac{2\pi}{m} n(\mu) a + \Sigma^{(2)} \left( \frac{p^2}{2m} - \mu, \mathbf{p} \right); \quad (21.18)</math>
+</div>
+<div data-bbox="60 779 917 821" data-label="Text">
+<p>in <math>\Sigma^{(2)}</math> we can put <math>\varepsilon \approx p^2/2m</math> with the necessary accuracy. The fact that <math>\Sigma</math> is complex means that the excitations are damped (<math>\text{im } \varepsilon \neq 0</math>).</p>
+</div>
+<div data-bbox="60 822 917 926" data-label="Text">
+<p>The presence of this damping expresses the instability of quasi-particles due to the possibility of their actual decay. A quasi-particle may lose part of its energy and so give rise to a pair of quasi-particles (particle and hole). Let us consider, for example, the first term in the braces in the integrand of (21.17). From the properties of the step function, this term is non-zero if</p>
+</div>
+<div data-bbox="252 940 709 961" data-label="Equation-Block">
+<math display="block">p' &gt; p_F, \quad |\mathbf{q} + \mathbf{p} - \mathbf{p}'| &gt; p_F, \quad q &lt; p_F.</math>
+</div>

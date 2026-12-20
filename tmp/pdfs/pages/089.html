@@ -1,0 +1,39 @@
+<div data-bbox="85 12 133 31" data-label="Page-Header">§ 21</div>
+<div data-bbox="266 12 777 31" data-label="Page-Header"><i>Green's Function of an Almost Ideal Fermi Gas</i></div>
+<div data-bbox="906 12 940 28" data-label="Page-Header">79</div>
+<div data-bbox="83 46 940 254" data-label="Text">
+<p>The diagrams (21.1a, b) include the first-order diagrams (14.10a) and (14.9a) and the second-order diagrams (14.10b, c) and (14.9b, c); the latter differ from the former only by corrections to the internal continuous line. These lines are shown thick in (21.1a, b) and must therefore be correlated not with the ideal-gas Green's functions <math>G^{(0)}</math> but with the functions <math>G</math> corrected as far as first-order terms. The diagrams (21.1c, d) are the second-order diagrams (14.10d, e). All the diagrams have been subjected to a deformation in order to clarify their structure; they are the first terms in a "ladder" series of diagrams with four external lines, in each of which a pair of external lines have been "short-circuited" in two different ways.</p>
+</div>
+<div data-bbox="110 256 819 275" data-label="Text">
+<p>We first calculate the diagram (21.1a). Its analytical expression is</p>
+</div>
+<div data-bbox="270 282 939 330" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} [-i\Sigma(\mathbf{P})]_a &amp;= \int U(\mathbf{Q}) G(\mathbf{P} - \mathbf{Q}) d^4\mathbf{Q}/(2\pi)^4, \\ \mathbf{Q} &amp;= (q_0, \mathbf{q}), \quad \mathbf{P} = (\omega, \mathbf{p}); \end{aligned} \right\} \quad (21.2)</math>
+</div>
+<div data-bbox="83 343 940 553" data-label="Text">
+<p>the common factor <math>\delta_{a\beta}</math> is omitted. We first integrate over <math>q_0</math>. Since the factor <math>U(\mathbf{Q}) \equiv U(\mathbf{q})</math> does not depend on <math>q_0</math>, and <math>G \propto 1/q_0</math> when <math>|q_0| \rightarrow \infty</math>, the manner of integration has to be more precisely described. For this, we must go back to the origin of the diagram (21.1a), and note that the continuous line there corresponds to the contraction of a pair of <math>\psi</math> operators arising from one operator <math>\mathcal{P}</math>. This means that <math>\mathcal{P}</math> and <math>\mathcal{P}^+</math> are taken at the same instant, and <math>\mathcal{P}^-</math> is to the left of <math>\mathcal{P}</math> in the contraction. That is to say, in the coordinate representation the <math>G</math> function occurring is taken for <math>t = t_1 - t_2 \rightarrow -0</math>. In the momentum representation, this means including a factor <math>\exp(-iq_0t)</math> in the integrand of (21.2) and taking the limit as <math>t \rightarrow -0</math>. Now using (7.23), we find</p>
+</div>
+<div data-bbox="306 564 939 589" data-label="Equation-Block">
+<math display="block">[-i\Sigma]_a = i \int U(\mathbf{q}) N(\mathbf{p} - \mathbf{q}) d^3\mathbf{q}/(2\pi)^3, \quad (21.3)</math>
+</div>
+<div data-bbox="85 601 596 621" data-label="Text">
+<p>where <math>N(\mathbf{p})</math> is the particle distribution function.</p>
+</div>
+<div data-bbox="85 621 940 749" data-label="Text">
+<p>The Fourier component <math>U(\mathbf{q})</math> depends markedly on <math>\mathbf{q}</math> only when <math>q \gtrsim 1/r_0</math>, where <math>r_0</math> is the range of action of the field <math>U(r)</math>; these values are certainly large (for a rarefied gas) in comparison with <math>p_F</math>. If we consider only values <math>|p - p_F| \ll 1/r_0</math>, then for these values of <math>\mathbf{q}</math> we have <math>N(\mathbf{p} - \mathbf{q}) \approx 0</math>. Hence <math>U(\mathbf{q})</math> in (21.3) may be replaced by <math>U(0)</math> and taken outside the integral.<sup>†</sup> The remaining integral is half (because of the specified value of the spin component) the gas density <math>n(\mu)</math>:</p>
+</div>
+<div data-bbox="392 761 624 783" data-label="Equation-Block">
+<math display="block">[\Sigma]_a = -\frac{1}{2} n(\mu) U(0).</math>
+</div>
+<div data-bbox="85 796 937 837" data-label="Text">
+<p>The diagram (21.1b), with the closed continuous line, gives <math>[\Sigma]_b = n(\mu) U(0)</math>. Thus the contribution to <math>\Sigma</math> from the two diagrams is</p>
+</div>
+<div data-bbox="304 849 938 872" data-label="Equation-Block">
+<math display="block">[\Sigma]_{a,b} = \frac{1}{2} n(\mu) U(0) = (2\pi/m) n(\mu) a, \quad (21.4)</math>
+</div>
+<div data-bbox="85 884 605 904" data-label="Text">
+<p>where <math>a</math> is the scattering length defined by (6.2).</p>
+</div>
+<div data-bbox="85 919 938 954" data-label="Footnote">
+<p><sup>†</sup> The resulting error is easily seen to be of the relative order of magnitude <math>\sim (p_F r_0)^2</math>, and therefore has no effect even on the terms of the next order in <math>p_F r_0</math>.</p>
+</div>

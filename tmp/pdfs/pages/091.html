@@ -1,0 +1,45 @@
+<div data-bbox="75 22 125 41" data-label="Page-Header">§ 21</div>
+<div data-bbox="261 22 772 43" data-label="Page-Header"><i>Green's Function of an Almost Ideal Fermi Gas</i></div>
+<div data-bbox="900 22 933 39" data-label="Page-Header">81</div>
+<div data-bbox="75 57 933 98" data-label="Text">
+<p>where <math>\omega_1 \equiv p_{10}</math>, <math>\omega_2 \equiv p_{20}</math>. In order to satisfy the condition (21.11) automatically, we must substitute in the numerator of the integrand</p>
+</div>
+<div data-bbox="278 103 723 124" data-label="Equation-Block">
+<math display="block">\text{sgn}(p' - p_F) \rightarrow 1 - \theta(\mathbf{p}') - \theta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'),</math>
+</div>
+<div data-bbox="75 137 491 157" data-label="Text">
+<p>where <math>\theta(\mathbf{p})</math> is the step function (1.10).</p>
+</div>
+<div data-bbox="75 157 933 241" data-label="Text">
+<p>We have seen in §16 that a sequence of ladder diagrams determines (in a vacuum) the mutual scattering amplitude of two particles. Hence the expression (21.12) contains the correction to the first-order terms in the scattering amplitude. This correction can be taken into account by substituting in <math>F^{(1)}</math> (21.8)</p>
+</div>
+<div data-bbox="318 251 687 271" data-label="Equation-Block">
+<math display="block">U(\mathbf{p}_3 - \mathbf{p}_1) \rightarrow -(4\pi/m) \text{re} f(\mathbf{p}_3, \mathbf{p}_1).</math>
+</div>
+<div data-bbox="75 283 933 410" data-label="Text">
+<p>where <math>f</math> is the scattering amplitude<sup>†</sup> in a vacuum, correct to the second order, and at the same time subtracting from the expression <math>F^{(2)}</math> (21.12) the real part of its value in a vacuum, i.e. for <math>p_F = 0</math>, <math>\mu = 0</math>, and the values <math>\omega_1 = p_1^2/2m</math>, <math>\omega_2 = p_2^2/2m</math> corresponding to the energies of two real colliding particles (the "physical" external lines of the diagrams). We can then replace <math>-\text{re} f</math> by the value for zero energy, i.e. the scattering length <math>a</math>.<sup>‡</sup> We thus have</p>
+</div>
+<div data-bbox="75 415 930 577" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; F^{(2)}(P_3, P_4; P_1, P_2) \\ &amp;= -\left(\frac{4\pi a}{m}\right)^2 \int \left\{ \frac{1 - \theta(\mathbf{p}') - \theta(\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')}{\omega_1 + \omega_2 + 2\mu - \frac{1}{2m} [p'^2 + (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \right. \\ &amp; \left. - \mathbf{P} \frac{2m}{p_1^2 + p_2^2 - p'^2 - (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2} \right\} \frac{d^3 p'}{(2\pi)^3}. \end{aligned} \quad (21.13)</math>
+</div>
+<div data-bbox="73 591 933 653" data-label="Text">
+<p>The symbol <math>\mathbf{P}</math> in the second term means that the integral is taken as a principal value; this is the result of separating the real part of the integral by means of the rule (8.11).</p>
+</div>
+<div data-bbox="73 654 930 696" data-label="Text">
+<p>Since the expression (21.13) is symmetrical in <math>P_1</math> and <math>P_2</math>, the two integrals in (21.10) are the same, and</p>
+</div>
+<div data-bbox="213 704 779 729" data-label="Equation-Block">
+<math display="block">[-i\Sigma(P)]_{c,d} = \int G^{(0)}(Q) F^{(2)}(P, Q; P, Q) d^4 Q / (2\pi)^4.</math>
+</div>
+<div data-bbox="73 736 930 776" data-label="Text">
+<p>When the first term from (21.13) is substituted, the integral with respect to <math>q_0</math> is non-zero if</p>
+</div>
+<div data-bbox="333 778 930 798" data-label="Equation-Block">
+<math display="block">\text{sgn}(p' - p_F) = -\text{sgn}(q - p_F), \quad (21.14)</math>
+</div>
+<div data-bbox="99 810 687 828" data-label="Footnote">
+<p><sup>†</sup> Not to be confused with the quasi-particle interaction function.</p>
+</div>
+<div data-bbox="70 826 930 970" data-label="Footnote">
+<p><sup>‡</sup> This replacement could not be made in (21.12), since it would cause the integral to diverge for large <math>\mathbf{p}'</math>. After the subtraction mentioned, the integral converges (for <math>p' \sim p_F</math>) even with this replacement, which is therefore feasible. The subtraction of only the real part of the integral (and accordingly the replacement of <math>U</math> by <math>\text{re} f</math>) is done in order to avoid a difficulty concerning the imaginary part of the scattering amplitude. The reason is that, for small momenta, <math>\text{re} f</math> is expanded in even powers of the momentum and <math>\text{im} f</math> in odd powers (see QM, §132). Hence the inclusion of the momentum dependence of <math>f</math> would lead to corrections of relative order <math>(p_F a)^3</math>, which are negligible. The substitution <math>U \rightarrow -4\pi f/m</math>, however, would mean taking into account the imaginary part of <math>f</math>, which brings in corrections of relative order <math>p_F a</math>.</p>
+</div>

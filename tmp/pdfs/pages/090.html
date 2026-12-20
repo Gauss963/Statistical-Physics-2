@@ -1,0 +1,57 @@
+<div data-bbox="75 19 109 36" data-label="Page-Header">80</div>
+<div data-bbox="248 19 748 38" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="74 53 933 116" data-label="Text">
+<p>The expression (21.4) includes, in particular, the whole of the first-order effect. In this approximation, <math>n(\mu)</math> is to be understood as the ideal gas density <math>n^{(0)}(\mu)</math>, so that</p>
+</div>
+<div data-bbox="323 113 933 134" data-label="Equation-Block">
+<math display="block">\Sigma^{(1)} \equiv [\Sigma]_{a,b}^{(1)} = (2\pi/m) n^{(0)}(\mu) a. \quad (21.5)</math>
+</div>
+<div data-bbox="74 147 931 188" data-label="Text">
+<p>For the subsequent calculation we define an auxiliary function <math>F</math> given by the ladder diagrams</p>
+</div>
+<div data-bbox="228 200 931 234" data-label="Equation-Block"><img/></div>
+<div data-bbox="74 251 605 272" data-label="Text">
+<p>(as usual, <math>P_1 + P_2 = P_3 + P_4</math>). In analytical form,</p>
+</div>
+<div data-bbox="266 283 931 304" data-label="Equation-Block">
+<math display="block">iF_{\gamma\delta,\alpha\beta}(P_3, P_4; P_1, P_2) = i\delta_{\alpha\gamma}\delta_{\beta\delta}(F^{(1)} + F^{(2)}), \quad (21.7)</math>
+</div>
+<div data-bbox="74 313 144 331" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="397 329 931 350" data-label="Equation-Block">
+<math display="block">iF^{(1)} = -iU(P_3 - P_1), \quad (21.8)</math>
+</div>
+<div data-bbox="112 356 931 382" data-label="Equation-Block">
+<math display="block">iF^{(2)} = \int G^{(0)}(P') U(P_1 - P') G^{(0)}(P_1 + P_2 - P') U(P' - P_3) d^4P' / (2\pi)^4. \quad (21.9)</math>
+</div>
+<div data-bbox="74 392 933 433" data-label="Text">
+<p>Expanding both diagrams (21.1c), (21.1d) and expressing them in terms of <math>F^{(2)}</math>, we obtain</p>
+</div>
+<div data-bbox="202 439 931 489" data-label="Equation-Block">
+<math display="block">\begin{aligned} [-i\Sigma(P)]_{c,d} &amp;= -\int G^{(0)}(Q) F^{(2)}(P, Q; Q, P) d^4Q / (2\pi)^4 \\ &amp;\quad + 2 \int G^{(0)}(Q) F^{(2)}(P, Q; P, Q) d^4Q / (2\pi)^4; \end{aligned} \quad (21.10)</math>
+</div>
+<div data-bbox="74 500 931 586" data-label="Text">
+<p>the same integrals with <math>F^{(1)}</math> in place of <math>F^{(2)}</math> give (21.5). The difference in sign between the two integrals is due to the presence of the closed loop in the diagram (21.1d); the delta factors in the first diagram give <math>\delta_{\alpha\gamma}\delta_{\gamma\beta} = \delta_{\alpha\beta}</math>, and those in the second diagram <math>\delta_{\alpha\beta}\delta_{\gamma\gamma} = 2\delta_{\alpha\beta}</math>.</p>
+</div>
+<div data-bbox="74 585 931 627" data-label="Text">
+<p>Let us now calculate <math>F^{(2)}</math>. Since <math>U(Q)</math> is independent of <math>q_0</math>, the integration with respect to <math>p'_0</math> reduces to</p>
+</div>
+<div data-bbox="301 640 703 680" data-label="Equation-Block">
+<math display="block">\int_{-\infty}^{\infty} G^{(0)}(P') G^{(0)}(P_1 + P_2 - P') dp'_0 / 2\pi.</math>
+</div>
+<div data-bbox="74 690 931 774" data-label="Text">
+<p>Substituting here <math>G^{(0)}</math> from (9.9) and using the convergence of the integral for <math>|p'_0| \rightarrow \infty</math>, we close the contour of integration by an infinite semicircle in one half-plane of the complex variable <math>p'_0</math>; the integral is zero unless the poles of the two functions <math>G^{(0)}</math> lie in different half-planes, i.e.</p>
+</div>
+<div data-bbox="282 788 931 809" data-label="Equation-Block">
+<math display="block">\text{sgn}(p' - p_F) = \text{sgn}(|\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}'| - p_F). \quad (21.11)</math>
+</div>
+<div data-bbox="74 818 214 837" data-label="Text">
+<p>The result is</p>
+</div>
+<div data-bbox="72 845 277 865" data-label="Text">
+<p><math>F^{(2)}(P_3, P_4; P_1, P_2)</math></p>
+</div>
+<div data-bbox="86 867 931 959" data-label="Equation-Block">
+<math display="block">= - \int \frac{U(\mathbf{p}_1 - \mathbf{p}') U(\mathbf{p}' - \mathbf{p}_3) \text{sgn}(p' - p_F)}{\omega_1 + \omega_2 + 2\mu - \frac{1}{2m} [\mathbf{p}'^2 + (\mathbf{p}_1 + \mathbf{p}_2 - \mathbf{p}')^2] + i0 \cdot \text{sgn}(p' - p_F)} \frac{d^3p'}{(2\pi)^3}, \quad (21.12)</math>
+</div>
