@@ -1,4 +1,3 @@
-numbering 54 [1, 4, 5, 6, 7, 8, 9, 10]
 163 tele uppy quasiparticle | quasi particle aligned
 164 upby upbt hide pldm | aligned
 165 linge roles mobili mpar dplib tyrel yuyup atop yarn lems | aligned array
@@ -28,13 +27,13 @@ math 185 \delta^2 = mc^2/4\pi e^2 n_s.\tag{44.12}
 math 187 \mathbf{j} = -(n_s e^2/mc) \mathbf{A},
 189 fafit gylvpttalptty | 
 190 saiptezoiyitlay | 
-191 iealhic biviy ylty ptap biply divj ginzburglandau | aligned
-math 191 \mathbf{j} = -\frac{ie\hbar}{2m} (\psi^* \nabla \psi - \psi \nabla \psi^*) - \frac{2e
-192 eatery | aligned
+191 iealhic biviy ylty ptap biply divj ginzburglandau inter | aligned interface between different metals superconducting other does take into account partial penetration electrons metal case replaced mo
+math 191 \mathbf{j} = -\frac{\ii e\hbar}{2m} (\psi^* \nabla \psi - \psi \nabla \psi^*) - \frac
+192 eatery face between different metals superconducting other does into account partial electrons metal case replaced more compatible where real however estimate would need detailed microscopic investigation | aligned
 math 192 \delta = \left[ \frac{mc^2 b}{8\pi e^2 |a|} \right]^{1/2} = \left[ \frac{mc^2 b}{8\pi
 193 ution | solution
 194 cosh tara ripe lately | curl
-math 194 \frac{m\bar{j}^2}{4e^2|\psi|^4} - |a| + b|\psi|^2 = 0,
+math 194 \frac{m\overline{j^2}}{4e^2|\psi|^4} - |a| + b|\psi|^2 = 0,
 195 considet ccurlm | 
 196 vain bllal ddldz | aligned
 math 196 \alpha_{ns} = \int_{-\infty}^{\infty} \left\{ \frac{B^2}{8\pi} + \frac{\hbar^2}{4m} \
@@ -42,42 +41,32 @@ math 196 \mathbf{j} = -(2e^2/mc) \psi^2 \mathbf{A}.\tag{46.6}
 197 erttacr takingy | aligned
 198 tanh | 
 199 soluution getgren wecan gers | aligned
-math 199 \psi = 1 + \psi_1(x), \quad A_1 = -\hat{\phi} e^{-x} + A_1(x),
-math 199 \psi_1'' = 2\kappa^2\psi_1 + \frac{1}{2}\kappa^2\hat{\phi}^2 e^{-2x},
-math 199 \psi_1 = \frac{1}{8} \kappa^2 \hat{\phi}^2 e^{-2x} - \frac{1}{4\sqrt{2}} \kappa \hat{
-math 199 A_1'' = A_1 - 2\hat{\phi} e^{-x}\psi_1,
-math 199 A_1 = -\frac{1}{8} \hat{\phi}^3 [(1 + \sqrt{2\kappa}) e^{-x} - e^{-(1+\sqrt{2\kappa})
 200 prope erties ower | 
 201 ginzburglandau laly | 
 202 mowz | 
 203 ution tomer | 
-math 203 E_0 = \frac{e^2}{4mc^2} \frac{2}{3} \tilde{\phi}^2 r^2 = \frac{e^2 \tilde{\phi}^2 R^2
+math 203 E_0 = \frac{e^2}{4mc^2} \frac{2}{3} \mathfrak H^2 \overline{r^2} = \frac{e^2 \mathfra
 204  | aligned
 205 tecall curlb ccurl | recall
 206 curlb curlcurlb dbladr | 
 207 forr kelri cardy flew super conductor coot bydv | 
-math 207 K_0(z) \approx (\pi/2z)^{1/2} e^{-z}
-math 207 B(r) = \frac{\phi_0}{(8\pi r \delta^3)^{1/2}} e^{-r/\delta}.\tag{48.11}
 208 superfiuid whenx forx | superfluid
 math 208 \delta^2 = mc^2/4\pi e^2 n_s
 209 problems bxcurl | aligned
-210 bxcurl wirt leys bxcurlbydf xcurl bydf bexcurl dary arege olde hiya tyone tobea | 
-math 210 \varepsilon_{12} = \frac{\phi_0^2}{2^{7/2} \pi^{3/2} \delta^2} (\delta/d)^{1/2} e^{-d
-math 210 f = f_* + \frac{\phi_0}{2\sqrt{3}\dd \delta^2} \left[ -\frac{\mathfrak{S} - H_{e1}}{a
-math 210 \mathfrak{S} - H_{e1} = \frac{3\phi_0}{4\sqrt{(2\pi)\delta^2}} \sqrt{a} e^{-a};\tag{3
+210 bxcurl wirt leys bxcurlbydf xcurl bydf bexcurl dary arege olde hiya tyone tobea | fils
 211 arwl saiviel | 
 212 levelt afty vegan degdc | 
 213 qahyre tata tima | 
-math 213 \Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{48\pi^2 \hbar m c^2} \int_{-\infty}^{\inft
-math 213 \Delta F = V \frac{e^2 T_c \tilde{\phi}^2}{24\pi\hbar c^2 \sqrt{(ma)}}.\tag{49.9}
-math 213 \chi = -\frac{1}{V} \frac{\partial^2 \Delta F}{\partial \tilde{\phi}^2} = -\frac{e^2 
+math 213 \Delta F = V \frac{e^2 T_c \mathfrak H^2}{48\pi^2 \hbar m c^2} \int_{-\infty}^{\infty
+math 213 \Delta F = V \frac{e^2 T_c \mathfrak H^2}{24\pi\hbar c^2 \sqrt{(ma)}}.\tag{49.9}
+math 213 \chi = -\frac{1}{V} \frac{\partial^2 \Delta F}{\partial \mathfrak H^2} = -\frac{e^2 T
 214 problems prosleem sotution taamota soturion smea atall | solution
-math 214 \Delta F = S \frac{e^2 T_e \S^2}{24\pi m c^2 a}.
-math 214 M = -\partial \Delta F / \partial \S = -S \frac{e^2 T_e \S}{12\pi m c^2 \alpha (T - T
-math 214 E_0 = e^2 R^2 \S^2 / 10 m c^2
-math 214 M \approx -\frac{T_e}{a} \frac{\partial E_0}{\partial \S} = \frac{e^2 T_e R^2 \S}{5 m
+math 214 \Delta F = S \frac{e^2 T_c \mathfrak H^2}{24\pi m c^2 a}.
+math 214 M = -\partial \Delta F / \partial \mathfrak H = -S \frac{e^2 T_c \mathfrak H}{12\pi m
+math 214 E_0 = e^2 R^2 \mathfrak H^2 / 10 m c^2
+math 214 M \approx -\frac{T_c}{a} \frac{\partial E_0}{\partial \mathfrak H} = \frac{e^2 T_c R^
 216 prva | 
-math 216 j = - \frac{ie\hbar}{2m} \left( \psi_1^* \frac{\partial \psi_1}{\partial x} - \psi_1 
+math 216 j = - \frac{\ii e\hbar}{2m} \left( \psi_1^* \frac{\partial \psi_1}{\partial x} - \psi
 217 vout soxution | solution
 218 auer | 
 219 oink | 
@@ -88,14 +77,14 @@ math 219 Q(\mathbf{k}) = e^2 n_s / mc (= c/4\pi\delta_L^2 \text{ as } \mathbf{k}
 220 vfiea fser folfo | aligned
 221 bocs fhcs agoce elas emet fcssr elmp aecen | aligned
 222 zorn paopoi lave fenn carso clma ream puip kikylk betty timc nmhte goup | aligned
-math 222 \mathbf{j} = \frac{ie}{2m} [(\nabla \Psi_{\alpha}^+) \Psi_{\alpha} - \Psi_{\alpha}^+ 
-math 222 \mathbf{j}(\mathbf{r}) = 2 \frac{ie}{2m} [(\nabla' - \nabla) \mathcal{Q}(\tau, \mathb
-math 222 \mathbf{j}(\mathbf{r}) = \frac{ie}{m} T \sum_{s=-\infty}^{\infty} [(\nabla' - \nabla)
-math 222 \mathbf{j}(\mathbf{k}) = \frac{2eT}{m} \sum_{s=-\infty}^{\infty} \int \text{pg}(\zeta
+math 222 \hat{\mathbf{j}} = \frac{\ii e}{2m} [(\nabla \hat{\Psi}_{\alpha}^+) \hat{\Psi}_{\alph
+math 222 \mathbf{j}(\mathbf{r}) = 2 \frac{\ii e}{2m} [(\nabla' - \nabla) \mathscr{G}(\tau, \ma
+math 222 \mathbf{j}(\mathbf{r}) = \frac{\ii e}{m} T \sum_{s=-\infty}^{\infty} [(\nabla' - \nab
+math 222 \mathbf{j}(\mathbf{k}) = \frac{2eT}{m} \sum_{s=-\infty}^{\infty} \int \mathbf{p}g(\ze
 math 222 \left. \begin{aligned} Q(\mathbf{k}) &= \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty}
 223 eygre chie dcos sane hokxy | aligned
 math 223 Q(\mathbf{k}) = \frac{e^2 T}{m^2 c} \sum_{s=-\infty}^{\infty} \int p^2 \sin^2 \theta 
-math 223 Q(\mathbf{k}) = \frac{3\pi T n e^2}{4mc} \sum_{s=-\infty}^{\infty} \int_{-1}^1 \frac{
+math 223 \left.\begin{aligned}Q(\mathbf{k}) &= \frac{3\pi T n e^2}{4mc} \sum_{s=-\infty}^{\inf
 224 hkvp sachiogk ceeae anne tanh halfspace xyie | aligned half space
 math 224 Q(\mathbf{k}) = \frac{3\pi^2 n e^2 T}{2mc\hbar v_F k} \sum_{s=-\infty}^{\infty} \frac
 math 224 \left. \begin{aligned} Q(\mathbf{k}) &= c\beta/4\pi k, \\ \beta &= \frac{4\pi n e^2}{
@@ -103,9 +92,9 @@ math 224 \left. \begin{aligned} Q(\mathbf{k}) &= c\beta/4\pi k, \\ \beta &= \fra
 227 rear earer | 
 math 227 Q(k) \sim \frac{ne^2}{mc} \frac{l\Delta}{\hbar v_F} \tanh \frac{\Delta}{2T} \quad \te
 228 npere opure pare ypure xpure mure | 
-230 pitpe stis gale gett tettns | 
+230 pitpe stis gale gett tettns | cooper integral
 231 oand prin apkcos oitall late taan | aligned
 232 tespect ferm | respect
 math 232 \mathbf{d}
 math 232 \mathbf{d}
-5 232 214 tags 16 sections 4 problems 9 solutions
+5 232 216 tags 16 sections 4 problems 9 solutions

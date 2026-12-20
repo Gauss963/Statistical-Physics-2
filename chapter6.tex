@@ -8,25 +8,25 @@
 The periodicity of the field signifies that it is unaltered by a translation of the form $\mathbf{a} = n_1\mathbf{a}_1 + n_2\mathbf{a}_2 + n_3\mathbf{a}_3$ (where $\mathbf{a}_1, \mathbf{a}_2, \mathbf{a}_3$ are the basic lattice vectors and $n_1, n_2, n_3$ are any integers):
 \[U(\mathbf{r} + \mathbf{a}) = U(\mathbf{r}).\tag{55.1}\]
 Hence the Schrödinger's equation describing the motion of the electron in such a field is invariant under any transformation $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$. Thus, if $\psi(\mathbf{r})$ is the wave function of a stationary state, then $\psi(\mathbf{r} + \mathbf{a})$ is also a solution of Schrödinger's equation describing the same state of the electron. This means that the two functions must be the same apart from a constant factor: $\psi(\mathbf{r} + \mathbf{a}) = \text{constant} \times \psi(\mathbf{r})$. It is evident that the constant must have unit modulus; otherwise, the wave function would tend to infinity when the displacement through $\mathbf{a}$ (or $-\mathbf{a}$) was repeated indefinitely. The general form of a function having this property is
-\[\psi_{sk}(\mathbf{r}) = \e^{\ii \mathbf{k} \cdot \mathbf{r}} u_{sk}(\mathbf{r}),\tag{55.2}\]
-where $\mathbf{k}$ is an arbitrary (real) constant vector and $u_{sk}$ is a periodic function:
-\[u_{sk}(\mathbf{r} + \mathbf{a}) = u_{sk}(\mathbf{r}).\tag{55.3}\]
+\[\psi_{s\mathbf{k}}(\mathbf{r}) = \e^{\ii \mathbf{k} \cdot \mathbf{r}} u_{s\mathbf{k}}(\mathbf{r}),\tag{55.2}\]
+where $\mathbf{k}$ is an arbitrary (real) constant vector and $u_{s\mathbf{k}}$ is a periodic function:
+\[u_{s\mathbf{k}}(\mathbf{r} + \mathbf{a}) = u_{s\mathbf{k}}(\mathbf{r}).\tag{55.3}\]
 This result was first derived by F. Bloch (1929); wave functions of the form (55.2) are called \emph{Bloch functions}, and in this connection an electron in a periodic field is often called a \emph{Bloch electron}.
 
-For a given value of $\mathbf{k}$, Schrödinger's equation has in general an infinity of different solutions corresponding to an infinity of different discrete values of the electron energy $\varepsilon(\mathbf{k})$; these solutions are labelled by the suffix $s$ in $\psi_{sk}$.
+For a given value of $\mathbf{k}$, Schrödinger's equation has in general an infinity of different solutions corresponding to an infinity of different discrete values of the electron energy $\varepsilon(\mathbf{k})$; these solutions are labelled by the suffix $s$ in $\psi_{s\mathbf{k}}$.
 
 % Source PDF 234
 \origpage{224}%
-A similar suffix, the number of the \emph{energy band}, must be assigned to the various branches of the function $\varepsilon_s(\mathbf{k})$, the electron dispersion relation in the periodic field. In each band, the energy takes values in a certain finite range.
+A similar suffix, the number of the \emph{energy band}, must be assigned to the various branches of the function $\varepsilon=\varepsilon_s(\mathbf{k})$, the electron dispersion relation in the periodic field. In each band, the energy takes values in a certain finite range.
 
 For different bands, these ranges are separated by ``energy gaps'' or partly overlap; in the latter case, in the overlap region, each value of the energy corresponds to values of $\mathbf{k}$ that are different for the various bands. Geometrically, this means that the constant-energy surfaces corresponding to two overlapping bands $s$ and $s'$ are in different regions of $\mathbf{k}$-space. Formally, the overlapping of the bands signifies degeneracy: different states have the same energy, but this does not cause any peculiarity in the spectrum, because they correspond to different values of $\mathbf{k}$. The general case of overlapping is to be distinguished from the intersection of bands, when the values of $\varepsilon_s(\mathbf{k})$ and $\varepsilon_{s'}(\mathbf{k})$ coincide at particular points $\mathbf{k}$ (the constant-energy surfaces intersect). Degeneracy is usually understood to refer only to such a case; intersection leads to the occurrence of certain peculiarities in the spectrum.
 
-All the functions $\psi_{sk}$ with different $s$ or $\mathbf{k}$ are, of course, orthogonal. In particular, the orthogonality of $\psi_{sk}$ with different $s$ and the same $\mathbf{k}$ implies that the functions $u_{sk}$ are orthogonal. Because they are periodic, it is sufficient to integrate over the volume $v$ of one lattice cell; with the appropriate normalization,
-\[\int u_{s'k}^* u_{sk} \dd v = \delta_{ss'}.\tag{55.4}\]
+All the functions $\psi_{s\mathbf{k}}$ with different $s$ or $\mathbf{k}$ are, of course, orthogonal. In particular, the orthogonality of $\psi_{s\mathbf{k}}$ with different $s$ and the same $\mathbf{k}$ implies that the functions $u_{s\mathbf{k}}$ are orthogonal. Because they are periodic, it is sufficient to integrate over the volume $v$ of one lattice cell; with the appropriate normalization,
+\[\int u_{s'\mathbf{k}}^* u_{s\mathbf{k}} \dd v = \delta_{ss'}.\tag{55.4}\]
 The significance of the vector $\mathbf{k}$ is that it determines the behaviour of the wave function under translation: the transformation $\mathbf{r} \rightarrow \mathbf{r} + \mathbf{a}$ multiplies it by $\e^{\ii \mathbf{k}\cdot\mathbf{a}}$,
-\[\psi_{sk}(\mathbf{r} + \mathbf{a}) = \e^{\ii \mathbf{k}\cdot\mathbf{a}} \psi_{sk}(\mathbf{r}).\tag{55.5}\]
-Hence it follows immediately that $\mathbf{k}$ is by definition not unique: values differing by any vector $\mathbf{b}$ of the reciprocal lattice give the same value of the wave function; the factor $\exp \{i(\mathbf{k} + \mathbf{b})\cdot\mathbf{a}\} = \exp(\ii \mathbf{k}\cdot\mathbf{a})$. That is, such values of $\mathbf{k}$ are physically equivalent; they correspond to the same state of the electron, i.e.~to the same wave function. We can say that the functions $\psi_{sk}$ are periodic (in the reciprocal lattice) with respect to the suffix $\mathbf{k}$:
-\[\psi_{s, \mathbf{k}+\mathbf{b}}(\mathbf{r}) = \psi_{sk}(\mathbf{r}).\tag{55.6}\]
+\[\psi_{s\mathbf{k}}(\mathbf{r} + \mathbf{a}) = \e^{\ii \mathbf{k}\cdot\mathbf{a}} \psi_{s\mathbf{k}}(\mathbf{r}).\tag{55.5}\]
+Hence it follows immediately that $\mathbf{k}$ is by definition not unique: values differing by any vector $\mathbf{b}$ of the reciprocal lattice give the same value of the wave function; the factor $\exp \{\ii (\mathbf{k} + \mathbf{b})\cdot\mathbf{a}\} = \exp(\ii \mathbf{k}\cdot\mathbf{a})$. That is, such values of $\mathbf{k}$ are physically equivalent; they correspond to the same state of the electron, i.e.~to the same wave function. We can say that the functions $\psi_{s\mathbf{k}}$ are periodic (in the reciprocal lattice) with respect to the suffix $\mathbf{k}$:
+\[\psi_{s, \mathbf{k}+\mathbf{b}}(\mathbf{r}) = \psi_{s\mathbf{k}}(\mathbf{r}).\tag{55.6}\]
 The energy also is periodic:
 \[\varepsilon_s(\mathbf{k} + \mathbf{b}) = \varepsilon_s(\mathbf{k}).\tag{55.7}\]
 The functions (55.2) have a certain similarity to the wave functions of a free electron, the plane waves $\psi = \text{constant} \times \exp(\ii \mathbf{p}\cdot\mathbf{r}/\hbar)$, the conserved momentum being replaced by the constant vector $\hbar\mathbf{k}$. We again arrive, as with the phonon (see Part 1, \S{}71), at the concept of the \emph{quasi-momentum} of an electron in a periodic field. It must be emphasized that in this case there is no actual
@@ -40,7 +40,7 @@ and the expansion of the wave function (55.2) in plane waves is therefore
 \[\psi_{s\mathbf{k}}(\mathbf{r}) = \sum_{\mathbf{b}} a_{s, \mathbf{k}+\mathbf{b}} \e^{\ii (\mathbf{k}+\mathbf{b})\cdot\mathbf{r}}.\tag{55.8}\]
 The fact that the expansion coefficients depend only on the sums $\mathbf{k} + \mathbf{b}$ expresses the property of periodicity in the reciprocal lattice (55.6). We must emphasize that this fact, like the property (55.6), is not an extra condition imposed on the wave function, but follows necessarily from the periodicity of the field $U(\mathbf{r})$.
 
-All physically different values of the vector $\mathbf{k}$ lie in one unit cell of the reciprocal lattice. The ``volume'' of this cell is $(2\pi)^3/v$, where $v$ is the volume of the unit cell of the crystal lattice itself. On the other hand, the volume in $(\mathbf{k}/2\pi)$-space determines the number of corresponding states (per unit volume of the body). Thus the number of such states in each energy band is $1/v$, i. e. the number of unit cells per unit volume of the crystal.
+All physically different values of the vector $\mathbf{k}$ lie in one unit cell of the reciprocal lattice. The ``volume'' of this cell is $(2\pi)^3/v$, where $v$ is the volume of the unit cell of the crystal lattice itself. On the other hand, the volume in $(\mathbf{k}/2\pi)$-space determines the number of corresponding states (per unit volume of the body). Thus the number of such states in each energy band is $1/v$, i.e.~the number of unit cells per unit volume of the crystal.
 
 In addition to being periodic in $\mathbf{k}$-space, the functions $\varepsilon_s(\mathbf{k})$ are symmetrical under the rotations and reflections that correspond to the symmetry of directions (the crystal class) of the lattice. Independently of the presence or absence of a centre of symmetry in the crystal class concerned, we always have
 \[\varepsilon_s(-\mathbf{k}) = \varepsilon_s(\mathbf{k}).\tag{55.9}\]
@@ -53,30 +53,30 @@ the electrons $\psi(\mathbf{r}_1, \mathbf{r}_2)$ reduces to the product of the w
 \[\mathbf{k} = \mathbf{k}_1 + \mathbf{k}_2 + \mathbf{b}.\tag{55.10}\]
 In particular, it follows from this that, in a collision of two electrons moving in a periodic field, the sum of their quasi-momenta is conserved to within a reciprocal lattice vector:
 \[\mathbf{k}_1 + \mathbf{k}_2 = \mathbf{k}'_1 + \mathbf{k}'_2 + \mathbf{b}.\tag{55.11}\]
-A further analogy between the quasi-momentum and the actual momentum is shown by determining the mean velocity of the electron. The calculation requires a knowledge of the velocity operator $\hat{\mathbf{v}} = \hat{\mathbf{r}}$ in the $\mathbf{k}$ representation. The operators in this representation act on the coefficients $c_{sk}$ in the expansion of an arbitrary wave function in terms of the eigenfunctions $\psi_{sk}$:
-\[\psi = \sum_s \int c_{sk} \psi_{sk} \dd^3k.\tag{55.12}\]
+A further analogy between the quasi-momentum and the actual momentum is shown by determining the mean velocity of the electron. The calculation requires a knowledge of the velocity operator $\hat{\mathbf{v}} = \dot{\hat{\mathbf{r}}}$ in the $\mathbf{k}$ representation. The operators in this representation act on the coefficients $c_{s\mathbf{k}}$ in the expansion of an arbitrary wave function in terms of the eigenfunctions $\psi_{s\mathbf{k}}$:
+\[\psi = \sum_s \int c_{s\mathbf{k}} \psi_{s\mathbf{k}} \dd^3k.\tag{55.12}\]
 Let us first find the operator $\hat{\mathbf{r}}$. We have identically
-\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int c_{sk} \mathbf{r} \psi_{sk} \dd^3k \\ &= \sum_s \int c_{sk} \left( -\ii  \frac{\partial \psi_{sk}}{\partial \mathbf{k}} + i \e^{\ii \mathbf{k} \cdot \mathbf{r}} \frac{\partial u_{sk}}{\partial \mathbf{k}} \right) \dd^3k. \end{aligned}\]
-In the first term we integrate by parts, and in the second we expand the function $\partial u_{sk} / \partial \mathbf{k}$, which is periodic (like $u_{sk}$), in terms of the mutually orthogonal functions $u_{sk}$ with the same $\mathbf{k}$:
-\[\partial u_{sk} / \partial \mathbf{k} = -i \sum_s \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle u_{s'\mathbf{k}},\tag{55.13}\]
-where $\langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle$ are constant coefficients. We then find
-\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int i\psi_{sk} \frac{\partial c_{sk}}{\partial \mathbf{k}} \dd^3k + \sum_{s,s'} \int c_{sk} \langle s\mathbf{k} | \Omega | s'\mathbf{k} \rangle \psi_{s'\mathbf{k}} \dd^3k \\ &= \sum_s \int \left\{ \ii  \frac{\partial c_{sk}}{\partial \mathbf{k}} + \sum_s \langle s'\mathbf{k} | \Omega | s\mathbf{k} \rangle c_{s'\mathbf{k}} \right\} \psi_{sk} \dd^3k. \end{aligned}\]
+\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int c_{s\mathbf{k}} \mathbf{r} \psi_{s\mathbf{k}} \dd^3k \\ &= \sum_s \int c_{s\mathbf{k}} \left( -\ii  \frac{\partial \psi_{s\mathbf{k}}}{\partial \mathbf{k}} + \ii \e^{\ii \mathbf{k} \cdot \mathbf{r}} \frac{\partial u_{s\mathbf{k}}}{\partial \mathbf{k}} \right) \dd^3k. \end{aligned}\]
+In the first term we integrate by parts, and in the second we expand the function $\partial u_{s\mathbf{k}} / \partial \mathbf{k}$, which is periodic (like $u_{s\mathbf{k}}$), in terms of the mutually orthogonal functions $u_{s\mathbf{k}}$ with the same $\mathbf{k}$:
+\[\partial u_{s\mathbf{k}} / \partial \mathbf{k} = -i \sum_{s'} \langle s\mathbf{k} | \bm{\Omega} | s'\mathbf{k} \rangle u_{s'\mathbf{k}},\tag{55.13}\]
+where $\langle s\mathbf{k} | \bm{\Omega} | s'\mathbf{k} \rangle$ are constant coefficients. We then find
+\[\begin{aligned} \mathbf{r}\psi &= \sum_s \int i\psi_{s\mathbf{k}} \frac{\partial c_{s\mathbf{k}}}{\partial \mathbf{k}} \dd^3k + \sum_{s,s'} \int c_{s\mathbf{k}} \langle s\mathbf{k} | \bm{\Omega} | s'\mathbf{k} \rangle \psi_{s'\mathbf{k}} \dd^3k \\ &= \sum_s \int \left\{ \ii  \frac{\partial c_{s\mathbf{k}}}{\partial \mathbf{k}} + \sum_{s'} \langle s'\mathbf{k} | \bm{\Omega} | s\mathbf{k} \rangle c_{s'\mathbf{k}} \right\} \psi_{s\mathbf{k}} \dd^3k. \end{aligned}\]
 From the definition of the operator $\hat{\mathbf{r}}$, we must have
-\[\mathbf{r}\psi = \sum_s \int (\hat{\mathbf{r}} c_{sk}) \psi_{sk} \dd^3k.\]
+\[\mathbf{r}\psi = \sum_s \int (\hat{\mathbf{r}} c_{s\mathbf{k}}) \psi_{s\mathbf{k}} \dd^3k.\]
 Comparison with the above expression gives
-\[\hat{\mathbf{r}} = \ii  \frac{\partial}{\partial \mathbf{k}} + \hat{\Omega},\tag{55.14}\]
+\[\hat{\mathbf{r}} = \ii  \frac{\partial}{\partial \mathbf{k}} + \hat{\bm{\Omega}},\tag{55.14}\]
 % Source PDF 237
 \origpage{227}%
-where the Hermitian operator $\hat{\Omega}$ is specified by its matrix $\langle s'\mathbf{k} | \hat{\Omega} | s\mathbf{k} \rangle$. It is important to note that this matrix is diagonal in $\mathbf{k}$, and the operator $\hat{\Omega}$ therefore commutes with the operator $\hat{\mathbf{k}} \equiv \mathbf{k}$.
+where the Hermitian operator $\hat{\bm\Omega}$ is specified by its matrix $\langle s'\mathbf{k} | \bm\Omega | s\mathbf{k} \rangle$. It is important to note that this matrix is diagonal in $\mathbf{k}$, and the operator $\hat{\bm\Omega}$ therefore commutes with the operator $\hat{\mathbf{k}} \equiv \mathbf{k}$.
 
 The velocity operator is found, according to the general rules, by commuting the operator $\hat{\mathbf{r}}$ with the Hamiltonian of the electron. In the $\mathbf{k}$ representation, the Hamiltonian $\hat{H}$ is a diagonal matrix (with respect to $\mathbf{k}$ and with respect to the band numbers $s$) with elements $\varepsilon_s(\mathbf{k})$.\fn{More precisely, it is the $\mathbf{k}s$ representation. We may recall that the wave functions $c_{s\mathbf{k}}$ in this representation are not completely arbitrary, but must be periodic in $\mathbf{k}$.} The operator $\partial/\partial\mathbf{k}$, which acts only on the variable $\mathbf{k}$, is diagonal with respect to $s$. Hence, in the expression
-\[\begin{aligned} \hat{\mathbf{v}} &= \frac{\ii}{\hbar} (\hat{H}\hat{\mathbf{r}} - \hat{\mathbf{r}}\hat{H}) \\ &= -\frac{1}{\hbar} \left( \hat{H} \frac{\partial}{\partial\mathbf{k}} - \frac{\partial}{\partial\mathbf{k}} \hat{H} \right) + \hat{\hat{\Omega}}, \end{aligned}\]
+\[\begin{aligned} \hat{\mathbf{v}} &= \frac{\ii}{\hbar} (\hat{H}\hat{\mathbf{r}} - \hat{\mathbf{r}}\hat{H}) \\ &= -\frac{1}{\hbar} \left( \hat{H} \frac{\partial}{\partial\mathbf{k}} - \frac{\partial}{\partial\mathbf{k}} \hat{H} \right) + \dot{\hat{\bm\Omega}}, \end{aligned}\]
 the first term is a diagonal matrix with elements
 \[-\frac{1}{\hbar} \left( \varepsilon_s(\mathbf{k}) \frac{\partial}{\partial\mathbf{k}} - \frac{\partial}{\partial\mathbf{k}} \varepsilon_s(\mathbf{k}) \right) = \frac{1}{\hbar} \frac{\partial \varepsilon_s(\mathbf{k})}{\partial\mathbf{k}}.\]
-The matrix elements of $\hat{\Omega}$ are related to those of $\hat{\Omega}$ by
-\[\langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle = (i/\hbar) [\varepsilon_s(\mathbf{k}) - \varepsilon_{s'}(\mathbf{k})] \langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle;\]
-this is zero when $s = s'$, i. e. $\hat{\Omega}$ has no elements diagonal with respect to the band number. Thus we have finally for the matrix elements of the electron velocity
-\[\langle s\mathbf{k} | \mathbf{v} | s\mathbf{k} \rangle = \partial \varepsilon_s(\mathbf{k}) / \hbar \partial \mathbf{k}, \quad \langle s\mathbf{k} | \mathbf{v} | s'\mathbf{k} \rangle = \langle s\mathbf{k} | \hat{\Omega} | s'\mathbf{k} \rangle \quad (s \neq s').\tag{55.15}\]
+The matrix elements of $\dot{\hat{\bm\Omega}}$ are related to those of $\hat{\bm\Omega}$ by
+\[\langle s\mathbf{k} | \dot{\bm\Omega} | s'\mathbf{k} \rangle = (\ii/\hbar) [\varepsilon_s(\mathbf{k}) - \varepsilon_{s'}(\mathbf{k})] \langle s\mathbf{k} | \bm\Omega | s'\mathbf{k} \rangle;\]
+this is zero when $s = s'$, i.e.~$\dot{\hat{\bm\Omega}}$ has no elements diagonal with respect to the band number. Thus we have finally for the matrix elements of the electron velocity
+\[\langle s\mathbf{k} | \mathbf{v} | s\mathbf{k} \rangle = \partial \varepsilon_s(\mathbf{k}) / \hbar \partial \mathbf{k}, \quad \langle s\mathbf{k} | \mathbf{v} | s'\mathbf{k} \rangle = \langle s\mathbf{k} | \dot{\bm\Omega} | s'\mathbf{k} \rangle \quad (s \neq s').\tag{55.15}\]
 The diagonal elements of this matrix are the mean values of the velocity in the corresponding states. These values are therefore given as functions of the quasi-momentum by
 \[\bar{\mathbf{v}}_s = \partial \varepsilon_s(\mathbf{k}) / \hbar \partial \mathbf{k},\tag{55.16}\]
 which is entirely analogous to the usual classical relation.
@@ -86,12 +86,12 @@ So far the discussion has ignored the existence of the electron spin. When relat
 % Source PDF 238
 \origpage{228}%
 The spin-orbit interaction for an electron in a periodic field is described by the operator
-\[H_{sl} = \frac{\ii \hbar^2}{4m^2c^2} \sigma \times \nabla U \cdot \nabla,\tag{55.17}\]
-where $\sigma$ is the Pauli matrix vector (see \emph{RQT}, \S{}33). The wave functions on which this operator acts are spinors $\psi_{sk\alpha}$ of rank one, where $\alpha$ is the spinor index. According to Kramers' theorem (see \emph{QM}, \S{}60), which relates to any electric field (periodic or not), the complex conjugate spinors $\psi_{sk\alpha}^*$ and $\psi_{sk\alpha}^*$ always describe two different states with the same energy. Since also the function $\psi_{sk\alpha}^*$ corresponds to the quasi-momentum $-k$, we again obtain (and now with inclusion of the spin-orbit interaction) a relation of the type (55.9):
-\[\varepsilon_{so}(-k) = \varepsilon_{so'}(k),\tag{55.18}\]
+\[\hat H_{sl} = \frac{\ii \hbar^2}{4m^2c^2} \bm\sigma \times \nabla U \cdot \nabla,\tag{55.17}\]
+where $\bm\sigma$ is the Pauli matrix vector (see \emph{RQT}, \S{}33). The wave functions on which this operator acts are spinors $\psi_{s\mathbf{k}\alpha}$ of rank one, where $\alpha$ is the spinor index. According to Kramers' theorem (see \emph{QM}, \S{}60), which relates to any electric field (periodic or not), the complex conjugate spinors $\psi_{s\mathbf{k}\alpha}$ and $\psi_{s\mathbf{k}\alpha}^*$ always describe two different states with the same energy. Since also the function $\psi_{s\mathbf{k}\alpha}^*$ corresponds to the quasi-momentum $-\mathbf{k}$, we again obtain (and now with inclusion of the spin-orbit interaction) a relation of the type (55.9):
+\[\varepsilon_{s\sigma}(-\mathbf{k}) = \varepsilon_{s\sigma'}(\mathbf{k}),\tag{55.18}\]
 where $\sigma$ and $\sigma'$ denote two different (time-reversed) spin states.\fn{When the spin-orbit interaction is taken into account, the spin projection operator does not commute with the Hamiltonian; the spin projection is therefore not conserved, and the spin states cannot, strictly speaking, be characterized by this number.}
 
-Equation (55.18) does not, of course, imply degeneracy in the sense considered above, since the energies on the two sides of the equation refer to different values of $k$. If the lattice has a centre of inversion, however, the states $k$ and $-k$ have the same energy. We then get $\varepsilon_{so}(k) = \varepsilon_{so'}(k)$, which again signifies double degeneracy of each level with a given quasi-momentum.
+Equation (55.18) does not, of course, imply degeneracy in the sense considered above, since the energies on the two sides of the equation refer to different values of $\mathbf{k}$. If the lattice has a centre of inversion, however, the states $\mathbf{k}$ and $-\mathbf{k}$ have the same energy. We then get $\varepsilon_{s\sigma}(\mathbf{k}) = \varepsilon_{s\sigma'}(\mathbf{k})$, which again signifies double degeneracy of each level with a given quasi-momentum.
 
 As well as the degeneracy due to the symmetry under time reversal, for an electron in a periodic field there can also be degeneracy due to the spatial symmetry of the lattice. This is dealt with in \S{}68.
 
@@ -109,7 +109,7 @@ and in the barrier region II ($-b < x < 0$)
 % Source PDF 239
 \origpage{229}%
 In the next barrier region III, the wave function can differ from (2) only by the phase factor $\e^{\ii k(a+b)}$, $a+b$ being the period of the field:
-\[\psi = \e^{\ii k(a+b)} (c_8 \e^{\ii \kappa_2(x-a-b)} + c_4 \e^{-\ii \kappa_2(x-a-b)}).\tag{3}\]
+\[\psi = \e^{\ii k(a+b)} (c_3 \e^{\ii \kappa_2(x-a-b)} + c_4 \e^{-\ii \kappa_2(x-a-b)}).\tag{3}\]
 The conditions of continuity of $\psi$ and $\psi'$ at $x=0$ and $x=a$ give four equations for $c_1, \dots, c_4$; the condition for these equations to be compatible leads to the dispersion relation
 \[\cos k(a+b) = \cos \kappa_1 a \cos \kappa_2 b - \frac{1}{2} \left( \frac{\kappa_2}{\kappa_1} + \frac{\kappa_1}{\kappa_2} \right) \sin \kappa_1 a \sin \kappa_2 b,\tag{4}\]
 which implicitly determines the required relation $\varepsilon(k)$. For $\varepsilon < U_0$, $\kappa_2$ is imaginary, and the equation must then be written
@@ -128,20 +128,20 @@ Figure 11 shows a graphical plot of the distribution of roots of equation (6). T
 \solution Regarding the field as a small perturbation, we start from the zero-order approximation, in which the particle is in free motion described by a plane wave
 \[\psi^{(0)}(x) = (Na)^{-1/2} \e^{\ii kx}\]
 (with normalization to one particle in the length $Na$, where $a$ is the period of the field); the particle energy $\varepsilon^{(0)} = \hbar^2 k^2 / 2m$. We write the periodic function $U(x)$ as a Fourier series:
-\[U(x) = \sum_{n=-\infty}^{\infty} U_n e^{2\pi i n x/a}.\]
+\[U(x) = \sum_{n=-\infty}^{\infty} U_n \e^{2\pi \ii n x/a}.\]
 The matrix elements of this field with respect to the plane waves are zero except for transitions between states with wave numbers $k$ and $k' = k + 2\pi n/a$; for these, they are $U_{k'k} = U_n$.
 
 In first-order perturbation theory, the correction to the energy is given by the diagonal matrix element $\varepsilon^{(1)} = U_{kk} = U_0$, a constant independent of $k$, which merely shifts the origin
 % Source PDF 240
 \origpage{230}%
 of energy. An exception occurs, however, for the energy levels near $k = \pi n/a$ ($n = \pm 1, \pm 2, \dots$). At these points, $k$ differs only in sign from $k' = k - 2\pi n/a$, so that the energies $\varepsilon^{(0)}(k)$ and $\varepsilon^{(0)}(k')$ are equal. Near these values, therefore, the matrix elements are non-zero for transitions between states with similar energies, and to find the correction we must use perturbation theory as applied to the case of close eigenvalues (see \emph{QM}, \S{}79). The answer is given by \emph{QM} (79.4), according to which we have in the present case
-\[\begin{aligned} \varepsilon_n(k) &= \frac{1}{2}[\varepsilon^{(0)}(k) + \varepsilon^{(0)}(k - K_n) \pm \\ &\quad \pm \{\frac{1}{4}[\varepsilon^{(0)}(k) - \varepsilon^{(0)}(k - K_n)]^2 + |U_n|^2\}^{1/2}, \end{aligned}\]
-where $K_n = 2\pi n/a$, and the additive constant $U_0$ is omitted; the choice of the sign of the square root is determined by the requirement that, far from the value $k = \pm \frac{1}{2}K_n$, the function $\varepsilon(k)$ becomes $\varepsilon^{(0)}(k)$: the signs + and - refer respectively to the ranges $|k| > |\frac{1}{2}K_n|$ and $|k| < |\frac{1}{2}K_n|$. At the points $k = \pm \frac{1}{2}K_n$ themselves, the function $\varepsilon(k)$ has a discontinuity of 2 $|U_n|$. In Fig.~12a the energy $\varepsilon(k)$ is shown as a function of the variable $k$, which runs from $-\infty$ to $\infty$. If $k$, the quasi-momentum, is restricted to the range between $\pm\pi/a$, we have Fig.~12b, which shows the first two energy bands.
+\[\begin{aligned} \varepsilon_n(k) &= \frac{1}{2}[\varepsilon^{(0)}(k) + \varepsilon^{(0)}(k - K_n)] \\ &\quad \pm \{\frac{1}{4}[\varepsilon^{(0)}(k) - \varepsilon^{(0)}(k - K_n)]^2 + |U_n|^2\}^{1/2}, \end{aligned}\]
+where $K_n = 2\pi n/a$, and the additive constant $U_0$ is omitted; the choice of the sign of the square root is determined by the requirement that, far from the value $k = \pm \frac{1}{2}K_n$, the function $\varepsilon(k)$ becomes $\varepsilon^{(0)}(k)$: the signs $+$ and $-$ refer respectively to the ranges $|k| > |\frac{1}{2}K_n|$ and $|k| < |\frac{1}{2}K_n|$. At the points $k = \pm \frac{1}{2}K_n$ themselves, the function $\varepsilon(k)$ has a discontinuity of $2|U_n|$. In Fig.~12a the energy $\varepsilon(k)$ is shown as a function of the variable $k$, which runs from $-\infty$ to $\infty$. If $k$, the quasi-momentum, is restricted to the range between $\pm\pi/a$, we have Fig.~12b, which shows the first two energy bands.
 \begin{figure}[htbp]
   \centering\input{figures/fig012}
   \caption{}\label{fig:12}
 \end{figure}
-It should be noted that the bands in Fig.~12, as in Fig.~11, do not overlap. This is a general property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate (with respect to the sign of $k$), and no higher degree of degeneracy is possible in one-dimensional motion. Moreover, in the one-dimensional case the limits of each band, the minimum and maximum values of $\varepsilon(k)$, correspond to $k = 0$ and $k = \pi/a$. This is because the wave functions corresponding to energies in the forbidden range are multiplied by some real factor upon displacement through the period $a$, and therefore increase without limit at infinity. The wave functions in the allowed energy ranges are multiplied by $e^{ika}$ upon such a displacement. At the boundary between the allowed and forbidden ranges, this factor must consequently be a quantity both real and of unit modulus, whence it follows that $ka = 0$ or $\pi$.
+It should be noted that the bands in Fig.~12, as in Fig.~11, do not overlap. This is a general property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate (with respect to the sign of $k$), and no higher degree of degeneracy is possible in one-dimensional motion. Moreover, in the one-dimensional case the limits of each band, the minimum and maximum values of $\varepsilon(k)$, correspond to $k = 0$ and $k = \pi/a$. This is because the wave functions corresponding to energies in the forbidden range are multiplied by some real factor upon displacement through the period $a$, and therefore increase without limit at infinity. The wave functions in the allowed energy ranges are multiplied by $\e^{\ii ka}$ upon such a displacement. At the boundary between the allowed and forbidden ranges, this factor must consequently be a quantity both real and of unit modulus, whence it follows that $ka = 0$ or $\pi$.
 
 \problem Find the dispersion relation for a particle in a one-dimensional periodic field consisting of a sequence of symmetrical potential wells satisfying the condition of quasi-classicality (so that the probability that the particle penetrates the barrier between the wells is small).
 
@@ -154,8 +154,8 @@ It should be noted that the bands in Fig.~12, as in Fig.~11, do not overlap. Thi
 % Source PDF 241
 \origpage{231}%
 limits of this well on either side; it may be either an odd or an even function of $x$. The correct wave function in the zero-order approximation for the motion of a particle in a periodic field is the sum
-\[\psi_k(x) = C \sum_{n=-\infty}^{\infty} e^{ikan} \psi_0(x-an),\tag{1}\]
-where $C$ is a normalization constant; the displacement $x \rightarrow x+a$ multiplies this function by $e^{ika}$, as it should.
+\[\psi_k(x) = C \sum_{n=-\infty}^{\infty} \e^{\ii kan} \psi_0(x-an),\tag{1}\]
+where $C$ is a normalization constant; the displacement $x \rightarrow x+a$ multiplies this function by $\e^{\ii ka}$, as it should.
 
 Schrödinger's equations are
 \[\begin{aligned} \psi_k'' + (2m/\hbar^2)[\varepsilon(k) - U(x)] \psi_k &= 0, \\ \psi_0'' + (2m/\hbar^2)[\varepsilon_0 - U(x)] \psi_0 &= 0; \end{aligned}\]
@@ -164,7 +164,7 @@ we multiply the former by $\psi_0$, the latter by $\psi_k$, subtract correspondi
 The result is
 \[\varepsilon(k) - \varepsilon(0) = (\hbar^2/2mC) [\psi_0'\psi_k - \psi_0\psi_k']_{-a/2}^{a/2}.\]
 At $x = \frac{1}{2}a$, only the terms with $n = 0$ and 1 need be retained in the sum (1); $\psi_0(-\frac{1}{2}a) = \pm\psi_0(\frac{1}{2}a)$, according as the function $\psi_0(x)$ is even or odd:
-\[\begin{aligned} \psi_k(\frac{1}{2}a) &= C\psi_0(\frac{1}{2}a) (1 \pm e^{ika}), \\ \psi_k'(\frac{1}{2}a) &= C\psi_0'(\frac{1}{2}a) (1 \mp e^{ika}); \end{aligned}\]
+\[\begin{aligned} \psi_k(\frac{1}{2}a) &= C\psi_0(\frac{1}{2}a) (1 \pm \e^{\ii ka}), \\ \psi_k'(\frac{1}{2}a) &= C\psi_0'(\frac{1}{2}a) (1 \mp \e^{\ii ka}); \end{aligned}\]
 similarly, when $x = -\frac{1}{2}a$, only the terms with $n = 0$ and $-1$ need be retained. The result is
 \[\varepsilon(k) - \varepsilon_0 = \pm(2\hbar^2/m) \psi_0(\frac{1}{2}a) \psi_0'(\frac{1}{2}a) \cos ka.\]
 Here we must substitute
@@ -179,12 +179,12 @@ Thus each energy level $\varepsilon_0$ for the motion of a particle in an isolat
 \section{Effect of an external field on electron motion in a lattice}
 
 Let us consider the motion of an electron when a constant magnetic field $\mathbf{H}$ is applied to the lattice. If we start from the Hamiltonian of an electron in a periodic field $U(\mathbf{r})$ in the coordinate representation,
-\[\hat{H} = \hat{p}^2/2m + U(\mathbf{r}),\tag{56.1}\]
-where $\hat{p} = -\ii \hbar\nabla$ is the operator of the actual momentum, the external magnetic field is introduced in the usual way:
-\[\hat{H} = \frac{1}{2m} \left( \hat{p} - \frac{e}{c} \mathbf{A} \right)^2 + U(\mathbf{r}),\tag{56.2}\]
+\[\hat{H} = \hat{\mathbf{p}}^2/2m + U(\mathbf{r}),\tag{56.1}\]
+where $\hat{\mathbf{p}} = -\ii \hbar\nabla$ is the operator of the actual momentum, the external magnetic field is introduced in the usual way:
+\[\hat{H} = \frac{1}{2m} \left( \hat{\mathbf{p}} - \frac{e}{c} \mathbf{A} \right)^2 + U(\mathbf{r}),\tag{56.2}\]
 where $\mathbf{A}(\mathbf{r})$ is the vector potential of the field. The problem is, however, greatly simplified (in the case of a sufficiently weak field) by changing to the quasi-momentum representation.
 
-Because of the great variety of the possible forms of the band structure in the energy spectrum of an electron in a lattice, the condition for the external field to be small can be generally formulated only in a fairly crude way. Let the electron be in some $s$th band before the field is applied. Let $\varepsilon_0$ denote the smallest of the energy characteristics for this band, such as its characteristic width, or the distance to the neighbouring bands, i. e. the difference $\varepsilon_s(\mathbf{k}) - -\varepsilon_v(\mathbf{k})$ for given $\mathbf{k}$. If the magnetic field may be supposed weak, the following condition must certainly be satisfied:
+Because of the great variety of the possible forms of the band structure in the energy spectrum of an electron in a lattice, the condition for the external field to be small can be generally formulated only in a fairly crude way. Let the electron be in some $s$th band before the field is applied. Let $\varepsilon_0$ denote the smallest of the energy characteristics for this band, such as its characteristic width, or the distance to the neighbouring bands, i.e.~the difference $\varepsilon_s(\mathbf{k}) - \varepsilon_{s'}(\mathbf{k})$ for given $\mathbf{k}$. If the magnetic field may be supposed weak, the following condition must certainly be satisfied:
 \[\hbar\omega_H \ll \varepsilon_0,\tag{56.3}\]
 where the ``Larmor frequency'' $\omega_H \sim |e|H/m^*c$, and $m^* \sim \hbar k/v$ is the effective mass of the electron.\fn{A more precise definition of the frequency is given in (57.7) below. For conduction electrons in a metal (see \S{}61), the characteristic values of $k \sim 1/a$ (where $a$ is the lattice constant); putting also $\varepsilon_0 \sim \hbar^2/m^*a^2$, we find that the condition (56.3) is equivalent to $r_H \gg a$, where the ``orbit radius'' $r_H \sim v/\omega_H$.}
 
@@ -196,13 +196,13 @@ The potential $\mathbf{A}(\mathbf{r})$ is an increasing (for a uniform field, li
 instead of continuous; it quantizes the levels (see \S{}58). The weak field intensity, in contrast to the potential, gives only small corrections.
 
 We shall show that, when these corrections are neglected, the dependence of the Hamiltonian on the field potential may be ascertained in a general form by using only the requirements of gauge invariance. Since we are considering constant fields, it is sufficient to use the invariance of the equations under time-independent transformations of the potential and the wave functions, of the form
-\[\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad \psi \rightarrow \psi \exp(ief/\hbar c),\tag{56.4}\]
+\[\mathbf{A} \rightarrow \mathbf{A} + \nabla f, \quad \psi \rightarrow \psi \exp(\ii ef/\hbar c),\tag{56.4}\]
 where $f(\mathbf{r})$ is an arbitrary function of the coordinates; see \emph{QM}, (111.8), (111.9).
 
 In a weak field, the potential $\mathbf{A}(\mathbf{r})$ is a slowly varying function of the coordinates. In order to elucidate the significance of this slowness, let us first consider the limiting case of a constant potential, $\mathbf{A}(\mathbf{r}) = \text{constant} \equiv \mathbf{A}_0$ (the constant potential is of course fictitious, there being then no actual field, so that a formal transformation is in question). The change from $\mathbf{A} = 0$ to $\mathbf{A} = \mathbf{A}_0$ is equivalent to the transformation (56.4) with $f = \mathbf{A}_0 \cdot \mathbf{r}$; hence, instead of the original eigenfunctions (for $\mathbf{A} = 0$)
-\[\psi_{sk} = u_{sk} \e^{\ii k \cdot \mathbf{r}},\tag{56.5}\]
+\[\psi_{s\mathbf{k}} = u_{s\mathbf{k}} \e^{\ii \mathbf{k} \cdot \mathbf{r}},\tag{56.5}\]
 the eigenfunctions of the new Hamiltonian will be
-\[u_{sk}(\mathbf{r}) \exp \left\{ \ii  \left( \mathbf{k} + \frac{e}{\hbar c} \mathbf{A}_0 \right) \cdot \mathbf{r} \right\}.\]
+\[u_{s\mathbf{k}}(\mathbf{r}) \exp \left\{ \ii  \left( \mathbf{k} + \frac{e}{\hbar c} \mathbf{A}_0 \right) \cdot \mathbf{r} \right\}.\]
 From this we see that, in order to give the quasi-momentum its previous significance as a quantity determining the change in the phase of the wave function in translations, we must put $\mathbf{k} + e\mathbf{A}_0/\hbar c = \mathbf{K}$; the quantity $\mathbf{K}$ thus defined may be called the \emph{generalized quasi-momentum}. Then the new eigenfunctions are
 \[\psi_{s\mathbf{K}} = u_{s, \mathbf{K} - e\mathbf{A}_0/\hbar c}(\mathbf{r}) \e^{\ii \mathbf{K} \cdot \mathbf{r}},\]
 and the corresponding electron energy values are $\varepsilon_s(\mathbf{k}) = \varepsilon_s(\mathbf{K} - e\mathbf{A}_0/\hbar c)$.
@@ -212,7 +212,7 @@ We can now assert that, for a potential $\mathbf{A}(\mathbf{r})$ that is not con
 the functions $u$ are no longer strictly periodic, because of the variability of $\mathbf{A}$.\fn{If the functions (56.6) are expanded in terms of the $\psi_{s\mathbf{k}}$, the expansion will in general include functions with various $s$. It must be emphasized, however, that this does not signify an actual transition to a different band, but simply expresses the change in the wave function under the action of the constant field. In this connection it may be recalled that a constant field cannot cause an actual transition with change of energy. To understand the position, it should be remarked that, although the field is weak, the resulting change in the classification of states (including the relation between quasi-momentum and energy) is considerable.} The energies $\varepsilon_s(\mathbf{K} - e\mathbf{A}/\hbar c)$ must now be regarded as operators forming the
 % Source PDF 244
 \origpage{234}%
-Hamiltonian in the $\mathbf{K}$ representation. In this representation, moreover, $\hat{\mathbf{r}}$ is to be understood as the operator $\hat{\mathbf{r}} = \ii \partial/\partial\mathbf{K}$, the second term ($\hat{\Omega}$) in the definition (55.14) being omitted. For, when the operator $\ii \partial/\partial\mathbf{K}$ acts on the wave function, the effect, in order of magnitude, is to multiply it by the ``orbit dimension'' $r_H$, which increases as the field decreases; the result of the action of the operator $\hat{\Omega}$ on the wave function does not contain such an increasing factor. In this sense, $\hat{\Omega}$ in a weak field is small compared with $\ii \partial/\partial\mathbf{K}$. Since, on the other hand, the operator $\partial/\partial\mathbf{K}$ is diagonal with respect to the band numbers, the Hamiltonian also is diagonal.
+Hamiltonian in the $\mathbf{K}$ representation. In this representation, moreover, $\hat{\mathbf{r}}$ is to be understood as the operator $\hat{\mathbf{r}} = \ii \partial/\partial\mathbf{K}$, the second term ($\hat{\bm\Omega}$) in the definition (55.14) being omitted. For, when the operator $\ii \partial/\partial\mathbf{K}$ acts on the wave function, the effect, in order of magnitude, is to multiply it by the ``orbit dimension'' $r_H$, which increases as the field decreases; the result of the action of the operator $\hat{\bm\Omega}$ on the wave function does not contain such an increasing factor. In this sense, $\hat{\bm\Omega}$ in a weak field is small compared with $\ii \partial/\partial\mathbf{K}$. Since, on the other hand, the operator $\partial/\partial\mathbf{K}$ is diagonal with respect to the band numbers, the Hamiltonian also is diagonal.
 
 We thus conclude that the motion of an electron in a weak magnetic field is described by the Hamiltonian (in the $\mathbf{K}$ representation)
 \[\hat{H}_s = \varepsilon_s \left( \mathbf{K} - \frac{e}{\hbar c} \mathbf{A}(\hat{\mathbf{r}}) \right), \quad \hat{\mathbf{r}} = \ii  \frac{\partial}{\partial \mathbf{K}}\tag{56.7}\]
@@ -223,21 +223,21 @@ The expression (56.7) is still not fully determinate, as the order of action of 
 the summation is over all vectors $\mathbf{a}$ in the original lattice. After the change $\mathbf{k} \rightarrow \hat{\mathbf{k}}$, the exponent of each term in this series will contain only one operator (the projection of the vector $\hat{\mathbf{A}}$ on $\mathbf{a}$), so that the question of the order of action does not arise, everything reducing to powers of this one operator. This method of ``Hermitianization'' is, of course, not the only one, but it is important that the difference between the different methods lies beyond the range of the approximation considered, since the commutators of the operators $\hat{k}_x, \hat{k}_y, \hat{k}_z$ are small quantities in this approximation. For instance, in a uniform field the operator
 \[\hat{\mathbf{A}} = \frac{1}{2} \mathbf{H} \times \hat{\mathbf{r}} = \frac{1}{2} \ii  \mathbf{H} \times \partial/\partial \mathbf{K};\tag{56.9}\]
 a direct calculation easily shows that the commutators
-\[\hat{k}_x \hat{k}_y - \hat{k}_y \hat{k}_x = i(e/\hbar c) H_z, \dots,\tag{56.10}\]
-are proportional to the low field strength $H$.
+\[\hat{k}_x \hat{k}_y - \hat{k}_y \hat{k}_x = \ii(e/\hbar c) H_z, \dots,\tag{56.10}\]
+are proportional to the low field strength $\mathbf{H}$.
 
 The operators $\hat{\mathbf{r}} = \ii \partial/\partial\mathbf{K}$ and $\hat{\mathbf{K}} \equiv \mathbf{K}$ obey the same commutation rules as the coordinates and generalized momenta of a ``free'' particle (without the lattice). It is therefore natural that the calculation of the commutators of these operators
 % Source PDF 245
 \origpage{235}%
 with the Hamiltonian gives the operator equations
-\[\hbar\hat{\mathbf{K}} = -\partial\hat{H}/\partial\mathbf{r}, \quad \hat{\mathbf{r}} = \partial\hat{H}/\hbar\partial\mathbf{K},\tag{56.11}\]
+\[\hbar\hat{\dot{\mathbf K}} = -\partial\hat{H}/\partial\mathbf{r}, \quad \hat{\dot{\mathbf r}} = \partial\hat{H}/\hbar\partial\mathbf{K},\tag{56.11}\]
 which have the form of the usual Hamilton's equations; for the calculation see \emph{QM} (16.4) and (16.5).
 
-We repeat that the Hamiltonian (56.7) is approximate in the sense that it omits all terms depending on the field $\mathbf{H}$ and not containing large factors of the order of the orbit size $r_H$. In subsequent approximations, the result may again be expressed as an effective Hamiltonian $\hat{H}_s(\mathbf{K} - e\hat{\mathbf{A}}/\hbar\mathbf{c}, \mathbf{H})$, diagonal with respect to band numbers but not expressible in terms of the functions $\varepsilon_s(\mathbf{k})$ only.\fn{A simple example of the calculation of the correction term will be given in \S{}59. An account of the regular method of deriving the Hamiltonian as a series in powers of $\mathbf{H}$, and general expressions for the first few terms in this series, are given by E. I. Blount, \emph{Physical Review} 126, 1636, 1962; \emph{Solid State Physics} 13, 305, 1962. If the crystal has a centre of inversion, the series begins with terms of order $H^2$ (see \S{}59).}
+We repeat that the Hamiltonian (56.7) is approximate in the sense that it omits all terms depending on the field $\mathbf{H}$ and not containing large factors of the order of the orbit size $r_H$. In subsequent approximations, the result may again be expressed as an effective Hamiltonian $\hat{H}_s(\mathbf{K} - e\hat{\mathbf{A}}/\hbar c, \mathbf{H})$, diagonal with respect to band numbers but not expressible in terms of the functions $\varepsilon_s(\mathbf{k})$ only.\fn{A simple example of the calculation of the correction term will be given in \S{}59. An account of the regular method of deriving the Hamiltonian as a series in powers of $\mathbf{H}$, and general expressions for the first few terms in this series, are given by E. I. Blount, \emph{Physical Review} 126, 1636, 1962; \emph{Solid State Physics} 13, 305, 1962. If the crystal has a centre of inversion, the series begins with terms of order $H^2$ (see \S{}59).}
 
-If the spin-orbit interaction is neglected, the inclusion of the electron spin causes the Hamiltonian to contain the usual term describing the interaction of the magnetic moment with the field: $-\beta\sigma\cdot\mathbf{H}$, where $\sigma$ are the Pauli matrices and $\beta = |e/\hbar/2mc|$ is the Bohr magneton. If the crystal has a centre of inversion, the spin-orbit interaction simply changes the magnetic moment of the electron, so that the interaction of the spin with the magnetic field becomes
+If the spin-orbit interaction is neglected, the inclusion of the electron spin causes the Hamiltonian to contain the usual term describing the interaction of the magnetic moment with the field: $-\beta\bm\sigma\cdot\mathbf{H}$, where $\bm\sigma$ are the Pauli matrices and $\beta = |e|\hbar/2mc$ is the Bohr magneton. If the crystal has a centre of inversion, the spin-orbit interaction simply changes the magnetic moment of the electron, so that the interaction of the spin with the magnetic field becomes
 \[-\beta\sigma_i H_k \xi_{ik}(\mathbf{k}).\tag{56.12}\]
-For in this case the Hamiltonian must be invariant under the simultaneous operations of time reversal and inversion. The transformation must be accompanied by the changes $\mathbf{H} \rightarrow -\mathbf{H}$ and $\sigma \rightarrow -\sigma$ with $\mathbf{k}$ unchanged; (56.12) is the most general expression satisfying the given condition. The tensor $\xi_{ik}(\mathbf{k})$ cannot, of course, be calculated in a general form.
+For in this case the Hamiltonian must be invariant under the simultaneous operations of time reversal and inversion. The transformation must be accompanied by the changes $\mathbf{H} \rightarrow -\mathbf{H}$ and $\bm\sigma \rightarrow -\bm\sigma$ with $\mathbf{k}$ unchanged; (56.12) is the most general expression satisfying the given condition. The tensor $\xi_{ik}(\mathbf{k})$ cannot, of course, be calculated in a general form.
 
 Lastly, let us consider the behaviour of the electron when a weak electric field $\mathbf{E}$ is applied to the lattice. The weakness condition is that the energy acquired by the electron in the field over a distance $\sim a$ is small compared with the characteristic energy $\varepsilon_0 : |e|Ea \ll \varepsilon_0$.
 
@@ -256,9 +256,9 @@ In the quasi-classical case, the particle trajectory is a meaningful concept. Th
 the suffix $s$ is omitted, for brevity. We expand these equations by changing from the generalized quasi-momentum $\mathbf{K}$ to the ``kinetic quasi-momentum''
 \[\mathbf{k} = \mathbf{K} - e\mathbf{A}(\mathbf{r})/\hbar c.\]
 We have
-\[\hbar \frac{\dd \mathbf{k}}{\dd t} + \frac{e}{c} \frac{\dd \mathbf{A}(\mathbf{r})}{\dd t} = -\frac{\partial H}{\partial \mathbf{r}} = \frac{e}{c} v_t \frac{\partial A_t}{\partial \mathbf{r}}.\]
+\[\hbar \frac{\dd \mathbf{k}}{\dd t} + \frac{e}{c} \frac{\dd \mathbf{A}(\mathbf{r})}{\dd t} = -\frac{\partial H}{\partial \mathbf{r}} = \frac{e}{c} v_i \frac{\partial A_i}{\partial \mathbf{r}}.\]
 Writing here $\dd \mathbf{A}/\dd t = (\mathbf{v} \cdot \nabla) \mathbf{A}$ and noting that
-\[(v_t \nabla) A_t - (\mathbf{v} \cdot \nabla) \mathbf{A} = \mathbf{v} \times \nabla\times  \mathbf{A} = \mathbf{v} \times \mathbf{H},\]
+\[(v_i \nabla) A_i - (\mathbf{v} \cdot \nabla) \mathbf{A} = \mathbf{v} \times(\nabla\times\mathbf{A}) = \mathbf{v} \times \mathbf{H},\]
 we obtain the equation of motion
 \[\hbar \frac{\dd \mathbf{k}}{\dd t} = \frac{e}{c} \mathbf{v} \times \mathbf{H}, \quad \mathbf{v} = \frac{\partial \varepsilon(\mathbf{k})}{\hbar \partial \mathbf{k}}.\tag{57.2}\]
 This equation differs from the ordinary classical Lorentz equation only as regards the function $\varepsilon(\mathbf{k})$, which instead of a simple quadratic function is a complicated periodic function, and the function $\mathbf{v}(\mathbf{k})$ is therefore also of this kind. There is consequently, of course, a considerable change in the motion of the electron.
@@ -1053,7 +1053,7 @@ As a second example, let us consider the spectrum taking account of electron spi
 The base functions of this representation may be chosen so as to transform like the eigenfunctions $\psi_m^j$ ($m = -j, \dots, j$) of the angular momentum $j = 3/2$.\fn{In \emph{QM}, \S{}99, Problem, it is shown that the irreducible representation $D^{(9/2)}$ of the complete rotation group remains irreducible with respect to the group $O$, and is the same as its representation $D'$.} This enables us to use the following procedure, which considerably simplifies the solution of the problem (J. M. Luttinger 1956).
 
 For a four-dimensional representation, the matrix of the operator (68.1) is $4 \times 4$, with 16 elements. Any such matrix can be represented as a linear combination of 16 given linearly independent $4 \times 4$ matrices, which we take as the 15 matrices comprising $f_x, f_x^2, [f_x, f_y]_+, f_x^3, [f_x, f_y^2 - f_z^2]_+$ and those obtained from these five by cyclic permutations of the suffixes $x, y, z$, together with $[f_x, [f_y, f_z]_+]_+$; $[\dots]_+$ denotes the anticommutator. Here $f_x, f_y, f_z$ are the matrices of the Cartesian components of the angular momentum $j = 3/2$, taken with respect to the four functions $\psi_m^{3/2}$. On the other hand, with that choice of the base functions we must assume that the operators $f_x, f_y, f_z$ are transformed under rotations and reflections as the components of an axial vector. This enables us to write the operator $\mathcal{V}$, quadratic in $k_x, k_y$ and $k_z$, as a combination of expressions invariant under all transformations in the group $O_h$:
-\[\begin{aligned} \mathcal{V} = & \beta_1 \mathbf{k}^2 + 4\beta_2(k_x^2 f_x^2 + k_y^2 f_y^2 + k_z^2 f_z^2) \\ & + \beta_3(k_x k_y [f_x, f_y]_+ k_y k_z [f_y, f_z]_+ k_x k_z [f_z, f_x]_+), \end{aligned}\tag{68.3}\]
+\[\begin{aligned} \mathcal{V} = & \beta_1 \mathbf{k}^2 + 4\beta_2(k_x^2 f_x^2 + k_y^2 f_y^2 + k_z^2 f_z^2) \\ & + \beta_3(k_x k_y [f_x, f_y]_+ + k_y k_z [f_y, f_z]_+ + k_x k_z [f_z, f_x]_+), \end{aligned}\tag{68.3}\]
 where $\beta_1, \beta_2, \beta_3$ are real constants.
 
 The matrix elements of the operator (68.3) with respect to the functions

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[graph]
+\begin{scope}[scale=.83]\coopervertex\end{scope}
+\node at (1.24,0) {$=$};
+\foreach \pos/\n/\width in {1.81/1/.72,4.44/2/.60,7.43/3/.54}{
+ \begin{scope}[shift={(\pos,0)},xscale=\width]
+ \ladderline{\n}
+ \foreach \y/\a/\b in {.47/3/1,-.47/4/2}{
+   \node[left] at (0,\y) {$\a$};
+   \node[right] at (\n+1,\y) {$\b$};}
+ \end{scope}}
+\node at (3.85,0) {$+$};\node at (6.84,0) {$+$};
+\node at (10.42,0) {$+\cdots$};
+\end{tikzpicture}%

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[graph]
+\node[block,minimum size=.63cm] (a) at (0,0) {};
+\node at (1.59,0) {$-$};
+\node[block,minimum size=.54cm] (b) at (4.32,0) {};
+\node at (5.98,0) {$=$};
+\draw[link] (3.66,.51)--(3.66,-.51) node[midway,left] {$P_3-Q$};
+\draw[link] (8.08,.51)--(8.08,-.51) node[midway,right] {$P_1-P_3$};
+\foreach \y/\s in {1/{},-1/-}{
+ \draw[prop] (a)--(-.74,.74*\y) node[left] {$\s P_3$};
+ \draw[prop] (.74,.74*\y) node[right] {$\s P_1$}--(a);
+ \draw[prop] (b)--(3.66,.51*\y);
+ \draw[prop] (3.66,.51*\y)--(2.42,.51*\y) node[left] {$\s P_3$};
+ \draw[prop] (4.98,.51*\y) node[right] {$\s P_1$}--(b);
+ \draw[prop] (8.08,.51*\y)--(6.83,.51*\y) node[left] {$\s P_3$};
+ \draw[prop] (9.40,.51*\y) node[right] {$\s P_1$}--(8.08,.51*\y);}
+\end{tikzpicture}%

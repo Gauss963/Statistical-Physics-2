@@ -1101,10 +1101,11 @@ File: ueuf.fd 2013/01/14 v3.01 Euler Fraktur
 File: mt-euf.cfg 2006/07/03 v1.1 microtype config. file: AMS Euler Fraktur (RS)
 
 ) [18] [19] [20] [21] [22] [23] [24] [25] [26]
-(figures/fig006) [27] [28] [29] (figures/fig007) [30] (figures/fig008) [31]
-[32] [33] (figures/fig009) [34] [35] [36] [37] [38] [39] [40] [41] [42]
-[43] [44] [45] [46] [47] [48] [49] [50] [51] [52] [53]) [54] [55] (ch5.aux)
+(figures/fig006) [27] [28] (figures/fig007) [29] [30] (figures/fig008) [31]
+[32] (figures/fig009) [33] [34] [35] [36] [37] [38] [39] [40] [41] [42]
+[43] [44] [45] [46] [47] [48] [49] [50] [51] [52] (figures/cooper-vertex)
+(figures/cooper-ladder) (figures/cooper-integral) [53] [54]) [55] (ch5.aux)
 Package rerunfilecheck Info: File `ch5.out' has not changed.
 (rerunfilecheck)             Checksum: D158AACF1A8DBF90052647AAC9B6FF7D;4723.
  )
-Output written on ch5.xdv (55 pages, 1552368 bytes).
+Output written on ch5.xdv (55 pages, 1587388 bytes).
