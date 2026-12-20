@@ -1,0 +1,71 @@
+<div data-bbox="75 15 107 32" data-label="Page-Header">50</div>
+<div data-bbox="252 16 752 35" data-label="Page-Header">Green's Functions in a Fermi System at <math>T = 0</math></div>
+<div data-bbox="75 50 936 91" data-label="Text">
+<p>in the momentum representation, which is the most important in physical applications.</p>
+</div>
+<div data-bbox="75 92 936 133" data-label="Text">
+<p>The change to the momentum representation is made by means of the Fourier expansion (7.21), (7.22), which we write in the four-dimensional form<sup>†</sup></p>
+</div>
+<div data-bbox="318 141 936 189" data-label="Equation-Block">
+<math display="block">\left. \begin{aligned} G(X) &amp;= \int G(P) e^{-iPX} d^4P/(2\pi)^4, \\ G(P) &amp;= \int G(X) e^{iPX} d^4X, \end{aligned} \right\} \quad (13.8)</math>
+</div>
+<div data-bbox="75 201 933 242" data-label="Text">
+<p>where the "4-momentum" <math>P = (\omega, \mathbf{p})</math>, and <math>PX = \omega t - \mathbf{p} \cdot \mathbf{r}</math>. We can similarly expand the interaction potential:</p>
+</div>
+<div data-bbox="262 250 936 274" data-label="Equation-Block">
+<math display="block">U(X) = \delta(t) U(\mathbf{r}) = \int U(Q) e^{-iQX} d^4Q/(2\pi)^4, \quad (13.9)</math>
+</div>
+<div data-bbox="75 285 933 326" data-label="Text">
+<p>where <math>Q = (q_0, \mathbf{q})</math>; <math>U(Q)</math> is the same as the three-dimensional expansion component,</p>
+</div>
+<div data-bbox="316 324 936 348" data-label="Equation-Block">
+<math display="block">U(Q) \equiv U(\mathbf{q}) = \int U(\mathbf{r}) e^{-i\mathbf{q} \cdot \mathbf{r}} d^3x. \quad (13.10)</math>
+</div>
+<div data-bbox="75 355 611 376" data-label="Text">
+<p>Since <math>U(\mathbf{r})</math> is even, it is clear that <math>U(-\mathbf{q}) = U(\mathbf{q})</math>.</p>
+</div>
+<div data-bbox="75 375 933 438" data-label="Text">
+<p>Let us make this expansion for the first-order correction <math>G_{12}^{(0)} \equiv G_{\alpha\beta}^{(0)}(X_1 - X_2)</math>. To do so, we multiply equation (13.6) by <math>\exp[iP(X_1 - X_2)]</math> and integrate over <math>d^4(X_1 - X_2)</math>.</p>
+</div>
+<div data-bbox="100 440 377 458" data-label="Text">
+<p>In the first term we write</p>
+</div>
+<div data-bbox="332 467 664 484" data-label="Equation-Block">
+<math display="block">e^{iP(X_1 - X_2)} = e^{iP(X_1 - X_3)} e^{iP(X_3 - X_4)}</math>
+</div>
+<div data-bbox="75 500 614 518" data-label="Text">
+<p>and, changing the variables of integration, obtain</p>
+</div>
+<div data-bbox="176 525 828 575" data-label="Equation-Block">
+<math display="block">in^{(0)} \int G_{\alpha\gamma}^{(0)}(X_1 - X_3) e^{iP(X_1 - X_3)} d^4(X_1 - X_3) \times G_{\gamma\beta}^{(0)}(X_3 - X_2) e^{iP(X_3 - X_4)} d^4(X_3 - X_2) \int U(X_3 - X_4) d^4(X_3 - X_4).</math>
+</div>
+<div data-bbox="75 585 930 627" data-label="Text">
+<p>The first two integrals give <math>G_{\alpha\gamma}^{(0)}(P) G_{\gamma\beta}^{(0)}(P)</math>, and the third is <math>U(0) = \int U(\mathbf{r}) d^3x</math>, the value of <math>U(\mathbf{q})</math> for <math>\mathbf{q} = 0</math>.</p>
+</div>
+<div data-bbox="100 628 516 648" data-label="Text">
+<p>Similarly, in the second term we write</p>
+</div>
+<div data-bbox="285 657 714 676" data-label="Equation-Block">
+<math display="block">e^{iP(X_1 - X_2)} = e^{iP(X_1 - X_3)} e^{iP(X_3 - X_4)} e^{iP(X_4 - X_2)}</math>
+</div>
+<div data-bbox="75 688 931 727" data-label="Text">
+<p>and, after changing to integration with respect to <math>X_1 - X_3</math>, <math>X_3 - X_4</math>, <math>X_4 - X_2</math>, obtain</p>
+</div>
+<div data-bbox="281 728 721 752" data-label="Equation-Block">
+<math display="block">-G_{\alpha\gamma}^{(0)}(P) \int G_{\gamma\delta}^{(0)}(X) U(X) e^{iPX} d^4X \cdot G_{\delta\beta}^{(0)}(P).</math>
+</div>
+<div data-bbox="75 759 933 820" data-label="Text">
+<p>The remaining integral is expressed in terms of the Fourier components of <math>G_{\gamma\delta}^{(0)}</math> and <math>U</math> by means of the formula for the Fourier components of the product of two functions<sup>‡</sup></p>
+</div>
+<div data-bbox="217 829 931 854" data-label="Equation-Block">
+<math display="block">\int f(X) g(X) e^{iPX} d^4X = \int f(P_1) g(P - P_1) d^4P_1/(2\pi)^4. \quad (13.11)</math>
+</div>
+<div data-bbox="75 870 930 904" data-label="Footnote">
+<p><sup>†</sup> Though using for convenience a four-dimensional terminology in the discussion and notation, we must reiterate that it is entirely unconnected with relativistic invariance.</p>
+</div>
+<div data-bbox="75 902 930 935" data-label="Footnote">
+<p><sup>‡</sup> To prove this formula, we must substitute on the left the functions <math>f(X)</math> and <math>g(X)</math> as Fourier expansions:</p>
+</div>
+<div data-bbox="181 937 816 961" data-label="Equation-Block">
+<math display="block">\int f(X) g(X) e^{iPX} d^4X = \int f(P_1) g(P_2) e^{i(P - P_1 - P_2)} d^4X d^4P_1 d^4P_2/(2\pi)^4.</math>
+</div>
