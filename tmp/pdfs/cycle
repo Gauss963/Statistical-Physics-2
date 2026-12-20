@@ -1,0 +1,8 @@
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+for c in "$@"; do
+  if ! test -f $Q/c$c.py; then echo 'from base import *
+save()' > $Q/c$c.py; fi
+  $P $Q/c$c.py && $P $Q/part.py $c
+  $P $Q/review.py $c > $Q/review$c
+done

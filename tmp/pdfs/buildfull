@@ -1,0 +1,5 @@
+set -e
+Q=tmp/pdfs
+tectonic --keep-logs --keep-intermediates -o $Q/verified main.tex >$Q/verified/out 2>&1
+tail -16 $Q/verified/out
+if grep -E 'Overfull|Underfull|Missing character|Warning:|^!' $Q/verified/main.log; then exit 1;fi
