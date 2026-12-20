@@ -1,0 +1,8 @@
+\begin{tikzpicture}[graph]
+\foreach \i/\letter in {0/a,1/b,2/c,3/d}{
+ \begin{scope}[xshift=\i*2cm]
+  \draw[link] (0,0)--(0,-.86) node[below] {(\letter)};
+  \ifnum\i<2 \draw[prop] (0,0)--(-.61,.63);\else\condline{0,0}{-.61,.63}\fi
+  \ifodd\i\condline{.61,.63}{0,0}\else\draw[prop] (.61,.63)--(0,0);\fi
+ \end{scope}}
+\end{tikzpicture}%

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[graph]
+\node[block,minimum size=1cm] at (0,0) {$\ii F$};
+\foreach \y/\a/\b in {.29/{_3\gamma}/{_1\alpha},-.29/{_4\delta}/{_2\beta}}{
+ \draw[prop] (-.405,\y)--(-1.56,\y) node[left] {$P\a$};
+ \draw[prop] (1.56,\y) node[right] {$P\b$}--(.405,\y);}
+\node at (2.98,0) {$=$};
+\begin{scope}[xshift=3.57cm]\ladderline1\end{scope}
+\node at (6.07,0) {$+$};
+\begin{scope}[xshift=6.57cm]\ladderline2\end{scope}
+\end{tikzpicture}%

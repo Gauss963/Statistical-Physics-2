@@ -1,5 +1,3 @@
-numbering 33 [2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 14]
-numbering 35 [2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
 95 quasimomentum | 
 96 secondorder | second order
 math 96 n(\mathbf{p}) = [e^{\varepsilon(p)/T} - 1]^{-1}.\tag{22.2}
@@ -7,11 +5,10 @@ math 96 n(\mathbf{p}) = [e^{\varepsilon(p)/T} - 1]^{-1}.\tag{22.2}
 math 97 F = -NT \log \frac{eV}{N} \int e^{-\varepsilon/T} \dd \tau, \quad \dd \tau = \dd^3p/(
 math 97 N_r = V \int e^{-\varepsilon/T} \dd \tau,\tag{22.8}
 98 wesee | 
-math 98 F_r = -VT \int e^{-\varepsilon/T} \dd t.
-math 98 N_r = \frac{2(m^*T)^{1/2} p_0^2 V}{(2\pi)^{3/2} \hbar^3} e^{-d/T}, \quad F_r = -TN_r.
+math 98 F_r = -VT \int e^{-\varepsilon/T} \dd \tau.
+math 98 N_r = \frac{2(m^*T)^{1/2} p_0^2 V}{(2\pi)^{3/2} \hbar^3} e^{-\Delta/T}, \quad F_r = -
 99 ogcurrence superfiuidity | occurrence
 101 qais probfem | problem
-math 101 \nabla\times  v_s = 0.\tag{23.5}
 102 cxmy iust jaaper ings | just aligned
 math 102 (\rho_n)_r = \frac{p_0^2 N_r}{3TV} = \frac{2(m^*)^{1/2} p_0^4}{3(2\pi)^{3/2} T^{1/2} 
 103 eimp mtays nimp ninp problems prosteo soution enor | problem solution aligned
@@ -32,7 +29,7 @@ math 103 \alpha = \alpha_0 - \frac{\hbar}{4\pi} \left( \frac{\rho}{\alpha_0} \ri
 116 jeona film menyhard | aligned cond menyh
 117 apap goeramres ermem nexpid jong elbieny abovecondensate | 
 118 ceuta nomu zeropoint qainuk nuhs | aligned zero point
-math 118 n_p = [e^{pu/T} - 1]^{-1}.
+math 118 n_{\mathbf p} = [e^{pu/T} - 1]^{-1}.
 119  | lambda
 121 exot ando nieghbourhood | neighbourhood
 122 dlxr biotsavart zjic | biot savart
@@ -46,23 +43,20 @@ math 118 n_p = [e^{pu/T} - 1]^{-1}.
 130 amir briom anticommutator | anti
 131 jead correspon dingly | lead aligned correspondingly
 132 schridinger dyeo | schr dinger aligned
-133 agen gpdg ints thipt elst | 
-math 133 e^{-\lambda t}
+133 agen gpdg ints thipt elst | array
 134 fukt ervmraes fisorsnral wkelio | 
-135 oand abovecondensate | 
-missing tag? 135 (32.2)
-137 zool | 
-missing tag? 137 (33.1)
+135 oand abovecondensate | bose
+136  | loop
+137 zool | bose sigma normal anomalous
 138 givet sort | normal chains anomalous bose give aligned
 139 abovecondensate bale | above condensate
 140 nomu firstorder xpyti | order aligned
 142 tpoz | 
 143 longwavelength thirdorder pase pqig aapy flee tocalculate | third order
 144 dgid apna emissio quasiparticle sotution | solution
-145 pitaevskil | pitaevskii
+145 pitaevskil | pitaevskii pair
 146 linesin factorsg dqodq dcos | 
-147 jone yecp bcpvitp quasiparticle | quasi particle
+147 jone yecp bcpvitp quasiparticle | decay quasi particle
 148 patll posin posind pocos qesin ecosy osiny mete | 
-math 148 \left\{ \omega - 2\Delta - \frac{1}{m^*} (q_e^{\prime 2} \sin^2 \theta + q_z^{\prime 
 149 pere nondecaying aexp dodcos | decaying
-3 150 151 tags 13 sections 4 problems 7 solutions
+3 150 157 tags 13 sections 4 problems 7 solutions

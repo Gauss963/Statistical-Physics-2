@@ -11,7 +11,7 @@ def review(c):
  labels=re.findall(r'\\tag\{(\d+\.\d+[a-z]?)\}',text)
  assert list(pages)==list(range(starts[c],max(pages)+1))
  for sec in dict.fromkeys(a.split('.')[0] for a in labels):
-  b=[int(a.split('.')[1]) for a in labels if a.startswith(sec+'.') and a[-1].isdigit()]
+  b=list(dict.fromkeys(int(a.split(".")[1].rstrip("abcdef")) for a in labels if a.startswith(sec+".")))
   if b and b!=list(range(1,max(b)+1)):print('numbering',sec,b)
  for n,s in pages.items():
   ls=raw[n-1]

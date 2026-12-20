@@ -1,0 +1,13 @@
+\begin{tikzpicture}[graph]
+\draw[fullprop] (1.65,0)--node[below] {$P$} (0,0);
+\draw[inpair] (0,-1.65)--node[pos=.11,below] {$-P$} node[pos=.89,below] {$P$} (1.65,-1.65);
+\foreach \y in {0,-1.65}{\node at (2.1,\y) {$=$};}
+\draw[prop] (3.9,0)--node[below] {$P$} (2.55,0);
+\node at (4.28,0) {$+$};
+\draw[outpair] (4.65,0)--node[pos=.12,below] {$P$} node[pos=.95,below] {$-P$} (6.1,0);
+\draw[fullprop] (7.58,0)--node[pos=.18,below] {$P$} (6.21,0);
+\condline{6.15,1}{6.15,0}
+\draw[prop] (3.04,-1.65)--node[pos=.06,below] {$-P$} (4.45,-1.65);
+\draw[fullprop] (5.96,-1.65)--node[pos=.05,below] {$P$} (4.55,-1.65);
+\condline{4.5,-1.65}{4.5,-.65}
+\end{tikzpicture}%

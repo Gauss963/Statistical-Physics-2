@@ -3,37 +3,27 @@ numbering 54 [1, 4, 5, 6, 7, 8, 9, 10]
 164 upby upbt hide pldm | aligned
 165 linge roles mobili mpar dplib tyrel yuyup atop yarn lems | aligned array
 166 cane oxhy ware havet gmpr eexp | 
-math 166 n_{p+} = n_{p-} \equiv n_p = [e^{s/T} + 1]^{-1}.\tag{39.14}
 167 superfluiditv | 
 168  | gathered
-169 vertex vorrei tena tanh | gathered
-math 169 \log \frac{\Delta_0}{\Delta} = \int_{-\infty}^{\infty} \frac{\dd \eta}{\varepsilon(e^
-math 169 \Delta = \Delta_0[1 - \sqrt{(2\pi T/\Delta_0)} e^{-\Delta_0/T}].\tag{40.2}
-math 169 \begin{gathered} I(u) \approx \int_0^{\infty} \frac{\dd x}{u} \exp \left[ -u \left( 1
-170 delors quasiparticle butt logs cosh honge leann tanh atqnt gativarey | 
-math 170 n \approx e^{-\varepsilon/T}
-math 170 C = V \frac{\sqrt{2mp_F \Delta_0^{5/2}}}{\pi^{3/2} \hbar^3 T^{3/2}} e^{-\Delta_0/T}.\
+169 vertex vorrei tena tanh | gathered parts giving equal euler thus substituting derived footnote obtain
+170 delors quasiparticle integrated parts giving butt logs cosh integral equal where euler thus zero term expansion powers honge leann substituting tanh atqnt derived second footnote gativarey | 
 171 mprg | 
 172 goat mprt malotau ener amprt | aligned
 173 moly quasiparticles | quasi particles
-math 173 T \rightarrow 0: \quad \frac{\rho_n}{\rho} = \left(\frac{2\pi\Delta_0}{T}\right)^{1/2
 174 igap ifag | aligned
 175  | pmatrix
 176 becomest | becomes aligned
 177 teate seed rand | aligned
 178 gxeti pent imgf tanh | aligned
-179 oneri orenio thesame | 
-missing tag? 179 (41.23)
+179 oneri orenio thesame | cooper
 180 feoltay pmol fahey tests ompe fort zand | aligned
 181 frits sitoo tanh gstiyatta aemarry feet inte ghnlte | aligned
-math 181 \begin{aligned} \frac{1}{(2s+1)^2 \pi^2 + a^2} &= \frac{1}{2a} \left[ \frac{1}{a + \i
 182 fiwp fhwp | 
 183 andj asin | 
 184 pexp fete | aligned
 185 curlb divb erconductor | 
 math 185 \nabla\times  \mathbf{j} = -(e^2 n_s / mc) \mathbf{B}\tag{44.8}
 math 185 \delta^2 = mc^2/4\pi e^2 n_s.\tag{44.12}
-math 185 \mathbf{B}(x) = \mathfrak{H} e^{-x/\delta},\tag{44.13}
 187 fcurla chonll xthen sotution netime raar | solution
 math 187 \mathbf{j} = -(n_s e^2/mc) \mathbf{A},
 189 fafit gylvpttalptty | 
@@ -118,4 +108,4 @@ math 227 Q(k) \sim \frac{ne^2}{mc} \frac{l\Delta}{\hbar v_F} \tanh \frac{\Delta}
 232 tespect ferm | respect
 math 232 \mathbf{d}
 math 232 \mathbf{d}
-5 232 213 tags 16 sections 4 problems 9 solutions
+5 232 214 tags 16 sections 4 problems 9 solutions

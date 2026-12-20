@@ -1,0 +1,8 @@
+\begin{tikzpicture}[graph]
+\node[block] (l) at (0,0) {};
+\node[block] (r) at (2.2,0) {};
+\draw[prop] (l)--node[below] {$P$} (-1.38,0);
+\draw[prop] (3.58,0)--node[below] {$P$} (r);
+\draw[prop] (r) to[bend right=45] node[above] {$Q$} (l);
+\draw[prop] (r) to[bend left=45] node[below] {$P-Q$} (l);
+\end{tikzpicture}%

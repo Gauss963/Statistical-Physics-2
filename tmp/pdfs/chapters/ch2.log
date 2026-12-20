@@ -1104,24 +1104,11 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 (figures/pair-shifts) (figures/vertex-first) (figures/vertex-exact) [25]
 (figures/vertex-second) [26] (figures/vacuum-cross) (figures/vacuum-ladder)
 [27] [28] (figures/ph-pair) (figures/ph-ladder) [29] (figures/ph-product)
-(figures/ph-equation) [30] [31] [32] [33] [34] [35] [36] [37] [38]
-Overfull \hbox (200.60443pt too wide) detected at line 944
-[][] \OT1/lmr/m/n/10.95 = 2i []\OMS/lmsy/m/n/10.95 f\OML/lmm/m/it/10.95 G[]\OT1
-/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 P\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 g[
-][] \OT1/lmr/m/n/10.95 + []\OMS/lmsy/m/n/10.95 f\OML/lmm/m/it/10.95 G[]\OT1/lmr
-/m/n/10.95 (\OML/lmm/m/it/10.95 P\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 g[]\OT
-1/lmr/m/n/10.95 ^^@[](\OML/lmm/m/it/10.95 P; Q\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n
-/10.95 f\OML/lmm/m/it/10.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 Q\OT1/lm
-r/m/n/10.95 )\OMS/lmsy/m/n/10.95 g[][] ^^@ [] []f\OML/lmm/m/it/10.95 G[]\OT1/lm
-r/m/n/10.95 (\OML/lmm/m/it/10.95 P\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 g[]\O
-T1/lmr/m/n/10.95 ^^@[](\OML/lmm/m/it/10.95 P; S[]\OT1/lmr/m/n/10.95 )^^@[](\OML
-/lmm/m/it/10.95 S[]; Q\OT1/lmr/m/n/10.95 )\OMS/lmsy/m/n/10.95 f\OML/lmm/m/it/10
-.95 G[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 Q\OT1/lmr/m/n/10.95 )\OMS/lmsy/m
-/n/10.95 g[][]\OML/lmm/m/it/10.95 :
- []
-
-[39] [40] [41] [42] [43]) [44] (ch2.aux)
+(figures/ph-equation) [30] [31] (figures/ph-exchange) [32] [33] [34]
+(figures/external-field) [35] (figures/field-correction) [36] [37] [38]
+[39] (figures/gas-orders) [40] [41] (figures/gas-ladder) [42] [43] [44])
+[45] (ch2.aux)
 Package rerunfilecheck Info: File `ch2.out' has not changed.
 (rerunfilecheck)             Checksum: 321CB9EA2D016F710CEE552B4C685F92;5247.
  )
-Output written on ch2.xdv (44 pages, 1355452 bytes).
+Output written on ch2.xdv (45 pages, 1398952 bytes).

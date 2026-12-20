@@ -10,23 +10,23 @@ where the summation is over all states of the system (distinguished both by the 
 In the study of the analytical properties of Green's functions at non-zero temperatures (L. D. Landau 1958) it is convenient to use what are called retarded and advanced Green's functions, whose analytical properties are simpler.\fn{These functions are customarily denoted by indices $R$ and $A$ respectively.} We shall take the particular case of Fermi systems.
 
 The \emph{retarded Green's function} is defined by
-\[iG_{\alpha\beta}^R(X_1, X_2) = \left\{ \begin{array}{c} \langle \Psi_\alpha(X_1) \Psi_\beta^+(X_2) + \Psi_\beta^+(X_2) \Psi_\alpha(X_1) \rangle, \\ 0, \end{array} \right. \quad \left. \begin{array}{l} t_1 > t_2, \\ t_1 < t_2, \end{array} \right\}\tag{36.2}\]
+\[\ii G_{\alpha\beta}^R(X_1, X_2) = \left\{ \begin{array}{c} \langle \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) + \hat{\Psi}_\beta^+(X_2) \hat{\Psi}_\alpha(X_1) \rangle, \\ 0, \end{array} \right. \quad \left. \begin{array}{l} t_1 > t_2, \\ t_1 < t_2, \end{array} \right\}\tag{36.2}\]
 For a microscopically homogeneous non-ferromagnetic system, in the absence of an external field, this function (like the ordinary $G_{\alpha\beta}$) reduces to a scalar function depending only on the difference $X = X_1 - X_2$:
 \[G_{\alpha\beta}^R(X_1, X_2) = \delta_{\alpha\beta} G^R(X), \quad G^R = \frac{1}{2} G_{\alpha\alpha}^R.\tag{36.3}\]
 The change to the momentum representation is made in the usual way. But, since $G^R(t, \mathbf{r}) = 0$ for $t < 0$, in the definition
-\[G^R(\omega, \mathbf{p}) = \int \int_0^\infty \e^{\ii (\omega t - \ii \mathbf{p} \cdot \mathbf{r})} G^R(t, \mathbf{r}) \dd t \dd^3x\tag{36.4}\]
+\[G^R(\omega, \mathbf{p}) = \int \int_0^\infty \e^{\ii (\omega t - \mathbf{p} \cdot \mathbf{r})} G^R(t, \mathbf{r}) \dd t \dd^3x\tag{36.4}\]
 % Source PDF 152
 \origpage{142}%
 the integration with respect to $t$ is actually taken only from 0 to $\infty$. The displacement of the variable $\omega$ into the upper half-plane simply improves the convergence of such an integral. Hence the integral (36.4) defines an analytic function without singularities in the upper half-plane of $\omega$.\fn{Compare the analogous discussion for the function $\alpha(\omega)$ in Part 1, \S{}123. The correspondence of the analytical properties of the functions $G^R$ and $\alpha$ is, of course, not due to chance. From Part 1, (126.8), $\alpha$ is expressed similarly in terms of a certain operator commutator.} In the lower half-plane, where the function $G^R$ is defined by analytical continuation, it has poles (see below).
 
 We can obtain for $G^R$ an expansion similar to (8.7) for $G$ at $T = 0$. Expanding the matrix element $\langle n | \dots | n \rangle$ of the product of $\psi$ operators by the matrix multiplication rule and expressing the matrix elements in the form (8.4), we have
-\[\begin{gathered} iG^R(t, \mathbf{r}) = \frac{1}{2} \sum_{n, m} w_n \{ \e^{-\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha(0) | m \rangle \langle m | \hat{\psi}_\alpha^+(0) | n \rangle \\ + \e^{\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha^+(0) | m \rangle \langle m | \hat{\psi}_\alpha(0) | n \rangle \}, \end{gathered}\]
+\[\begin{gathered} \ii G^R(t, \mathbf{r}) = \frac{1}{2} \sum_{n, m} w_n \{ \e^{-\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha(0) | m \rangle \langle m | \hat{\psi}_\alpha^+(0) | n \rangle \\ + \e^{\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} \langle n | \hat{\psi}_\alpha^+(0) | m \rangle \langle m | \hat{\psi}_\alpha(0) | n \rangle \}, \end{gathered}\]
 where $\omega_{mn} = E'_m - E'_n$, $\mathbf{k}_{mn} = \mathbf{P}_m - \mathbf{P}_n$. The summation over $n$ and $m$ has slightly different meanings for the two terms in the braces: in the first term, the numbers of particles in the states $n$ and $m$ are related by $N_m = N_n + 1$, and in the second term by $N_m = N_n - 1$. In order to eliminate this difference, we interchange the suffixes $m$ and $n$ in the second sum. Noting also that
 \[\langle n | \hat{\psi}_\alpha(0) | m \rangle \langle m | \hat{\psi}_\alpha^+(0) | n \rangle = | \langle n | \hat{\psi}_\alpha(0) | m \rangle |^2 \equiv A_{mn},\]
 we can write the whole expression as
-\[iG^R(t, \mathbf{r}) = \frac{1}{2} \sum_{m, n} w_n \e^{-\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} A_{mn} (1 + e^{-\omega_{mn}/T}), \quad t > 0.\tag{36.5}\]
+\[\ii G^R(t, \mathbf{r}) = \frac{1}{2} \sum_{m, n} w_n \e^{-\ii (\omega_{mn}t - \mathbf{k}_{mn} \cdot \mathbf{r})} A_{mn} (1 + \e^{-\omega_{mn}/T}), \quad t > 0.\tag{36.5}\]
 Lastly, in calculating the integral (36.4) we replace $\omega$ (as in \S{}8) by $\omega + \ii 0$, obtaining finally
-\[G^R(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_{m, n} w_n \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\omega - \omega_{mn} + \ii 0} (1 + e^{-\omega_{mn}/T}).\tag{36.6}\]
+\[G^R(\omega, \mathbf{p}) = \frac{1}{2} (2\pi)^3 \sum_{m, n} w_n \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\omega - \omega_{mn} + \ii 0} (1 + \e^{-\omega_{mn}/T}).\tag{36.6}\]
 It should be noted that all the poles of this expression lie (in accordance with the above analysis) below the real axis, in the lower half-plane of $\omega$.
 
 The latter property is sufficient to establish a certain relation between the real and imaginary parts of the function, called the \emph{Kramers-Kronig relation} or the \emph{dispersion relation}:
@@ -37,13 +37,13 @@ compare the similar relation for $\alpha(\omega)$ in Part 1, \S{}123. The validi
 through the use of (8.11). It may also be noted that the latter formula allows (36.7) to be rewritten as
 \[G^R(\omega, \mathbf{p}) = \frac{1}{\pi} \int_{-\infty}^{\infty} \frac{\rho(u, \mathbf{p})}{u - \omega - \ii 0} \dd u,\tag{36.8}\]
 where
-\[\rho(u, \mathbf{p}) = -4\pi^4 \sum_{m, n} w_n A_{mn} \delta(u - \omega_{mn}) \delta(\mathbf{p} - \mathbf{k}_{mn}) (1 + e^{-\omega_{mn}/T}).\]
+\[\rho(u, \mathbf{p}) = -4\pi^4 \sum_{m, n} w_n A_{mn} \delta(u - \omega_{mn}) \delta(\mathbf{p} - \mathbf{k}_{mn}) (1 + \e^{-\omega_{mn}/T}).\]
 For real $\omega$, $\rho = \text{im } G^R$.
 
 The representation (36.8) acquires a deeper significance if we take the ``macroscopic limit'' $V \rightarrow \infty$ (for a given ratio $N/V$). In this limit, the poles $\omega_{mn}$ coalesce, and $\rho(u)$ becomes non-zero for all $u$, and is not just a sum of delta functions at discrete points. Then formula (36.8) determines $G^R(\omega)$ directly in the upper half-plane of $\omega$ and on the real axis. To determine $G^R(\omega)$ in the lower half-plane of $\omega$, it is necessary to make an analytical continuation of the integral, and this requires the contour of integration to be deformed in such a way that it always passes below the point $u = \omega$. Here $G^R(\omega)$ may have singularities in the lower half-plane (at a finite distance from the real axis), and the contour of integration is then ``pinched'' between the pole $u = \omega$ and the singularity of the numerator.
 
 The \emph{advanced Green's function} is defined similarly by
-\[iG_{\alpha\beta}^A(X_1, X_2) = \begin{cases} 0, & t_1 > t_2, \\ -\langle \dot{\Psi}_\alpha(X_1) \dot{\Psi}_\beta^+(X_2) + \dot{\Psi}_\beta^+(X_2) \dot{\Psi}_\alpha(X_1) \rangle, & t_1 < t_2. \end{cases}\tag{36.9}\]
+\[\ii G_{\alpha\beta}^A(X_1, X_2) = \begin{cases} 0, & t_1 > t_2, \\ -\langle \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) + \hat{\Psi}_\beta^+(X_2) \hat{\Psi}_\alpha(X_1) \rangle, & t_1 < t_2. \end{cases}\tag{36.9}\]
 The function $G^A(\omega, \mathbf{p})$ in the momentum representation is an analytical function of the variable $\omega$, without singularities in the lower half-plane. Its expansion differs from (36.6) by a change of sign of $\ii 0$ in the denominators. This means that on the real axis $G^A(\omega) = G^{R*}(\omega)$, and throughout the $\omega$-plane
 \[G^A(\omega^*) = G^{R*}(\omega).\tag{36.10}\]
 As $\omega \rightarrow \infty$, $G^R$ and $G^A$ tend to zero in the same way as $G$:
@@ -51,13 +51,13 @@ As $\omega \rightarrow \infty$, $G^R$ and $G^A$ tend to zero in the same way as 
 The coefficient unity in this asymptotic expression is determined (see the derivation of (8.15)) by the discontinuity of the function at $t_2 = t_1$, which is independent of temperature and is the same for all three functions $G^R$, $G^A$, $G$, as is clear from their definitions.
 
 To establish the relation between the functions $G^R$ and $G^A$ thus defined and the ordinary Green's function
-\[iG_{\alpha\beta}(X_1, X_2) = \langle T \dot{\Psi}_\alpha(X_1) \dot{\Psi}_\beta^+(X_2) \rangle,\tag{36.12}\]
+\[\ii G_{\alpha\beta}(X_1, X_2) = \langle T \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle,\tag{36.12}\]
 % Source PDF 154
 \origpage{144}%
 we obtain for the latter an expansion analogous to (36.5). Calculations exactly similar to those above give the result\fn{In changing to the momentum representation, the integral with respect to $t$ is divided into two parts, from $-\infty$ to 0 and from 0 to $\infty$; in one of these, the summation suffixes $m$ and $n$ are interchanged.}
-\[G(\omega, \mathbf{p}) = -\frac{1}{2}(2\pi)^3 \sum_{m,n} w_n A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn}) \times \left\{ \frac{1}{\omega_{mn} - \omega} (1 + e^{-\omega_{mn}/T}) + \ii \pi \delta(\omega - \omega_{mn}) (1 - e^{-\omega_{mn}/T}) \right\}.\tag{36.13}\]
+\[\begin{gathered}G(\omega, \mathbf{p}) = -\frac{1}{2}(2\pi)^3 \sum_{m,n} w_n A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn}) \\ \quad{}\times \left\{ \frac{1}{\omega_{mn} - \omega} (1 + \e^{-\omega_{mn}/T}) + \ii \pi \delta(\omega - \omega_{mn}) (1 - \e^{-\omega_{mn}/T}) \right\}.\end{gathered}\tag{36.13}\]
 Comparison of (36.13) and (36.6) shows that
-\[\left. \begin{array}{l} G^R(\omega, \mathbf{p}) \\ G^A(\omega, \mathbf{p}) \end{array} \right\} = \text{re } G(\omega, \mathbf{p}) \pm i \coth(\omega/2T) \text{ im } G(\omega, \mathbf{p}).\tag{36.14}\]
+\[\left. \begin{array}{l} G^R(\omega, \mathbf{p}) \\ G^A(\omega, \mathbf{p}) \end{array} \right\} = \text{re } G(\omega, \mathbf{p}) \pm \ii  \coth(\omega/2T) \text{ im } G(\omega, \mathbf{p}).\tag{36.14}\]
 The same expression (36.13) also shows that
 \[\text{sgn im } G(\omega, \mathbf{p}) = -\text{sgn } \omega.\tag{36.15}\]
 It should be noted that $G$, unlike $G^R$ and $G^A$, is not an analytic function of $\omega$.
@@ -87,9 +87,9 @@ The corresponding formulae for a Bose system are as follows. The retarded and ad
 \end{aligned}\right\}\tag{36.19}\]
 
 For temperatures above the $\lambda$-point, these definitions involve complete $\psi$ operators; below the $\lambda$-point, they relate to above-condensate operators. Instead of (36.6) we now have
-\[G^R(\omega, \mathbf{p}) = (2\pi)^3 \sum_{m,n} w_n \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\omega - \omega_{mn} + \ii 0} (1 - e^{-\omega_{mn}/T}).\tag{36.20}\]
+\[G^R(\omega, \mathbf{p}) = (2\pi)^3 \sum_{m,n} w_n \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\omega - \omega_{mn} + \ii 0} (1 - \e^{-\omega_{mn}/T}).\tag{36.20}\]
 This function is related to $G$ by
-\[G^R(\omega, \mathbf{p}) = \text{re } G(\omega, \mathbf{p}) + i \tanh(\omega/2T) \cdot \text{im } G(\omega, \mathbf{p}).\tag{36.21}\]
+\[G^R(\omega, \mathbf{p}) = \text{re } G(\omega, \mathbf{p}) + \ii  \tanh(\omega/2T) \cdot \text{im } G(\omega, \mathbf{p}).\tag{36.21}\]
 On the real axis,
 \[\text{im } G(\omega, \mathbf{p}) < 0;\tag{36.22}\]
 $G$ is defined, according to (31.1), with averaging over the Gibbs distribution instead of averaging with respect to the ground state. For an ideal Bose gas, the function $G^R$ is given by the same formula (36.17), and $G$ is
@@ -109,116 +109,116 @@ To construct diagram techniques for calculating the Green's function at non-zero
 We can, however, alter the definition of the Green's function in such a way that such complications do not occur. The mathematical formalism based on this definition, which was developed by T. Matsubara (1955), is especially suitable for calculating the thermodynamic quantities of a macroscopic system.
 
 We define \emph{Matsubara $\psi$ operators} by\fn{In this section we shall write the formulae simultaneously for Fermi systems and for Bose systems (above the $\lambda$-point). When there are alternative signs, the upper signs correspond to Fermi systems and the lower ones to Bose systems. The spin indices are to be omitted for Bose systems.}
-\[\left. \begin{aligned} \hat{\Psi}_\alpha^M(\tau, \mathbf{r}) &= e^{\tau \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}) e^{-\tau \hat{H}'}, \\ \hat{\tilde{\Psi}}_\alpha^M(\tau, \mathbf{r}) &= e^{\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}) e^{-\tau \hat{H}'}, \end{aligned} \right\}\tag{37.1}\]
-where $\tau$ is an auxiliary real variable; these operators formally differ from the Heisenberg ones in that the real variable $t$ in the latter is replaced by the imaginary variable $-\ii \tau$.\fn{It must be emphasized that, because of this change, the operator $\hat{\tilde{\Psi}}^M$ is not the same as $\hat{\Psi}^{M+}$.} A similar change ($\hat{\Psi} \rightarrow \hat{\Psi}^M$, $\hat{\Psi}^+ \rightarrow \hat{\tilde{\Psi}}^M$, $\ii \partial/\partial t \rightarrow -\partial/\partial \tau$), for example in (7.8), gives the equations satisfied by the operators (37.1). With these operators, a new Green's function $\mathcal{Q}$ is defined similarly to the definition of the ordinary Green's function $G$ in terms of the Heisenberg $\psi$ operators:
-\[\mathcal{Q}_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) = -\langle T_\tau \hat{\Psi}_\alpha^M(\tau_1, \mathbf{r}_1) \hat{\tilde{\Psi}}_\beta^M(\tau_2, \mathbf{r}_2) \rangle,\tag{37.2}\]
+\[\left. \begin{aligned} \hat{\Psi}_\alpha^M(\tau, \mathbf{r}) &= \e^{\tau \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}) \e^{-\tau \hat{H}'}, \\ \widehat{\overline{\Psi}}_\alpha^M(\tau, \mathbf{r}) &= \e^{\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}) \e^{-\tau \hat{H}'}, \end{aligned} \right\}\tag{37.1}\]
+where $\tau$ is an auxiliary real variable; these operators formally differ from the Heisenberg ones in that the real variable $t$ in the latter is replaced by the imaginary variable $-\ii \tau$.\fn{It must be emphasized that, because of this change, the operator $\widehat{\overline{\Psi}}^M$ is not the same as $\hat{\Psi}^{M+}$.} A similar change ($\hat{\Psi} \rightarrow \hat{\Psi}^M$, $\hat{\Psi}^+ \rightarrow \widehat{\overline{\Psi}}^M$, $\ii \partial/\partial t \rightarrow -\partial/\partial \tau$), for example in (7.8), gives the equations satisfied by the operators (37.1). With these operators, a new Green's function $\mathscr G$ is defined similarly to the definition of the ordinary Green's function $G$ in terms of the Heisenberg $\psi$ operators:
+\[\mathscr G_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) = -\langle T_\tau \hat{\Psi}_\alpha^M(\tau_1, \mathbf{r}_1) \widehat{\overline{\Psi}}_\beta^M(\tau_2, \mathbf{r}_2) \rangle,\tag{37.2}\]
 % Source PDF 157
 \origpage{147}%
 where $T_\tau$ is the "$\tau$-chronological operator", which places the operators from right to left in order of increasing $\tau$ (with change of sign when operators are interchanged for Fermi systems); the brackets $\langle \dots \rangle$ denote averaging over the Gibbs distribution. This averaging may be written explicitly if the definition (37.2) is expressed as
-\[Q_{\alpha\beta} = -\tr  \{ \hat{w} T_\tau \Psi_\alpha^M(\tau_1, \mathbf{r}_1) \hat{\Psi}_\beta^M(\tau_2, \mathbf{r}_2) \}, \quad \hat{w} = \exp \left( \frac{\Omega - \hat{H}'}{T} \right),\tag{37.3}\]
+\[\mathscr G_{\alpha\beta} = -\tr  \{ \hat{w} T_\tau \hat{\Psi}_\alpha^M(\tau_1, \mathbf{r}_1) \widehat{\overline{\Psi}}_\beta^M(\tau_2, \mathbf{r}_2) \}, \quad \hat{w} = \exp \left( \frac{\Omega - \hat{H}'}{T} \right),\tag{37.3}\]
 where $\tr $ denotes the sum of all the diagonal matrix elements. This is called a \emph{temperature Green's function}, in contrast to the ``ordinary'' function $G$, called in this connection a \emph{time Green's function}.
 
-Like $G_{\alpha\beta}$, $Q_{\alpha\beta}$ for a non-ferromagnetic system in the absence of an external magnetic field reduces to a scalar: $Q_{\alpha\beta} = Q_{\alpha\beta}$. For a spatially homogeneous system, its dependence on $\mathbf{r}_1$ and $\mathbf{r}_2$ again reduces to a dependence on the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$.
+Like $G_{\alpha\beta}$, $\mathscr G_{\alpha\beta}$ for a non-ferromagnetic system in the absence of an external magnetic field reduces to a scalar: $\mathscr G_{\alpha\beta} = \mathscr G\delta_{\alpha\beta}$. For a spatially homogeneous system, its dependence on $\mathbf{r}_1$ and $\mathbf{r}_2$ again reduces to a dependence on the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$.
 
-It is also easily seen that, by its definition (37.3), $Q$ depends only on the difference $\tau = \tau_1 - \tau_2$. For example, let $\tau_1 < \tau_2$; then\fn{The factor 2 in parentheses applies to Fermi systems; it is to be replaced by 1 for Bose systems.}
-\[Q = \pm \frac{1}{(2)} e^{Q/T} \tr  \{ e^{-\hat{H}'/T} e^{\tau_2 \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_2) e^{-(\tau_2 + \tau_1) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) e^{-\tau_1 \hat{H}'} \},\]
+It is also easily seen that, by its definition (37.3), $\mathscr G$ depends only on the difference $\tau = \tau_1 - \tau_2$. For example, let $\tau_1 < \tau_2$; then\fn{The factor 2 in parentheses applies to Fermi systems; it is to be replaced by 1 for Bose systems.}
+\[\mathscr G = \pm \frac{1}{(2)} \e^{\Omega/T} \tr  \{ \e^{-\hat{H}'/T} \e^{\tau_2 \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_2) \e^{-(\tau_2 + \tau_1) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \e^{-\tau_1 \hat{H}'} \},\]
 or, with a cyclic interchange of factors in the trace,
-\[Q = \pm \frac{1}{(2)} e^{Q/T} \tr  \{ e^{-(1/T + \tau) \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) e^{\tau \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau < 0,\tag{37.4}\]
+\[\mathscr G = \pm \frac{1}{(2)} \e^{\Omega/T} \tr  \{ \e^{-(1/T + \tau) \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) \e^{\tau \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau < 0,\tag{37.4}\]
 which makes evident the truth of the statement.
 
 The variable $\tau$ in practice takes values only in a finite range
 \[-1/T \leq \tau \leq 1/T.\tag{37.5}\]
-The values of $Q(\tau)$ for $\tau < 0$ and $\tau > 0$ are related in a simple manner. When $\tau = \tau_1 - \tau_2 > 0$, we find, similarly to the derivation of (37.4),
-\[\begin{aligned} Q &= -\frac{1}{(2)} e^{Q/T} \tr  \{ e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) \} \\ &= -\frac{1}{(2)} e^{Q/T} \tr  \{ e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau > 0, \end{aligned}\]
+The values of $\mathscr G(\tau)$ for $\tau < 0$ and $\tau > 0$ are related in a simple manner. When $\tau = \tau_1 - \tau_2 > 0$, we find, similarly to the derivation of (37.4),
+\[\begin{aligned} \mathscr G &= -\frac{1}{(2)} \e^{\Omega/T} \tr  \{ \e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) \} \\ &= -\frac{1}{(2)} \e^{\Omega/T} \tr  \{ \e^{-\tau \hat{H}'} \hat{\psi}_\alpha^+(\mathbf{r}_2) \e^{-(1/T - \tau) \hat{H}'} \hat{\psi}_\alpha(\mathbf{r}_1) \}, \quad \tau > 0, \end{aligned}\]
 and comparison with (37.4) gives
-\[Q(\tau) = \mp Q(\tau + 1/T), \quad \tau < 0;\tag{37.6}\]
+\[\mathscr G(\tau) = \mp \mathscr G(\tau + 1/T), \quad \tau < 0;\tag{37.6}\]
 from (37.5), the argument of the function on the right is positive when $\tau < 0$.
 
 % Source PDF 158
 \origpage{148}%
-Let us now expand $Q(\tau, \mathbf{r})$ as a Fourier integral with respect to the coordinates and a Fourier series in $\tau$ (over the range (37.5)):\fn{This device is due to A. A. Abrikosov, L. P. Gor'kov and I. E. Dzyaloshinskii (1959) and E. S. Fradkin (1959).}
-\[Q(\tau, \mathbf{r}) = T \sum_s \int_{-\infty}^{\infty} \e^{\ii (\mathbf{p} \cdot \mathbf{r} - \zeta_s \tau)} Q(\zeta_s, \mathbf{p}) \frac{\dd^3 p}{(2\pi)^3};\tag{37.7}\]
+Let us now expand $\mathscr G(\tau, \mathbf{r})$ as a Fourier integral with respect to the coordinates and a Fourier series in $\tau$ (over the range (37.5)):\fn{This device is due to A. A. Abrikosov, L. P. Gor'kov and I. E. Dzyaloshinskii (1959) and E. S. Fradkin (1959).}
+\[\mathscr G(\tau, \mathbf{r}) = T \sum_{s=-\infty}^{\infty}\int \e^{\ii (\mathbf{p} \cdot \mathbf{r} - \zeta_s \tau)} \mathscr G(\zeta_s, \mathbf{p}) \frac{\dd^3 p}{(2\pi)^3};\tag{37.7}\]
 for Fermi systems
 \[\zeta_s = (2s+1)\pi T,\tag{37.8a}\]
 and for Bose systems
 \[\zeta_s = 2s\pi T,\tag{37.8b}\]
 $s = 0, \pm 1, \pm 2, \dots$; the condition (37.6) is then automatically satisfied. The inverse transformation to (37.7) is
-\[Q(\zeta_s, \mathbf{p}) = \int_0^{1/T} \int \e^{-\ii (\mathbf{p} \cdot \mathbf{r} - \zeta_s \tau)} Q(\tau, \mathbf{r}) \dd^3 x \dd \tau;\tag{37.9}\]
+\[\mathscr G(\zeta_s, \mathbf{p}) = \int_0^{1/T} \int \e^{-\ii (\mathbf{p} \cdot \mathbf{r} - \zeta_s \tau)} \mathscr G(\tau, \mathbf{r}) \dd^3 x \dd \tau;\tag{37.9}\]
 the integral over the range $-1/T \leq \tau \leq 1/T$ is converted into one from 0 to $1/T$, using (37.6) and (37.8).
 
-Calculations similar to those in \S{}36 enable us to express $Q(\zeta_s, \mathbf{p})$ in terms of the matrix elements of the Schrödinger $\psi$ operators, with the result
-\[Q(\zeta_s, \mathbf{p}) = -\frac{(2\pi)^3}{(2)} \sum_{m,n} w_{mn} \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{i\zeta_s - \omega_{mn}} (1 \pm e^{-\omega_{mn}/T}).\tag{37.10}\]
+Calculations similar to those in \S{}36 enable us to express $\mathscr G(\zeta_s, \mathbf{p})$ in terms of the matrix elements of the Schrödinger $\psi$ operators, with the result
+\[\mathscr G(\zeta_s, \mathbf{p}) = -\frac{(2\pi)^3}{(2)} \sum_{m,n} w_{mn} \frac{A_{mn} \delta(\mathbf{p} - \mathbf{k}_{mn})}{\ii \zeta_s - \omega_{mn}} (1 \pm \e^{-\omega_{mn}/T}).\tag{37.10}\]
 Hence we see, first of all, that
-\[Q(-\zeta_s, \mathbf{p}) = Q^*(\zeta_s, \mathbf{p}).\tag{37.11}\]
+\[\mathscr G(-\zeta_s, \mathbf{p}) = \mathscr G^*(\zeta_s, \mathbf{p}).\tag{37.11}\]
 Next, comparing (37.10) with the expansions (36.6) and (36.20) for $G^R$, we find that
-\[Q(\zeta_s, \mathbf{p}) = G^R(i\zeta_s, \mathbf{p}), \quad \zeta_s > 0.\tag{37.12}\]
-The condition $\zeta_s > 0$ is due to the fact that the expressions (36.6) and (36.20) are immediately valid only in the upper half-plane of $\omega$, as explained in \S{}36. Similarly, we find that $Q(\zeta_s, \mathbf{p}) = G^A(i\zeta_s, \mathbf{p})$, $\zeta_s < 0$. Thus the temperature Green's function in Fourier components is the same as the retarded or advanced Green's function at discrete points on the imaginary $\omega$-axis. In particular, this result leads at once to an expression for the temperature Green's function in an ideal gas: replacing $\omega$ by $i\zeta_s$, we find from (36.17)
-\[Q^{(0)}(\zeta_s, \mathbf{p}) = \left[ i\zeta_s - \frac{p^2}{2m} + \mu \right]^{-1}.\tag{37.13}\]
-In the next section, the diagram technique for calculating the function $Q(\zeta_s, \mathbf{p})$ will be described. To determine $G^R(\omega, \mathbf{p})$ (and therefore, in particular,
+\[\mathscr G(\zeta_s, \mathbf{p}) = G^R(\ii \zeta_s, \mathbf{p}), \quad \zeta_s > 0.\tag{37.12}\]
+The condition $\zeta_s > 0$ is due to the fact that the expressions (36.6) and (36.20) are immediately valid only in the upper half-plane of $\omega$, as explained in \S{}36. Similarly, we find that $\mathscr G(\zeta_s, \mathbf{p}) = G^A(\ii \zeta_s, \mathbf{p})$, $\zeta_s < 0$. Thus the temperature Green's function in Fourier components is the same as the retarded or advanced Green's function at discrete points on the imaginary $\omega$-axis. In particular, this result leads at once to an expression for the temperature Green's function in an ideal gas: replacing $\omega$ by $\ii \zeta_s$, we find from (36.17)
+\[\mathscr G^{(0)}(\zeta_s, \mathbf{p}) = \left[ \ii \zeta_s - \frac{p^2}{2m} + \mu \right]^{-1}.\tag{37.13}\]
+In the next section, the diagram technique for calculating the function $\mathscr G(\zeta_s, \mathbf{p})$ will be described. To determine $G^R(\omega, \mathbf{p})$ (and therefore, in particular,
 % Source PDF 159
 \origpage{149}%
-to determine the energy spectrum of the system), we must construct an analytic function equal to $Q(\zeta, \mathbf{p})$ at the points $\omega = i\zeta$, and having no singularity in the upper half-plane of $\omega$. This procedure is unique if we add the requirement that $G^R(\omega, \mathbf{p}) \rightarrow 0$ as $|\omega| \rightarrow \infty$; see (36.11). Nevertheless, in specific cases such an analytical continuation may involve some difficulties. It is, however, unnecessary in calculating the thermodynamic quantities.
+to determine the energy spectrum of the system), we must construct an analytic function equal to $\mathscr G(\zeta_s, \mathbf{p})$ at the points $\omega = \ii \zeta_s$, and having no singularity in the upper half-plane of $\omega$. This procedure is unique if we add the requirement that $G^R(\omega, \mathbf{p}) \rightarrow 0$ as $|\omega| \rightarrow \infty$; see (36.11). Nevertheless, in specific cases such an analytical continuation may involve some difficulties. It is, however, unnecessary in calculating the thermodynamic quantities.
 
 For example, to calculate the potential $\Omega$, we can start from the expression for the density matrix averaged over the Gibbs distribution,
-\[N_{\rho\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = \pm Q_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_1 + 0, \mathbf{r}_2),\tag{37.14}\]
+\[N\rho_{\alpha\beta}(\mathbf{r}_1, \mathbf{r}_2) = \pm \mathscr G_{\alpha\beta}(\tau_1, \mathbf{r}_1; \tau_1 + 0, \mathbf{r}_2),\tag{37.14}\]
 which is evident from the definition (37.2); cf.~(7.17). Putting $\mathbf{r}_2 = \mathbf{r}_1$ and summing over $\alpha = \beta$, we find as the density of the system
-\[\frac{N}{V} = \pm T_\tau \sum_{s=-\infty}^{\infty} \left[ \int Q(\zeta, \mathbf{p}) \e^{-\ii \kappa_\tau s} \frac{\dd^3p}{(2\pi)^3} \right]_{\tau \rightarrow -\infty}.\tag{37.15}\]
+\[\frac NV=\pm T\sum_{s=-\infty}^{\infty}\left[\int \mathscr G(\zeta_s,\mathbf p)\,\e^{-\ii\zeta_s\tau}\frac{\dd^3p}{(2\pi)^3}\right]_{\tau\to-0}.\tag{37.15}\]
 This expression determines $N$ as a function of $\mu$, $T$ and $V$, and $\Omega(\mu, T, V)$ is then calculated by integrating the equation $N = -\partial\Omega/\partial\mu$.
 
 \section{The diagram technique for temperature Green's functions}
 
-The diagram technique for calculating the temperature Green's function $Q$ is established in a similar way to that in \S{}\S{}12 and 13 for the time function $G$. The fact that the definition of the Matsubara $\psi$ operators (37.1) differs from that of the Heisenberg operators only in the formal replacement of $it$ by $\tau$ enables us to make considerable use of direct analogy.
+The diagram technique for calculating the temperature Green's function $\mathscr G$ is established in a similar way to that in \S{}\S{}12 and 13 for the time function $G$. The fact that the definition of the Matsubara $\psi$ operators (37.1) differs from that of the Heisenberg operators only in the formal replacement of $\ii t$ by $\tau$ enables us to make considerable use of direct analogy.
 
 First of all, let us define the Matsubara operators in the interaction representation; they differ from (37.1) in that the exact Hamiltonian $\hat{H}'$ is replaced by the free-particle Hamiltonian $\hat{H}'_0$:
-\[\hat{\Psi}_{0\alpha}^M(\tau, \mathbf{r}) = \exp(\tau \hat{H}'_0) \hat{\Psi}_\alpha(\mathbf{r}) \exp(-\tau \hat{H}'_0).\tag{38.1}\]
+\[\hat{\Psi}_{0\alpha}^M(\tau, \mathbf{r}) = \exp(\tau \hat{H}'_0) \hat{\psi}_\alpha(\mathbf{r}) \exp(-\tau \hat{H}'_0).\tag{38.1}\]
 The relation between the operators $\hat{\Psi}_{0\alpha}^M$ and $\hat{\Psi}_\alpha^M$ is given by the Matsubara $S$-matrix, constructed similarly to (12.8):
-\[\hat{\sigma}(\tau_2, \tau_1) = T_\tau \exp \left\{ - \int_{\tau_1}^{\tau_2} \mathcal{V}_0(\tau) \dd \tau \right\},\tag{38.2}\]
+\[\hat{\sigma}(\tau_2, \tau_1) = T_\tau \exp \left\{ - \int_{\tau_1}^{\tau_2} \hat V_0(\tau) \dd \tau \right\},\tag{38.2}\]
 where
-\[\mathcal{V}_0(\tau) = \exp(\tau \hat{H}'_0) \mathcal{V} \exp(-\tau \hat{H}'_0)\tag{38.3}\]
+\[\hat V_0(\tau) = \exp(\tau \hat{H}'_0) \hat V \exp(-\tau \hat{H}'_0)\tag{38.3}\]
 is the interaction operator in that representation. But, whereas in \S{}12 the relation between $\hat{\Psi}$ and $\hat{\Psi}_0$ was established with the initial condition that the interaction was ``switched on'' at $t = -\infty$, the ``initial'' condition must now be that $\hat{\Psi}^M$ and $\hat{\Psi}_0^M$ are the same at $\tau = 0$. Accordingly, we have instead of (12.11)
 \[\hat{\Psi}_\alpha^M(\tau) = \hat{\sigma}^{-1}(\tau, 0) \hat{\Psi}_{0\alpha}^M(\tau) \hat{\sigma}(\tau, 0).\tag{38.4}\]
 % Source PDF 160
 \origpage{150}%
 We substitute this expression in the definition (37.3) of the Green's function; taking the particular case $\tau_1 > \tau_2$, we find
-\[\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \{ \hat{w} \hat{\sigma}^{-1}(\tau_1, 0) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, 0) \hat{\sigma}^{-1}(\tau_2, 0) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \};\]
+\[\mathscr G_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \{ \hat{w} \hat{\sigma}^{-1}(\tau_1, 0) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, 0) \hat{\sigma}^{-1}(\tau_2, 0) \widehat{\overline{\Psi}}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \};\]
 the arguments $\mathbf{r}_1$ and $\mathbf{r}_2$ are omitted, for brevity. Noting that, when $\tau_1 > \tau_2 > \tau_3$,
 \[\begin{aligned} \hat{\sigma}(\tau_1, \tau_3) &= \hat{\sigma}(\tau_1, \tau_2) \hat{\sigma}(\tau_2, \tau_3), \\ \hat{\sigma}(\tau_2, \tau_1) &\hat{\sigma}^{-1}(\tau_3, \tau_1) = \hat{\sigma}(\tau_2, \tau_3), \end{aligned}\]
 we obtain
-\[\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \left\{ \hat{w} \hat{\sigma}^{-1} \left( \frac{1}{T}, 0 \right) \left[ \hat{\sigma} \left( \frac{1}{T}, \tau_1 \right) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, \tau_2) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \right] \right\}.\]
+\[\mathscr G_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \left\{ \hat{w} \hat{\sigma}^{-1} \left( \frac{1}{T}, 0 \right) \left[ \hat{\sigma} \left( \frac{1}{T}, \tau_1 \right) \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\sigma}(\tau_1, \tau_2) \widehat{\overline{\Psi}}_{0\beta}^M(\tau_2) \hat{\sigma}(\tau_2, 0) \right] \right\}.\]
 The factors in the square brackets are already in order of increasing $\tau$ from right to left. We can therefore write
-\[\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \{ \hat{w} \hat{\sigma}^{-1} [T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma}] \},\tag{38.5}\]
+\[\mathscr G_{\alpha\beta}(\tau_1, \tau_2) = -\tr  \{ \hat{w} \hat{\sigma}^{-1} [T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \widehat{\overline{\Psi}}_{0\beta}^M(\tau_2) \hat{\sigma}] \},\tag{38.5}\]
 where
 \[\hat{\sigma} \equiv \hat{\sigma}(1/T, 0).\]
 It is easily verified that in this form the expression remains valid for $\tau_1 < \tau_2$ also.
 
 In contrast to (12.12), equation (38.5) contains an extra (Gibbs) factor, and the averaging is over states of a system of interacting particles. We shall show that these two differences cancel out, and a complete analogy with (12.14) exists. To do so, we use the formula
-\[e^{-\tau \hat{H}'} = e^{-\tau \hat{H}'_0} \hat{\sigma}(\tau, 0),\tag{38.6}\]
+\[\e^{-\tau \hat{H}'} = \e^{-\tau \hat{H}'_0} \hat{\sigma}(\tau, 0),\tag{38.6}\]
 which is obtained by substituting (38.1) in (38.4) and then comparing the resulting expression with the definition of $\hat{\Psi}^M$ (37.1). By means of (38.6) we can substitute in (38.5)
-\[e^{-\tau \hat{H}'/T} \hat{\sigma}^{-1}(1/T, 0) = e^{-\hat{H}'_0/T}.\]
-The factor $e^{\Omega/T}$ is taken outside the trace, moved from the numerator to the denominator, and put in the form
-\[e^{-\Omega/T} = \tr  e^{-\hat{H}'/T} = \tr  e^{-\hat{H}'_0/T} \hat{\sigma}(1/T, 0).\]
+\[\e^{-\tau \hat{H}'/T} \hat{\sigma}^{-1}(1/T, 0) = \e^{-\hat{H}'_0/T}.\]
+The factor $\e^{\Omega/T}$ is taken outside the trace, moved from the numerator to the denominator, and put in the form
+\[\e^{-\Omega/T} = \tr  \e^{-\hat{H}'/T} = \tr  \e^{-\hat{H}'_0/T} \hat{\sigma}(1/T, 0).\]
 Lastly, multiplying the numerator and denominator by $\exp(\Omega_0/T)$, where $\Omega_0$ is the thermodynamic potential of an ideal gas for the same values of $\mu, T$ and $V$, we find
-\[\mathcal{Q}_{\alpha\beta}(\tau_1, \tau_2) = - \frac{1}{\langle \hat{\sigma} \rangle_0} \langle T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \hat{\Psi}_{0\beta}^M(\tau_2) \hat{\sigma} \rangle_0,\tag{38.7}\]
+\[\mathscr G_{\alpha\beta}(\tau_1, \tau_2) = - \frac{1}{\langle \hat{\sigma} \rangle_0} \langle T_\tau \hat{\Psi}_{0\alpha}^M(\tau_1) \widehat{\overline{\Psi}}_{0\beta}^M(\tau_2) \hat{\sigma} \rangle_0,\tag{38.7}\]
 % Source PDF 161
 \origpage{151}%
 where the averaging is with respect to the states of a system of non-interacting particles:
 \[\langle \dots \rangle_0 = \tr  \{ \hat{w}_0 \dots \}.\]
 There is an evident analogy with (12.14).
 
-To change to the diagrams of perturbation theory, as in \S{}13, we expand (38.7) in powers of the interaction operator $\hat{V}_0(\tau)$. For a system with pair interaction between particles, this operator differs from (13.2) only in that the Heisenberg operators $\hat{\Psi}_0$, $\hat{\Psi}_0^+$ are replaced by Matsubara operators $\hat{\Psi}^M$, $\hat{\Psi}^M$. The mean values of the products of $\psi$ operators are again expanded by Wick's theorem (i.e.~by taking all possible ways of contracting pairs of operators); the validity of this theorem in the macroscopic limit is proved in this case by the same arguments as in \S{}13.
+To change to the diagrams of perturbation theory, as in \S{}13, we expand (38.7) in powers of the interaction operator $\hat{V}_0(\tau)$. For a system with pair interaction between particles, this operator differs from (13.2) only in that the Heisenberg operators $\hat{\Psi}_0$, $\hat{\Psi}_0^+$ are replaced by Matsubara operators $\hat{\Psi}^M$, $\widehat{\overline{\Psi}}^M$. The mean values of the products of $\psi$ operators are again expanded by Wick's theorem (i.e.~by taking all possible ways of contracting pairs of operators); the validity of this theorem in the macroscopic limit is proved in this case by the same arguments as in \S{}13.
 
 The rules of the diagram technique thus obtained are entirely analogous to the rules derived in \S{}13 for $T = 0$. The graphical form of the diagrams is exactly the same. There is only a slight change in the rules for analytical reading of the diagrams.
 
-In the coordinate representation, each continuous line from point 2 to point 1 is associated with a factor $-Q_{\alpha\beta}^{(0)}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2)$ (with a minus sign). Each broken line joining points 1 and 2 corresponds to a factor $-U(\mathbf{r}_1 - \mathbf{r}_2) \times \delta(\tau_1 - \tau_2)$. For all variables $\tau$ and $\mathbf{r}$ of internal points in the diagram, there is integration over $\dd^3x$ through all space, and over $\dd \tau$ from 0 to $1/T$.
+In the coordinate representation, each continuous line from point 2 to point 1 is associated with a factor $-\mathscr G_{\alpha\beta}^{(0)}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2)$ (with a minus sign). Each broken line joining points 1 and 2 corresponds to a factor $-U(\mathbf{r}_1 - \mathbf{r}_2) \times \delta(\tau_1 - \tau_2)$. For all variables $\tau$ and $\mathbf{r}$ of internal points in the diagram, there is integration over $\dd^3x$ through all space, and over $\dd \tau$ from 0 to $1/T$.
 
-In changing to the momentum representation, we must expand all functions $Q^{(0)}$ in the form (37.7). After the integration with respect to all the internal variables $\mathbf{r}$, a delta function appears at each vertex of the diagram, expressing the law of conservation of momentum ($\Sigma \mathbf{p} = 0$). There is also at each vertex an integral of the form
+In changing to the momentum representation, we must expand all functions $\mathscr G^{(0)}$ in the form (37.7). After the integration with respect to all the internal variables $\mathbf{r}$, a delta function appears at each vertex of the diagram, expressing the law of conservation of momentum ($\Sigma \mathbf{p} = 0$). There is also at each vertex an integral of the form
 \[T \int_0^{1/T} \exp \{ -\ii \tau(\zeta_{s_1} + \zeta_{s_2} + \zeta_{s_3}) \} \dd \tau.\]
-This integral is (from (37.8)) zero unless $\Sigma \zeta_s = 0$, and in this case is equal to unity. Thus the law of conservation of discrete frequencies is also satisfied at each vertex. Each continuous line is now associated with a factor $-Q_{\alpha\beta}^{(0)}(\zeta_s, \mathbf{p})$; a closed continuous line again has a factor $n^{(0)}(\mu, T)$, the ideal-gas density for given $\mu$ and $T$. For each broken line there is a factor $-U(\mathbf{q})$. There is integration and summation over all momenta and frequencies that remain undetermined by the conservation laws at all vertices, in the form
+This integral is (from (37.8)) zero unless $\Sigma \zeta_s = 0$, and in this case is equal to unity. Thus the law of conservation of discrete frequencies is also satisfied at each vertex. Each continuous line is now associated with a factor $-\mathscr G_{\alpha\beta}^{(0)}(\zeta_s, \mathbf{p})$; a closed continuous line again has a factor $n^{(0)}(\mu, T)$, the ideal-gas density for given $\mu$ and $T$. For each broken line there is a factor $-U(\mathbf{q})$. There is integration and summation over all momenta and frequencies that remain undetermined by the conservation laws at all vertices, in the form
 \[T \sum_{s=-\infty}^{\infty} \int \frac{\dd^3p}{(2\pi)^3} \dots\]
-The coefficient of the whole diagram in $-Q_{\alpha\beta}$ is $(-1)^L$ for Fermi systems, where $L$ is the number of closed sequences of continuous lines in the diagram. For Bose systems, the coefficient is unity.
+The coefficient of the whole diagram in $-\mathscr G_{\alpha\beta}$ is $(-1)^L$ for Fermi systems, where $L$ is the number of closed sequences of continuous lines in the diagram. For Bose systems, the coefficient is unity.
 
 % Source PDF 162
 \origpage{152}%
-In these techniques also, of course, as when $T = 0$, we can make a partial summation and define various ``blocks'' in the diagram. In particular, we can determine the vertex part, which is expressed in terms of the two-particle Green's function. This vertex part is related to $Q$ by a Dyson equation analogous to (15.14). We shall not write out the corresponding formulae, whose derivation is entirely similar to that in the diagram technique for $T = 0$.
+In these techniques also, of course, as when $T = 0$, we can make a partial summation and define various ``blocks'' in the diagram. In particular, we can determine the vertex part, which is expressed in terms of the two-particle Green's function. This vertex part is related to $\mathscr G$ by a Dyson equation analogous to (15.14). We shall not write out the corresponding formulae, whose derivation is entirely similar to that in the diagram technique for $T = 0$.
 
 When we make the transition to the case $T = 0$, the sums over $s$ in the Matsubara diagrams become integrals over $\zeta$, and the Matsubara techniques become very reminiscent of the ordinary ones described in Chapter II. There is a difference, however, in that for real $\zeta$ the Matsubara functions are the same as the values of $G^R$ and $G^A$ on the corresponding halves of the imaginary axis; see (37.11), (37.12). In changing to the ordinary technique for $T = 0$, we must also rotate the contour of integration until it becomes the real $\omega$-axis.

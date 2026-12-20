@@ -1093,10 +1093,13 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 ) [2] [3] [4] [5] [6]
 [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] [21]
 [22] [23] (figures/fig003) [24] [25] (figures/fig004) [26] [27] [28] [29]
-[30] [31] [32] [33] (figures/normal-chains) (figures/anomalous-chains)
-(figures/bose-notation) (figures/bose-system) [34] [35] [36] [37] [38] [39]
-[40] [41] [42]) [43] (ch3.aux)
+[30] [31] (figures/bose-vertices) [32] (figures/closed-bose-line)
+(figures/bose-time-loop) [33] (figures/bose-sigma) (figures/bose-sigma-normal)
+(figures/bose-sigma-anomalous) (figures/normal-chains)
+(figures/anomalous-chains) (figures/bose-notation) (figures/bose-system)
+[34] [35] [36] [37] [38] [39] (figures/decay-pair) [40] (figures/decay-dyson)
+[41] (figures/decay-series) (figures/decay-vertex) [42] [43]) [44] (ch3.aux)
 Package rerunfilecheck Info: File `ch3.out' has not changed.
 (rerunfilecheck)             Checksum: 26555EBB04B930A1B877FE3983ABA28E;3590.
  )
-Output written on ch3.xdv (43 pages, 1276700 bytes).
+Output written on ch3.xdv (44 pages, 1375320 bytes).

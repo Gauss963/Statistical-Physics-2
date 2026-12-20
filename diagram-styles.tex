@@ -110,10 +110,50 @@
    \draw[prop] (n\x)--(1.68*\x+.69*\side,-.78);
    \ifnum#3=1
     \node[above] at (1.68*\x+.69*\side,.78) {$P_\k$};
-    \node[below] at (1.68*\x+.69*\side,-.78) {$P_\k\ifnum\k=1 +\else -\fi K$};
+    \node[below] at (1.68*\x+1.04*\side,-.81) {$P_\k\ifnum\k=1 +\else -\fi K$};
    \fi}
  \ifnum#3=1\ifnum#1=2
-  \node[above] at (.84,.37) {$Q+K$};
-  \node[below] at (.84,-.37) {$Q$};
+  \node[above] at (.84,.48) {$Q+K$};
+  \node[below] at (.84,-.48) {$Q$};
  \fi\fi
+ \end{scope}}
+% Condensate lines, in the direction from the first to the second point.
+\usetikzlibrary{decorations.pathmorphing}
+\newcommand{\condline}[2]{%
+  \draw[FieldTeal,thick,decorate,decoration={snake,amplitude=.9pt,segment length=6pt,post length=4pt},-Stealth] (#1)--(#2);}
+\newcommand{\boseside}[1]{%
+ \draw[link] (0,0)--(.72,0);
+ \condline{0,-.77}{0,0}
+ \draw[prop] (0,0)--(-.66,0);
+ \ifnum#1=1
+   \draw[prop] (1.38,0)--(.72,0);
+   \condline{.72,0}{.72,-.77}
+ \else
+   \draw[prop] (.72,0)--(1.38,0);
+   \condline{.72,-.77}{.72,0}
+ \fi}
+\tikzset{shadedpart/.style={block,pattern=north east lines,pattern color=FieldTeal}}
+% Threshold series. First argument is the number of bubbles,
+% second the number of irreducible vertices, third toggles momentum labels.
+\newcommand{\thresholdvertex}[3]{%
+ \begin{scope}
+ \foreach \i in {0,...,#1}{
+  \ifnum\i<#2 \node[shadedpart] (n\i) at (1.31*\i,0) {};
+  \else \node[block] (n\i) at (1.31*\i,0) {};\fi
+  \ifnum\i>0
+   \pgfmathtruncatemacro{\prev}{\i-1}
+   \foreach \angle in {-47,47}{
+    \draw[BodyBlue,line width=1.35pt] (n\i) to[bend right=\angle] (n\prev);}
+  \fi}
+ \draw[prop] (n0)--(-.64,.66);
+ \draw[prop] (n0)--(-.64,-.66);
+ \draw[prop] (1.31*#1+.98,0)--(n#1);
+ \ifnum#3=1
+   \node[above] at (-.58,.66) {$Q$};
+   \node[below] at (-.58,-.66) {$P-Q$};
+   \node[above] at (1.31*#1+.72,.04) {$P$};
+   \ifnum#1=1
+    \node[above] at (.65,.36) {$Q_1$}; \node[below] at (.65,-.36) {$P-Q_1$};
+   \fi
+ \fi
  \end{scope}}

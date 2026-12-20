@@ -1,0 +1,42 @@
+\begin{tikzpicture}[graph]
+\sigmabox{}
+\foreach \x in {-.98,.97}\node[below] at (\x,0) {$P$};
+\node at (1.72,0) {$=$};
+\begin{scope}[shift={(3.48,-.96)}]
+ \draw[link] (0,0)--node[right] {$Q$} (0,1.18);
+ \draw[prop] (1.13,0) node[right] {$P$}--(0,0);
+ \draw[fullprop] (0,0) .. controls (-1.7,.1) and (-1.48,1.82).. (0,1.82)
+  .. controls (1.12,1.82) and (1.12,1.18)..(0,1.18);
+ \node[above] at (0,1.82) {$P-Q$};
+ \draw[prop] (0,1.18)--(-.77,1.18) node[below] {$P$};
+ \node[below] at (0,0) {(a)};
+\end{scope}
+\node at (5.79,-.27) {$+$};
+\begin{scope}[shift={(8.05,-.96)}]
+ \draw[link] (0,0)--(0,1.18);
+ \draw[prop] (1,0) node[right] {$P$}--(0,0);
+ \draw[prop] (0,0)--(-1,0) node[left] {$P$};
+ \draw[fullprop] (0,1.18) arc[start angle=270,end angle=-90,x radius=.86,y radius=.33];
+ \node[below] at (0,0) {(b)};
+\end{scope}
+\node at (-.96,-3.27) {$+$};
+\begin{scope}[shift={(1.19,-3.94)}]
+ \foreach \x in {0,1}\draw[link] (\x,0)--(\x,1.18);
+ \draw[prop] (2,0) node[right] {$P$}--(1,0);
+ \fermiline{0}{1}{0}\fermiline{0}{1}{1.18}
+ \draw[prop] (0,1.18)--(-.84,1.18) node[below] {$P$};
+ \draw[prop] (0,0) .. controls (-1.95,.07) and (-1.84,1.87).. (0,1.87)
+ --(1,1.87) .. controls (2.02,1.87) and (2.02,1.18).. (1,1.18);
+ \node[below] at (.5,0) {(c)};
+\end{scope}
+\node at (4.83,-3.27) {$+$};
+\begin{scope}[shift={(7.58,-3.94)}]
+ \foreach \x in {0,1}\draw[link] (\x,0)--(\x,1.18);
+ \draw[prop] (2,0) node[right] {$P$}--(1,0);
+ \fermiline{0}{1}{0}\fermiline{0}{1}{1.18}
+ \draw[prop] (0,0)--(-1,0) node[left] {$P$};
+ \draw[prop] (0,1.18) ..controls (-.85,1.18) and (-.85,1.87).. (0,1.87)
+ --(1,1.87) .. controls (1.85,1.87) and (1.85,1.18).. (1,1.18);
+ \node[below] at (.5,0) {(d)};
+\end{scope}
+\end{tikzpicture}%

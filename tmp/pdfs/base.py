@@ -87,7 +87,7 @@ common5=common
 def common(s):
  s=common5(s)
  s=re.sub(r'(?<!\\emph\{)\b(QM|RQT|ECM|FM)(?=[ ,])',r'\\emph{\1}',s)
- s=s.replace('= = ','= ').replace('+ + ','+ ')
+ s=s.replace('= = ','= ').replace(' + + ',' + ')
  s=re.sub(r'(?<![A-Za-z\\_])i(?= *(?:\\(?:langle|hat|frac|omega|varepsilon|delta|tau|partial|sigma|pi|mathbf|bm|hbar|psi|Psi|left|int|sum|gamma|nabla)\b|0\b))',r'\\ii ',s)
  return s
 def addgraph(n,name,tag='',replace=False):
