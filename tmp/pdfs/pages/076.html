@@ -1,0 +1,47 @@
+<div data-bbox="68 20 100 37" data-label="Page-Header">66</div>
+<div data-bbox="241 20 742 39" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="68 55 928 96" data-label="Text">
+<p>completing the contour in one half-plane and calculating the integral from the residue at the pole in that half-plane, we find</p>
+</div>
+<div data-bbox="317 105 678 150" data-label="Equation-Block">
+<math display="block">A = \int \frac{2\pi i Z^2 dq}{\omega - v_F(|\mathbf{q} + \mathbf{k}| - q) + i0},</math>
+</div>
+<div data-bbox="68 163 928 226" data-label="Text">
+<p>where we have used the fact that <math>\delta_1 &lt; 0</math> and <math>\delta_2 &gt; 0</math> in the range (17.9). Since, by (17.9), <math>q \approx p_F \gg k</math>, we can put <math>|\mathbf{q} + \mathbf{k}| - q \approx k \cos \theta</math>, and then, with the limits given by (17.9),</p>
+</div>
+<div data-bbox="308 231 679 250" data-label="Equation-Block">
+<math display="block">A = 2\pi i Z^2 k \cos \theta / (\omega - k v_F \cos \theta).</math>
+</div>
+<div data-bbox="68 265 928 348" data-label="Text">
+<p>It is easy to prove by the same method that a similar expression for <math>A</math> (but with the opposite sign of <math>i0</math>) is obtained when <math>\cos \theta &lt; 0</math> (when the integration is to be taken over the range <math>q &gt; p_F, |\mathbf{q} + \mathbf{k}| &lt; p_F</math>). Thus we have in the kernel of (17.5)</p>
+</div>
+<div data-bbox="229 347 926 386" data-label="Equation-Block">
+<math display="block">G(Q) G(Q + K) = \frac{2\pi i Z^2 \mathbf{l} \cdot \mathbf{k} \delta(q_0) \delta(q - p_F)}{\omega - v_F \mathbf{l} \cdot \mathbf{k} + i0 \cdot \text{sgn } \omega} + \phi(Q), \quad (17.10)</math>
+</div>
+<div data-bbox="68 404 928 446" data-label="Text">
+<p>where <math>\mathbf{l} \cdot \mathbf{k}</math> is written in place of <math>k \cos \theta</math> (<math>\mathbf{l} = \mathbf{q}/q</math>), and the function <math>\phi</math> has (when <math>K</math> is small) no delta-function part, and we can therefore put in it <math>K = 0</math>.</p>
+</div>
+<div data-bbox="94 447 926 467" data-label="Text">
+<p>Substituting (17.10) in (17.5), we get the basic integral equation in the form</p>
+</div>
+<div data-bbox="163 476 926 573" data-label="Equation-Block">
+<math display="block">\begin{aligned} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) &amp;= \Gamma_{\gamma\delta, \alpha\beta}(P_1, P_2) \\ &amp;- i \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q) \phi(Q) \Gamma_{\kappa\delta, \zeta\beta}(K; Q, P_2) d^4Q / (2\pi)^4 \\ &amp;+ \frac{Z^2 p_F^2}{(2\pi)^3} \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q_F) \Gamma_{\kappa\delta, \zeta\beta}(K; Q_F, P_2) \frac{\mathbf{l} \cdot \mathbf{k} do_l}{\omega - v_F \mathbf{l} \cdot \mathbf{k}}. \end{aligned} \quad (17.11)</math>
+</div>
+<div data-bbox="68 587 928 670" data-label="Text">
+<p>In the last term we have written <math>d^4Q = q^2 dq do_l dq_0</math> (where <math>do_l</math> is the element of solid angle in the direction of <math>\mathbf{l}</math>) and have removed the delta functions by integration over <math>dq dq_0</math>. In this term the argument <math>Q</math> in the functions <math>\Gamma</math> and <math>\Gamma^*</math> is taken on the Fermi surface: <math>Q_F = (0, p_F \mathbf{l})</math>.</p>
+</div>
+<div data-bbox="68 671 926 754" data-label="Text">
+<p>The factor <math>\mathbf{l} \cdot \mathbf{k} / (\omega - v_F \mathbf{l} \cdot \mathbf{k})</math> in the kernel of (17.11) has a specific property: its limit as <math>\mathbf{k} \rightarrow 0</math> and <math>\omega \rightarrow 0</math> depends on the limit of the ratio <math>\omega/k</math>. The solution of the equation must therefore have the same property: the limit of the function <math>\Gamma(K; P_1, P_2)</math> as <math>K \rightarrow 0</math> depends on the way in which <math>\omega</math> and <math>\mathbf{k}</math> tend to zero.</p>
+</div>
+<div data-bbox="94 755 430 774" data-label="Text">
+<p>Let <math>\Gamma^\omega(P_1, P_2)</math> denote the limit</p>
+</div>
+<div data-bbox="196 791 926 822" data-label="Equation-Block">
+<math display="block">\Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) = \lim_{K \rightarrow 0} \Gamma_{\gamma\delta, \alpha\beta}(K; P_1, P_2) \quad \text{for } k/\omega \rightarrow 0; \quad (17.12)</math>
+</div>
+<div data-bbox="68 840 926 901" data-label="Text">
+<p>we shall see in §18 that the quasi-particle interaction function is related to this quantity. With that method of taking the limit, the kernel of the last integral term in (17.11) is zero, and so <math>\Gamma^\omega</math> satisfies the equation</p>
+</div>
+<div data-bbox="85 915 926 959" data-label="Equation-Block">
+<math display="block">\Gamma_{\gamma\delta, \alpha\beta}^\omega(P_1, P_2) = \Gamma_{\gamma\delta, \alpha\beta}(P_1, P_2) - i \int \Gamma_{\gamma\zeta, \alpha\kappa}(P_1, Q) \phi(Q) \Gamma_{\kappa\delta, \zeta\beta}(Q, P_2) d^4Q / (2\pi)^4. \quad (17.13)</math>
+</div>

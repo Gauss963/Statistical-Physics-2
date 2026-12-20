@@ -1,0 +1,56 @@
+<div data-bbox="74 12 106 30" data-label="Page-Header">56</div>
+<div data-bbox="246 13 747 33" data-label="Page-Header"><i>Green's Functions in a Fermi System at <math>T = 0</math></i></div>
+<div data-bbox="72 48 774 70" data-label="Text">
+<p>The dispersion relation therefore has the form (for <math>p</math> close to <math>p_F</math>)</p>
+</div>
+<div data-bbox="258 83 930 115" data-label="Equation-Block">
+<math display="block">\epsilon(\mathbf{p}) - \mu = \frac{p_F}{m}(p - p_F) + \Sigma(\epsilon - \mu, \mathbf{p}_F) - \Sigma(0, \mathbf{p}_F). \quad (14.15)</math>
+</div>
+<div data-bbox="71 132 930 194" data-label="Text">
+<p>We emphasize that <math>p_F</math> here is the <i>exact</i> value of the limiting momentum for a system of interacting particles. It is related by <math>p_F^3/3\pi^2 = n</math> to the exact density <math>n(\mu)</math>, not to the approximate density <math>n^{(0)}</math>, as in (13.5).</p>
+</div>
+<div data-bbox="69 227 497 246" data-label="Section-Header">
+<h3>§ 15. The two-particle Green's function</h3>
+</div>
+<div data-bbox="69 259 928 320" data-label="Text">
+<p>Other important concepts in the diagram technique are reached by considering the <math>T</math> product of four Heisenberg <math>\psi</math> operators, averaged with respect to the ground state:<sup>†</sup></p>
+</div>
+<div data-bbox="350 317 926 340" data-label="Equation-Block">
+<math display="block">K_{34, 12} = \langle T \hat{\Psi}_3 \hat{\Psi}_4 \hat{\Psi}_1 \hat{\Psi}_2 \rangle. \quad (15.1)</math>
+</div>
+<div data-bbox="69 354 928 396" data-label="Text">
+<p>This is called the <i>two-particle Green's function</i> (as distinct from the single-particle Green's function (7.9)).</p>
+</div>
+<div data-bbox="69 397 928 460" data-label="Text">
+<p>To apply perturbation theory and set up the diagram technique, we must again change to <math>\psi</math> operators in the interaction representation. As with the function <math>G</math>, this leads to the appearance of the factor <math>\hat{S}</math> in the <math>T</math> product:</p>
+</div>
+<div data-bbox="314 466 926 510" data-label="Equation-Block">
+<math display="block">K_{34, 12} = \frac{1}{\langle \hat{S} \rangle} \langle T \hat{\Psi}_{03} \hat{\Psi}_{04} \hat{\Psi}_{01}^+ \hat{\Psi}_{02}^+ \hat{S} \rangle. \quad (15.2)</math>
+</div>
+<div data-bbox="67 522 926 564" data-label="Text">
+<p>In the zero-order approximation (i.e. when <math>\hat{S} = 1</math>) this expression becomes a sum of products of two contractions expressible in terms of <math>G^{(0)}</math> functions:</p>
+</div>
+<div data-bbox="346 573 926 596" data-label="Equation-Block">
+<math display="block">K_{34, 12}^{(0)} = G_{31}^{(0)} G_{42}^{(0)} - G_{32}^{(0)} G_{41}^{(0)}. \quad (15.3)</math>
+</div>
+<div data-bbox="67 606 926 649" data-label="Text">
+<p>The subsequent discussion of the properties of the two-particle Green's function thus defined will be given in the momentum representation.</p>
+</div>
+<div data-bbox="66 649 926 734" data-label="Text">
+<p>For a homogeneous system, <math>K_{34, 12}</math> in fact depends only on three independent differences of the arguments, for example <math>X_3 - X_2</math>, <math>X_4 - X_2</math>, <math>X_1 - X_2</math>. In the momentum representation, this property has the consequence that the Fourier component with respect to all the variables <math>X_1, \dots, X_4</math> contains a delta function:</p>
+</div>
+<div data-bbox="181 740 923 790" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \int K_{34, 12} \exp \{i(P_3 X_3 + P_4 X_4 - P_1 X_1 - P_2 X_2)\} d^4 X_1 \dots d^4 X_4 \\ &amp;= (2\pi)^4 \delta^{(4)}(P_3 + P_4 - P_1 - P_2) K_{\gamma\delta, \alpha\beta}(P_3, P_4; P_1, P_2). \end{aligned} \quad (15.4)</math>
+</div>
+<div data-bbox="66 800 428 821" data-label="Text">
+<p>This is easily seen by noting that</p>
+</div>
+<div data-bbox="163 831 893 877" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; P_3 X_3 + P_4 X_4 - P_1 X_1 - P_2 X_2 \\ &amp;= P_3(X_3 - X_2) + P_4(X_4 - X_2) - P_1(X_1 - X_2) - X_2(P_1 + P_2 - P_3 - P_4), \end{aligned}</math>
+</div>
+<div data-bbox="65 890 922 939" data-label="Footnote">
+<p><sup>†</sup> We are again using the simplified notation in which the suffixes 1, 2, ... denote the 4-coordinates together with the spin index: <math>X_1\alpha, X_2\beta, \dots</math>; cf. the second footnote to §13. The full notation is shown by</p>
+</div>
+<div data-bbox="333 938 639 957" data-label="Equation-Block">
+<math display="block">K_{34, 12} \equiv K_{\gamma\delta, \alpha\beta}(X_3, X_4; X_1, X_2).</math>
+</div>

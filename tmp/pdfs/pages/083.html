@@ -1,0 +1,63 @@
+<div data-bbox="75 20 127 40" data-label="Page-Header">§ 19</div>
+<div data-bbox="241 20 764 40" data-label="Page-Header">Identities for Derivatives of the Green's Function</div>
+<div data-bbox="900 20 933 36" data-label="Page-Header">73</div>
+<div data-bbox="75 53 931 96" data-label="Text">
+<p>Hamiltonian, if <math>\Psi</math> satisfies the "Schrödinger equation" (7.8), <math>\Psi'</math> satisfies a similar equation with the changes</p>
+</div>
+<div data-bbox="295 102 706 139" data-label="Equation-Block">
+<math display="block">\Delta \rightarrow (\nabla - i\nabla\chi)^2, \quad \frac{\partial}{\partial t} \rightarrow \frac{\partial}{\partial t} - i \frac{\partial \chi}{\partial t}.</math>
+</div>
+<div data-bbox="75 155 931 196" data-label="Text">
+<p>For an infinitesimal <math>\chi = \delta\chi</math>, this change in the equation is equivalent to adding to the Hamiltonian an "external field"</p>
+</div>
+<div data-bbox="296 207 706 245" data-label="Equation-Block">
+<math display="block">\delta U = - \frac{\partial \delta\chi}{\partial t} + \frac{i}{2m} (\Delta \delta\chi + 2\nabla \delta\chi \cdot \nabla).</math>
+</div>
+<div data-bbox="75 262 250 282" data-label="Text">
+<p>In particular, if</p>
+</div>
+<div data-bbox="306 284 694 305" data-label="Equation-Block">
+<math display="block">\delta\chi(X) = \text{re } \chi_0 e^{-iKX}, \quad K = (\omega, \mathbf{k}),</math>
+</div>
+<div data-bbox="75 320 930 362" data-label="Text">
+<p>where the symbol <math>\text{re}</math> can in fact be omitted, since the subsequent operations are linear, we have</p>
+</div>
+<div data-bbox="150 365 930 409" data-label="Equation-Block">
+<math display="block">\delta U(P_2, P_1) = i(2\pi)^4 \chi_0 \delta^{(4)}(P_2 - P_1 - K) \left\{ \omega - \frac{1}{2m} \mathbf{k} \cdot (\mathbf{p}_1 + \mathbf{p}_2) \right\}. \quad (19.6)</math>
+</div>
+<div data-bbox="99 423 930 444" data-label="Text">
+<p>On the other hand, the Green's function constructed from the <math>\psi</math> operators</p>
+</div>
+<div data-bbox="278 454 722 477" data-label="Equation-Block">
+<math display="block">\Psi'_\alpha = \Psi_\alpha(1 + i\delta\chi), \quad \Psi'_{\alpha^+} = \Psi_{\alpha^+}(1 - i\delta\chi)</math>
+</div>
+<div data-bbox="75 489 603 511" data-label="Text">
+<p>differs from that constructed from <math>\Psi</math> and <math>\Psi^+</math> by</p>
+</div>
+<div data-bbox="242 523 757 545" data-label="Equation-Block">
+<math display="block">\delta G_{\alpha\beta}(X_1, X_2) = iG_{\alpha\beta}(X_1 - X_2)[\delta\chi(X_1) - \delta\chi(X_2)]</math>
+</div>
+<div data-bbox="75 559 373 578" data-label="Text">
+<p>or, in Fourier components,</p>
+</div>
+<div data-bbox="217 586 928 633" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta G_{\alpha\beta}(P_2, P_1) &amp;= \int \delta G_{\alpha\beta}(X_1, X_2) e^{i(P_2X_1 - P_1X_2)} d^4X_1 d^4X_2 \\ &amp;= i[G_{\alpha\beta}(P_1) - G_{\alpha\beta}(P_2)] \delta\chi(P_2 - P_1), \end{aligned} \quad (19.7)</math>
+</div>
+<div data-bbox="75 644 144 661" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="235 660 763 685" data-label="Equation-Block">
+<math display="block">\delta\chi(P) = \int \delta\chi(X) e^{iPX} d^4X = (2\pi)^4 \chi_0 \delta^{(4)}(P - K).</math>
+</div>
+<div data-bbox="73 698 928 764" data-label="Text">
+<p>Thus the same change <math>\delta G_{\alpha\beta}</math> has been expressed in the two forms (19.7) and (19.4), where <math>\delta U</math> is to be substituted from (19.6). Equating these two expressions, we get, after putting <math>G_{\alpha\beta} = G\delta_{\alpha\beta}</math> and renaming some of the variables,</p>
+</div>
+<div data-bbox="71 769 897 863" data-label="Equation-Block">
+<math display="block">\begin{aligned} \delta_{\alpha\beta}[G(P+K) - G(P)] &amp;= G(P+K) G(P) \left\{ \left[ -\omega + \frac{\mathbf{k} \cdot (2\mathbf{p} + \mathbf{k})}{2m} \right] \delta_{\alpha\beta} + \right. \\ &amp;\quad \left. + i \int \Gamma_{\beta\beta, \alpha\beta}(K; P, Q) G(Q) G(Q - K) \left[ \omega - \frac{\mathbf{k} \cdot (2\mathbf{q} - \mathbf{k})}{2m} \right] \frac{d^4Q}{(2\pi)^4} \right\}. \end{aligned}</math>
+</div>
+<div data-bbox="70 876 928 918" data-label="Text">
+<p>The required identities are obtained by taking the limit of this equation as <math>\omega \rightarrow 0, \mathbf{k} \rightarrow 0</math>; then</p>
+</div>
+<div data-bbox="286 916 928 956" data-label="Equation-Block">
+<math display="block">G(P+K) - G(P) \rightarrow \omega \frac{\partial G}{\partial p_0} + \mathbf{k} \cdot \frac{\partial G}{\partial \mathbf{p}}, \quad (19.8)</math>
+</div>

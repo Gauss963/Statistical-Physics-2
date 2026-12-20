@@ -1,0 +1,31 @@
+<div data-bbox="83 14 134 32" data-label="Page-Header">§ 15</div>
+<div data-bbox="318 16 693 35" data-label="Page-Header">The Two-particle Green's Function</div>
+<div data-bbox="905 16 940 32" data-label="Page-Header">59</div>
+<div data-bbox="83 49 942 90" data-label="Text">
+<p>1 and 4, and 2 and 3, are joined by sequences of continuous lines (instead of 1 and 3, and 2 and 4), the sign of the diagram is reversed.</p>
+</div>
+<div data-bbox="81 91 940 132" data-label="Text">
+<p>As an example, the following are all the diagrams that determine the vertex function in second-order perturbation theory:</p>
+</div>
+<div data-bbox="215 144 935 423" data-label="Diagram"><img/></div>
+<div data-bbox="77 438 933 480" data-label="Text">
+<p>The self-energy function <math>\Sigma</math> and the vertex function <math>\Gamma</math> are not independent; they are related by a certain integral equation called <i>Dyson's equation</i>.<sup>†</sup></p>
+</div>
+<div data-bbox="75 481 933 586" data-label="Text">
+<p>To derive this, we use equation (9.5), which is valid (as mentioned in §9) even when the interaction of the particles is taken into account. There is a difference from the derivation in §9, however, in that the <math>\psi</math> operator now satisfies equation (7.8). Omitting in the latter the term containing the external field, and substituting from it the derivative <math>\partial \hat{\Psi} / \partial t_1</math> in (9.5), we obtain</p>
+</div>
+<div data-bbox="174 596 930 692" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; \left( i \frac{\partial}{\partial t_1} + \frac{\Delta_1}{2m} + \mu \right) G_{\alpha\beta}(X_1 - X_2) - \delta_{\alpha\beta} \delta^{(4)}(X_1 - X_2) \\ &amp;= -i \int \langle T \hat{\Psi}_\gamma^+(X_3) U(X_1 - X_2) \hat{\Psi}_\gamma(X_3) d^4 X_3 \cdot \hat{\Psi}_\alpha(X_1) \hat{\Psi}_\beta^+(X_2) \rangle \\ &amp;= -i \int K_{\gamma\alpha, \gamma\beta}(X_3, X_1; X_3, X_2) U_{13} d^4 X_3. \end{aligned} \quad (15.12)</math>
+</div>
+<div data-bbox="72 702 933 830" data-label="Text">
+<p>This equation solves the problem in principle, since <math>K</math> is expressed in terms of <math>\Gamma</math> by (15.7). We have only to change to the momentum representation. To do so, we multiply (15.12) by <math>\exp [iP(X_1 - X_2)]</math> and integrate over <math>d^4(X_1 - X_2)</math>, taking <math>K_{31,32}</math> in the form (15.5) and <math>U_{13}</math> in the form (13.9). Then the integration with respect to 4-coordinates gives delta functions, which are removed by the integration with respect to 4-momenta. The result is</p>
+</div>
+<div data-bbox="169 837 927 896" data-label="Equation-Block">
+<math display="block">\begin{aligned} &amp; [G^{(0)-1}(P) G(P) - 1] \delta_{\alpha\beta} \\ &amp;= -i \int K_{\gamma\alpha, \gamma\beta}(P_3, P_4; P_3 + P_4 - P, P) U(P - P_4) \frac{d^4 P_3 d^4 P_4}{(2\pi)^8}, \end{aligned} \quad (15.13)</math>
+</div>
+<div data-bbox="70 901 326 922" data-label="Text">
+<p>with <math>G^{(0)}(P)</math> from (9.7).</p>
+</div>
+<div data-bbox="89 938 853 959" data-label="Footnote">
+<p><sup>†</sup> It is analogous to Dyson's equation in quantum electrodynamics (see RQT, §104).</p>
+</div>
