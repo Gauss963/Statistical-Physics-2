@@ -1,0 +1,36 @@
+CHAPTER II
+GREEN’S FUNCTIONS IN A FERMI SYSTEM AT
+T=0
+§ 7. Green’s functions in a macroscopic system
+Tue method used in §6 becomes laborious and in practice unusable in the higher
+orders of perturbation theory. This disadvantage is the more important in that
+the interaction between particles in actual physical problems is certainly not
+weak, and so, to ascertain the various general properties of macroscopic
+systems, we have to consider infinite sequences of terms in the perturbation-
+theory series. To overcome such difficulties, we can use a mathematical for-
+malism similar to the one in quantum field theory.
+The specific form of this treatment depends essentially on the nature of the
+macroscopic system to which it is to be applied. The subsequent sections of this
+chapter deal with the development of the formalism for a Fermi liquid at
+absolute zero.' The purpose of the exposition is not only the practical applica-
+tion of the method to such a system, but also to show how the formalism itself
+is constructed.
+The starting-point is the second-quantized y operators, whose properties are
+known from quantum mechanics (see QM, §§64, 65). Here we shall need them
+in the Heisenberg representation, in which they depend explicitly on the time.
+We therefore begin by establishing some properties of the y operators in that
+representation.
+We shall consider systems of spin-} particles. Accordingly, the y operators
+must be given a suffix that indicates the value of the spin component and takes
+the values + 4; these suffixes will again be written as Greek letters, and summa-
+tion over repeated suffixes is implied.
+By the general rule (see QM, §13), the operator f(t) of any physical quantity
+in the Heisenberg representation is expressed in terms of the time-independent
+(Schrédinger) operator / of the same quantity by*
+SQ = eft fer,
+where #7 is the Hamiltonian of the system.
+t The systematic construction of this formalism is due to V. M. Galitskil and A. B. Migdal
+(1958).
++ In order to simplify the formulae, we shall often use units such that the quantum constant
+f = 1 (so that the momentum and energy have dimensions of reciprocal length and recipro-
+28

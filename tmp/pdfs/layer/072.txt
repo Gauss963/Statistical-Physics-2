@@ -1,0 +1,39 @@
+62 Green’s Functions in a Fermi System at T = 0
+In the first approximation of perturbation theory, only the first diagram (16.1)
+and the one with interchanged external lines remain; these do not involve
+G“*), The expression for the scattering amplitude is then the usual one in the
+first Born approximation. The subsequent diagrams, after the integration over
+intermediate frequencies, give the familiar expressions for the corrections to
+the amplitude in the subsequent Born approximations.
+In a Fermi liquid, the interaction of the colliding particles with the particles
+of the medium causes them to be effectively replaced by quasi-particles. All the
+corrections to the internal lines of the diagram resulting from this interaction
+are automatically taken into account by the definition of the function I. A
+further allowance must, however, be made for the corrections to the external
+lines. In quantum field theory (by virtue of the general requirements of a unitary
+scattering matrix), these corrections are shown to cause a factor »/Z to appear
+in the scattering amplitude for each free external line, where Z is the renormal-
+ization constant of the Green’s function (see ROT, §107); for diagrams with
+four external lines, this means multiplication by Z*. Although the proof given
+in RQT is valid also for quasi-particles in a Fermi liquid, we shall here explain
+the origin of this factor by simpler (but not rigorous) arguments.
+The Green’s function of a liquid, near its pole (the first term in (10.2)) differs
+from that for an ideal gas only by the factor Z. If ¥ and ¥* are replaced by the
+operators W,, = W/Z, Wi = W+//Z, the Green’s function Gy = G/Z
+formed from them will look exactly like that for an ideal gas, near the pole.
+In this sense such operators may be regarded as y operators of an ideal gas of
+quasi-particles. The two-particle Green’s function determined from them is
+K,, = K/Z*, and therefore, by the definition (15.7), the vertex part I, = I'Z*,
+as required.
+In the application to quasi-particles, what is of interest is the number of
+collisions (per unit time and liquid volume) rather than the collision cross-
+section. For collisions with a given change in the momenta and spin compo-
+nents of the particles (pia, po + psy, p46), this number is
+dW = 2n| Z°D,0, «p(Ps, Pa; Pr, Po) |? (63+ €4—€1— €2) X
+XMpiMp,(1 —Mp,) (1 —Mp,) Bp dpod%ps/(2n)°, (16.4)
+where pi+Po = ps+p4, and n, is the quasi-particle distribution function. The
+factors n,, and n,, simply express the fact that the number of collisions of quasi-
+particles with given initial momenta (and spin components) is proportional to
+the numbers of such quasi-particles per unit volume. The factors (1—7,,)
+and (1—n,,) are due to the fact that, in accordance with the Pauli principle,
+a collision can occur only if the final states are unoccupied.

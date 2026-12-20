@@ -1,0 +1,39 @@
+104 Superfluidity
+definition of £ is to be written
+lim (m,N|3|m,N+1) = &,
+_ Ne AS (26.3)
+lim (m, N+1|£+ |m, N) = &*;
+Neo
+the limit is taken for a given finite value of the liquid density N/V.
+If the y operators are written as
+=E4w, f+ B+ yt, (26.4)
+their remaining part (“above the condensate”) converts the state |m, N) into
+states orthogonal to it, i.e. the matrix elementst
+vim dm, N|£"' |m, N+1) = 0,
+jim dm, N +1|¥'+ |m, N) = 0. (26.5)
+In the limit N + o, the difference between the states | m, N) and |m, N+1)
+disappears entirely, and in this sense becomes the mean value of the operator
+W for that state. It must be emphasized that the finiteness of the limiting value
+is a characteristic of systems containing a condensate.
+The equations (26.3) complete the “operator” properties of & and &*,
+and they may be regarded as commuting with ¥” and ¥”+. In particular, the
+operators 3 and 3+ will be replaced by £ and &* (ie. will behave as classical
+quantities) in any averaging with respect to the ground state. We must emphasize
+again that (because the number of particles in the condensate is macroscopic)
+this approximation involves neglecting only quantities with relative order of
+smallness 1/N.*
+If the time dependence of the wave functions is determined by the Ham-
+iltonian A’=A—yuN, then & is independent of time: the matrix element
+(m, N| &|m, N+1) is proportional to
+exp [-qlEer+ D-EW)—Wv+Du+Nall.
+and the exponent tends to zero, since (to within a quantity ~ 1/N) E(N+1)—
+—E(N) = p.
+In a homogeneous liquid at rest, = is independent also of the coordinates
+and is simply (with the appropriate choice of the phase of the complex quan-
+tity)
+Z=Vm, (26.6)
+t To avoid misunderstanding, it may be mentioned again that these equations refer only to
+transitions between “like” states, .
++ In particular, to this accuracy we must regard as equal the matrix elements of the opera-
+tors ®” for transitions between states differing by the same (small) number of particles in the
+system.

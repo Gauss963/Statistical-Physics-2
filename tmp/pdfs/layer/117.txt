@@ -1,0 +1,38 @@
+§ 27 Temperature Dependence of the Condensate Density 107
+zero, long-wavelength oscillations play the main part in the fluctuation spectrum.
+of a macroscopic quantity. These oscillations in the liquid are sound waves
+described by the macroscopic equations of hydrodynamics, and it is therefore
+possible to construct an operator corresponding to by independent quanti-
+zation of &.
+In the present case, for 5 = +/no exp i®, in the long-wavelength limit, the
+phase & fluctuates most strongly, and is directly related to the superfluid ve-
+locity potential by (26.13). Both ¢ and , it may be recalled, are defined only to
+within additive constants. The uniquely defined quantity +/no can therefore be
+expressed only in terms of the derivatives of ®, and so the Fourier components.
+of its fluctuations will contain extra powers of the wave vector k, i.e. will be
+small when k is small.
+The relation of the phase © to the potential ¢ allows & to be directly related
+to quantities characterizing the phonon distribution in the liquid. For this pur-
+pose, we regard ¢, and therefore ®, as second-quantized operators, expressing
+¢ by (24.10) in terms of the phonon creation and annihilation operators:
+a2
+5 =S (apap) Goeramres ermem; @7.1)
+the unperturbed liquid density is written as @ = nm, where nis the particle num-
+ber density, and the suffix 0 is omitted. According to the foregoing discussion,
+this means that the operator of the macroscopic quantity &, i.e. the long-wave
+part of the operator ¥, can be expressed as
+WL = V/nexpid, (27.2)
+where no is the condensate particle density.
+We first apply this formula to calculate the momentum distribution of par-
+ticles “above the condensate” in a Bose liquid (for small momenta). In the
+single-particle density matrix 0(r1, r2), for large distances |r1—ra|, we can use
+the Jong-wave expression (27.2) for the p operator:
+No(ty, t2) = +t) Pry) = nfe P+ en elBieny, (27.3)
+where the mean value is taken with respect to the state of the liquid at a given
+temperature. Since the fluctuations are small, this expression is to be expanded
+in powers of &, retaining only the first non-vanishing (the quadratic) terms.
+Since 6+ = &, we obtain
+NO(1y ¥q) = M19 — My (O%r)) + ng Pry) B(r,)). (27.4)
+The third term tends to zero as |re—ri| + oo, and gives the required above-
+condensate part of the density matrix; the second term is independent of r in a
+homogeneous liquid, and gives a correction to the condensate density that will

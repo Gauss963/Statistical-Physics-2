@@ -1,0 +1,35 @@
+80 Green’s Functions in a Fermi System at T = 0
+The expression (21.4) includes, in particular, the whole of the first-order
+effect. In this approximation, n(,) is to be understood as the ideal gas density
+n(n), so that
+ZO = [Z]D, = (2a/m)n(u) a. (21.5)
+For the subsequent calculation we define an auxiliary function F given by the
+ladder diagrams
+—_—
+PAS i OEE Cp A we tL (21.6)
+(as usual, Pi}+P2 = P3+ Ps). In analytical form,
+iF yo, 0p Pa, Pas Pr, Po) = 182,5p0(FO + F), (21.7)
+where
+iF® = —iU(P,—P,), (21.8)
+iF® = [ GO(P') U(P,—P')GO(P, + Py —P’) UP! — Ps) d*P'/(2z)', (21.9)
+Expanding both diagrams (21.1c), (21.1d) and expressing them in terms of
+F®, we obtain
+[-iE(P)].,a = — [ GQ) FOP, O; Q, P)d*Q/(2n)¢
++2 § GQ) FO(P, O; P, Q)d*O/(2n)'; (21.10)
+the same integrals with F™ in place of F® give (21.5). The difference in sign
+between the two integrals is due to the presence of the closed loop in the dia-
+gram (21.1d); the delta factors in the first diagram give 4,,6,5 = 6,,, and those
+in the second diagram 8,,5,,, = 28,5.
+Let us now calculate F®. Since U(Q) is independent of go, the integration
+with respect to pp reduces to
+f GO(P') GO(P, + P,—P') dpo]2x.
+Substituting here G from (9.9) and using the convergence of the integral for
+| Pol ~ °°, we close the contour of integration by an infinite semicircle in one
+half-plane of the complex variable pj; the integral is zero unless the poles of
+the two functions G lie in different half-planes, i.e.
+sgn (p’— pr) = sgn(|p:+P2—P’|—pr)- (21.11)
+The result is
+FO) Ps, Py; Py, Po)
+_ U(p,— Pp’) Up’ — Ps) sen (p’ — pF) d*p' ,
+| y+ Oy +2 — 5 [B+ (1+ BrP] +10.520 (p' —pr)
+(21.12)

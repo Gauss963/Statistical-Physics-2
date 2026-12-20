@@ -1,0 +1,42 @@
+$6 A Degenerate Almost Ideal Fermi Gas 23
+The divergence of the sum in (6.4) for large p; and p, is due to the replace-
+ment of all matrix elements by constants and is not important, since, when
+this expression is later used to calculate the energy of the system, a convergent
+expression is still obtained, in which large momenta are not significant. We
+take a to be the scattering length of slow particles, which is independent of
+their energy. Formula (6.4) seems at first sight to depend on the momenta pi
+and ps, but in fact this dependence is restricted to the imaginary part of the
+scattering amplitude (which exists when the method of summation is appro-
+priately defined; cf. QM, (130.9)), which need not be considered, since we know
+that the final result will be real. This topic will be resumed in §21.
+In the present section, we shall consider the model of a Fermi gas with a
+repulsive interaction between the particles; for such an interaction, a > 0. In
+this case, the gas has an energy spectrum of the Fermi type described in §§1
+and 2.
+The Hamiltonian of a system of particles (with spin 4) having a pair inter-
+action is, in the second quantization method,
+A= ye am ” Ode +4 2 Y Pier, Poe | TU | piety, Poa) FG, nies paa4p.a, > (6.6)
+Pe
+see QM, §64. Here dy, and d,, are creation and annihilation operators for a
+free particle with momentum p and spin component «(= +4). The first term
+in (6.6) corresponds to the kinetic energy of the particles, and the second term
+to their potential energy; in the latter, the summation is over all values of the
+momenta and spin components, subject to the conservation of momentum.
+in the collisions.
+In accordance with the assumption that the particle momenta are small,
+we again replace the matrix elements in (6.6) by their values for zero momenta:
+(Oc1, Ootg| U|Ooe1, O12) = Uo/V. Next we note that, since the operators 4,,,, and
+4,,., anticommute in Fermi statistics, their product is antisymmetrical with
+respect to the interchange of suffixes; the same applies to the products 47, sdb ay"
+In consequence, all terms cancel in the second sum in (6.6) that contain pairs
+of equal suffixes «1, %2 (physically, this occurs because of the fact already men-
+tioned that, in the limit of slow collisions, only particles with opposite spins
+can scatter each other).
+The Hamiltonian of the system thus becomes
+H= Lge +o YX atagta,_4 (6.7)
++49-49_Gh 49
+a Pa Pi
+where 4, = 4,4, ais = 4,4, etc., and the suffixes + and — here and hence-
+forward replace +4 and —4.
+The eigenvalues of this Hamiltonian are calculated by ordinary perturbation
+theory; the second term in (6.6) is treated as a small correction to the first

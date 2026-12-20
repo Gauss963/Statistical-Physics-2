@@ -1,0 +1,32 @@
+§ 14 The Self-energy Function 55
+external lines by one broken line, and denote their sum by Z,. All such diagrams
+are present in one skeleton diagram’ of the form
+@) _. G9 (14.8)
+The remaining part of ¥ is denoted by ¥,. For example, the following diagrams
+of the first and second orders belong to the first class:
+@--0. 9.6
+(a) (b) (c)
+and to the second class:
+- aN e)
+= Se +e Se ' +
+(a) (b) naar aa
+(c) (14.10)
+<-> heat]
+(d) (e)
+The thick loop in the diagram (14.8) corresponds to the exact density n(p)
+of the system, just as the thin loop in (13.13a) corresponds to the ideal gas
+density n(y). It therefore follows from the definition (14.8) that
+~iS, = —in(u) U(0). (14.11)
+= n(u) U(0)+5s, (14.12)
+Thus
+and only the diagrams in 2, need be specially calculated.
+The quasi-particle dispersion relation is given by (8.16). Expressing G there
+in terms of 2 by (14.6) and taking G from (9.7), we obtain the equation
+1 Pp
+GCap) = &P)-5 = 2(e-M, p)- (14.13)
+On the boundary of the Fermi sphere, where p = pr, the energy of the quasi-
+particle is equal to u. Hence we see that
+u—Z(0, pr) = pz/2m. (14.14)
++ As in quantum field theory, skeleton diagrams are those made up of thick lines and
+blocks; each such diagram is equivalent to a definite infinite set of ordinary diagrams of various
+orders.

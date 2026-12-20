@@ -1,0 +1,42 @@
+§4 Zero Sound 15
+The frequency « of the distribution function variation that is established for
+a given k is of the order of v,k, and automatically satisfies the condition
+ho < ef. (4.7)
+There may be any relation between fiw and the temperature T. If fiw >> T,
+the width of the transitional zone of the distribution function is fiw; then
+(4.7) is the condition necessary for the entire theory to be valid, ensuring that
+the quantum uncertainty in the quasi-particle energy (due to their collisions)
+is small compared with hw.
+Let us now apply the transport equation to investigate vibrational motion in
+a Fermi liquid.
+At low (but non-zero) temperatures, collisions occur between quasi-particles
+in a Fermi liquid, and the mean free time t oc T~*. The nature of the waves
+propagated in the liquid essentially depends on the value of wz.
+When wt < 1 (which is effectively the condition for the quasi-particle mean
+free path / to be small compared with the wavelength 2), the collisions are able
+to bring about thermodynamic equilibrium in each volume element (small
+compared with 2) in the liquid. This means that we have ordinary hydrodynam-
+ical sound waves propagated with velocity u = +/(6P/0o). The absorption of
+sound waves is small when wt «1, but increases with wt, and for wt ~ 1
+becomes very strong, so that the propagation of sound waves becomes im-
+possible.t
+When 7 increases further to wt >> 1, wave propagation’ again becomes
+possible in the Fermi liquid, but the waves have a different physical character.
+In these vibrations, collisions of quasi-particles are unimportant, and thermo-
+dynamic equilibrium is not established in each volume element. The process
+may be regarded as occurring at absolute zero of temperature. These waves
+are called zero sound.
+According to the above discussion, the collision integral in the transport
+equation can be omitted when wt >> 1; then
+d6A 96 Ano OSE _
+at Ge Op or 7 0, (4.8)
+where v = de/@p is the quasi-particle velocity calculated from the unperturbed
+energy e(v = vgn, where n isa unit vector in the direction of p); the suffix
+‘0 is omitted from e here and henceforward.
+When T = 0, the equilibrium distribution function no is a step function
+0(p) cut off at the limiting momentum p = pr. Its derivative is
+Ono/Op = —nd(p—pr) = —vo(e— er).
+t When wr « 1, the sound absorption coefficient » ~ w*y/ou®, where 7 is the viscosity of
+the liquid. In order of magnitude, u ~ vp, 7/0 ~ vpl ~ vet, where vy is the quasi-particle
+velocity (independent of the temperature), so that 7 « T~* (I. Ya. Pomeranchuk 1950). Then.
+yujo ~ wr oc wT.

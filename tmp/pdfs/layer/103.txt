@@ -1,0 +1,42 @@
+§ 23 Superfluidity 93
+whose number is equal to the number of impurity atoms, and whose energy
+Eimp(P) is a definite function of the momentum. In thermal equilibrium, the
+energy of these quasi-particles is concentrated near the lowest minimum of
+the function ¢,,,,(p). In practice, we are concerned with the He® isotope impu-
+rity, and empirical results show that this minimum is at p = 0; near that point,
+the quasi-particle energy is
+sia P) = p*/2mtays (23.9)
+with the effective mass m;,,, equal to 2.8 times the mass of the He* atom.
+Impurity quasi-particles interact with phonons and rotons when they col-
+lide with these, and therefore belong to the normal part of the liquid. Because
+of their low concentration, their thermal distribution is of the Boltzmann type,
+and their contribution to @,, determined from (23.6), is
+Nimp PP? _ Nimp 4
+(On)imp = as 2a) dn A (23.10)
+where Ninp/V is the number of impurity atoms per unit volume.
+PROBLEMS
+Prosteo 1. Find the limiting temperature dependence of the surface tension coefficient «
+of liquid helium near absolute zero (K. R. Atkins 1953).
+Soution. The coefficient « is the free energy per unit area of the liquid surface; see Part 1,
+(154.6), It is calculated from Part 1, (64.1), in which the frequencies w, now relate to surface
+vibrations. In the two-dimensional case, the change from summation to integration (over the
+wave vectors of the vibrations) is effected by including a factor d*k/(2)* or 2k dk/(2n)*.
+Integration by parts gives
+& = Ge+T f log (1—e-*!7) k dk [20
+h ke dw
+0 Ga } enor?
+where a is the surface tension at T = 0. At sufficiently low temperatures, only vibrations with
+low frequencies (i.e. long wavelengths) are important. Such vibrations are hydrodynamic
+capillary waves, for which w* = ak3/g ~ ak?/o (where @ is the density of the liquid). Hence
+A (0) ¢ aM da
+a= 0-3 (a) cre
+°
+since the integral converges rapidly, the upper limit may be replaced by infinity. The calcu-
+lation of the integral (see the note in Part 1, §58) gives
+13 213
+a= a~ ar 13) (713)
+= &%— 0.13 T7!9 2/3 /fl? (319,
+This applies to liquid He‘ at temperatures so low that the whole mass of the liquid may be
+regarded as superfluid.t
+t In a Fermi liquid (liquid He*) capillary waves of the type considered (like volume waves
+of ordinary sound) do not exist, since the viscosity increases without limit as T + 0.

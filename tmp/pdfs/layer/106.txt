@@ -1,0 +1,36 @@
+96 Superfluidity
+The commutation rule for the operators 6 and? is determined by the require-
+ment that the expression (24.6) is obtained for the commutator of 6 and j.
+It is easily verified that for this to be so we must put
+HF) Oe’) — 6(e') Hr) = —sA(VA(E—F')),
+using the obvious commutativity of the operators 6(r) and 6(r’). Lastly, put-
+ting %(r) = 79(r), we find the commutation rule for the density and velocity
+potential operators:
+60) 8") — 6") $@) = — ihde—F'); (24.7)
+here we must of course replace 6 by the operator 6’ = 6—g0 of the variable
+part of the density. The rule (24.7) is analogous to that for the particle coordi-
+nate and momentum operators; in this sense, 9’ and ¢ here act as canonically
+conjugate generalized “coordinates” and “momenta”.
+Having used the expressions (24.4) and (24.5) to establish the rule (24.7),
+we can now write the operators @ and @’ in the second-quantization represen-
+tation (i.e. express them in terms of the phonon annihilation and creation
+operators), with the requirement that they satisfy the rule (24.7). To do so,
+we write
+HO) = iv & Aabeelt+ Att eth .t)
+with coefficients A, as yet undetermined; the summation is over all values of
+the wave vector that occur for a liquid with large but finite volume V.* The
+operators é, and éf satisfy the Bose commutation rules
+ede — CE = Owe (24.8)
+For subsequent reference, the non-zero matrix elements of these operators
+are
+(rm — 1 | Ge! me) = Cm | OE | te — 1) = te, (24.9)
+where n, are the occupation numbers of the phonon states.
+We shall later need, however, not the Schrédinger operator $(r) but the
+Heisenberg operator G(t, r). This is obtained from $(r) by simply including
+the factors exp (+iwt) with frequencies w = uk in each term of the sum
+H(t, r) = rd ¥ (Arde ef 4 Afar ele ku) ;
+k
++ Unlike the y operators of particles, the operator of the real quantity ¢ is Hermitian and
+contains both phonon creation and phonon annihilation operators. This property (like the
+corresponding property of the field operators in quantum electrodynamics) is due to the non-
+conservation of the number of “particles” in the phonon field.

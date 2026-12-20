@@ -1,0 +1,38 @@
+14 The Normal Fermi Liquid
+The quasi-particle energy is then ¢ = eo +-6é, where €o is the energy correspond-
+ing to the equilibrium distribution, and 6é is given by (2.1), so that
+Foe, p) PEP) ae, (43)
+If there is no external magnetic field, eo and mo are independent of the spin.
+The explicit time-dependence of A gives a term in dh/dt
+an/Ot = O6n/at.
+The dependence through the coordinates and momentum gives terms
+on yn
+or’ ap’ p.
+The quasi-particle energy é plays the role of the Hamiltonian. From Hamilton’s
+equations,
+= 0é/Op, p = —Oé/ar.
+Hence we have, as far as the terms of the first order in 67,
+or’ Op Op’ or’
+Finally, the time variation of the function # as an operator with regard to the
+spin variables is given, according to the general rules of quantum mechanics,
+by the commutator
+G/h) (2, A). (4.4)
+However, when mo and éo are independent of the spin, there are no terms of
+the first order in 64 in this commutator.
+Collecting the various terms, we obtain the equation
+Obh Geo Od bE Ono
+“Ot Op’ or or’ op
+Before going on to apply the transport equation, let us discuss the conditions
+for it to be valid. By using the equations classical with regard to coordinates
+and momentum, we have assumed the motion of the quasi-particles to be quasi-
+classical; essentially the same assumption already underlies the description of
+the liquid by a distribution function that depends on both the coordinates and
+the momenta of the quasi-particles. The condition for quasi-classical motion is
+that the quasi-particle de Broglie wavelength fi/p, be small compared with the
+characteristic length L over which n varies considerably. Using instead of L
+the “wave number” of the inhomogeneity, k ~ 1/L, we can write this condition
+ast
+= I(f). (4.5)
+hk < pr. (4.6)
++ According to the definition (1.1), 4/pr is of the order of the interatomic distances, so that
+the condition (4.6) is very weak.

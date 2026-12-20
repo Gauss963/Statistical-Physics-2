@@ -1,0 +1,40 @@
+110 Superfluidity
+characterizes its symmetry properties. For the 4-transition of a Bose liquid, the
+condensate wave function = acts as such a parameter, and describes, as ex-
+plained in §26, the “long-range order” in the liquid. The fact that = is complex
+means that the order parameter has two components, and the effective Hamil-
+tonian of the system (see Part 1, §147) depends only on | £|®, ie. is invariant
+under the transformation © — e'* & for any real «.
+The empirical results concerning the A-transition in liquid helium seem to
+indicate that there is no region in which the Landau theory of phase transitions
+is valid: the condition in Part 1 (146.15) is not satisfied anywhere in the neigh-
+bourhood of the 4-point (i.e. anywhere in the region | T—T,|<T,). Hence,
+to describe the properties of this transition, we must use the fluctuation theory
+of phase transitions of the second kind, which makes it possible to relate the
+temperature dependences of various quantities.
+The temperature dependence of the order parameter (and therefore of the
+condensate density mo) as T + T, is given by the critical index 8 (see Part 1,
+$148):
+|B] = Ym oc (T,—TY. (28.1)
+A more interesting question, however, is that of the behaviour of the super-
+fluid density g,. To calculate it, let us consider a liquid in which the phase ®
+of the condensate wave function varies slowly in space. This means that there
+is in the liquid a macroscopic superfluid motion with the velocity (26.12) and
+accordingly with kinetic energy (per unit volume of the liquid)
+$0.03 = 0,f?/2m?)( 7), (28,2)
+This expression may also be applied to the long-wavelength fluctuations of
+the order parameter. According to the hypothesis of scale invariance, the
+only parameter of length that determines the fluctuation picture near the
+transition point is the correlation radius r, of the fluctuations. This therefore
+determines the order of magnitude of the distances at which the fluctuational
+change of the phase ® is of the order of unity; hence the mean square of the
+fluctuational velocity varies with temperature according to
+voc I/r? oc (T,-T)”, (28.3)
+where » is the critical index of the correlation radius. On the other hand, since
+it is the long-wavelength fluctuations that govern the singularity of the ther-
+modynamic quantities at the transition point, we may naturally assume that
+near this point the fluctuational kinetic energy (28.2) varies with temperature
+in the same way as the singular part of the thermodynamic potential of the
+liquid, i.e. as (T,—T)*-* (where « is the critical index of the specific heat C,).
+Thus we find
+0,0? x e(T,—T)” « (T,-T 4,

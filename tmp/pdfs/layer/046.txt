@@ -1,0 +1,37 @@
+36 Green’s Functions in a Fermi System at T = 0
+The difference in the square brackets (where both energies relate to systems
+with the same number of particles) is positive by the definition of the ground
+state; hence e+) > ys. The significance of the definition (8.9) will be discussed
+again below.
+The displacement of the poles of the terms in the sum (as functions of w),
+expressed by the terms +i0 in their denominators, is equivalent to the presence
+of delta-function imaginary parts according to'
+1
+x+i0
+= pt Fi8(x). (8.11)
+Applying this to (8.7), we find as the real part of the Green’s function
+re G(w, p) = 4° P [ (8.12)
+Am6(P—Pm) 4 Bmd(p+ Pm)
+otp—&)  w+y—e>]’
+and its imaginary part (since each difference e+)— uy > 0, and each difference
+e—" <0)
+— 4 F AnS(P—Pm) (o+u—e&P) for wo >0,
+im GP) =) gS B,3(P+Pm) ot ps?) for w <0.
+(8.13)
+Hence we always have
+sgn im G(w, p) = —sgno. (8.14)
+We may also notice the asymptotic behaviour of the function G(w, p) as
+@ — co, From (8.7),
+G0, p) = ¥ [4y6(P—Pp) + BuBlD+ Pall
+The coefficient of 1/w is easily seen to be the Fourier component with respect
+to ri—re of
+FELAt, 11) PF (t, 12) + PEt te) Pelt, ry} = O(t1—12),
+i.e. unity. Thus
+Go, p) + Ilo as jw| +o. (8.15)
++ See QM (43.10). The symbol P denotes that in the integration of expressions of the form
+SF (x)/(x+ 10) the integral is to be taken asa principal value:
+f £@)
+x10
+dx=P f £O axx inf(0).
+The second term comes from the passage round the pole x = — 710 or x = 10 along a semicircle
+above or below it respectively.

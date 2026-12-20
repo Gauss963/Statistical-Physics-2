@@ -1,0 +1,37 @@
+94 Superfluidity
+ProsteM 2. Find the dispersion relation &n,(p) for impurity particles in a moving super-
+fluid if its form e{9,(p) ina liquid at rest is known (J. Bardeen, G. Baym and D. Pines 1967).
+SoLuTion. After the addition to the liquid at rest (7 = 0) of an impurity atom with mass
+m and momentum pp, the energy and momentum of the liquid, in the coordinate system in
+which it was originally at rest, are Ey = e{2,(pp), Po = Po. In coordinates such that the liquid
+is moving with velocity v, we have from (23.1)
+E = elay(Po)+Po-V+3(M+m)v*, P= po+(M+m)v.
+Hence we see that the changes of energy and momentum of the moving liquid when an impu-
+rity atom is added to it are
+Fimp = ley Po)+Po «Vd mv, Pp = Pot mv.
+Expressing &mp in terms of p, we find
+Etap(P) = e(p— my)+p.v— i mv*.
+For small y, as far as the first-order terms, with a spectrum e{9},(p) of the form (23.9), we have
+Eimp(P) = Pp +y.p(I- m ).
+2miay inp
+§ 24. Phonons in a liquid
+When we go from the classical picture of sound waves to the quantum concept
+of phonons, the hydrodynamic quantities (density, velocity of the liquid, etc.)
+are replaced by operators that can be expressed in terms of the phonon anni-
+hilation and creation operators é,, f. We shall derive such expressions.
+First, we recall that, in the classical description of a sound wave, the density
+of the liquid undergoes small oscillations whose frequencies and wave vectors
+are related by w = uk. The velocity v of the liquid is a quantity of the same
+order of smallness as the variable part @’ = @—Q) of the’ density (where 90
+is the equilibrium value of the density). The motion of the liquid in the wave
+is a potential flow, i.e. it can be described by a scalar velocity potential
+which determines the velocity according to
+v= V¢. (24.1)
+The velocity and the density are related by the equation of continuity 89’/dt =
+= —div (ov) + — 00 div vy, or
+00'/Ot = — Ag. (24.2)
+The energy of the liquid in the sound wave is given by the integral
+E = J (FQov?+ w20"2/209) dx. (24.3)
+The first term in the integrand is the kinetic energy density, and the second
+the internal energy density, of the liquid; both are quadratic in the small
+quantities v and 0’.

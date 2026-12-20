@@ -1,0 +1,38 @@
+§ 29 Quantized Vortex Filaments Ws
+vortex rings. These eliminate the superfluidity in flow at velocities above a
+certain critical value. The actual values of these critical velocities depend on
+the specific conditions of the flow; they are much less than the value above
+which the condition (23.3) is violated.
+Unlike straight vortex filaments, which can remain stationary in a liquid
+that is at rest (far from them), vortex rings move relative to the liquid. The
+displacement velocity of each line element is the value of y, which results
+(according to (29.4)) at its position from the action of all the rest of the fila-
+ment; for curved filaments this is not in general zero. Consequently, vortex
+rings have as a whole not only definite energies but also definite momenta,
+and in this sense are a special type of elementary excitations.
+PROBLEMS
+PRosLEM 1. Find the velocity and momentum ofa circular vortex ring.
+SoLuTion. Each element of the ring moves with the velocity v, at a given point, and from
+the symmetry of a circular ring this velocity is the same at every point of it. It is therefore
+sufficient to determine the velocity v, at any one point P of the ring due to the rest of the ring.
+The elements d] of the ring and the radius vectors R from dl to the point P are in the plane of
+the ring; hence the velocity at the point P, given by (29.4), is perpendicular to the plane of the
+ring, asa result of which the ring moves without change of shape or size.
+Let us define the position of the element dl by the angle @ (Fig. 3). Then
+dl=R,d@, R=2R,sini6, |dIxR| = Rsin4.dl,
+P
+Fic. 3.
+where Ro is the radius of the ring, and we find from (29.4) for the ring velocity v
+x
+x do
+~8Ro "J ‘sin gO
+é
+v
+This integral, however, is logarithmically divergent at the lower limit, and must be cut off at
+a value @ ~ a/Ry corresponding to atomic distances (~ a) of theelement dl from the point P.
+The integral is determined, with logarithmic accuracy, by the range of values a/Ry « 0 «7,
+and is
+“1
+2d _ Ry
+f 25 ~ 2108.
+-a1R,

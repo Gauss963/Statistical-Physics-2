@@ -1,0 +1,42 @@
+§ 21 Green’s Function of an Almost Ideal Fermi Gas 81
+where @; = p10, ®2 = pao. In order to satisfy the condition (21.11) automatic-
+ally, we myst substitute in the numerator of the integrand
+sgn (p’—pr) + 1—9(p’)— 0p, + P2—P’),
+where 6(p) is the step function (1.10).
+We have seen in §16 that a sequence of ladder diagrams determines (in a
+vacuum) the mutual scattering amplitude of two particles. Hence the expression
+(21.12) contains the correction to the first-order terms in the scattering ampli-
+tude. This correction can be taken into account by substituting in F“ (21.8)
+U(Ps— P1) > — (4z0/m) re f (Ps, Pr).
+where f is the scattering amplitude' in a vacuum, correct to the second order,
+and at the same time subtracting from the expression F‘?) (21.12) the real part
+of its value in a vacuum, i.e. for pp = 0, u = 0, and the values w1 = p3/2m,
+@ = p3/2m corresponding to the energies of two real colliding particles (the
+“physical” external lines of the diagrams). We can then replace —re f by the
+value for zero energy, i.e. the scattering length a.* We thus have
+FO (Ps, Py; Py, Ps)
+4na\? 1-6(p')— 4p: +P2—P’)
+— 1
+( 7) @, + @y+ 24 — > Lp"? + (P+ P2— P’)?] +10.Sgn (p' — pr)
+_p 2m dy’
+Pit pi—p?—(Pi+P2—P’)? [ (2x)° ”
+(21.13)
+The symbol P in the second term means that the integral is taken as a principal
+value; this is the result of separating the real part of the integral by means of
+the rule (8.11).
+Since the expression (21.13) is symmetrical in P, and P2, the two integrals
+in (21.10) are the same, and
+[-i2(P)],a = [ GQ) FOP, Q; P, Q)d*O/(2n)*.
+When the first term from (21.13) is substituted, the integral with respect to go
+is non-zero if
+sgn (p’—pr) = —sgn(q—pr), (21.14)
+t Not to be confused with the quasi-particle interaction function.
+This replacement could not be made in (21.12), since it would cause the integral to diverge
+for large p’. After the subtraction mentioned, the integral converges (for p’ ~ py) even with
+this replacement, which is therefore feasible. The subtraction of only the real part of the inte-
+gral (and accordingly the replacement of U by re f) is done in order to avoid a difficulty con-
+cerning the imaginary part of the scattering amplitude. The reason is that, for small momenta,
+te f is expanded in even powers of the momentum and im / in odd powers (see QM, $132).
+Hence the inclusion of the momentum dependence of f would lead to corrections of relative
+order (pya)*, which are negligible. The substitution U + —42f/m, however, would mean
+taking into aceount the imaginary part of f, which brings in corrections of relative order pya.

@@ -1,0 +1,36 @@
+4 The Normal Fermi Liquid
+of the form (8.p)? would give a splitting of the (2s+1)-fold degenerate levels
+into 4(2s+1) doubly degenerate levels. In other words, }(2s+1) different
+branches of the function «(p) would appear, each corresponding to “quasi-
+particles with spin 4”.
+As already mentioned, when the spin of the quasi-particles is taken into
+account the distribution function becomes a matrix or an operator A(p) with
+respect to the spin variables. This operator may be explicitly written as an
+Hermitian statistical matrix n,,(p), where « and f are spin matrix indices taking
+the two values +4. The diagonal matrix elements determine the numbers of
+quasi-particles in particular spin states. The normalization condition for the
+quasi-particle distribution function must therefore now be written
+trfidc= [nedt=N/V, de = d*p/(2nhy, (1.2)
+where tr denotes the trace of the matrix with respect to the spin indices.*
+The quasi-particle energy é is in general also an operator (a matrix with
+respect to the spin variables). It must be defined by
+OE/V = tr [2 dAde = J tap dng, dt. (1.3)
+If there is no spin dependence of the distribution function and the energy,
+so that 1,, and ,, reduce to unit matrices:
+Nap = Nap, Exp = EOxpy (1.4)
+then the taking of the trace in (1.2) and (1.3) amounts to simply multiplying
+by 2:
+2[nde=NV, SEV =2fedndr. (1.5)
+It is easy to see that in statistical equilibrium the quasi-particle distribution
+function is an ordinary Fermi distribution, the energy being represented by the
+quantity € defined in (1.3). For, because the energy levels of the liquid and of
+the ideal Fermi gas are classified in the same manner, the entropy S of the
+liquid is determined by a similar combinatorial expression
+S/V = —tr f {Alog #—(1—A) log (1—-A)} de (1.6)
+to that for a gas (Part 1, §55). Varying this expression with the additional con-
+ditions of constant total number of particles and constant total energy,
+ON|V = tr fbndr=0, SEV = tr f ébadr = 0,
+we obtain the required distribution:
+A= [e@oit+ 1}, (1.7)
+where yu is the chemical potential of the liquid.
++ Here and throughout, summation is as usual implied over repeated indices.

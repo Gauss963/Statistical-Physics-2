@@ -1,0 +1,33 @@
+§19 Identities for Derivatives of the Green’s Function 7
+interaction between the particles, the only permissible scalar products are
+0.02 and 61.02. The functions Aand f can then be written (as with fin (2.4)) as
+& Sys, «p(1, M2) = FP) b,,8g0+ G9) ,.-Sap,
+(18.7)
+sg Artsaiy M2) = BCD) buyBpa+C(B) Oya Bapy
+where the coefficients F, G, B, C, are functions only of the angle # between
+n; and ng. They may be expanded in series of Legendre polynomials:
+B(8) = ¥ (2l+1) BiP(cos 8), .... (18.8)
+d=0
+Substituting (18.7) and (18.8) in (18.6), and calculating the integral with the
+addition theorem for Legendre polynomials, we get
+By = F(1—B), Cy = G{1—Cy). (18.9)
+These formulae establish a simple algebraic relation between the expansion
+coefficients of fand A.
+The stability conditions (2.19) and (2.20) give similar inequalities for the
+coefficients B, and C;:
+Be<1, C<1. (18.10)
+Moreover, these coefficients satisfy a relation that follows from (17.19): B(@)+
++ C(0) = 0, or
+¥ (2l+1) (B+C)) =0. (18.11)
+i=0
+Equations (18.9) and (18.11) together with the conditions (18.10) are sufficient
+to prove an interesting theorem: in every stable Fermi liquid, there is at least
+one branch (ordinary or spin) of axially symmetric zero sound.*
+§ 19. Identities for derivatives of the Green’s function
+In the mathematical formalism of Green’s functions, an important part is
+played by certain identical relations between the derivatives of these functions
+and the quasi-particle scattering amplitude. These relations are all derived in
+the same way by calculating the change in the Green’s functions caused by some
+fictitious “external field” for which the result of its action on the system is
+already known.
++ See N. D. Mermin, Physical Review 159, 161, 1967.

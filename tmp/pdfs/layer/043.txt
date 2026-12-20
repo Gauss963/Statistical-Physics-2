@@ -1,0 +1,38 @@
+§8 Energy Spectrum from the Green's Function 33
+This is the number of particles (per unit volume) with a specified value of the
+spin component and with momenta in the range d°p/(2z)8. Here we are referring
+to actual particles, not to quasi-particles (which have not yet made an appear-
+ance in the formalism being described). The notation N(p) is used in contrast
+to the quasi-particle distribution function 7(p).
+We shall usually be concerned with the Green’s function in the momentum
+representation, defined as the component of the Fourier expansion of G(t, r)
+with respect to t and r:
+Gt, 1) = JG (@, plel@2—-9 den Bp/(2n)', (7.21)
+Glo, p) = [GU nes dt dx, (7.22)
+The particle momentum distribution is expressed in terms of this function by
+N@)=—i tim [ G(w, peor ®, (7.23)
+t+-0 2n
+which is found by substituting (7.21) in (7.20). It is normalized by
+do ®p _N
+Oo = 7 (7.24)
+—2i lim f G(o, p) e~@t
+t+-0
+which is the condition (7.19) in the momentum representation. Thus the distri-
+bution N(p) automatically has the correct normalization
+2 J Np) @p/2ny = NIV.
+The limit in which the integrals (7.23) and (7.24) are taken is equivalent to a
+particular contour rule in the plane of the complex variable w. The presence of
+the factor e~'” with t < 0 allows the path of integration (the real axis) to be
+closed by an infinite semicircle in the upper half-plane of w, so that the integral
+is determined by the residues of G(«, p) at its poles in that half-plane.
+§8. Determination of the energy spectrum from the Green’s function
+For a microscopically homogeneous system, it is easy to determine the time
+and coordinate dependence of the matrix elements of the Heisenberg y operator
+with respect to stationary states having definite values of the energy and mo-
+mentum.
+The time dependence is given by the usual exponential factor:
+(n| P(t, x)| mm) = eltnmi(n| Ge(r)| m), (8.1)
+but, since the Heisenberg y operator is defined by means of the Hamiltonian A’,
+we have
+Onm = E,—Em
+= En—Em—U(Na—Nm)-

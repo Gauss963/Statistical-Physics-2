@@ -1,0 +1,32 @@
+82 Green’s Functions in a Fermi System atT = 0
+so that the two poles of the integrand are again in different half-planes of qo.
+When the second term from (21.13) is substituted, only the factor Go(Q)
+depends on go; the integration with respect to go is carried out by means of
+formula (7.23) and gives N‘(q), the particle distribution function in an ideal
+gas, i.e. the step function 6(q). The result, when the contributions from all
+diagrams (21.1a)-(21.1d) are collected, is
+2(@, p) = (2x/m)n(u)at+ Zo, p), (21.15)
+where
+Zw, p)
+_ ‘ana\? i — 4p’) — 6(p +4 — p’)][9(4) — 9(')]
+mt m) o+bt>- [ge —p?—(@+4—p'?] +i0.sgn (p' —pr)
+2m6(q) aqdsp' .
+7 rae Pater (ane ’ e116)
+the factor 6(q)— 6(p’) in the numerator of the first term in the integrand replaces
+—sgn (q—pr) with the condition (21.14).
+First, we note that X has an imaginary part. It is separated from (21.16) by
+means of the rule (8.11), and is
+im 30, ») =~ (“E8)'» i} {6(@)U1 (P11 - (P+4—-P)]
++ [1—6(q)] (p') Op +4— —P}afotnts 3 (P-P” ~wra-vy)| ar
+(21.17)
+the expression in the braces is transformed using the fact that 6°(p) = 6(p).
+The quasi-particle energy spectrum is calculated, according to (14.13), as
+0) = $+ aya 50 (F-— ap) (21.18)
+in Y@ we can put ¢ ~ p?/2m with the necessary accuracy. The fact that Z is
+complex means that the excitations are damped (im e # 0).
+The presence of this damping expresses the instability of quasi-particles due
+to the possibility of their actual decay. A quasi-particle may lose part of its
+energy and so give rise to a pair of quasi-particles (particle and hole). Let us
+consider, for example, the first term in the braces in the integrand of (21.17).
+From the properties of the step function, this term is non-zero if
+p>pr, |4+p—p'|>pr, 9 <Pr-

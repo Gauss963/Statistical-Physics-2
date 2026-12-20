@@ -1,0 +1,36 @@
+46 Green’s Functions in a Fermi System at T = 0
+respect to the ground state (as in (12.12)), the transformation can be carried
+further. To do so, we note that the adiabatic switching on or off of the inter-
+action, like any adiabatic perturbation, cannot cause a transition with change
+of energy of the quantum system (see QM, §41). Hence a system in a non-
+degenerate state (such as the ground state) will remain in that state. That is,
+the effect of the operator $ on the wave function ® = ®)(— >) must reduce
+to multiplication by a phase factor (which does not affect the state), the mean
+value of § in the ground state: S$ = ($)®, Similarly, ®*$-! = (§)-O*.
+Thus we have finally the following formula for the Green’s function in terms
+of operators in the interaction representation:*
+iGap(X1, X2) = a CT [Poe X1) Pis(X2) SI). (12.14)
+According to the meaning of this representation, the averaging in (12.14) is with
+respect to the ground state of a system of free particles: the properties of the
+operators are the same as those of the Heisenberg operators W in the absence
+of interactions, and the Heisenberg wave function ® is independent of time,
+so that it is the same as its value at ¢ = — oo, when there is no interaction.
+Hence, in particular,
+(T%.(X1) Ly(X2)) = iGY(X1, Xo) (12.15)
+is the Green’s function of a system of non-interacting particles.
+§ 13. The diagram technique for Fermi systems
+The significance of symbolic expressions such as (12.14) is that they make it
+easily possible to write down the successive terms in expansions in powers of
+V. For example,
+(P(X) WiglX') 8) =
+5 SPM [dea ee Fated Bal PBA) Pole) «Poll (3.1)
+n=0 . PI a
+and the expression for ($) differs from the above only in that the factors ¥%, Pj,
+do not appear in the T product. As already mentioned, the operator Vo(t) in
+the interaction representation is found from (7.7)by replacing all the ¥ by Yo.
+The calculation of successive terms in the expansion (13.1) thus reduces to the
+averaging, with respect to the ground state, of the T product of various num-
+bers of p operators of free particles.
+t The notation in (12.14) is in a certain way conventional: although it contains the symbol
+T twice (once explicitly and once in the definition of S), all factors in the product must really
+be arranged in a single chronological sequence.

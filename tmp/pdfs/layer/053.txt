@@ -1,0 +1,40 @@
+§ 12 YW Operators in the Interaction Representation 43
+The simplest method of expressing @ in terms of the Green’s function is to
+use the relation (7.24) between N/V and G. Substituting N from (7.24) in (11.5)
+and integrating with respect to 4 (with V constant), we obtain
+“
+; Bp d
+Qu) = 2 J du. lim [ Gt pete oe? (11.6)
+t+-0
+since again Q = 0 when p = 0.
+§ 12. W operators in the interaction representation
+The Green’s function for a system of interacting particles cannot, of course,
+be calculated in a general form. There is, however, a mathematical technique
+(similar to the diagram technique in quantum field theory) whereby it can be
+calculated as a power series in the particle interaction energy, each term being
+expressed by means of the Green’s functions of a system of free particles and
+the interaction operator.
+We shall use, as well as the Heisenberg representation, a representation of
+operators in which their time dependence is given not by the actual Hamilto-
+nian of the system
+H=HLP = AO —uN+V
+(where V is the interaction operator) but by the free-particle Hamiltonian
+AO):
+Wo(t, r) = exp (12) P(r) exp (— iA’). (12.1)
+The operators and wave functions in this interaction representation will be
+distinguished by the suffix 0. By expressing the Green’s function in terms of the
+operators Wo (instead of the Heisenberg operators W) we take the first step
+towards the objective of expressing G in terms of G® and V.
+In this section, ® or @ will denote wave functions in “occupation number
+space” (in contrast to the coordinate wave functions Y or y); these functions
+are acted on by second-quantized operators. Let ¢ be such a function in the
+Schrédinger representation; its time dependence is given by the wave equation
+i0$/Ot = (H’+V)d. (12.2)
+In the Heisenberg representation, where the whole of the time dependence is
+transferred to the operators, the wave function ® of the system is a constant,
+independent of time. In the interaction representation, however, the wave
+function Bo is time-dependent, but only because of the interaction of the par-
+ticles in the system, and is given by
+10Do(1)/t = Vo(t) Pol), (12.3)
+where
+Do(t) = exp (19’t) P exp (—if’r) (12.4)

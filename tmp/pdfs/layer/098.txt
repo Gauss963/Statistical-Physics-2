@@ -1,0 +1,39 @@
+88 Superfluidity
+which of course corresponds to the Boltzmann distribution with zero chemical
+potential. The corresponding value of the free energy is
+F, =—VT feo? dr.
+The expression (22.6) is to be substituted in these formulae. Since p} >> m*T,
+in integrating with respect to p we can take the factor p? outside the integral
+and replace it with sufficient accuracy by p%. In integrating the exponential we
+can extend the range of integration from — o to oo. The result is
+mT )l2 pV
+N,= eae, F, =—TN,. (22.9)
+Hence the roton contributions to the entropy and the specific heat are
+3,4 3,4 &
+S,=N, (z+7) Cc, =u (q+ 7+ Fs) (22.10)
+Wesee that the temperature dependence of the roton part of the thermodynamic
+quantities is essentially exponential. At sufficiently low temperatures (below
+about 0.8°K for liquid helium), the roton part is therefore less than the phonon
+part, while at high temperatures the position is reversed and the roton contribu-
+tion is greater than that of the phonons.
+§ 23. Superfluidity
+A quantum liquid with an energy spectrum of the type described above
+possesses a remarkable property known as superfluidity : the property of flowing
+through narrow capillaries or slits without exhibiting viscosity. Let us first
+consider a liquid at absolute zero, at which temperature the liquid is in its
+ground state.
+Let us consider a liquid flowing along a capillary at a constant velocity v.
+Because of the friction against the walls of the tube and the friction within the
+liquid itself, the presence of viscosity would have the effect that the kinetic
+energy of the liquid would be dissipated and the flow would gradually become
+slower.
+It will be more convenient to discuss the flow in a coordinate system moving
+with the liquid. In such a system the liquid helium is at rest, and the walls of
+the capillary move with velocity —v. When viscosity is present, the liquid at
+rest must also begin to move. It is physically evident that the entrainment of
+the liquid by the walls of the tube cannot initiate movement of the liquid as a
+whole. The motion must arise from a gradual excitation of internal motions,
+that is, from the appearance of elementary excitations in the liquid.
+Let us suppose that a single elementary excitation appears in the liquid, with
+momentum p and energy ¢(p). Then the energy Eo of the liquid (in the coor-
+dinate system in which it was originally at rest) is equal to the energy e of the

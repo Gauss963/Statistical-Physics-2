@@ -1,0 +1,37 @@
+70 Green’s Functions in a Fermi System at T = 0
+the acoustic excitations in a Fermi liquid reduces to the problem of finding the
+eigenvalues of the integral equation
+2.
+trea) = FJ TG, 1)
+— oF
+(18.1)
+where ¥,,(n) is an auxiliary function.
+This equation may be transformed by replacing ¥ by another function
+Ppa) = Oe tlt) (18.2)
+Equation (18.1) then becomes
+(o— vpn.k) Yy_(n) = k iE" | Te, (n, 0’) »,¢(n’) do’, (18.3)
+DK) Yyq(M) = "Oxy yt, aA By ‘xe 0; S
+with n’ in place of I.
+This equation has exactly the same form as the transport equation (4.10)
+for the vibrations of a Fermi liquid. Comparison of the two equations gives
+the following correlation between the quasi-particle interaction function and
+the function I:
+Sya,ap(Pn, pr’) = ZT, .p(M, 0). (18.4)
+This shows the relation between the function f and the properties of quasi-
+particle scattering.*
+Equation (18.4) relates f to the non-physical scattering amplitude. We now
+use (17.17) to obtain an explicit relation between f and the “physical” forward
+scattering amplitude for quasi-particles on the Fermi surface, which we denote
+by
+Ayo, p(M1, M2) = Z?T*y, 2p(i, M2). (18.5)
+The relation (17.17) on the Fermi surface is
+ys, ap(01, D2)
+= fy, ap(01, M2) — of, [4 ax(1t1, 0’) Ay, ¢a(N’, Be) wo , (18.6)
+The spin dependence of the functions A and f can be expressed by means
+of the Pauli matrices o. In the general case, these functions may contain any
+scalar combinations of the four vectors m1, Nz, 61, 2. If there is an exchange
+t The above general proof is due to L. D. Landau (1958). For a slightly non-ideal Fermi
+gas, the derivation of the transport equation by summation of specific diagrams of the type
+(17.3) was earlier given by A. B. Migdal and V. M. Galitskil (1958). For a gas, the G functions
+(in the zero-order approximation) contain only pole terms, and so the exclusion of non-pole
+terms does not arise.

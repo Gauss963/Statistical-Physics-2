@@ -1,0 +1,35 @@
+56 Green's Functions in a Fermi System at T = 0
+The dispersion relation therefore has the form (for p close to pz)
+e(p)—# = PE (p—pp)+5(e—p, Pr)—E(0, Pr). (14.15)
+We emphasize that p, here is the exact value of the limiting momentum for
+a system of interacting particles. It is related by p3/3x? = n to the exact density
+n(u), not to the approximate density n, as in (13.5).
+§ 15. The two-particle Green’s function
+Other important concepts in the diagram technique are reached by consider-
+ing the T product of four Heisenberg y operators, averaged with respect to
+the ground state:*
+Kare = (THY PEP). (15.1)
+This is called the two-particle Green’s function (as distinct from the single-
+particle Green’s function (7.9)).
+To apply perturbation theory and set up the diagram technique, we must
+again change to y operators in the interaction representation. As with the func-
+tion G, this leads to the appearance of the factor $ in the T product:
+Ky. = e (TH Pies). (15.2)
+In the zero-order approximation (i.e. when § = 1) this expression becomes a
+sum of products of two contractions expressible in terms of G functions:
+KQ 1» = GLGY -GYGY. (15.3)
+The subsequent discussion of the properties of the two-particle Green’s
+function thus defined will be given in the momentum representation.
+For a homogeneous system, Koy 12 in fact depends only on three independent
+differences of the arguments, for example X3—X2, Xs—X2, X1—Xz2. In the
+momentum representation, this property has the consequence that the Fourier
+component with respect to all the variables X;, ..., X, contains a delta function:
+SKu. 12 €Xp {i(P5X5 + PyX,—P,X, — PpXq)} AX... dX,
+= (2n)* 5 (Py + Py—P,—Ps) Kyo, 2p(Ps, Py; Ps, Pp). (15.4)
+This is easily seen by noting that
+P3X3+PiX,—P,X,—P_Xo,
+= Ps(Xs—X2)+Pa(Xa—X2)—Pi(X1— X2)— Xo(Pi+P2—P3—Py),
+t We are again using the simplified notation in which the suffixes 1,2,... denote the 4-coor-
+dinates together with the spin index: X,«, X28, ... ; cf. the second footnote to §13. The full
+notation is shown by
+Ksa.12 = Kyo, ap (Xs, X43 Xv, X2)-

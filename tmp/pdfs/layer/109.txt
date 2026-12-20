@@ -1,0 +1,38 @@
+a
+Nn
+A Degenerate Almost Ideal Bose Gas 99
+The starting-point for the application of perturbation theory to this Hamil-
+tonian is the following remark. In the ground state of an ideal Bose gas, all
+particles are in the condensate, i.e. the, state of zero energy; the occupation
+numbers N,29 = No = N, N, = 0 for p # 0 (see Part 1, §62). In an almost
+ideal gas, in the ground state and in weakly excited states, the numbers N,
+are not zero, but they are very small in comparison with the macroscopically
+large number No. The fact that the quantity afd, = No ~ N is very large in
+comparison with unity means that the expression
+Goad — Gc'Go = 1
+is small compared with Go and 4f themselves, which may therefore be regarded
+as ordinary numbers (equal to ~/No), their non-commutativity being neglected.
+The application of perturbation theory now signifies formally the expansion
+of the fourfold sum in (25.2) in powers of the small quantities 4,, ay (p # 0).
+The zero-order term in the expansion is
+a 3 dgdy = ab. (25.3)
+The first-order terms are zero (since they cannot satisfy the law of conserva-
+tion of momentum). The second-order terms are
+a Y (Gap +e at, +44; 4,). (25.4)
+pwo
+Taking only the second-order terms, we can replace aj = No in (25.4) by
+the total number of particles N. In (25.3), the more accurate relation
+apt x, ajay = N
+pe
+must be used. The sum of (25.3) and (25.4) is then
+N?4N wee (Gpd—p + Gg G2, + 2af* Gy),
+and on substitution in (25.2} we get the following expression for the Hamilto-
+nian:
+N
+A= 3p Mot re F aa+3, Uo oes (Gyd-y + GF G2, +245 Gp). (25.5)
+The first term in this expression gives, in the first approximation, the energy
+£o of the ground state of the gas, andits derivative with respect to N the chem-
+ical potential « at T = 0:
+Ey =N2Uj/WV, = NUAIV. (25.6)
+The remaining terms in (25.5) give the correction to Eo and the spectrum of
+weakly excited states of the gas.

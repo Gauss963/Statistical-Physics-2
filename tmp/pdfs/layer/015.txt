@@ -1,0 +1,41 @@
+§1 Elementary Excitations in a Quantum Fermi Liquid 5
+When the quasi-particle energy is independent of the spin, formula (1.7)
+signifies a similar relation between n and e:
+n= [ee-T +1]. (1.8)
+At T = 0, the chemical potential is equal to the limiting energy on the surface
+of the Fermi sphere:
+[ulreo = er = &(pr)- (1.9)
+It must be emphasized that, despite the formal analogy between the expression
+(1.8) and the ordinary Fermi distribution, it is not identical with the latter:
+since ¢ itself is a functional of , formula (1.8) is strictly speaking a complicated
+implicit expression for n.
+Let us now return to the assumption that a definite momentum can be
+assigned to each quasi-particle. The condition for this assumption to be valid
+is that the uncertainty in the momentum (due to the finite mean free path of the
+quasi-particle) should be small not only in comparison with the momentum
+itself but also in comparison with the width Ap of the “transitional zone” of
+the distribution, over which it differs appreciably from a step function :*
+6(p) = Ap) =1 for p~<pr, (1.10)
+=0 for p>pr.
+It is easy to see that this condition is satisfied if the distribution n(p) differs
+from (1.10) only in a small region near the surface of the Fermi sphere. For,
+by the Pauli principle, only quasi-particles in the transitional zone of the distri-
+bution can undergo mutual scattering, and as a result of this scattering they
+must enter free states in that zone. Hence the collision probability is propor-
+tional to the square of the width of the zone. Accordingly, the uncertainty in the
+energy and hence that in the momentum of the quasi-particle are both propor-
+tional to (Ap)?. It is therefore clear that, when 4p is sufficiently small, the un-
+certainty in the momentum will be small in comparison not only with pp but
+also with Ap.
+Thus the method described is valid only for excited states of the liquid which
+are described by a quasi-particle distribution function differing from a step
+function in just a narrow region near the Fermi surface. In particular, for
+thermodynamic equilibrium distributions only sufficiently low temperatures are
+permissible. The (energy) width of the transitional zone of the equilibrium
+distribution is of the order of T. The quantum uncertainty in the energy of a
+quasi-particle, due to collisions, is of the order of f/z, where 7 is the mean free
+time of the quasi-particle. The condition for the theory to be applicable is
+therefore
+hit «T. (1.1)
++ For future reference, it may be noted that the derivative 6’(p) = —4(p—p,), since both
+sides give unity on integration over any range of p that includes the point p = py.

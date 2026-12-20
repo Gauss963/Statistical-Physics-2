@@ -1,0 +1,46 @@
+UK
+USA
+CANADA
+AUSTRALIA
+FRANCE
+FEDERAL REPUBLIC
+OF GERMANY
+Pergamon Press Ltd., Headington Hill Hall,
+Oxford OX3 OBW, England
+Pergamon Press Inc., Maxwell House, Fairview
+Park, Elmsford, New York 10523, USA
+Pergamon Press Canada Ltd., Suite 104,
+150 Consumers Road, Willowdale, Ontario M2J 1P9,
+Canada
+Pergamon Press (Aust.) Pty. Ltd., P.O. Box 544,
+Potts Point, NSW 2011, Australia
+Pergamon Press SARL, 24 rue des Ecoles,
+75240 Paris, Cedex 05, France
+Pergamon Press GmbH, 6242 Kronberg-Taunus,
+Hammerweg 6, Federal Republic of Germany
+Copyright © 1980 Pergamon Press Ltd.
+All Rights Reserved. No part of this publication may be
+reproduced, stored in a retrieval system or transmitted
+in any form or by any means: electronic, electrostatic,
+magnetic tape, mechanical, photocopying, recording or
+otherwise, without permission in writing from the
+publishers.
+First published in English, 1958
+Second edition, revised and enlarged 1969
+(Part 2), 1980
+Reprinted (with corrections) 1981
+British Library Cataloguing in Publication Data
+Landau, Lev Davidovich
+Statistical physics
+Part 2: Theory of the condensed state
+(Course of theoretical physics; vol. 9)
+1, Mathematical physics
+2. Mathematical statistics
+I. Title I, Lifshitz, Evgenii Mikhailovich
+IIL. Pitaevskil, Lev Petrovich IV. Theory of
+the condensed state _‘V. Series
+530.1595 QC21.2 78—41328
+ISBN 0-08-023073-3 (Hardcover)
+ISBN 0-08-023072-5 (Flexicover)
+Printed in Great Britain by
+A, Wheaton & Co. Ltd., Exeter

@@ -1,0 +1,35 @@
+40 Green’s Functions in a Fermi System at T = 0
+cf. (7.8). Substituting this derivative in (9.5) and again using the definition
+(7.10), we get as the equation for the Green’s function
+(tate) GE, 1) = (0 (0), (9.6)
+where we have put G9} = 6,,G; the superscript (0) to G indicates that there
+is no interaction between the particles.
+This equation has the Fourier transform
+( -F, +n) Go, p) = 1.
+In determining the Green’s function from this, we must add to an infini-
+tesimal imaginary part in such a way that the imaginary part of G has the cor-
+rect sign in accordance with (8.14): .
+Go, p) = [o-Fr ta. sen o| * (9.7)
+The pole of this expression is at w+p = e(p) = p?/2m, in accordance with
+the fact that in an ideal gas the quasi-particles are the same as the actual
+particles. The chemical potential of an ideal Fermi gas is = p?/2m. For
+weakly excited states, p is close to pr, So that we can put p?/2m ~ + 0-(p—Pp),
+where v; = p/m, and write the Green’s function for such states in the form
+GO(o, p) = [o—vr(p—pr)+i0. sgn o}. (9.8)
+In all integrations involving the function G, the presence of the infinitesimal
+imaginary part in its denominator is important only near the pole, when
+® = 0;(p—py). In this sense, sgn w in (9.7) may be replaced by sgn (p—p,),
+and G® written as
+GO(w, p) = [w®— p?/2m+ w+ i0. sgn (p—pr)]-}. (9.9)
+This change is important in that G in the form (9.9) is a single function of the
+complex variable w, analytic throughout the plane, and the methods of the
+theory of analytic functions can be used to calculate the integrals.
+For instance, to calculate the integral (7.23) (the particle momentum distri-
+bution) for a non-zero negative t, we close the contour of integration (the real
+-axis) by an infinite semicircle in the upper half-plane (and can then put
+t = 0). The integral
+i dw
+N®)=—3, laprmrae sgn (p—pr)
+is now determined by the residue of the integrand at the pole in the upper half-
+plane. When p > pp there is no such pole, and N(p) = 0. If p < ps, however,
+we find N(p) = 1, as it should be for the ground state of an ideal Fermi gas.

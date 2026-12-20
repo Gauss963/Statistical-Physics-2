@@ -1,0 +1,41 @@
+6 The Normal Fermi Liquid
+According to the preceding discussion, the time t is inversely proportional to
+the squared width of the transitional zone:
+tot.
+so that (1.11) is certainly satisfied as T -- 0. For a liquid in which the inter-
+action between particles is not weak, all the energy parameters are of the same
+order as the limiting energy ¢,; in this sense, the condition (1.11) is equivalent
+to T « | e,|.*
+For almost step-function distributions (i.e. those close to the distribution
+for T = 0), as a first approximation we can replace the functional e by its value
+calculated with n(p) = 6(p). Then e becomes a definite function of the magni-
+tude of the momentum, and (1.7) becomes the ordinary Fermi distribution.
+Near the surface of the Fermi sphere, where alone the function e(p) has a
+direct physical significance, it can then be expanded in powers of the differ-
+ence p—pr. We have
+e—ep © Up(P—Pr), (1.12)
+vr = [0¢/Op]p = vp (1.13)
+is the “velocity” of the quasi-particles on the Fermi surface. In an ideal Fermi
+gas, where the quasi-particles are identical with the actual particles, we have
+€ = p®/2m, and so Ug = p,/m. By analogy we can define for a Fermi liquid
+the quantity
+where
+m* = pr/vr, (1.14)
+called the effective mass of the quasi-particle; it is positive (see the end of
+§2).
+In terms of the quantities thus defined, the condition for the theory to be
+applicable may be written T « vgpp, and only quasi-particles with momenta
+p such that |p—pp| «pp have any real meaning. This important fact, in
+particular, makes the relation (1.1) between p, and the density of the liquid
+non-trivial, since its intuitive derivation (for a Fermi gas) is based on the
+concept of particles in states occupying the whole Fermi sphere, not just the
+neighbourhood of its surface.*
+The effective mass determines, in particular, the entropy S and the specific
+heat C of the liquid at low temperatures. These are given by the same formula
+as for an ideal gas (Part 1, §58), in which we need only replace the particle mass
+m by the effective mass m*:
+S=C=VyT, y= m'pp/3 = (Ea) /2)(NIVIYS; (1.15)
++ For liquid He®, however, the range of quantitative applicability of the theory is shown
+by experiment to be in fact limited to T S 0.1 °K (whereas | €p| * 2.5 °K).
++ The proof of (1.1) involves the use of more complicated mathematical methods, and is
+given in §20 below.

@@ -1,0 +1,39 @@
+34 Green's Functions in a Fermi System at T = 0
+According to the general properties of y operators, &% decreases (and ¥*
+increases) by one the number of particles in the system. Hence N, = N,,—1
+in the matrix element (8.1), so that
+nm = E,(N)~En(N+1)+ bs (8.2)
+where the arguments are the numbers of particles in the corresponding states.
+To determine the dependence on the coordinates, we note that, since the
+system is homogeneous, a displacement relative to the system through an
+arbitrary distance r cannot alter the matrix elements of its :p operators. This does
+not mean, however, that the matrix elements are independent of the coordi-
+nates. The reason is that the difference between /,,,(r) and the value y,,,(0)
+at some specified point r = 0 is due to two causes: the displacement through r
+relative to the system itself, and the movement of the point of observation to a
+different position, which also changes the phases of the wave functions. In
+order to exclude this latter change, we shift the system through —r, i.e. apply
+to its wave functions the parallel-translation operator
+F(-n) = ene,
+where P is the operator of the total momentum of the system; see QM, (15.13).
+These operations return the point of observation to its original position, but
+it remains shifted by r relative to the system. The invariance of the matrix
+elements under this transformation is expressed by
+(a Ga(0) | m) = (nl FG, (r) e-HB | m), (8.3)
+If the system has definite momenta P, and P,, in the states n and m, then
+(7! Pa(0) | m) = elkom-t (| Par) | m),
+whence
+(1t| P(t, x)! ma) = eenmt Kant in| a0)! m1), } (8.4)
+(a}PF(t,n)! m) = (n' E(t, v)!n)*,
+where k,,,, = P,— Pie
+Using these formulae, we can deduce an important expansion of the Green’s
+function in momentum space, which clarifies its physical significance.
+Because of the “discontinuous” definition of the function G(t, r), in calculat-
+ing G(w, p) we must separate the integral over ¢ in (7.22) into two, from — oo
+to 0 and from 0 to >, In the second (i.e. when t = t1—tz > 0), we expand the
+definition (7.10) by the matrix multiplication rule and find
+Glt,t) = $iGaz = —F1 ¥ O|Pa(X1)| m) (ra| LEX) | 0),
+with summation over all quantum states of the system. Substituting (8.4) and
+noting that Po = 0 in the ground state, we have
+G(t, 2) = ~ HY |CO}G,(0)|m>|? eloome + Pern, (8.5)
+where ©, = Eo(N)—E,,(N + 1)+ a.

@@ -1,0 +1,34 @@
+§31 Green's Functions in a Bose Liquid 119
+In determining the Green’s function for a Bose liquid, we must separate the
+condensate part of the Heisenberg y operators by putting them in the form
+(26.4). The Green’s function is found from the above-condensate part of the
+operators according to the formula
+G(X Xe) = — KT L(y) P(X), GL)
+where the angle brackets (...) again denote averaging with respect to the
+ground state of the system, and T denotes the chronological product. However,
+in contrast to the fermion case, the interchange of y operators to put them in
+the necessary order need not be accompanied by a change of sign of the prod-
+uct, so that, unlike (7.10),
+EX) L(Y), > rl 1.2)
+iG(X, X2) = {eorex w(x), <t,
+A similar mean value to (31.1) but with the complete » operators instead of
+the above-condensate ones would give
+—i(T L(X,) B+ (Xp) = — itty + G(X, Xe), (31.3)
+where 1o is the particle number density in the condensate.* In a homogeneous
+liquid, the function G depends, of course, only on the difference X¥ = X¥:—X2.
+The above-condensate density matrix 9’ is expressed in terms of the Green’s
+function by
+No'(t, ¥2) = iG(t, ¥13 1 +0, re) = iG(t = —0,n); (31.4)
+it will be noted that the sign is opposite to that of (7.18). In particular, for
+1, = ro we get from this the total above-condensate particle number density,
+x_, = iG =—0, r = 0); (31.5)
+cf. (7.19).
+The change to the momentum representation is made by the same formulae
+(7.21), (7.22). The normalization of G(w, p) is expressed by
+Be nti tim Jf Gen pyerier BEE; (31.6)
+t+-0
+cf. (7.24).
+t As with Fermi systems, we shall consider states of a Bose system for a given value of the
+chemical potential (rather than of the number N). Accordingly, the difference A’ = A- uN
+(7.1) acts as the Hamiltonian of the system. The condensate part of.the y operator is then in-
+dependent of time.

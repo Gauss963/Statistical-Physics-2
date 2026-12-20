@@ -1,0 +1,35 @@
+20 The Normal Fermi Liquid
+where é0(p) is the energy in the absence of the field; the suffix 0 again indi-
+cates that these expressions relate to the equilibrium liquid.
+We again seek the small variable part of the distribution function in the
+wave in the form
+6A = 8(e— ef) 6.p.(ne~'.
+The corresponding change in the quasi-particle energy is
+dé=a, ) w(n’) G(P) w en tot,
+In the transport equation, we must now take into account the term (4.4)
+containing the commutator [é, i]; for distributions independent of the coor-
+dinates, it becomes
+ObnA it
+Got gle al=0. (5.5)
+As far as terms linear in 6/ we have
+[é, 4] = —Ailo.H, 6A]+16(e— er) [5é, oH].
+The commutators are given by the formula
+[o.a, o.b] = 2ic.a xb,
+where a and b are any vectors; see QM (55.10). The transport equation thus
+becomes
+iop(n) = (28:/h) H xe(n), 6.6)
+p(n) = w(n)+ f a(n’) GB) do’/4zr. (5.7)
+where
+In the general case, the solution of (5.6) can be expanded as a series of spher-
+ical harmonics Y,,,(0, ), with the polar axis along H. Each term in the expan-
+sion represents a particular type of vibration with its frequency «,,,.
+The first frequency oo corresponds to vibrations with ». = constant; then
+e = w(1+G), and (5.6) becomes
+i@oop. = (28/h)H Xp;
+the vibrations are transverse to the field (u.H). Writing the equation in
+components in the plane perpendicular to H and taking the determinant, we
+find the frequency
+oo = 2BH/h. (5.8)
+Here £ is the magnetic moment of a particle (actual) in the liquid. Thus woo is
+independent of the specific properties of the liquid. The values of all the other
+frequencies ,,,, however, depend on the specific form of the function G(@).

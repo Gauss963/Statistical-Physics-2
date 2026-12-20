@@ -1,0 +1,33 @@
+§19 Identities for Derivatives of the Green’s Function 75
+such coordinates is equivalent to the imposition of an external field whose
+operator ist
+60 = —dw. p = idw. 7 (19.14)
+or, in the momentum representation,
+8U(P,, P,) = —py- Wo( 27) 5(P,-P,—K),  K = (w, 0).
+This expression is to be substituted in (19.4), and then the limit w + 0 is to
+be taken.
+When w — 0, we have a Galilean transformation from one inertial frame
+of reference to another moving with constant velocity dw. If there is in the
+liquid an elementary excitation with energy e(p), its energy in the frame mov-
+ing relative to the liquid with velocity dw is e—p.dw.* Hence, in the new frame,
+the frequency po must appear in the function G(P) as po+p.éw (so that the
+pole of the function is shifted by —p.éw). Then
+5G = p.dwdG/App,
+and we arrive at the identity
+bape 25(P) _ (Po {oui [7 wP, 0) 4{G%0)}0 oot: (19.15)
+We shall need to use these identities, in particular, for values of the free
+variable P = (po, p) on the Fermi surface: P; = (0, py). Transferring the factor
+G°(P) from the right-hand to the left-hand sides, we replace the derivatives of
+G(P) there by those of G~1(P); the way in which the limit K + 0 is taken in
+G(P)G(P+K) is unimportant.
+Near the Fermi surface, the Green’s function is determined by the pole
+term, so that
+G-4(P) = 4 [po ve(p—pr)]
+Hence, on the surface itself,
+aG-2_ 1 8G-1 vr dpr
+Op = 2’ ou | OU Z
+t In the classical Lagrangian of a free particle, L = 4mv°, the change to moving coordi-
+nates is effected by substituting v- v+ dw, and gives an increment 6L = mv.éw which is small
+if dw is small. Accordingly (cf. Mechanics (40.7)) the increment of the Hamilton’s function is
+6H = —p.éw, and in quantum mechanics this corresponds to the operator (19.14).
++ See the more detailed discussion in §23.

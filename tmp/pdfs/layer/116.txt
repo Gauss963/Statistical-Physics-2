@@ -1,0 +1,39 @@
+106 Superfluidity
+Thus there is a new characteristic of macroscopic states in a superfluid, including
+states of thermodynamic equilibrium.
+The current density calculated from the wave function (26.11) is
+. _ ih po ie ee
+Jeona = 5 (évé ve)
+=t nV,
+m
+where m is the mass of a liquid particle. This has the significance of the macro-
+scopic current density of condensate particles, and may be equated to nov,,
+where y, is the macroscopic velocity of that motion. From a comparison of the
+two expressions, we find
+Ve = (h/m) 7. (26.12)
+Since the motion can occur in a state of thermodynamic equilibrium (charac-
+terized by the quantity £), it is non-dissipative, and (26.12) therefore determines
+the velocity of the superfluid motion. We thus arrive at the property of such
+motion already mentioned in §23: it is a potential flow. The velocity potential @
+is equal (apart from a constant factor) to the phase of the condensate wave
+function:
+¢ = (film) ®. (26.13)
+To avoid misunderstanding, however, we should emphasize that, although
+the condensate velocity is the same as the velocity of the superfluid component
+of the liquid (and although the condensate and the superfluid component appear
+simultaneously at the A-point), the densities mmo of the condensate and o, of
+the superfluid component are not at all the same. The identity of these two
+quantities would be impossible to justify, and its incorrectness is also evident
+from the fact that at absolute zero the whole mass of the liquid is superfluid,
+whereas not all its particles are in the condensate.*
+§ 27. Temperature dependence of the condensate density
+The particle number density in the condensate is greatest at T= 0, and
+decreases with rising temperature. The limiting form of its temperature depend-
+ence as J’ - 0 can be found by considering the fluctuations of a macroscopic
+quantity, the condensate wave function 5 (R. A. Ferrell, N. Menyhard, H.
+Schmidt, F. Schwabl and P. Szépfalusy 1968).
+First, we recall that 5 is a classical quantity which corresponds to the oper-
+ator W in the quantum-mechanical formalism. Hence, to calculate the fluc-
+tuations, we ought in principle to use that operator. However, near absolute
++ In practice, the density of the condensate in liquid helium seems to be only a small frac-
+tion of the total density of the liquid.

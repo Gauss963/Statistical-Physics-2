@@ -1,0 +1,40 @@
+78 Green's Functions in a Fermi System atT = 0
+in (2.14), we easily find
+du/dpr = vr(1+F). (20.9)
+It should be emphasized that, in the derivation of (2.14), no specific depend-
+ence of pron N/V has been assumed, and we can therefore use this relation
+to find that dependence; equation (20.9) can, of course, also be obtained with
+the aid of the same relations for the vertex functions as were used in deriving
+(20.8).*
+From this equation we see that the quantity in the braces in (20.8) is zero,
+and so
+d (N\ _ Pid, _ d [ 8npp
+di (7) ~ du du| Zany | (20.10)
+When N/V - 0 we have a gas, and in this limit the dependence of p,on N/V
+must therefore be the same as for a gas. This determines the constant in the
+integration of (20.10), and we have finally the required relation (1.1):
+N/V = 8np?,/3(2n)°.
+§ 21. Green’s function of an almost ideal Fermi gas
+To illustrate the application of the diagram technique, we shall calculate in
+this section the Green’s function of an almost ideal Fermi gas in the model
+discussed in §6 by means of ordinary perturbation theory (V. M. Galitskii
+1958). The gas, it will be recalled, has repulsion between the particles, and the
+device described in §6 allows us to apply perturbation theory to this interaction,
+provided that the final result involves only the scattering amplitude.
+As shown in §14, the determination of the Green’s function reduces to the
+calculation of the self-energy function 2,,(P). In first- and second-order per-
+turbation theory, it is given by the set of diagrams (14.9) and (14.10). These
+may be put in the form
+P=0
+zs B"(F lo + ! +
+!
+Po Pale Pp
+(b)
+a)
++ tot + H !
+1
+P P=a——.— p
+(c) (d)
+(21.1)
++ Formula (2.11) for the effective mass can be deduced from the relation (17.17) and the
+identities (19.11) and (19.15).

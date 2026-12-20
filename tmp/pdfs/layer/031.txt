@@ -1,0 +1,42 @@
+§6 A Degenerate Almost Ideal Fermi Gas 21
+§ 6. A degenerate almost ideal Fermi gas with repulsion between
+the particles
+The problem of the thermodynamic properties of an “almost ideal” degenerate
+gas has no direct physical significance, since the gases that actually exist in
+Nature condense at temperatures near absolute zero. Nevertheless, in view of
+the considerable methodological interest of this problem, there is value in
+discussing it for a hypothetical model of a gas whose particles interact in such
+a way that the gas cannot condense.
+The condition for the gas to be almost ideal is that the range ro of the molec-
+ular forces be small compared with the mean distance / ~(V/N)”3 between
+the particles. As well as the condition ro « /, the inequality
+profi (6.1)
+is valid for the particle momenta p: in a degenerate Fermi gas, the limiting
+momentum pr is estimated from (1.1), which gives pp/fi ~ (N/V)"8 « 1/ro.
+We shall consider here only a pair interaction between particles, and assume
+for simplicity that the interaction U(r) is independent of the particle spins.
+Our aim is to calculate the leading terms in the expansion of the thermody-
+namic quantities in powers of the ratio ro//, by means of quantum-mechanical
+perturbation theory. The difficulty is that, because of the rapid increase of the
+interaction energy at small distances between the particles, perturbation theory
+(the “Born approximation”) is in fact not applicable to particle collisions.
+This difficulty can, however, be circumvented in the following way.
+In the limiting case of “slow” collisions (as for instance when the condition
+(6.1) holds), the mutual scattering amplitude of particles with mass m tends to
+a constant limit —a, which in the Born approximation (see QM, (126.13) is
+a= —mU,/4nh?, Uo = fU(r) Px; (6.2)
+this limit corresponds to the s state of the pair of particles (with spin 3). The
+constant ais called the scattering length.t Since this quantity entirely deter-
+mines the properties of the collisions, it must also determine the thermodynamic
+properties of the gas.
+This leads to the possibility of applying a procedure known as renormalization.
+We formally replace the true energy U(r) by a different function having the
+same value of a but such that perturbation theory can be used. So long as
+(i.e. in an approximation such that) the final result of the calculations contains
+U only in the scattering amplitude, it will be the same as the result that would
+be given by the actual interaction.
++ The expression (6.2) takes no account of the quantum-mechanical identity of the particles.
+In the limit of slow collisions of identical spin-} particles, scattering occurs only for anti-
+parallel spins, and the differential cross-section for scattering into the solid angle do (in the
+centre-of-mass system) is do = 4a” do; the total cross-section is obtained by integrating do
+over a hemisphere, and iso = 87a" (see QM, §137).

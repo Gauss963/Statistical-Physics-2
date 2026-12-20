@@ -1,0 +1,36 @@
+16 The Normal Fermi Liquid
+Assuming that the time and coordinate dependence of 64 in the wave is
+given by the factor exp[i(k.r—w)], we shall seek the solution of the transport
+equation in the form
+= &(e— ef) >(n) &&r—2n) , (4.9)
+Then (4.8), with 06é/Or from (4.3), becomes
+(@— vpn.k) 9(n) = nk aist [7a n’)9(n’) do, (4.10)
+where n and n’ are unit vectors in the directions of p and p’, and the integration
+is over the directions of n’.
+Let us consider (zero sound) vibrations which do not affect the spin prop-
+erties of the liquid. This means that both the equilibrium distribution func-
+tion and also its “perturbation” én are independent of the spin variables.
+In such a wave, the change in the distribution function during the vibrations
+amounts to a deformation of the limiting Fermi surface (a sphere in the un-
+perturbed distribution), which remains a sharp boundary between the occupied
+and unoccupied quasi-particle states. The function »(n) is the displacement
+(in units of energy) of this surface in a given direction n.
+Since »(n’) is independent of the spin variables, the operation tr’ in (4.10)
+applies only to f. Writing f in the form (2.4), we have tr’ f = (27%°/p,m*) F(8).
+Thus the operator 6 no longer appears in the equation, which now becomes
+(okay) o(n) = kev f F(8) (n') do! /4n. (4.11)
+We take the direction of k as the polar axis, and define the direction of n
+by angles @ and ¢. Introducing the wave propagation velocity uo = w/k and
+the notation s = uo/v,, we can write the equation in the final form
+(s—cos 8) (0, $) = cos 6 f F(8) 6", $') do’/4n, (4.12)
+This integral equation determines, in principle, the wave propagation veloci-
+ty and the function »(n’) in the waves. We see at once that, for undamped
+vibrations (the only ones considered here), s must exceed unity, i.e.
+Uo > Uf. (4.13)
+The origin of this inequality can be understood if we rewrite (4.12) as
+~, _ 46’, 6’) do’
+#(6, 4) = cos 6 i) FO) cos 0 an’
+where » has been replaced by another unknown function # = (s—cos 6)».
+When s = w/kv; < 1, the integrand has a pole at cos 6’ = s, and in order
+to make the integral meaningful this pole in the plane of the complex variable
+cos 6’ must be avoided by some definite rule. This adds an imaginary part to

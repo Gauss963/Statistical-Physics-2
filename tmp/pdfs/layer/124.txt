@@ -1,0 +1,42 @@
+114 Superfluidity
+The occurrence of the vortex filament is thermodynamically favourable if
+AE, , = AE-MQ < 0, ie. if
+Q > Quy = (himR?) log (Ria). (29.10)
+The above arguments also indicate the reason why vortex filaments with
+n > 1 in (29.6) are thermodynamically unstable: when n = 1 is replaced by a
+value n > 1, the energy AE is increased by a factor of n?, and M by a factor n,
+which must increase AE,,,.
+When the rate of rotation of the cylindrical vessel increases further beyond
+the critical value (29.10), new vortex filaments appear, and when 2 >> Q.,
+their number is very large. Their distribution over the cross-section of the
+vessel tends to a uniform one, and in the limit they simulate the rotation of the
+superfluid part of the liquid as a rigid body.’ The number of vortex filaments
+for a given (large) value of Q is easily determined by the condition that the
+velocity circulation along a contour enclosing a large number of filaments
+should have a value corresponding to rotation of the liquid as a whole. If
+such a contour encloses unit area in the plane perpendicular to the axis of
+rotation, then .
+$vs.dl = 9.20% = 2avh/m,
+where v is the distribution density of the vortex filaments over the cross-section
+of the vessel. On the other hand, when the liquid rotates as a whole, curl
+y, = 2Q, and this circulation is 22. Equating the two expressions, we find
+y = mQ/nh. (29.11)
+The occurrence of vortex filaments to some extent eliminates the property
+of superfiuidity. The elementary excitations that form the normal component
+of the liquid are then scattered by the filaments, transferring to these (and thus
+to the superfluid component of the liquid) a part of their momentum. This
+consequently implies the presence of friction between the two components
+of the liquid.
+Vortex filaments in general move about in space with the flow of the liquid.
+When T = 0 and the liquid is entirely superfluid, each element dl of the fila-
+ment moves with the velocity v, of the liquid at the position of that element.
+At non-zero temperatures, the frictional force on the filament causes it to have
+a velocity relative to the superfluid component.
+Vortex filaments formed by rotation are straight. The flow of a liquid through
+capillaries, slits, etc, may be accompanied by the formation of closed fila-
+ments or
+t This is easily seen by noting that, since the number of filaments increases in proportion
+to 2 (see (29.11) below), the second term in AE,.. = JE— M2 increases as 22, but the first
+term increases as 2, and may therefore be neglected when 2 >> 2.,. Then the minimization of
+AE, 0. is equivalent to the maximization of M, which occurs when the liquid rotates as a rigid.
+body.

@@ -1,0 +1,38 @@
+32 Green’s Functions in a Fermi System at T = 0
+second-quantization formalism, such an operator is written (in the Heisenberg
+representation) as
+Pat) = [ PEG DSP Bx; (7.15)
+cf. QM, (64.23). Hence it is clear that the mean value of F can be expressed in
+terms of the density matrix as
+CE) = NY = J U@epdless rane Pr, (7.16)
+where 9 is an operator acting on the coordinates r, (we put rp =r after
+applying this operator but before integrating).
+According to (7.10), the density matrix can be expressed in terms of the
+Green’s function:
+Qep(T1,h2) = — WV Gap(ti, 115 t1+0, re). (7.17)
+Here, and everywhere henceforward, writing the argument of the function as
+t, +0 signifies taking the limit as it tends to t; from above. This ensures the
+correct arrangement of the y operators, as in the product (7.13).
+For a microscopically homogeneous system, the density matrix depends only
+on the difference r = r)—r2, and if there is no spin dependence, 0,5 = 5,0,
+with
+ot) = --5 Gt =-0,); (7.18)
+here G,,(X,, X) has been replaced by G(X, —X,) = G(X) in accordance with
+(7.12). With r, = re, after taking the trace with respect to the spin variables,
+the operator product in (7.13) becomes wr ,, the operator of the particle
+number density in the system. The mean density of the body is therefore
+N/V = 2No(0) = —2iG(t = —0,r = 0), (7.19)
+where f tends to zero from below. This equation relates the chemical potential
+«at T = 0 (on which G depends as a parameter) to the particle number density
+N/V.
+The Fourier expansion of the function o(r1, 2) determines the momentum
+distribution of the particles :*
+N(p) = N Ff o(ts, ta) em d(x — x2)
+= -i JIG@, Dh-e-* ax. (7.20)
++ The one-particle density matrix is (see QM,§14) the integral
+ols. t2) = f P(e, 9) Pers, dg,
+where V(r, q) is the wave function of the system as a whole, r denoting the position vector of
+one particle and g the set of coordinates of all the other particles, with integration over these.
+The Fourier components of the density matrix are equal to
+Sl Pe, gee ax |? dg,
+and this gives its relation to the particle momentum distribution.

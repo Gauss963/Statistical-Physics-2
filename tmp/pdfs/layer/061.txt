@@ -1,0 +1,38 @@
+§ 13 The Diagram Technique for Fermi Systems st
+Thus the first-order correction to the Green’s functions in the momentum
+representation is finally
+IGQ(P) = in U0) GY(P) GB(P)—
+— § GQP) CYP) GY(P) U(p— ps) aP/(2x). (13.12)
+Each of the two terms in (13.12) corresponds to a particular Feynman dia-
+gram, and this equation may be written
+ich} (P)= | + Pa (13.13)
+i. ph
+P PP B P
+(a) (b)
+The points of intersection of lines are called vertices of the diagram. Each
+diagram has 2n vertices, where n is the order of the perturbation theory. At
+each vertex, two continuous lines and one broken line meet. To each con-
+tinuous line is attached its “4-momentum” P in the direction shown by the
+arrow (and the direction of the arrows is unchanged along each continuous
+sequence of such lines). To each broken line is attached a 4-momentum Q; for
+these lines, conventionally any direction of the arrow may be chosen.‘ The “con-
+servation of 4-momentum” holds at the vertices of the diagram: the sum of the
+4-momentum for the ingoing lines is equal to that for the outgoing lines at each
+vertex. Each vertex also has a particular spin index «. Each diagram has two
+external lines (one ingoing and one outgoing), whose 4-momentum is the argu-
+ment of the required Green’s function iG,,(P); these two lines also have the
+spin indices « and f of that function. The remaining lines in the diagram are
+called internal lines.
+The analytical form of the terms corresponding to each diagram is deduced
+from the following rules:
+1. Each continuous line between vertices « and f is associated with the factor
+iGQ(P), and each broken line with the factor —iU(Q). A closed loop with one
+vertex is associated with the factor n(x).
+The integration over d*X is effected by the formula
+efPX qtX = (2n)t4(P),
+where the “four-dimensional” delta function 6“ is defined as the product of delta functions
+of the components of the “4-vector” P. The resulting factor 6 (P—P,— Pz) is removed by
+integration over d‘P,, and we have the right-hand side of (13.11).
+t The “time” components of the 4-vectors Q = (go, q) are in general non-zero, but the
+function U(Q) is independent of go by the definition (13.10). The arbitrariness of the direction
+of the broken line arises because the function U(—Q) = U(Q) iseven.

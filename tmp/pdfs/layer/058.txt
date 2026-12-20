@@ -1,0 +1,36 @@
+48 Green’s Functions in a Fermi System at T = 0
+For greater compactness in the formulae, we use the notation
+U(X1— X2) = U(r — 12) 6(t1 — t2). (13.4)
+Thent
+IGD = — Hi J TYPE EY,) Ugg dXy dX,
+where d'X = dt dx.
+In order to average by Wick’s theorem, we write out the operators separately
+and show all the relevant contractions:
+aN ON aN
+PEPE EL Ws) = BLEW Ot Vet PVs PEED, +
+NT ———™
++ Ps Py LEP Pat PPS Us PEW,
+The terms containing contractions Daag have been omitted in accordance
+with the previous discussion. The operators contracted in pairs (joined by the
+loops) are to be interchanged so as to be adjacent. For instance, the first term
+written above denotes the product
+(THs) THEY) THY),
+and the last one is
+— THES) THEY) Eh).
+The contractions of products of y operators with different arguments are
+replaced according to
+VBr = (THY) = iG, VEY, = —iG%, etc.
+Those of y operators with the same argument represent the spatial number
+density of particles in an ideal gas (denoted by n), regarded as a function of
+the chemical potential :*
+(ED) = nu) = (2mp)P?/3n?. (13.5)
+Thus we have
+IGP = } f dX, AX Uyl—GYGQEY—-GLGQGY
++ in GOGO + in GOGO].
++ Here and below, to simplify some particularly cumbersome expressions, we omit the
+suffix in , and denote by numerals 1, 2,... the set of values of the argument X and the spin
+index:
+% = VX), B, = P(X,),
+Giz = Gap(Xr, XD, Uae = UG-X2), ---
++ Such contractions always arise from y operators that appear in the same interaction oper-
+ator 7. Hence ¥* in such terms is always to the left of ¥.

@@ -1,0 +1,33 @@
+§ 20 Limiting Momentum and Density 17
+We begin by transforming the last term. In the integrand, only the last two
+factors depend on Q; the integral of these over d*Q is given (on the Fermi
+surface, S = S) by (19.17), and this term therefore becomes
+, peat d*P dos _lF apr
+fy [eonre. 8) fe (1- oo ).
+Next, we note that in the integration over dP the limiting values of G(P) G(P+
++K) are to be taken in the form (17.10); hence {G?(P)},, = $(P), and
+nid
+{GAP} = {(P)}o— 5(Po) 5(p — pr). (20.4)
+This gives
+where, in accordance with Fi) we have used the quasi-particle interaction
+function and expressed f,. ,» in terms of F(#) by (2.6), (2.7); the bar over F
+denotes integration over do/4. The remaining integral over d‘P is given by
+(19.16), and the integration over dog gives a further factor of 47. Thus the third
+term in (20.3) is equal to
+_ pRZ? Up apr _ _ 1
+se ( aE ) 1-5+Fh. (20.5)
+The second term in (20.3) is transformed similarly: the quantities {G*(P)}, and
+{G*(Q)},, are expressed in terms of {G?(P)},, and {G?(Q)},, by (20.4), and the
+identities (19.9) and (19.16) are then used. This term is then found to be equal to
+aG a‘P dP | pz? (1
+-u {6 or - 2if (Po Gage + Ee f(z-1)-F}. (20.6)
+The first integral gives zero on integration with respect to po, since G + 0
+when po + to.
+Lastly, the first term in (20.3), with the substitution of (20.4), becomes
+. dP phzt
+21 [ (De Gee + A (20.7)
+Adding the contributions (20.5)— (20.7), we get
+1 dN phd, d
+7 a Pes +e {!- PF op a+ph. (20.8)
+On the other hand, by putting
+On’ = (én'/Opp) Opp = O(p'—Pr) Spr

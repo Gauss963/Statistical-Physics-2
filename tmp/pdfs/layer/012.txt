@@ -1,0 +1,42 @@
+2 The Normal Fermi Liquid
+with what may be called a Fermi spectrum. The theory of such a Fermi liquid
+is due to L. D. Landau (1956-1958); he derived the results given in §§1-4.7
+The energy spectrum of a Fermi quantum liquid has a structure which is to
+some extent similar to that of an ideal Fermi gas (of particles with spin +).
+The ground state of the latter corresponds to the occupation by particles of all
+the states within the Fermi sphere, a sphere in momentum space whose radius
+Pris related to the gas density N/V (number of particles per unit volume) by
+N/V = 2-4np}/3(2nh)®
+= pH30h; (1.1)
+see Part 1, §57. The excited states of the gas occur when the particles pass from
+states of the occupied sphere to some states with p > pp.
+In a liquid, of course, there are no quantum states for individual particles,
+but to construct the spectrum of a Fermi liquid we start from the assumption
+that the classification of energy levels remains unchanged when the interaction
+between the atoms is gradually “switched on”, i.e. as we go from the gas to the
+liquid. In this classification the role of the gas particles is taken by the elemen-
+tary excitations (quasi-particles), whose number is equal to the number of
+atoms and which obey Fermi statistics.
+It is evident that such a spectrum can occur only for a liquid of particles
+with half-integral spin: the state of a system of bosons (particles with integral
+spin) cannot be described in terms of quasi-particles obeying Fermi statistics.
+At the same time it must be emphasized that a spectrum of this type cannot be
+a universal property of all such liquids. The type of spectrum depends also on
+the specific nature of the interaction between atoms. This is clear from the
+following simple consideration: if the interaction is such that it causes the
+atoms to tend to associate in pairs, then in the limit we obtain a molecular
+liquid consisting of particles (molecules) with integral spin, for which the
+spectrum under consideration is certainly impossible.
+Each of the quasi-particles has a definite momentum p (we shall return later
+to the question of the validity of this assertion). Let n(p) be the momentum
+distribution function of the quasi-particles, normalized by the condition
+fadc=NiV, de = apl(2xhy;
+this condition will later be made more precise. The classification principle
+mentioned above consists in supposing that, if this function is specified, the
+energy E of the liquid is uniquely determined and that the ground state cor-
+responds to a distribution function in which all states are occupied within the
+Fermi sphere, whose radius p, is related to the density of the liquid by the
+same formula (1.1) as for an ideal gas.
++ To anticipate, we may mention here for the avoidance of misunderstanding that we are
+referring to a non-superfluid (normal) Fermi liquid, such as is the liquid isotope He, with
+the reservation made in the third footnote to §54.

@@ -1,0 +1,36 @@
+§7 Green’s Functions in a Macroscopic System 29
+Here, however, it will be appropriate to modify this definition somewhat.
+The reason is that in quantum statistics it is more convenient to consider the
+states of the system not for a specified number N of particles in it but for a
+specified chemical potential u. The ground state of the system, in which it is
+found at 7 = 0, can then be defined as the state having the lowest eigenvalue
+of the operator
+AY = A-uN, (7.1)
+and not of A as when N is specified: the probability that the system is (for a
+specified value of y) in a state with energy E, and number of particles N, is
+w oc exp(—22T#Nn) _ exp (Fa) ,
+o(-a) = 99(-):
+see Part 1, (35.1). Here E, are the eigenvalues of the operator A’. We see that
+at T = 0 only the state with the lowest E; remains.*
+Thus we define the Heisenberg p operators by the formulae
+W(t, v) = eft (n) e~ 1A,
+Wr (1,0) = aPips (eth,
+(7.2)
+The Heisenberg y operators will be denoted by the capital letter Y, and the
+Schrédinger yp operators by 7.
+The Schrédinger y operators obey the familiar commutation rules. The
+commutators of the Heisenberg operators taken at different times t and f
+cannot be calculated in a general form, however. When t = ?’, the commuta-
+tion rules are the same as for the Schrédinger operators. Thus, from the rule
+PaK GE (8) + GF’) Pale) = 529 (r—-F')
+we have the corresponding rule
+Pat, 1) V(t e+ PFC PD)
+= PGC) it) + GEC) Pale] et
+= 5,,5(r—r'). (7.3)
+Similarly,
+L(t, r) Plt, r+ V(t, v’) (1, r) = 0, | (74)
+Vr(t, PF (, r+ Vp(t, r) P(t, y= 0.
+cal time respectively). To change from these to ordinary units, all momenta p and energies E
+in the formulae are to be replaced by p/f and E/f. Such units will, in particular, be used in the
+present chapter. a a
+t The term ‘Hamiltonian’ will be used for both H and A’.

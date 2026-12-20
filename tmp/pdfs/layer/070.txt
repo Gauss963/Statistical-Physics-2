@@ -1,0 +1,37 @@
+60 Green’s Functions in a Fermi System at T = 0
+It now remains to express K in terms of I’. Substituting (15.7) in (15.13), we
+finally obtain Dyson’s equation in the form
+buglG-1(P)—G-4PY] = 8,45(P)
+= U(O) mu) Bap +89 i} U(P—P) GP) at
++ ST, ye(Ps, Pa; Py+Pa—P, P) G(Ps) G(Pa) G(P3+Pa—P) X
+x upp) rere . (15.14)
+Here n() is the exact density of the system as a function of its chemical poten-
+tial; this factor comes from the integration of G by formula (7.24), together
+with the fact that the G function arose from a contraction in which Y* is to
+the left of ¥. The first term on the right of (15.14) is ¥, (14.11).
+§ 16. The relation of the vertex function to the quasi-particle
+scattering amplitude
+The mathematical formalism developed in the preceding sections makes
+possible a rigorous justification and fuller understanding of the significance of
+the fundamental relations in the Landau theory of the Fermi liquid, which have
+been introduced in Chapter I in a partly intuitive form. This topic will be the
+subject of §§16-20.*
+There is a close relation between the vertex function and the mutual scattering
+amplitude of quasi-particles. For a better elucidation of this relation, let us
+consider it first in terms of the purely quantum-mechanical problem of the
+scattering of two particles in a vacuum.
+In quantum mechanics, diagrams with four external lines (two ingoing and
+two outgoing) correspond to a collision of two particles; in the analytical form
+of the diagram, its external lines correspond to the wave function (plane wave)
+amplitudes of free particles (cf. ROT, §103). Let us see how such diagrams of
+different orders in fact give successive terms in the ordinary (non-relativistic)
+Born expansion of the scattering amplitude.
+First of all, in a vacuum many of the diagrams are zero. This is most simply
+understood in the coordinate representation, since in a vacuum all contractions
+of the form (¥*¥) are zero in which the annihilation operator is to the right
+and acts first on the vacuum state; only contractions of the form weer »)
+remain. Hence all diagrams with closed loops of continuous lines are zero,
+since they always contain a contraction of the form (¥/*). For the same
+reason, all corrections to the Green’s function, i.e. to the internal continuous
++t The content of §§16-18 is due to L. D. Landau (1958), and that of §§19 and 20 to L. D.
+Landau and L. P. Pitaevskil (1959).

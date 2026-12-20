@@ -1,0 +1,42 @@
+86 Superfluidity
+quasi-particles may be regarded as not interacting with one another, i.e. as
+forming an ideal Bose gas. Hence the statistical-equilibrium distribution of
+elementary excitations in a Bose liquid is given by the Bose distribution formula
+(with zero chemical potential; cf. the last footnote to §1)
+n(p) = [eT —1]-1, (22.2)
+With this distribution, and knowing the function e(p) for small p, we can
+calculate the thermodynamic quantities for the liquid at temperatures so close
+to absolute zero that practically all the elementary excitations present in the
+liquid have low energies, i.e. are phonons. The corresponding formulae can be
+written down immediately by using the expressions for the thermodynamic
+quantities in a solid at low temperatures (see Part 1, §64). The only difference
+is that, instead of the three possible directions of polarization of sound waves
+in a solid (one longitudinal and two transverse), in a liquid there is only one
+(longitudinal), and so all the expressions for the thermodynamic quantities are
+to be divided by 3. For example, the free energy of the liquid is
+F = Fy—V.2°T 4/90(fiu)3, (22.3)
+where Fo is the free energy at absolute zero. The energy of the liquid is
+E = E,+V.0T*/30(hiu), (22.4)
+and the specific heat
+C = V.2PT3/15(hu), (22.5)
+proportional to the cube of the temperature.
+The phonon dispersion relation (22.1) is valid only if the wavelength fi/p of
+the quasi-particle is large compared with the interatomic distances. As the
+momentum increases, the curve of e(p) of course deviates from the linear form;
+its subsequent form depends on the particular law of interaction of the liquid
+molecules, and therefore cannot be determined in a general form.
+In liquid helium, the dispersion relation of the elementary excitations has the
+form shown in Fig. 2: after an initial linear increase, the function e(p) reaches
+a maximum, then decreases and passes through a minimum at a certain mo-
+mentum value po.' In thermal equilibrium, the majority of the elementary
+excitations in the liquid have energies near the minima of é(p), i.e. in the region
+of small ¢ (near ¢ = 0) and in the region of e(po). These regions are therefore
+particularly important. Near p = po, the function e(p) may be expanded in
+powers of p—po. There is no linear term, and we have as far as the second-
+order terms
+€ = A+(p—po)?/2m*, (22.6)
+t This form of the spectrum was first suggested by L. D. Landau (1947) from an analysis of
+experimental results regarding the thermodynamic quantities for liquid helium; it was later
+confirmed by neutron scattering experiments.
+A qualitative theory of such spectra was given by R.P. Feynman (1954); see the footnote:
+following (87.5).

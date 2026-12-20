@@ -1,0 +1,38 @@
+§13 The Diagram Technique for Fermi Systems 49
+These four terms are equal in pairs, differing only in the naming of the variables
+of integration X3 and X,. Thus the factor } disappears and the first-order
+correction to the Green’s functions has two terms:
+IGY = J UylinGQGQ—GYGLEL] AX aAX,, (13.6)
+The structure of these terms is conveniently represented graphically by
+means of the Feynman diagrams
+QO
+wk 4 ete (13.7)
+1 42 1 3. 42
+Here the continuous line 4 — 2 denotes the contraction Pa (i.e the function
+iGQ); the numerals refer to the variables X, and X2 on which the contracted
+operators depend, and the direction of the arrow corresponds to the direction
+from ¥"* to ¥ in the contraction. The contraction ¥* ¥ of two operators depend-
+ing on the same variables (i.e. the density n) is represented by a loop — a
+closed continuous line. The broken line 3--4 denotes the factor U3,. Integra-
+tion is implied over all variables shown at interior points in the diagram
+(points of intersection of lines). The variables (X1 and X2) shown at the exter-
+nal lines of the diagram remain free.
+The first-order terms arising from (13.3) would have diagrams in two sepa-
+rate parts: a straight segment GQ), anda diagram with closed loops of con-
+tinuous lines, e.g.
+With an understanding of the method of operator contraction and the structure
+of the corresponding diagrams, we can see the origin of the general rule accord-
+ing to which, in all orders of perturbation theory, the role of the factor ($)-+
+in (12.14) is to take into account only “connected” diagrams with two external
+lines, which contain no detached loops without external lines that are uncon-
+nected to the rest of the diagram by either continuous or broken lines. Cf.
+ROT, §100, for a similar situation in quantum electrodynamics.
+The cancelling of the factor 4 in (13.6) is an instance of a general rule: it is
+not necessary to include (in the nth-order terms) the factor 1/n! from the ex-
+pansion (13.1) or the factor 2~” from the coefficients } in (13.2). The reason is
+that diagrams of ordern contain n broken lines i---k. The factor 1/n! cancels
+from the combination of terms differing by interchanges of pairs of numbers
+i, k among all n broken lines. The factor 2-” cancels from the interchanges of
+the numbers i, k between the ends of each line.
+The rules of the diagram technique will be finally formulated for the calcu-
+lation of the Green’s function not in the coordinate representation but directly

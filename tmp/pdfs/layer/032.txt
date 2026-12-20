@@ -1,0 +1,38 @@
+22 The Normal Fermi Liquid
+The range of the actual interaction is in general the same in order of magni-
+tude as the scattering length a. For the fictitious field U(r) which serves an auxi-
+liary purpose, the condition for the Born approximation to be valid is a « ro.
+The actual small expansion parameter in this theory is, of course, ap,/fh.
+We shall need the relation between Uo and a not only in the first approxi-
+mation (6.2), but also in the second Born approximation. To find this, we re-
+call that, if the transition probability of the system under the action of a con-
+stant perturbation V is given in the first approximation by the matrix element
+Voo, then in the second approximation Voo is replaced by
+VonV no
+Voot+ >"
+where the summation is over the states (with n # 0) of the unperturbed system
+(see QM, §43). In the present case we have a system of two colliding particles,
+and the perturbation is their interaction U(r). The perturbation matrix ele-
+ments for transitions in which the particle momenta pi and p2 become p;
+and p, (with pit+p2 = pi+Pz) are
+1
+(P1%1, Po%2|U| pic, Pte) = ¥ ) U(r) e~iPrlh Bx, (6.3)
+where p = p;—p2 = —(p;—p1); since the interaction is independent of the
+spins, the particle spin components a, and a, are unaltered by the collision.
+The matrix element for zero momenta Uo/V plays the role of Voo. Thus, in
+changing from the first to the second approximation, we must replace Uo by
+1S [pit ps— pep) se .
+wre me “] | f Vertes ax 2;
+the summation is for given p: and pe, over py ~ Pi, Pz. Since in our case the
+particle momenta are assumed small, in all the important terms in the sum we
+can replace the matrix elements by their values at p = 0. We then get the
+following expression for the scattering length:*
+uy 2m
+. 6.4
+= ante [°F Lope e4
+Hence, with the same accuracy,
+4nh?a Anhia 2m
+Uy = [i- nv LE cade (6.5)
+t In all the intermediate formulae we write the sums over discrete values of the particle
+momenta with the particles in a finite volume V; in the final calculation the summation is.
+replaced, as usual, by integration over Va°p/(2zh)°.

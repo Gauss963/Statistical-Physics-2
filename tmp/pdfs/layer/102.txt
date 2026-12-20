@@ -1,0 +1,41 @@
+92 Superfluidity
+and obtain, on integration by parts,
+4 Axp dp dp 4
+(@non = 3 [v “Cxmy = ay | me
+6
+The remaining integral here is iust the energy of the phonon gas per unit
+volume; taking this from (22.4), we have finally
+(Qn)pn = 4E n/3u2V
+= WAT 4/4568, (23.7)
+To calculate the roton contribution to 9, we note that, since rotons can be
+described by a Boltzmann distribution, for them dn/de = —n/T, and from
+(23.6)
+1 Pe N,
+= 2, =
+(ne = ar}? nde aT V
+Since p? = p2 with sufficient accuracy, we find, taking N, from (22.9),
+PEN, _ 2m"!
+(oo = Sr = Jaaper ings oO" 23.8)
+At very low temperatures, the phonon contribution to 9, is large compared
+with the roton contribution. They become comparable at about 0.6°K, and
+at higher temperatures the roton contribution predominates.
+As the temperature increases, an increasing fraction of the mass of the liquid
+becomes normal. At the point where 0, = oe, the property of superfluidity
+disappears entirely. This is called the A-point of the liquid, and is a phase
+transition point of the second kind.t The quantitative formulae (23.7) and
+(23.8) are, of course, inapplicable near the 2-point, where the quasi-particle
+concentration becomes large, so that even the concept of quasi-particles is
+largely meaningless.
+We may also consider the behaviour of the atoms of substances dissolved
+in liquid helium; the concentration of the impurity is assumed to be so small
+that its atoms may be regarded as not interacting with one another (L. D.
+Landau and I. Ya. Pomeranchuk 1948).
+The presence of an extraneous atom in the liquid gives rise to a new branch
+of the energy spectrum corresponding to the motion of this atom through
+the liquid; of course, owing to the strong interaction of the impurity atom with
+the atoms of the liquid, this motion is really a collective effect in which the
+liquid atoms also take part. A resultant conserved momentum p may be as-
+cribed to this motion. Thus quasi-particles of a new type appear in the liquid,
+t Liquid helium is called helium I] at temperatures below this point. The A-points form
+a curve in the phase diagram in the PT-plane. This curve intersects the liquid-vapour equilib-
+rium curve at 2.19°K.

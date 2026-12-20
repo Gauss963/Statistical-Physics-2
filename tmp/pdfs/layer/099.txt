@@ -1,0 +1,41 @@
+§ 23 Superfluidity 89
+excitation, and its momentum Po is equal to p. Let us now return to the coor-
+dinate system in which the capillary is at rest. According to the familiar for-
+mulae of mechanics for the transformation of energy and momentum, we
+obtain for the energy E and momentum P of the liquid in this system
+E=E,+Py.v+¢Mv, P=[P)+My, (23.1)
+where M is the mass of the liquid. Substituting ¢ and p for Eo and Po, we have
+E=e+p.v+yMv (23.2)
+The term 4Mv? is the original kinetic energy of the flowing liquid; the ex-
+pression e+p.v is the change in energy due to the appearance of the excitation.
+This change must be negative, since the energy of the moving liquid must
+decrease: e+p.v < 0.
+For a given value of p, the quantity on the left-hand side of this inequality
+is a minimum when p and v are antiparallel; thus we must always have e—pv <
+< 0, or
+v > elp. (23.3)
+This inequality must be satisfied for at least some values of the momentum p
+of the elementary excitation. Hence the final condition for the ogcurrence of
+excitations to be possible in the liquid as it moves along the capillary is obtained
+by finding the minimum of e/p. Geometrically, the ratio e/p is the slope of the
+line drawn from the origin (in the pe-plane) to some point on the curve of e(p).
+Its minimum value is clearly given by the point at which the line from the
+origin is a tangent to the curve. If this minimum is not zero, then, for velocities
+of flow below a certain value, excitations cannot appear in the liquid. This means
+that the flow will not become slower, i.e. that the liquid exhibits the phenom-
+enon of superfluidity.
+The condition just derived for the presence of superfiuidity is essentially
+equivalent to the requirement that the curve of e(p) should not touch the axis
+of abscissae at the origin (ignoring the unlikely possibility that it touches this
+axis at some other point). Thus any spectrum in which sufficiently small ex-
+citations are phonons will lead to superfluidity.
+Let us now consider the same liquid at a temperature other than absolute
+zero (but close to it). In this case the liquid contains excitations, and is not in
+the ground state. The arguments given above remain valid, since they made no
+direct use of the fact that the liquid was originally in the ground state. The
+motion of the liquid relative to the walls of the tube when the above condition
+is satisfied still cannot cause any new elementary excitations to appear in it.
+It is, however, necessary to elucidate the effect of excitations already present
+in the liquid.
+To do this, let us imagine that the “gas of quasi-particles” moves as a whole
+with respect to the liquid, with a translational velocity vy. The distribution

@@ -1,0 +1,41 @@
+§7 Green’s Functions in a Macroscopic System 31
+state of the system, instead of the more cumbersome notation (0! ...|0) for
+the diagonal matrix element. The symbol T denotes the chronological product:
+the operators following it are to be arranged from right to left in order of
+increasing times 1), te. For fermions, the interchange of a pair of y operators
+(as compared with their arrangement in the original writing of the product)
+must change the sign of the product. Explicitly,
+_ § i) YX) for ty > te,
+Capl Xs, xy={ iL (Xe) PAX) for th < te }
+There are some obvious properties of the Green’s function. If the system
+is not ferromagnetic and not in an external field, the spin dependence of the
+Green’s function reduces to a unit matrix:
+Gup(X1, X2) = SxpG(X, X2); (7.11)
+any other dependence would distinguish a particular direction in space, the
+z-axis of spin quantization.’ Since time is homogeneous, t; and t2 appear in
+the Green’s function only as the difference t = ti—tz. If also the system is
+microscopically homogeneous in space, the coordinates of the two points
+appear only as the difference r = r1—r. In other words, for this case we have
+Gap(X1, X2) = bxpG(X), X = Xi—X>. (7.12)
+It must be emphasized that microscopic homogeneity means that the body is
+assumed homogeneous not only as regards its mean (macroscopic) density but
+also as regards the probability density of various (microscopic) positions of its
+particles in space. Liquids and gases have this property (but solid crystals do
+not). Their isotropy has the result that G(t, r) = G(t, —r). In this connection,
+let us note once again that the function G(t, r), by its definition, is certainly not
+an even function of t. The order of t; and fz in the difference t = t)—t is for
+that reason significant.
+The coordinate density matrix of a particle in the system is defined as the
+mean value
+(7.10)
+Qup(T1s Fa) = aC nC 12) ,(t, ¥1)). (7.13)
+From a knowledge of this matrix we can find the mean value of any quantity
+pertaining to an individual particle. Let Py be some “one-particle” operator,
+i.e, an operator of the form
+Ps = TAY. (7.14)
+where fQ is an operator acting on the coordinates and spin of only one (the
+ath) particle, and the summation is over all particles in the system. In the
+t This statement needs elucidation. The spin components P, form a contravariant spinor of
+rank one (and in this sense it would be more correct to raise the index: ¥*), The components
+by form a covariant spinor. Thus Gg is a mixed spinor of rank two, and dgg is a unit spinor of
+this kind.

@@ -1,0 +1,41 @@
+§ 25 A Degenerate Almost Ideal Bose Gas 101
+where
+A
+i= A Nimt +5. yr {ec)-55-m + my \. (25.13)
+2 po
+The form of the Hamiltonian (25.12) and the Bose commutation relations
+for the operators 5,, 5+ enable us to conclude that 5+ and 5, are creation and
+annihilation operators for quasi-particles with energy e(p) which obey Bose sta-
+tistics. The eigenvalues of the diagonal operator by 5, represent the numbers n,
+of quasi-particles with momentum p, and formula (25.10) gives the dependence
+of their energy on the momentum. (The quasi-particle occupation numbers are
+again denoted by n, to avoid confusion with the actual gas particle occupa-
+tion numbers N,.) This completely determines the energy spectrum of weakly
+excited states of the gas in question.
+The quantity Eo is the energy of the ground state of the gas. Replacing the
+summation over the discrete values of p (in the volume V) by integration over
+V d°p|(2xh) and completing the calculations, we get the expression
+2nhtaN? 128 , aN
+Ey = 7aeN” [1 + | (25.14)
+(T. D. Lee and C. N. Yang 1957). The chemical potential of the gas (at T = 0)
+is correspondingly
+y= OFo _ anh aN f 32 ou
+oN mv | * 3 \ av (25.15)
+These formulae give the first two terms in an expansion in powers of (@3N/V)"?.
+Even the next term, however, could not be obtained by the above method.
+It must contain the volume as V~?, and a quantity of that order depends on
+triple collisions as well as on pair collisions.
+For large momenta (p > mu) the quasi-particle energy (25.10) tends to
+p?/2m, i.e. to the kinetic energy of an individual gas particle.
+For small momenta (p <« mm) we have € ~ up. It is easy to see that the coeffi-
+cient wu is the same as the velocity of sound in the gas, so that this expression
+corresponds to phonons in accordance with the general theorems in §22.
+At T = 0, the free energy is equal to Eo; taking the leading term in the expan-
+sion of the latter, we find the pressure
+P =—0E/OV = 2nh*aN*/mvV*.
+The velocity of sound is u= ~/(@P/0e), where @ = mN/V is the gas density;
+it is the same as (25.11).
+In the model of a Bose gas here considered, the scattering length a must
+necessarily be positive (for a repulsive interaction between the particles). This
+is seen formally from the fact that imaginary terms would occur in the above
+formulae for the energy if a < 0. The thermodynamic significance of the

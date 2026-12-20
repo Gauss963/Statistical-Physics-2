@@ -1,0 +1,39 @@
+66 Green's Functions in a Fermi System at T = 0
+completing the contour in one half-plane and calculating the integral from the
+residue at the pole in that half-plane, we find
+Ae 2niZ2-dq
+_ J @-er(\qtk! —g)+i0 °
+where we have used the fact that 6, < 0 and 62 > 0 in the range (17.9). Since,
+by (17.9), q = pp >> k, we can put |q+k!—q ~ k cos 6, and then, with the
+limits given by (17.9),
+A = 2niZ*k cos 0/(w—kvr cos 6).
+It is easy to prove by the same method that a similar expression for A (but
+with the opposite sign of i0) is obtained when cos 6 < 0 (when the integration
+is to be taken over the range q > pg, |q+k! < pp). Thus we have in the kernel
+of (17.5)
+2niZ"1.U5(qo) 3(q— Pr)
+G(Q) GO+K) = “Sk i0.sgn @
++4(Q), (17.10)
+where I.k is written in place of k cos (I = q/q), and the function ¢ has (when
+K is small) no delta-function part, and we can therefore put in it K = 0.
+Substituting (17.10) in (17.5), we get the basic integral equation in the form
+D9, 2p(Ks Pi, Po) = Dy, 0(P1s Pa)
+=i J Dy, 2(Pr, Q) $(Q)D'va,c0(K3 Q, Pe) d4Q/(27)*
+2 .
+ee [Pent Or) Ewa, ca K; Qe, Pa) = ie K (17.11)
+In the last term we have written d4Q = g? dq do, dqo (where do, is the element
+of solid angle in the direction of 1) and have removed the delta functions by
+integration over dq dqo. In this term the argument Q in the functions I’ and Lis
+taken on the Fermi surface: Op = (0, prl).
+The factor 1.k/(@—v,l.k) in the kernel of (17.11) has a specific property:
+its limit ask + 0 and + 0 depends on the limit of the ratio w/k. The solution
+of the equation must therefore have the same property: the limit of the function
+I'(K; P,, Ps) as K + 0 depends on the way in which w and k tend to zero.
+Let I(P1, Ps) denote the limit
+Pyy6(P1, Po) = lim yp, .9(K; Pi, Po) for k/o - 0; (17.12)
+K--0
+we shall see in §18 that the quasi-particle interaction function is related to
+this quantity. With that method of taking the limit, the kernel of the last integral
+term in (17.11) is zero, and so I™ satisfies the equation
+Ts, «p(P1, Po) = T',,,(P1, P2)— if Dye, axl Pi) $(Q) T's, eo(Q, P2) d4Q/(27)4.
+(17.13)

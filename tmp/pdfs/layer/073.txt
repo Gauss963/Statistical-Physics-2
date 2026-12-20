@@ -1,0 +1,36 @@
+$17 The Vertex Function for Small Momentum Transfers 63
+§ 17. The vertex function for small momentum transfers
+An important role in the theory of Fermi liquids is played by the vertex
+function with almost equal values of the pairs of variables Pi, Ps and Po, P,
+(we shall see, in particular, that it is closely related to the quasi-particle inter-
+action function). Using the relation Pi+P2 = Ps+P,, we put Ps = Pi+K,
+P, = P2—K, and write in simplified notation
+Lys, «p(P1+ K, Po—K; P1, Po) =T'y0, ap(K; Ps, Po); (17.1)
+this function will be considered for small K. In terms of quasi-particle scattering
+processes, this means that we consider collisions with a small transfer of 4-mo-
+mentum, which are close to “forward scattering”.
+When K = 0, as we shall see, the function I’ has a singularity; we shall be
+interested in the part of the function that contains this singularity. The origin
+of the singularity is easily understood from the skeleton diagram
+fo atk BR
+(17.2)
+P+k ad
+which includes the set of diagrams of the two-particle Green’s function that
+can be cut between the pairs of external lines P,, Ps and Ps, P, into two parts
+joined by two continuous lines.t The two thick joining lines correspond to the
+exact one-particle Green’s functions G(Q) and G(Q+X), with integration over
+the 4-momentum Q in the diagram. As K ~ 0, the arguments of these two func-
+tions become closer, and therefore so do their poles. These may “pinch”
+between them the contour of integration (see below), which is the source of
+the singularity in the function I.
+To calculate the exact function I, we must sum the whole perturbation-
+theory series. Since our aim is to separate the part that has a singularity when
+K = 0, we must first distinguish the contribution from all diagrams that cannot
+be cut through pairs of continuous lines having almost equal (differing by K)
+values of the 4-momentum. This part of the function J’, which has no singu-
+larity at K = 0, is denoted by J’; in it we can put K = 0, since it is a function
+only of the variables P; and Pe: Dy, ap(P1, Pz). The “dangerous” diagrams can
+be classified by the numbers of pairs of lines with almost equal arguments
+t+ For example, in second-order perturbation theory (with respect to the pair interaction),
+(17.2) contains the diagrams (15.11a, b, c), and (15.Jle) with interchanged external lines
+3and4.

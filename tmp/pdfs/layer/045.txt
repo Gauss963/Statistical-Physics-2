@@ -1,0 +1,35 @@
+§8 Energy Spectrum from the Green's Function 35
+The spatial integration in (7.22), with G(t, r) from (8.5), gives the delta func-
+tion 6(p—P,,,) in each term of the sum. In the integration over t (> 0), to ensure
+convergence, we must add to w an infinitesimal positive imaginary part, i.e.
+replace w by w+i0.' Then
+f 1 . &p—Pn
+[Pots eor-om ara a = 5am? F (coWrsoiml* APP,
+0
+The integral over t from — - to Ois calculated similarly. For t < 0 we have
+instead of (8.5)
+Gt, ) = FY. | (| G.(0)! 0) |? etlomot—Pn, (8.6)
+where ,,9 = E,,(N—1)—Eo(N)+ u. Now, calculating the integral from — oo
+to 0 and adding it to the other, we obtain
+“1 Anb(P—Pn)
+GC, p) = 4 One y { @+ f+E(N)—En(N+1)+i0 *
+Bnd(p+Pm)
++ OF Wt En(N—l)—Eo(N)—10 \, 0)
+with the notation
+Am = |(0|Ge(0)! mm), Bm = |r| Pa(0)| 0) |?. (8.8)
+This is the required expansion.*
+We shall use the notation
+& = E,(N+1I)—E(N), > = Eo(N)—En(N—1) (8.9)
+for the excitation energies given by the differences between the excited level of
+the system with a particular number of particles and the ground state of the
+system with one particle more or fewer. The superscripts (+) and (—) indicate
+the inequalities
+Gay, >< me (8.10)
+For, since Eo(N+1)—Eo(N) + @E0/ON = pu, the chemical potential at T = 0,
+we can write, for instance,
+eG) = E,(N+1)—EoN+1)+Eo(N+1)—Eo(N)
+% [En(N+1)—Eo(N+ 1)]+ 2
+t This procedure is analogous to the method of calculating Green’s functions in quantum
+electrodynamics (cf. ROT, §76).
+? The corresponding expansion in quantum field theory is the Kallén-Lehmann expansion
+cf. ROT, §§101 and 108).

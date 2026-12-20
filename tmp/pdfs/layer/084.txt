@@ -1,0 +1,31 @@
+74 Green’s Functions in a Fermi System at T = 0
+where P = (po, p). Taking the limit with the condition k/w + 0, we get the
+first identity:
+bap SO. = — (G41). [api [PH AP OO Boe] 02
+with the notation
+{PP = lim G(P)G(P+K), k/w +0. (19.10)
+Similarly, taking the limit with the condition w/k + 0, we get a second
+“a
+du Sp = (OME bet [ThaokP, OA (HO Game] 91D
+with the corresponding notation {G?(P)},.
+Next, let us consider the change in the Green’s function when a constant
+field
+80 = 8U(r) = Ue (19.12)
+is applied to the system. When k + 0, this field varies slowly in space, and so
+its influence on the system can be treated macroscopically. According to the
+thermodynamic condition of equilibrium in an external field, we must have
++ 6U = constant (see Part 1, §25); when k + 0, this means that the chemical
+potential ~ changes by the small amount — Uo. The corresponding change in
+the Green’s function is
+5G ep Xy, Xp) = — Updep OG(X, —Xz)/Op,
+and its Fourier component, defined as in (19.7), is
+5Gap(P2, Pi) = —(2x) 5(P, — PU 05 2p2G(P3)/2H-
+The same change in the Green’s function can also be calculated from equa-
+tion (19.4), this time with
+8U(Pa, P,) = (22) U8(P,—P,-K)  (K = 0,8).
+The passage to the limit k ~ 0 in this case (constant field, @ = 0) corresponds
+to the case w/k - 0. This gives the identity
+bg Se OPI [art [Tak Ps ONCDW Gye] 094)
+Lastly, one more identity results from the Galilean invariance of the system.
+To derive it, let us consider the liquid in a system of coordinates moving with
+a small velocity Sw(t) = woe~‘*" that varies slowly with time. The change to

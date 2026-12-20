@@ -1,0 +1,36 @@
+§2 Interaction of Quasi-particles 9
+two spin operators can appear in it only as a scalar product. The functions
+F and G as defined by (2.4) are dimensionless. The factor separated for this
+purpose on the left of (2.4) is the number of quasi-particle states on the Fermi
+surface per unit energy interval:
+Wen) = [2deldeenn = “Goat (e)
+Pr
+or
+op = Pyle op = prm*/a7h8. (2.5)
+Since the trace of a Pauli matrix is zero, the second term in (2.4) vanishes
+when the trace tr’ is taken, and tr’ fis independent of ¢ also. This in fact also
+happens when the spin-orbit and spin-spin interactions are taken into account.
+The reason is that the scalar function tr’ f could contain the spin operator only
+as the product 8-p xp’ of the two axial vectors § and p xp’; expressions quad-
+ratic in the components of § need not be considered, since for spin + they reduce
+to terms linear in 8 or independent of 8. But this product is not invariant under
+time reversal, and therefore cannot appear in the invariant quantity tr’ fh
+The following notation will be convenient:
+Ser oAP; P') = dapf(p, Pp’), f= ztrtr’f. (2.6)
+From the expression (2.4), we have
+(ppm /aPh°) f(8) = 2F(8). (2.7)
+The quasi-particle interaction function satisfies a certain integral relation
+which follows from Galileo’s principle of relativity. A direct consequence of
+this principle is that the momentum of the liquid per unit volume is equal to
+its mass flux density. The velocity of a quasi-particle is 0e/Op, so that the quasi-
+particle flux is
+tr [ A(6E/Ap) ae.
+Since the number of quasi-particles in the liquid is the same as the number of
+actual particles, it is clear that the total mass transfer by quasi-particles is
+found by multiplying their number flux by the actual particle mass m. Thus we
+obtain the equation
+tr f pa de = tr f m(O2/Op) A dc. (2.8)
+Putting n,5 = 15,9, €43 = &5,, we vary both sides of (2.8), use (2.1), and
+take f from (2.6):
+fr 6n dt = m | Bp ondeem [74P. 6n' dr dv’,
+=m [ Sp onde m [ s0, won ded,

@@ -1,0 +1,40 @@
+102 Superfluidity
+condition a > 0 is that it is necessary to satisfy the inequality (@P/@V), < 0 in
+this model of a Bose gas.
+The statistical distribution of elementary excitations (the mean values fi, of
+their occupation numbers) at a non-zero temperature is given simply by the
+Bose distribution formula (22.2). The momentum distribution N, of the actual
+gas particles can be calculated by averaging the operator 4*4,. Using (25.8)
+and the fact that the products b_,b, and b+b*, have zero diagonal matrix
+elements, we get
+N, = (A, +138, + DAZ). (25.16)
+This expression is, of course, valid only if p + 0. The number of particles with
+zero momentum is
+4
+=N- = N-—— 3, .
+No=N- ¥ N= N-Gips [m2 D. (25.17)
+In particular, at absolute zero all the m, = 0, and with (25.9) we obtain from
+(25.16) the distribution function in the form’
+mut
+No = ecpyfetp) + pF/dm + mid * (25.18)
+when T = 0, the mean values of N, are the same as the exact values, and the
+bar over the letter is therefore omitted. The non-idealness of the Bose gas
+naturally causes the presence of particles with non-zero momentum even at abso-
+lute zero; the integration in (25.17) with N, from (25.18) is elementary, and
+gives
+8 yf Na
+No=w [1-5 leat (25.19)
+Lastly, a comment on the spectrum derived here. For small p, the derivative
+@e/dp? > 0, i.e. the curve of e(p) turns upwards from the initial tangent
+€ = up. In such a case (see §34) there is an instability of the spectrum because
+of the possibility of spontaneous disintegration of the quasi-particles (phonons).
+The corresponding level width is, however, small (proportional to p> when p is
+small) and does not affect the expressions derived in the approximations con-
+sidered above.
+§ 26. The wave function of the condensate
+As already mentioned in §23, the appearance or disappearance of super-
+fluidity in liquid helium takes place by a phase transition of the second kind.
+Such a transition always involves some qualitative change in the properties of
+1The maximum number of particles with a given momentum magnitude (~ p*Np) occurs
+for p/ ~ /(aN/V), where the change takes place from one limiting expression for e(p) to
+the other. This has already been mentioned in the second footnote to §25.

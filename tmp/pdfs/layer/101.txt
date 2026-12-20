@@ -1,0 +1,41 @@
+§ 23 Superfluidity 91
+“sticks” as it moves along the walls of the vessel; the remaining part of the mass
+will behave as a superfluid without viscosity. Here it is very important that
+there is no friction between these two parts of the mass of the liquid as they
+pass “through one another”, that is, there is no transfer of momentum from
+one part to the other. For the existence of such motion of one part of the mass
+of the liquid relative to the other has been derived by considering the statistical
+equilibrium in a uniformly moving excitation gas. But if any relative motion
+can occur in a state of thermal equilibrium, it is not accompanied by friction.
+It should be emphasized that the treatment of the liquid as a “mixture”
+of normal and superfluid “parts” is simply a form of words convenient for
+the description of the phenomena in a quantum liquid. Like any description
+of quantum effects in classical terms, it is not entirely adequate. It does not at
+all mean that the liquid can actually be separated into two parts. In reality
+we should say that in a quantum Bose liquid there can exist simultaneously
+two motions, each of which has a corresponding “effective mass” such that
+the sum of these two masses is equal to the actual total mass of the liquid.
+One of these motions is “normal”, ie. has the same properties as that of an
+ordinary viscous liquid; the other is “superfluid”. The two motions occur
+without transfer of momentum from one to the other.
+Thus, in the hydrodynamic sense the density of a Bose liquid can be written
+as a sum 0 = 0,+0, of normal and superfluid parts, each corresponding to a
+hydrodynamic velocity v, or v,. An important property of superfluid motion
+is that it is a potential flow:
+curl v, = 0. (23.5)
+This property is the macroscopic expression of the fact that the elementary
+excitations with long wavelength (i. e. with small momentum) are sound
+quanta (phonons). Hence the macroscopic hydrodynamics of superfluid mo-
+tion must not allow other than acoustic vibrations,’ as is ensured by the con-
+dition (23.5); the proof of this condition will be considered in §26.*
+When T = 0, the normal part of the density 9, = 0; the liquid can have only
+superfluid motion. For non-zero temperatures, 9, is given by (23.4):
+1 dn\ ,
+a= [ (—SE) ne 23.6)
+To calculate the phonon contribution to o,, we put in (23.6) e = up:
+__!} dn, 4p? dp
+(On)oh = =| dp” Qais’
+* The liquid is assumed infinite. When there is a free surface, surface capillary waves are
+also possible, and lead to a definite temperature dependence of the surface tension; see Prob-
+fem 1.
+t A detailed account of the hydrodynamics of a superfluid is given in FM, Chapter XVI.

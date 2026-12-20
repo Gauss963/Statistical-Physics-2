@@ -1,0 +1,45 @@
+§5 Spin Waves in a Fermi Liquid 19
+there can exist solutionswith voce*; putting v = /(0)e", substituting in (4.12) and integrating,
+over }’, we obtain
+2
+(s—cos 9) f = 4 F, cos Asin Of sin? Of(5') a.
+fy
+Hence
+sin 9cos9 ig
+——_— es.
+v = constant X.
+s—cos 8
+Substituting this expression back into the equation, we get
+*
+sin? 9 cos 4
+f{ SS = an.
+H
+which gives the dependence of the velocity of propagation on Fy. The integral on the left is
+a monotonically decreasing function of s. Its greatest value therefore occurs when s = 1. Cal-
+culating the integral for s = 1, we find that an asymmetric wave of the type considered can be
+propagated if F, > 6.t
+§ 5. Spin waves in a Fermi liquid
+As well as the spin-independent solutions »(n) considered in §4, (4.10) has so-
+lutions of the form
+5 = o.u(n), G.1)
+in which the variation of the quasi-particle distribution function depends on
+the spin component. These may be called spin waves.
+Substituting (5.1) in (4.10), again taking f in the form (2.4), and noting that
+tr’ o'(6.0') = 2a, we get (after cancelling ¢)
+(s—cos 6) u(8, ¢) = cos 0 JG@) u.(0’, 6’) do’/4z. (5.2)
+Thus, for each component of the vector u, we get an equation that differs
+from (4.12) only in that F is replaced by G. Hence the subsequent calculations
+in §4 are applicable to spin waves also.*
+Spin waves of another kind can be propagated in a Fermi liquid when a
+magnetic field is present (V. P. Silin 1958). Here we shall consider only vibra-
+tions with k = 0, in which 6A is independent of the coordinates.
+When a magnetic field H is present, even the quasi-particle energy and distri-
+bution function “unperturbed” by the vibrations are spin-dependent. These
+dependences are interrelated, and are given by (see §3)
+0 = eo(p)—fi8.H, fi = B/(1+G), (5.3)
+fo = no(p)—(dno/de) Bi9.H
+= no(p)+ 5(e— er) 618.H, G.4)
++ For liquid He®, Fy and F, can be calculated from the known values of m* and u? by means
+of (2.12) and (2.17): Fy = 10.8, Fy = 6.3 (at zero pressure).
++ In liquid He*, G, = G(#) <0; see the second footnote to §3. Such waves therefore cannot
+be propagated in it.

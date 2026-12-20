@@ -1,0 +1,36 @@
+CHAPTER III
+SUPERFLUIDITY
+§ 22. Elementary excitations in a quantum Bose liquid
+LeT us now consider quantum liquids with an energy spectrum of a completely
+different type, which may be called a Bose spectrum.*
+This spectrum has the property that the elementary excitations (which are
+absent in the ground state of the liquid) can appear and disappear singly. But
+the angular momentum of any quantum-mechanical system (in this case, the
+liquid) can change only by an integer. Hence the elementary excitations appear-
+ing singly must have integral angular momenta, and therefore obey Bose
+statistics. Any quantum liquid consisting of particles with integral spin (such
+as the liquid isotope He‘) must certainly have a spectrum of this type.
+For comparison, it may be recalled that in a Fermi liquid, described in terms
+of the spectrum of elementary excitations, which are absent in the ground
+state (see the end of §1), these excitations can only appear and disappear in
+pairs. This is the reason why elementary excitations in that type of spectrum
+can have a half-integral spin.
+In a quantum Bose liquid, elementary excitations with small momenta p
+(wavelength large compared with the distances between atoms) correspond to
+ordinary hydrodynamic sound waves, i.e. are phonons. This means that the
+energy of such quasi-particles is a linear function of their momentum:
+e=up, (22.1)
+where u is the velocity of sound in the liquid. The latter is given by the usual
+formula u? = OP/de, and there is no need to specify whether the derivative is
+taken at constant temperature T or at constant entropy S, since S -- 0 when
+T +0#
+The number of elementary excitations in a Bose liquid tends to zero as
+T + 0, and at low temperatures, when their density is sufficiently small, the
++ The theory of such quantum liquids was worked out by L. D. Landau in 1940-1941, fol-
+lowing P. L. Kapitza’s discovery of the superfluidity of liquid helium. These discoveries formed
+the basis for the whole of the modern physics of quantum liquids.
++ The concept of phonons has been defined in Part 1,§§71 and 72, for elementary excita-
+tions in solids. It must be emphasized that the momentum of an elementary excitation in a
+microscopically homogeneous system (a liquid) is the actual momentum, and not the quasi-
+momentum as in the periodic field of the crystal lattice in a solid.
+85

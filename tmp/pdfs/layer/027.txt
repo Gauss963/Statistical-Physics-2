@@ -1,0 +1,41 @@
+§4 Zero Sound 17
+the integral; the frequency w therefore also acquires an imaginary part (for
+a given real k), and the wave is damped. The physical significance of the equa-
+tion cos @ = wo/vg, corresponding to the pole, is that this is the condition for
+the quasi-particles to emit Cherenkov waves of zero sound.'
+As an example, let us consider the case where F(#) is a constant Fo. The in-
+tegral on the right of (4.12) is then independent of the angles 6 and ¢, and the
+required function » is therefore
+cos 8
+sx0080* (4.14)
+v = constant x
+The Fermi surface thus becomes a surface of revolution elongated in the for-
+ward direction of wave propagation and flattened in the opposite direction.
+This anisotropy is a consequence of the non-equilibrium state of the liquid in
+each of its volume elements: in equilibrium, all properties of the liquid must be
+isotropic, and the Fermi surface must therefore be spherical. For comparison,
+it may be mentioned that an ordinary sound wave corresponds to a spherical
+Fermi surface with oscillating radius (the limiting momentum p, varies with
+the density of the liquid), shifted as a whole by an amount depending on the
+velocity of the liquid in the wave; the corresponding function v is vy = dpp+
++ constant xcos @.
+To find the zero sound wave propagation velocity uo, we substitute (4.14)
+in (4.12):
+( cos 2nsind dd) _
+h s—cos 0 4x
+0
+On integrating, we get an equation which implicitly determines uo for a given
+value of Fo:
+1 s+1
+x Slog saa! = 1/Fo. (4.15)
+The function on the left decreases from infinity to zero when s varies from 1 to
+co, and is always positive. Hence it follows that the waves concerned can exist
+only when Fo > 0. It should be emphasized that the possibility of propagation
+of zero sound thus depends on the properties of the interaction of the quasi-
+particles in the Fermi liquid.
+When Fy + 0, (4.15) shows that s tends to unity:
+s-1l= 2 e-2Fo, (4.16)
+t This is called Landau damping ; it will be discussed in detail in connection with plasma os-
+Cillations, in the last volume of the course. The rule for avoiding the pole in the integral is given
+by replacing by w+70 (i.e. s + +10); this signifies that the perturbation is made finite at all
+previous times (including ¢ + — oo).

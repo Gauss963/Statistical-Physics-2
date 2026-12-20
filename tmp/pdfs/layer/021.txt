@@ -1,0 +1,36 @@
+§2 Interaction of Quasi-particles il
+The first term here is the change of e(p,;) due to the change in the distribution
+function. The second term occurs because a change in the total number of
+particles also affects the value of the limiting momentum: from (1.1), 6N =
+= Vp;6p,/7°h°. Since 6n’ is appreciably different from zero only when p’ ~ pp,
+we can write, replacing fin the integral by its value on the Fermi surface,
+f pon ax x [rao fon 2 nh ang
+Substituting this expression in (2.14) and putting @e,/Opz = prim", we obtain
+ou _ ff , wh
+an = opt pam’ (2.15)
+Finally, with 1 /m* from (2.11) and again using (1.1), we have
+o_ Pe, 1 (pr [ _
+w= FE (Fa) F(8) (1—cos ) do’. (2.16)
+With f(4) from (2.7), and using (2.12), we can put this expression in the form
+PR
+Tope 1+ FOI. (2.17)
+w=
+The function / must satisfy certain conditions that result from the Tequire-
+ment of stability of the ground state of the liquid. This state corresponds to
+occupation of all quasi-particle states within the Fermi sphere, and its energy
+must be a minimum with respect to any small deformation of the sphere. We
+shall not give the calculations in full, but only the final result,’ which may be
+conveniently expressed by expanding the functions F(#) and G(@) from (2.4) in
+Legendre polynomials:
+F(8) =F. QI+1) FiP(cos ®), G8) = Y (2I+1)G,Pi(cos ); (2.18)
+L t
+with this definition, the coefficients F,and G, are the mean values of the prod-
+ucts FP, and GP,. Then the stability conditions are the inequalities
+Fit+1 > 0, (2.19)
+G+1>0. (2.20)
+A comparison of (2.19) for / = 1 with the expression (2.12) for the effective
+mass shows that the latter is positive. The condition (2.19) for / = 0 ensures
+that (2.17) is positive.*
+t See I. Ya. Pomeranchuk, Soviet Physics JETP 8, 361, 1959.
+* For / = 1, we also have the inequality F; > G,, as shown by A. J. Leggett, Annals of
+Physics 46, 76, 1968.

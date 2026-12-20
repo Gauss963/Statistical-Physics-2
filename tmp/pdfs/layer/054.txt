@@ -1,0 +1,35 @@
+44 Green’s Functions in a Fermi System at T = 0
+is the interaction operator in that representation; for operators having the
+form (7.6), (7.7), the change to the new representation is obtained by simply
+substituting Yo for ¥. Equation (12.3)is easily derived, since the transformation
+of operators by (12.1) corresponds to transformation of the wave functions
+according to
+Do = exp (iA’ 2d; (12.5)
+see QM, §12. Differentiating this and using (12.2), we get (12.3).
+From (12.3), the values of ®o(t) at two successive instants are related by
+Go(t-+ bt) = [1—i6t.P o(t)] Do(t)
+= exp {—16t.Po(t)}Bo(t).
+Accordingly, the value of © at any instant t can be expressed in terms of its
+value at some initial instant to (<t) by
+Do(t) = S(t, to) Polto), (12.6)
+where
+S(t, te) = TI exp {—i8.Polt)}; (12.7)
+halo
+the factors in this product are clearly arranged from right to left in order of
+increasing time 1; it is understood that we take the limit of the product over
+all the infinitesimal intervals 6¢ between f and t. If Vo(t) were an ordinary
+function, this limit would reduce simply to
+exp {- ZO al,
+but this result depends on the commutativity of the factors pertaining to
+different instants, which is assumed in changing from the product in (12.7)
+to the summation in the exponent. For the operator Vo(t) there is no such
+commutativity, and the reduction to an ordinary integral is not possible. In-
+stead, we can write (12.7) in the symbolic form
+S(t tt) = T en {-i fro al, (12.8)
+where T denotes the chronological ordering of the factors in the same sequence
+as in (12.7), i. e. with the time increasing from right to left.
+The operator § is unitary ($-1 = $+), and has the obvious properties
+S(tay 2) S(t, ts) = S(ts, 4), | 9
+Ste, th) S“U(ts, te) = S-Mts, tr). (12.9)
++ Equation (12.3) is the same as ROT (73.5), and the following method of solution repeats
+that given in ROT §73.

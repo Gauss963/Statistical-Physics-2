@@ -1,0 +1,37 @@
+§15 The Two-particle Green’s Function 59
+1 and 4, and 2 and 3, are joined by sequences of continuous lines (instead of
+1 and 3, and 2 and 4), the sign of the diagram is reversed.
+As an example, the following are all the diagrams that determine the vertex
+function in second-order perturbation theory:
+NG “Vf
+* 0) (b)
+Al 3 t3 | (15.11)
+v 7
+OO
+an /—~
+t
+4 2
+44 \2 (d) (e)
+(ce)
+The self-energy function Z and the vertex function I’ are not independent;
+they are related by a certain integral equation called Dyson’s equation.”
+To derive this, we use equation (9.5), which is valid (as mentioned in §9)
+even when the interaction of the particles is taken into account. There is a
+difference from the derivation in §9, however, in that the y operator now satis-
+fies equation (7.8). Omitting in the latter the term containing the external field,
+and substituting from it the derivative 6%/@t, in (9.5), we obtain
+ta)
+(i onthe tl) Gap(X1— X2)—8,p5(X,— Xe)
+=i J (THF (%) UM — Xe) P(X) Xs PG) P(X)
+=—-1f Ky, (Xs, X15 Xs, X2) Uisd*X3. (15.12)
+This equation solves the problem in principle, since K is expressed in terms of
+T’ by (15.7). We have only to change to the momentum representation. To do
+so, we multiply (15.12) by exp [iP(X1—X2)] and integrate over d4(X1—X2),
+taking Kg,,3> in the form (15.5) and Uj in the form (13.9). Then the integration
+with respect to 4-coordinates gives delta functions, which are removed by the
+integration with respect to 4-momenta. The result is
+[G-(P) G(P)—1] bag
+. HPs dP,
+= -1 J Kyz,yp(Ps, Pas Pat Pa—P, P) U(P— Pa) a ot, (15.13)
+with G(P) from (9.7).
+* It is analogous to Dyson’s equation in quantum electrodynamics (see ROT, §104).

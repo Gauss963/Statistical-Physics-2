@@ -1,0 +1,36 @@
+68 Green’s Functions in a Fermi System at T = 0
+in this equation is to be made with caution, since in the latter functions we first
+put K = 0, but in (17.18) we first put P; = Pe.
+Let K and P,—P2 = S = (so,s) be simultaneously small. Then, as well as
+the diagrams (17.2), the diagrams
+A
+OrtStk
+} Q C
+B-K Pte
+Pe
+are dangerous. When K and S ~ 0, the function I’, ,,. will therefore depend on
+the two “singular” arguments
+x= afk, y = (so+o)/|s+k|,
+and (17.18) shows that this function is zero when x = y. We shall consider
+the values of J" on the Fermi surface; then w = so = 0, and so y = 0. Hence,
+in this limit, (17.18) is valid only if also x = 0. Thus, on the Fermi surface it is
+valid for I*:
+Ty ax(Pi, Pr) = 0 (17.19)
+(N. D. Mermin 1967).
+§ 18. The relation of the vertex function to the quasi-particle interaction
+function
+Just as intermediate states with particle numbers N-+1 are involved in the
+matrix element (7.9), which determines the one-particle Green’s function, so
+intermediate states with N, N+1 and N-L2 particles are involved in the matrix
+element (15.1) of the two-particle Green’s function.*
+Because of the presence of intermediate states with N+ 1 particles, the two-
+particle Green’s function has poles which coincide with those of the function G,
+i.e. with the quasi-particle energy. The corresponding factors are, however,
+shown explicitly in (15.7). Hence the vertex function I’ defined by this formula
+only has poles corresponding to states with N or N-+2 particles. The angular
+momentum of these states differs by 0 or 1 from that of the ground state, and
+so the elementary excitations corresponding to these poles have integral spin
+(0 or 1) and hence obey Bose statistics. Thus the poles of the vertex function
+determine the Bose branches of the energy spectrum of a Fermi liquid.
++ States with N particles arise with such a sequence of operators in the T product as, for
+example, ¥, Pi VY, 2. States with N+ 2 particles correspond to such sequencesas YY, Yt Wt.

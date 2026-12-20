@@ -1,0 +1,25 @@
+§ 22 Elementary Excitations in a Quantum Bose Liquid 87
+L
+i 2 3 BAh WP cm
+where 4 = e(po) and m* are constants. Quasi-particles of this type are called
+rotons. It must be emphasized, however, that both phonons and rotons are
+quasi-particles corresponding only to different parts of the same curve, and
+there is a continuous transition from one to the other.
+The empirical values of the energy spectrum parameters for liquid helium
+(extrapolated to zero pressure and density g@ = 0.145 g/cm’) aret
+u = 2.4 104 cm/sec, A= 8.7K, |
+22,
+Poli = 1.9X108cm-3,  m* = 0.16m (He*). 22.7)
+Since the roton energy always includes the quantity 4, which is large com-
+pared with T at temperatures sufficiently low for a “roton gas” to be considered,
+this gas may be described by the Boltzmann distribution instead of the Bose
+distribution. Accordingly, to calculate the roton part of the thermodynamic
+quantities for liquid helium we start from the formula for the free energy of
+a Boltzmann gas:
+F= -NT log F i) ell de, de = dp|(2nh)?;
+see Part 1, §41. In this formula, N is to be taken as the number of rotons in the
+liquid, which is itself determined by the condition of thermodynamic equilib-
+rium, i.e. by the condition of minimum free energy. Equating OF/ON to zero,
+we find for the number of rotons
+N,=V fel? dr, (22.8)
+t The chemical potential of liquid helium at T = Ois u = —7.16°K.

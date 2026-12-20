@@ -1,0 +1,42 @@
+§ 28 Behaviour of the Superfluid Density Near the A-point 109
+liquid (due to the excitation of phonons) is proportional to a higher power of
+the temperature, namely 7 (cf. Part 1, §67).t
+Finally, we may make some remarks on the methodologically important
+subject of a two-dimensional Bose liquid. In this case, the temperature-depend-
+ent part of the integral (27.9) diverges logarithmically for small p, where the
+formula for N(p) should have been correct. This means that in the two-dimen-
+sional case the basic assumption is incorrect, namely that there exists a con-
+densate at non-zero temperatures. In the two-dimensional case, the condensate
+can exist only at T = 0. The position here is analogous to that of two-dimen-
+sional crystals(see Part 1, §137). As with the latter the fluctuations of the atomic
+displacements smooth out the lattice, so the phase fluctuations eliminate the
+condensate. The formal analogy between the two systems is that in both cases
+the energy depends on quantities that can appear in it only as derivatives.
+In the first case these are the atomic displacement vectors, which cannot them-
+selves appear in the energy, because the latter is invariant under displacements
+of the system as a whole. In the second case it is the phase of the condensate
+wave function, which cannot itself appear in the energy, because it is not
+uniquely determined. The dependence of the energy on only the gradients of
+these quantities is the ultimate reason for the divergence of the fluctuations.
+Next, we have seen in Part 1, §138, that the weak (logarithmic) divergence
+of the fluctuations causes in a two-dimensional crystal a slow (power-function)
+decrease of the correlation function in the system. Similarly, in a two-dimen-
+sional Bose system the density matrix (27.3) decreases as |r;—r2| - co according
+to a power law, and does not tend to a constant limit as in the presence of the
+condensate.’ Such a system thereby differs qualitatively from an ordinary
+liquid, and so, in the two-dimensional case also, there can be a phase transition
+of the second kind between the ordinary liquid with an exponential decrease
+of 0(r1, r2) and a liquid with a power-law decrease.
+§ 28, Behaviour of the superfluid density near the -point
+As already mentioned in §23, with increasing temperature the fraction @,/0 of
+the superfluid density in a Bose liquid decreases, becoming zero at the -
+point of the liquid, a phase transition point of the second kind. The temperature
+T, of this point is a function of the pressure P; the equation T = T,(P) defines
+the curve of A-points in the phase diagram in the PT-plane.
+In the general theory of phase transitions of the second kind, the change in
+state of the body is described by the behaviour of the order parameter, which
+t The formulae obtained, which are valid for any Bose liquid, are of course in agreement
+with those of §25 for a slightly non-ideal Bose gas. In the comparison, it must be noted that for
+such a gas mp * 7, and the condition for p to be small is p «< mu ~ f(any!?.
+3 These statements relate also to a two-dimensional ideal Bose gas.
+§ See J. W. Kane and L. Kadanoff, Physical Review 155, 80, 1967.

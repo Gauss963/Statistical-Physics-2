@@ -1,0 +1,34 @@
+72 Green’s Functions in a Fermi System at T = 0
+First of all, then, let us calculate the change 6G in the Green’s function
+caused by an arbitrary “external field”, for which the corresponding term in
+the Hamiltonian is
+PY = fWr(1,1) 80%, (1, 1) Px, (19.1)
+where 80 is some operator acting on functions of r (and possibly depending
+on the time 1).
+When the external field is present, the Green’s function depends on the two
+4-momenta P; and P2. In the diagram technique, such a field is represented by
+a new graphical feature, an external broken line:
+Aw——_-—_A,
+and this line is associated with a factor
+—i5U(Pa, Py) = —if et? 60e~!1* d4X, (19.2)
+In the first order with respect to the external field, the correction to the exact
+Green’s function is represented by a sum of two skeleton diagrams:
+f C7
+t
+GRR) =R——P. + — (19.3)
+A a
+where all the continuous lines are thick (exact G functions) and the circle is an
+exact vertex function (iI’). In analytical form, this equation is
+IGpa(P2, Pi) = Gp,(P2) 8U(Po, P1) Gya(P1)—
+—1Gp,(P2) Gea(P1) § I'ys, (Pa, O13 Pi, Qo) x
+x 8U(Q2, 91) Gex(Q2) Gal Qx) 40;/(27)', (19.4)
+with Qo+P, = Po+Qh.
+The first two identities to be considered are due to the conservation of the
+number of particles in the system. In the Hamiltonian of the system, this prop-
+erty is expressed by the appearance of the p operators in pairs: one Y+(X)
+and one ¥(X) for each argument Y.
+We apply a gauge transformation to the p operators:
+W(X) = WYX)e4, We = Wire, (19.5)
+where 7(X) is a real function.* From the above-mentioned property of the
+t This is analogous to the gauge transformation in quantum electrodynamics; cf. QM
+(111.2)-(111.9).

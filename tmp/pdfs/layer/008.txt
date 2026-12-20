@@ -1,0 +1,27 @@
+NOTATION
+VecTor suffixes are denoted by Latin letters /, k, ... Spin indices are denoted by
+Greek letters «, 8, ... Summation is implied over all repeated indices.
+“4-vectors” (see the footnote to equation (13.8)) are denoted by capital letters
+XP.
+Volume element dV or d3x.
+Limit on tending to zero from above or below +0 or —0.
+Operators are denoted by a circumflex.
+Hamiltonian 7, A’ = A-pN.
+Perturbation operator V.
+p operators in the Schrédinger representation ?, +; in the Heisenberg represen-
+tation W, W*+; in the Matsubara representaion ¥™, PM,
+Green’s functions G, D.
+Temperature Green’s functions G, D.
+Thermodynamic quantities are denoted as in Part 1, for example 7 temperature,
+V volume, P pressure, 4. chemical potential.
+Magnetic field H; magnetic induction B; external magnetic field §.
+References to earlier volumes in the Course of Theoretical Physics:
+Mechanics = Vol. 1 (Mechanics, third English edition, 1976).
+Fields = Vol. 2 (The Classical Theory of Fields, fourth English edition, 1975).
+QM = Vol. 3 (Quantum Mechanics, third English edition, 1977).
+RQT = Vol. 4 (Relativistic Quantum Theory, first English edition, Part 1, 1971;
+Part 2, 1974).
+Part 1 = Vol. 5 (Statistical Physics, Part 1, third English edition, 1980).
+FM = Vol. 6 (Fluid Mechanics, first English edition, 1959).
+ECM = Vol. 8 (Electrodynamics of Continuous Media, first English edition, 1960).
+All are published by Pergamon Press.

@@ -1,0 +1,40 @@
+12 The Normal Fermi Liquid
+§ 3. Magnetic susceptibility of a Fermi liquid
+A quasi-particle with non-zero spin has in general a magnetic moment also.
+For spin }, the operator of this moment is 8a (the z-component of the magnetic
+moment is +). The constant 28/h which gives the ratio of the magnetic moment
+of the quasi-particle to its angular momentum 4f is equal to the corresponding
+constant for actual particles; clearly the value of this ratio is unchanged, which-
+ever way the particle spins are added to the quasi-particle spin.
+The existence of the magnetic moment of a quasi-particle leads in turn to
+to a paramagnetism of the liquid. The corresponding magnetic susceptibility
+may be calculated as follows.
+For a “free” quasi-particle, the operator of its additional energy in a mag-
+netic field H would be —fo.H. In a Fermi liquid, however, we must take it
+into account:that the interaction of the quasi-particles causes the energy of
+each of them to change, because of the changed distribution function in the
+magnetic field. In calculating the magnetic susceptibility, we must therefore
+write the quasi-particle energy change operator as
+08 = —Bo.H+tr' f fda’ dr’. (3.1)
+The change in the distribution function is given in terms of 5& by 64 = (@n/0e)
+62;* we thus have
+dep) = —fo.H+tr’ f f(p, p’) (dn’/de’) 5é(p') de’. (3.2)
+We shall need the solution of this equation only on the surface of the Fermi
+sphere, and seek it in the form
+6 = —4feo.H, (3.3)
+where g is a constant. For a step function n(p’) = 9(p’), we have
+dn'/de’ = —8(e'— er),
+so that the integration over dp’ = de'/v, reduces to taking the value of the
+integrand on the Fermi surface. Substituting f from (2.4) and noting that the
+Pauli matrices satisfy
+tro=0, tr(s.0’)o’ = 46 tr’ o’.0’ = 20,
+we find
+& = 2—2G(8),
+or
+g = 2/1+G()], G.4)
+where the bar again denotes averaging over directions, as in (2.12).
++ In calculating the field-dependent increment 6n, we may neglect the change in the chemi-
+cal potential. The change in the macroscopic quantity 4 in an isotropic liquid can only be
+quadratic in the field H (which is assumed to be small in the calculation of the susceptibility),
+whereas 6¢ is of the first order in the field. Since the magnetic susceptibility of the liquid is
+small, we need not distinguish between the field and the induction in it.

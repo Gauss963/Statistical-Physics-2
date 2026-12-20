@@ -1,0 +1,39 @@
+50 Green’s Functions in a Fermi System at T = 0
+in the momentum representation, which is the most important in physical
+applications.
+The change to the momentum representation is made by means of the Fourier
+expansion (7.21), (7.22), which we write in the four-dimensional form*
+G(X) = f G(P)e7i?¥ d4P/(2n)!, \
+G(P) = f G(X)e* atx,
+where the “4-momentum” P = (@, p), and PX = wt—p.r. We can similarly
+expand the interaction potential:
+U(X) = (4) Ux) = J U(Q)e!0* a#Q/(2n)', (13.9)
+where Q = (qo, q); U(Q) is the same as the three-dimensional expansion com-
+ponent,
+(13.8)
+U(Q) = U(q) = f Ulree* Bx. (13.10)
+Since U(r) is even, it is clear that U(—q) = U(q).
+Let us make this expansion for the first-order correction GQ = GQ%1-
+—X2). To do so, we multiply equation (13.6) by exp [iP(X1—X)] and integrate
+over d4(Xy— X»).
+In the first term we write
+EPOX) = @!P%—X) giPs—%)
+and, changing the variables of integration, obtain
+in® [ GQ(X1— Xs) PO —*d) dh(X— Xs) x
+X GQ (Xa— Vz) efP-%) d4(Xg— Xe) [ U(Xs—X)a\Xs—X,).
+The first two integrals give G{)(P) G{}(P), and the third is U(0) = f U(r) dx,
+the value of U(q) for q = 0.
+Similarly, in the second term we write
+EPOX) = elPO Xs) etPSa—X0) eiPX—X)
+and, after changing to'integration with respect to X1—X3, X¥3—X,, X,—X2,
+obtain
+—GQ(P) f GQ(X) U(X) e”* AX.GQ(P).
+The remaining integral is expressed in terms of the Fourier components of
+G and U by means of the formula for the Fourier components of the product
+of two functions*
+SFX) (xyel”* dX = f f(P1) g(P—P1) dP ;/(2)t. (13.11)
++ Though using for convenience a four-dimensional terminology in the discussion and
+Notation, we must reiterate that it is entirely unconnected with relativistic invariance.
++ To prove this formula, we must substitute on the left the functions f(X) and g(X) as
+Fourier expansions:
+[FCO aX ye?F atx = f FP) gPs) PP FP d*X dP; dP, |2n)'.

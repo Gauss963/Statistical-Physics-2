@@ -1,0 +1,36 @@
+34 Green’s Functions in a Fermi System at T = 0
+first-order perturbation theory (13.13), and the second-order diagrams (13.14
+a-f). All have the same type of structure: one factor iG{ at each end, and an
+internal part (a function of P), called the self-energy function. The sum of all
+possible such parts is called the exact or complete self-energy function or the
+mass operator; we shall denote it by —i2,,(P).
+All diagrams of the self-energy type give a contribution to the Green’s
+function
+IGQ(P)L—iZp,( P)]iGQ(P) = iG (P) E(P)G(P) ba, (14.1)
+where we have written G} = G6,, and also
+LaP) = SapX(P). (14.2)
+The complete Green’s function (represented graphically by a thick continuous
+line) is given by the sum of an infinite series
+mt Ot 0 tt (14.3)
+where the circles denote exact self-energy functions —iZ,,. Each term in this
+series from the third onwards is a set of diagrams which can be dissected into
+two, three, ... parts joined by one continuous line.
+If we detach from each term of the series (14.3), from the second onwards,
+one circle and the line to its right, the remaining series is again the complete
+function. Thus
+- = + O+ (14.4)
+Analjytically, this is written
+G = G+.G5G (14.5)
+or, dividing by GG,
+1 1 ___ s(P), (14.6)
+GP) ~ GP)
+We note that the sign of the imaginary part of J is the same as that of im G,
+and from (8.14)
+sgn im Z(a, p) = —sgnw. (14.7)
+This follows from (14.6), since the sign of im G~ is the reverse of that of im
+G, and from (9.7) im [G]~2 = 0.
+Thus the calculation of G reduces to that of X, which requires the use of a
+smaller number of diagrams. The number can be still further reduced, since
+some of the remaining diagrams can be summed at once in a very simple form.
+Let us select among all the diagrams that determine ¥ (with a pair interaction
+between particles) those which represent various “offshoots” connected to the

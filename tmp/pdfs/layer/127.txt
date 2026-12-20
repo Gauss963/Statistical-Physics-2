@@ -1,0 +1,39 @@
+§ 30 A Vortex Filament in an Almost Ideal Bose Gas 117
+§ 30. A vortex filament in an almost ideal Bose gas
+As already mentioned, the thickness of a vortex filament in a liquid is compa-
+rable with atomic distances. An exception in this respect, however, occurs in
+the case of an almost ideal Bose gas. Here the “core” of the vortex filament,
+where the properties of the medium are significantly altered, has (as we shall
+see below) a macroscopic thickness, and its structure may be macroscopically
+described (V. L. Ginzburg and L. P. Pitaevskil 1958, L. P. Pitaevskil 1961, E. P.
+Gross 1961).
+Let us consider a slightly non-ideal gas at absolute zero. In such a gas, almost
+all the particles are in the condensate state. In terms of y operators, this means
+that the “above-condensate” part of the operator (%) is small in comparison
+with its mean value, i.e. in comparison with the condensate wave function =.
+If we neglect this small part completely, 5 will satisfy the same “Schrédinger
+equation” (7.8) as the complete operator ¥. If only pair interactions are taken
+into account, this equation is (for spinless particles)
+in? 50, = —(* E(t, +5 S(t, v') [2 Ue—r) dex"
+ih Hl) = — (sq tH) He) +E6 8) [SUG ry [2 Ur) doy’,
+(30.1)
+Regarding the function £(t, r’) as varying only slightly over atomic distances,
+we can replace it by Z(t, r) and take it outside the integral, which then be-
+comes f U(r)d3 x = Uo. Substituting also 4 = nUp (see (25.6); n is the unper-
+turbed value of the particle number density in the gas), we get
+ih O5/0t = —(h/2m) a5 + UE |Z |?—n5}. (30.2
+In a stationary state, & is independent of the time. A straight vortex fila-
+ment corresponds to a solution having the form
+E = Ynel*f(rire), r= hi/(2mUsn), (30.3)
+where r and @ are the distance from the axis of the filament and the polar
+angle round the axis. The phase of this function corresponds to the value (29.7)
+of the circulation. The squared modulus |5'|? is the particle number density
+in the condensate; in the approximation considered, it is the same as the total
+density of the gas. When r --co, this density must tend to the fixed value n,
+and therefore f must tend to unity.
+With the dimensionless variable £ = r/ro, we find for the function f() the
+equation
+1 d/,df\ f
+pag) ate =O (30.4)
+Figure 4 shows the solution obtained by numerical integration of (30.4).
+When & - 0 it tends to zero as £; when £ -+ oo it tends to unity as 1—1/2é2.

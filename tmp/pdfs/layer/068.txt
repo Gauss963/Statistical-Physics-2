@@ -1,0 +1,37 @@
+58 Green’s Functions in a Fermi System at T = 0
+corresponding to the terms in (15.6). In first-order perturbation theory, dia-
+grams appear of the types*
+representing corrections to each of the factors in (15.6). There also appear
+diagrams that do not separate into two parts:
+8 8
+Bae EA
+. | + { (15.9)
+P, —e— 2 a +,
+A Pp,
+The four arrows Pi, ..., P, correspond to the four G factors in the last term
+in (15.7), and the internal part of the diagrams determines (in first order) the
+vertex function, the circle on the left of the diagram equation (15.9). Writing
+these diagrams in analytical form, we have
+DY .p(Ps, Pa; Pi, P2) = —5xy5paU(P1— Ps) + 5205p,U(P1—Ps).
+The diagrams of higher orders contain corrections of three types: (1) further
+corrections to two unconnected continuous lines, (2) corrections of self-energy
+type to external lines in the diagrams (15.9), (3) corrections forming a figure
+that replaces the broken line in the diagrams (15.9); the sum of all possible
+such figures gives the exact vertex function iI’. In the graphical representation
+of the two-particle Green’s function by a sum of skeleton diagrams,
+& A
+dal ASP,
+els
++ + (15.10)
+— —_—
+RP, aR
+fa Pe
+the thick lines represent exact G functions, and the circle conventionally
+represents the vertex function.
+The calculation of the vertex function in various orders of perturbation
+theory must be made by means of the diagram technique rules formulated
+in §13, and diagrams with four external lines are to be considered (rather than
+those with two as in the calculation of G). Rule (3), which gives the sign of the
+whole diagram, is to be supplemented by the following point; if external lines
++ As for the single-particle Green's function, the factor ($)~! in the definition (15.2) leads
+to the vanishing of diagrams that contain detached closed loops of continuous lines.

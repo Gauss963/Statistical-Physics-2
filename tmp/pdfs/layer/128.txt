@@ -1,0 +1,35 @@
+118 Superfluidity
+rg)
+1
+05
+Fic. 4.
+The parameter ro determines the order of magnitude of the filament “core”
+radius. Using the scattering length a instead of Uo, with Uo = 4sh?a/m (6.2),
+we find
+y~ n-U3y-12 a n-i3,
+where 7 = an is the gaseousness parameter. This radius is therefore in fact
+large in comparison with interatomic distances if the gaseousness parameter is
+sufficiently small.
+PROBLEM
+Find the spectrum of elementary excitations in an almost ideal Bose gas, regarding it as the
+dispersion relation for small oscillations of the condensate wave function.
+SoLuTion. We consider small oscillations of £ about a constant mean value 4/n:
+B= /n+Aelk 1-004 Bte-Uk-r-a1),
+where A and BY are small complex amplitudes. Substituting this expression in equation (30.2),
+linearizing, and separating terms with different exponential factors, we find a set of two
+equations:
+hw = (p?/2m) A+nU,(A+B),
+—hoB = (p*/2m) B+nU(A+B),
+with p = hk. Hence, equating the determinant to zero, we have
+(fea)? = (p?*/2m)?+ (p?/m) nUo,
+in agreement with (25.10).
+§ 31. Green’s functions in a Bose liquid’
+The mathematical formalism of Green’s functions in a Bose liquid is very
+similar in its structure to that for a Fermi system. Without reiterating all the
+arguments, we shall give here first of all the basic definitions and formulae,
+stressing the differences due either to the different particle statistics or to the
+presence of the condensate.’ As in the preceding sections of this chapter, the
+particles in the liquid are assumed spinless.
+t In §§31-33 and 35, the units used have # = 1.
++ The mathematical technique of Green’s functions was first applied to Bose systems with
+condensate by S. T. Belyaev (1958).

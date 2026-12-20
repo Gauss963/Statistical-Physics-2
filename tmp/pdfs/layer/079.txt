@@ -1,0 +1,44 @@
+§18 Vertex Function and Quasi-particle Interaction Function 69
+The poles arising from the intermediate states without change of particle
+number correspond to elementary excitations that represent zero sound quanta.
+In the diagram technique, intermediate states correspond to different cross-
+sections that divide the diagrams into two parts between various external lines.
+In the present case, intermediate states without change of particle number
+correspond to cross-sections of the diagrams (17.3) at one of the pairs of
+continuous lines joining adjacent blocks J’; the constancy of particle number in
+these states is expressed by the equal numbers of lines passing in each direction
+through the cross-section. The 4-momentum transfer through such a cross-
+section is (Q+K)—Q = K; accordingly, the elementary excitations without
+change of particle number correspond to poles of the vertex function '(K;
+P;, P2) with respect to the variable K.
+We have seen previously, in the derivation of (17.10), that one of the two
+momenta q and q+k (which appear in the 4-vectors Q and Q+K) must be
+greater than the limiting momentum p,, and the other must be less. On the
+other hand, in excitation from the ground state, only “particles” can be outside
+the Fermi sphere, and only “holes” within it. In this sense, we can say that the
+zero-point excitations in a Fermi liquid may be regarded as particle-hole bound
+states.?
+Elementary excitations corresponding to intermediate states with N-2 par-
+ticles (and to the poles of the function I'(K; P:, P2) with respect to the variable
+P+P2) could be regarded as bound states of two particles or two holes.
+The presence of such states would, however, lead (as will be shown in Chap-
+ter V) to superfluidity of the Fermi liquid, and this in turn necessitates a consid-
+erable change in the whole mathematical formalism of the diagram technique.
+Thus, to determine the Bose branch of the energy spectrum of a non-super-
+fluid Fermi liquid, we must examine the poles of the vertex function I'(K;
+Pi, Ps) with respect to the variable K = (w,k). For each value of k, a partic-
+ular energy w(k) corresponds to the pole, and the dispersion relation for these
+excitations is thereby determined. For weakly excited states, w and k are small,
+so that we can use the equations derived for the function I'(K; Pi, Pe) in
+the range of small K.
+Near a pole of I’, the left-hand side and the integral on the right-hand side
+of (17.15) become arbitrarily large; the term I(P:, P2) remains finite, and
+may therefore be omitted. Moreover, the variable P. and the suffixes 8 and
+6 are unaffected by the operations on I’ in (17.15), and so they act as unimpor-
+tant parameters in that equation. Lastly, we shall consider the function I’ on
+the surface of the Fermi sphere, i.e. we shall put P: = (0, ppm), where n is a
+variable unit vector. From all these facts we conclude that the determination of
+t In this formulation, the problem is formally very similar to that of determining the elec-
+tron-positron bound state levels in quantum electrodynamics (see ROT, §122). In particular,
+equations (17.4) and (17.5) are analogous to the Bethe-Salpeter equation, ROT (122.10),
+(122,11).

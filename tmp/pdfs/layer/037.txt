@@ -1,0 +1,34 @@
+§6 A Degenerate Almost Ideal Fermi Gas 27
+The effective mass of the quasi-particles is found from this by integration as
+in (2.12):
+m*
+_ 8 4) (9PF\?
+m= Lt ze (7log 2 n( ak (6.17)
+Formula (2.17) gives the velocity of sound in the gas:
+u
+DE 2 apr , 8(11—2 log 2) / apr \*)
+3m? fies at Tat ( i yt. (6.18)
+Then, integrating u2m/N (expressed in terms of N/V instead of py) with respect
+to N, we find from (2.13) the chemical potential of the gas, and a further
+integration with respect to N gives the expression (6.13) for the energy of the
+ground state.
+Formula (6.13) represents the first terms int an expansion of the gas energy in
+powers of the “gaseousness parameter” 4 = ppa/h ~ a(N/ V)*. By similar but
+considerably more laborious calculations, we could derive some further terms
+in the expansion. The reason is that, in a Fermi gas, triple collisions contribute
+to the energy only in a fairly high approximation. Of three colliding particles,
+at least two have the same spin component; the coordinate wave function of the
+system must then be antisymmetric with respect to these two particles. Thus the
+orbital angular momentum of the relative motion of these particles is at least
+1 (p state). The corresponding wave function contains an extra power of p/h
+in comparison with the s-state wave function (see QM, §33), and therefore the
+probability of such a collision contains an extra factor p*, i.e. is reduced by a
+factor ~ (pa/f)? ~ 7? in comparison with that of a “head-on” collision of
+particles not obeying the Pauli principle. In consequence, triple collisions con-
+tribute to the energy only in terms containing the volume as V~2V-?’. In other
+words, all terms in the expansion of the energy up to those of order N(pi/m)ns
+inclusive, i.e. three more beyond those shown in (6.13), are expressed in terms
+of the characteristics of pair collisions only. However, these characteristics
+will include not only the amplitude of s-wave scattering for slow collisions, as
+in (6.13), but also its derivatives with respect to the energy, and the amplitude
+of p-wave scattering.

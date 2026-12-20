@@ -1,0 +1,34 @@
+76 Green’s Functions in a Fermi System at T = 0
+Consequently, for example, the identities (19.9) and (19.13), on the Fermi sur-
+face, take the form
+ft, Pr MP D- Gear = (1-7) bor (19.16)
+[tb Pr NAM Gave = (1--F FP) bop. 09.17)
+§ 20. Derivation of the relation between the limiting momentum
+and the density
+The relations derived in the preceding sections provide a consistent proof of
+the fundamental proposition in the Landau theory of the Fermi liquid: the
+relation between the limiting momentum ppand the density N/V of the liquid
+is given by the same formula (1.1) as for an ideal gas.
+The idea of the proof is to calculate independently the changes in N and pr
+due to an infinitesimal change in the chemical potential u, and then to com-
+pare them.
+According to (7.24), the total number of particles in a given volume V, as
+a function of the chemical potential, is given by the integral
+d‘p
+N=—2V tim, i} (Pye! a? P= (Po B)- (20.1)
+Hence the derivative
+1 dN _ aG(P) dP
+V du =~ Ou (2x)y** (20.2)
+Since this integral converges for large po (OG/Op oc 1/p2 when | po! -- o), the
+factor e~'?" may be omitted from the integrand. After substitution of 0G/@u
+from the identity (19.13) summed over « = 8, we find
+1 dN a*Pd'
+Fae 2 [OP Gage [FORE OOOH
+where we have put I = I’, ,, for brevity. The object of the calculation is now
+to express the right-hand side of this equation in terms of an integral over the
+Fermi surface only.
+First, we replace I“ in the second integral from (17.17), with Spin place of
+Or:
+Fae = 2 HOM Gare [PIMP, NCO Tape —
+2,
+ae. (HPYTS, af P, SITS ASOD FL" 20.3)

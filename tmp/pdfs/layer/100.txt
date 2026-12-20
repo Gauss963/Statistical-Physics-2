@@ -1,0 +1,39 @@
+90 Superfluidity
+function for the gas moving as a whole is obtained from the distribution func-
+tion n(e) for the gas at rest by replacing the energy e of a particle by e—p.v,
+where p is the momentum of the particle. For an ordinary gas this is a direct
+consequence of Galileo’s relativity principle, and is proved by a simple change
+of coordinates, but in the present case such arguments cannot be applied
+directly, since the quasi-particle gas is moving not in a vacuum but “through
+the liquid”. Nevertheless, the statement remains valid, as can be seen from the
+following argument.
+Let the gas of excitations be moving relative to the liquid with velocity v.
+Let us take a coordinate system in which the gas is at rest as a whole, and
+the liquid is accordingly moving with velocity —v (system K). According to
+the transformation formula (23.1), the energy E of the liquid in the system K
+is related to the energy Eo in a system Ko where the liquid is at rest by
+E = Ey—Py.v+4Mv.
+Let an elementary excitation of energy e(p) in Ko arise in the liquid. Then the
+additional energy of the liquid in K is e—p.v, and this proves the statement.*
+Thus the total momentum of the quasi-particle gas per unit volume is
+P = [ pn(e—p.v) dr.
+Let us assume that the velocity v is small, and expand the integrand in powers
+of p.v. The zero-order term gives zero on integration over the directions of the
+vector p, leaving
+dn(e
+P=- [re-» ae) dt,
+or, on averaging over the directions of p,
+P=ty {(-4 -+ ) oa. (23.4)
+First of all, we see that the motion of the quasi-particle gas is accompanied
+by a transfer of mass: the effective mass per unit volume of the gas is deter-
+mined by the proportionality coefficient between the momentum P and the
+velocity v in (23.4). On the other hand, in the flow of a liquid along a capillary
+(say) there is nothing to prevent the quasi-particles from colliding with the
+walls of the tube and exchanging momentum with them. In consequence the
+excitation gas will be slowed down, like any ordinary gas flowing along a
+capillary.
+Thus we have the following fundamental result. At non-zero temperatures,
+part of the mass of the liquid will behave as a normal viscous liquid which
+* For quasi-particles in a Bose liquid, n(e) is the distribution (22.2). It should be noted that
+the superfluidity condition v < e/p is precisely the condition for n(e—p.v) to be positive and
+finite for all energies.

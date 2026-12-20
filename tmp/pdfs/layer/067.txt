@@ -1,0 +1,36 @@
+§15 The Two-particle Green’s Function 57
+and changing to integration over X3— Xa,X4— X2, X1—X2, Xq. It may be noted in
+passing that the inverse Fourier transform may be written
+K34, 12 = SKy, ap(Ps, Ps; Pi, P3+Ps—Ps) x
+exp {iPS XX) + P(e Xo) PKs AY) ASTI, 15.5)
+The function K,», .(Ps, Pa; Pi, P2) defined in this way will be called the two-
+particle Green’s function in the momentum representation: its arguments are
+related by
+Pi +P. = P3+Ps.
+In the zero-order approximation, in agreement with (15.3), we have
+K§} (Ps, Pa; Pi, Po)
+= (27)[5(P,— Ps) GQ(P,) G(P2)— 5(Pi—P,) GI9(Po) GQ(Pa)],_ (15.6)
+i.e. K reduces to a sum of two products of single-particle Green’s functions.
+In higher approximations of perturbation theory, terms appear which amount
+to corrections to these single-particle functions, together with terms that do not
+form products of G functions. This part of the two-particle Green’s function
+is of independent interest. To derive it, we put K in the form
+Koyzg, a8, (Ps, Pas Pi, Po)
+= (2)[5 (Py — Ps) Gaya,(P1) Gasoy(P2)—
+—8O(P,— Ps) Gagey(P2) Gaye,(Pr)] +
++ Gasp Ps) Gasp (Pail paps, rbs(Ps» Pas Ps, Pa) Goye,(P1) Gpya(P2). (15.7)
+The function I thus defined is called a vertex function.
+According to the definition (15.1), a two-particle Green’s function in the
+space-time representation is antisymmetric with respect to interchanges of
+arguments (together with the spin suffixes) in the first or second pair: 1 and 2,
+or 3 and 4. Hence we have the analogous symmetry property for the Green’s
+function and the vertex function in the momentum representation:
+D'ys, op(Ps, Pa; Pi, Po) = —Ity, ap(Pa, Ps; Pi, Po)
+= —Iyp, pel Psy Pas Po, P1)- (15.8)
+The reason for separating the four G factors in the definition of I’ (the last
+term in (15.7)) becomes clear if we trace back the nature of the diagrams that
+arise when the expression (15.2) for the two-particle Green’s function is ex-
+panded. The analysis below again assumes a pair interaction between particles.
+In the zero-order approximation, the function K is assigned diagrams
+Py=Py B= Py
+Po= Po P3= Po

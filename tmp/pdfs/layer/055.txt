@@ -1,0 +1,36 @@
+§ 12 Y Operators in the Interaction Representation 45
+To simplify the subsequent analysis, we make the formal hypothesis (which
+does not affect the final results) that the interaction Vo(t) is adiabatically
+“switched on” between t = — oo and a finite time, and adiabatically “switched
+off” at t= +c, Then, as t + — oo, before the interaction begins, the wave
+function ®o(t) coincides with the Heisenberg function ®. Putting to = —
+in (12.6), we get
+Bolt) = S(t, — 0. (12.10)
+Having thus established the relation between the wave functions in the two
+representations, we also have the transformation rule for operators, including
+‘p operators:
+W = $-U(t, — 0) PoS(t, — @). (12.11)
+Since $ is unitary, the operators ¥* are transformed in the same way.
+Let us now express the Green’s function in terms of y operators in the in-
+teraction representation.* Let ty > t2; then
+GaplX1, X2) = —iP.(t1) Pi (t2))
+= HSU, — 20) Poaltr) S(t, — 22) x
+XS-'(tp, — 20) Wep(t2) §(te, — )).
+According to (12.9),
+S(t, — 2) SM ta, — 29) = S(t, t2) S(ta, — 20) S“H(ta, — ©)
+= S(t t2),
+Sh, — 2) = $-(h, — 20) $-1(c0, tr) S(eo, th)
+= $-1(c0, — 20) §(0, t1).
+Substitution in the preceding expression gives
+Gap(X1, X2) = —i(S-H(c0, — 20) S(e0, tr) Poul tr) S(t, ta) Pete) S(t2, — 2).
+Taking the operators § as the products (12.7) we see that all factors from the
+second onwards in the averaged expression are in chronological order from
+right to left, t = — to tf =o. We can therefore write
+Gap(X1, X2) = —i(S2 T[ Pats) Lote) SI), (12.12)
+with
+$= S(=,—=) = Texp{ -1 j Panart. (12.13)
+The calculation with t, < tz differs from the above only in the notation,
+and the final result (12.12), (12.13) is valid for any ft, and fe.
+The transformation made does not depend on the state of the system with
+Tespect to which the averaging is done. However, if the averaging is with
++ This derivation repeats the one given in ROT, §100.

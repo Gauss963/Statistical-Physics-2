@@ -1,0 +1,42 @@
+§ 24 Phonons in a Liquid 97
+cf. the relevant comment for the operators at the beginning of §9. The density
+operator 6’(t, r) must be related to $(t,r) by (24.2), and is therefore given by a
+similar sum with factors iA,0ok/u in place of A,. The factors A, must then be
+determined so as to satisfy the commutation rule (24.7). This gives the follow-
+ing final expressions:
+~ fu \12
+o4.n=> ( Wok ) (cele tuk 4. GF emi rue),
+k (24.10)
+ik \ 2 ¢
+een=r ($7) (Gc ele -t—uko) — iF emi. —ukr),
+rs
+For, on substituting these expressions on the left of (24.7) and using (24.8), we
+obtain the required delta function:
+iW Ly asi stan
+k
+V dk
+(Q2n)°
+It is also easy to see that the Hamiltonian of the liquid, obtained by substi-
+tuting ¢ = V@ and @’ in place of y and 9’ in the integral (24.3), has the form
+A= Y uhk(Gi +4),
+k
+= yee. # ek.) = —hd(r—r’).
+k
+as it should; its eigenvalues are Luhik(y, +}, in accordance with the concept
+of phonons having energies « = uhk.
+The expression (24.3) for the energy of a liquid in a sound wave consists of
+the first (after the zero-order) terms in an expansion of the exact expression
+E= | [Fev’+ e(@)] 45x,
+where e(g) is the internal energy of the liquid per unit mass. This integral,
+with v and 9 replaced by the operators 9 = V@ and 6 = 00+6’ with $ and
+6’ from (24.10), acts as the exact Hamiltonian of the liquid:
+B= J [FV 08+ Ge(d)] dex (24.11)
+the kinetic energy operator is written in the symmetrized form $9. 0%, so as
+to be Hermitian. Here it is important that @ and ¢ are canonically conjugate
+“generalized coordinates and momenta” in terms of which the Hamiltonian
+must be expressed. This is seen from the fact that the commutation rule (24.7)
+satisfied by the operators (24.10) is exact; the smallness of the oscillations is
+nowhere used in deriving it.
+The terms of higher (third, etc.) degree in the expansion of this Hamilto-
+nian represent the anharmonicity of the sound vibrations, or in terms of the
+phonon picture describe the interaction of phonons. They have non-zero

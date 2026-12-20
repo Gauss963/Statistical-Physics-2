@@ -1,0 +1,38 @@
+100 Superfluidity
+The integral Uo in (25.5) has still to be expressed in terms of a real physical
+quantity, the scattering length a. In the second-order terms, this can be done
+directly from the formula (6.2): Uo = 4xf?a/m. In the first term, however,
+the more exact formula (6.5) is needed, which takes account of the second
+Born approximation in the scattering amplitude. Here we are considering the
+collision of two particles in the condensate, and accordingly in the sum in
+(6.5) we must put pi = Pe = 0, p; = —ps = p, So that
+4nhta 4nhPa 1
+mm (1+ 4 p> ):
+U=
+Substitution in (25.5) gives for the Hamiltonian
+2nfPa N® 4nh?a 1
+1
+v ( Y 27)
+A=
+2Qnia N . 2
+FO H Dy Goat ary + 20H a) + Ye oa afd. (25.7)
+To determine the energy levels, we must bring the Hamiltonian to diagonal
+form; this is done by a suitable linear transformation of the operators 4,,
+4x. With new operators 5, and bf defined by
+4, = Upby + %ybty OF = uyby + Upp»
+and the requirement that they satisfy the same commutation relations
+Byby —Byb, = 0,  bybjs — 5b, = Sap:
+as the 4, and 4+ (it is easily seen that for this, we must have u?— > = 1), we can
+write the linear transformation as
+_ 6 +L,b+, _ be +L,b_,
+a= iB)? & = IH 258)
+The quantity L, is to be defined so as to eliminate from the Hamiltonian the
+non-diagonal terms 6,b_, and 5*b+,. A simple calculation gives
+1 Pp?
+Ly = al {an om mu} , (25.9)
+with the notation
+e(p) = [u2p? + (p?/2m)?}?, (25.10)
+u = (40h°aN/mV 2, (25.11)
+The Hamiltonian is then
+A=Ejt+ Dm e(p) Bt By, (25.12)
+px

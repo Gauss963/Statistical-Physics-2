@@ -1,0 +1,41 @@
+112 Superfluidity
+varies with arbitrarily great rapidity near a vortex filament; see (29.3) below.
+It also does not contradict the proof in §23 that superfluid motion is a potential
+flow, which made use of properties of a Bose liquid energy spectrum, since a
+vortex filament is associated with a particular macroscopically large energy
+(see (29.8) below), and the state of a liquid containing a filament cannot be
+regarded as weakly excited.
+Let us first consider vortex filaments from a purely kinematic standpoint,
+as lines of singularity in the velocity distribution for potential flow of the liq-
+uid. Each vortex filament has a particular value (27x, say) of the velocity
+circulation along a closed contour round the filament:
+$vs.dl = 2xx, (29.2)
+This value is independent of the choice of the contour of integration: if C;
+and C2 are two contours enclosing the vortex filament, the difference between
+the circulations along them is, by Stokes’s theorem, equal to the flux of the,
+vector curl v, through a surface spanning C, and C2; since this surface does
+not meet the vortex filament, curl vy, = 0 at all points on it, and the integral
+is zero. Hence it follows also that a vortex filament cannot terminate: either
+it is closed or it ends at the boundary of the liquid (or, in an infinite liquid,
+has both ends at infinity), since the existence of a free end of a vortex filament
+would imply that there could be a surface spanning the contour C but nowhere
+meeting the filament, and so the integral on the left of (29.2) would be zero.
+The condition (29.2) enables us to determine the velocity distribution in a
+liquid moving round a vortex filament. In the simplest case of a straight fila-
+ment in an infinite liquid, the streamlines are circles in planes perpendicular
+to the filament, with centres lying on the filament. The circulation along such
+a curve is 2nrv,, so that
+vs = x/r, (29.3)
+where r is the distance from the filament. We may note that in potential rota-
+tion the velocity decreases away from the axis of rotation (the vortex filament),
+in contrast to rigid rotation, where the velocity increases in proportion to r.
+For a vortex filament of any shape, the velocity distribution is given by
+v, = xf dlxR/R, (29.4)
+where the integration is along the filament, and R is the radius vector from dl
+to the point where the velocity is observed.t At distances from the filament
+t This expression may be written down immediately by analogy with the familiar Biot-
+Savart formula for the magnetic field of line currents. The formal equivalence of the two prob-
+lems is evident from a comparison of the velocity circulation (29.2) with the circulation of the
+magnetic field H round the line current J:
+$H.dl = 4zJic.
+One problem is obtained from the other by substituting v, for H and } for J/c.

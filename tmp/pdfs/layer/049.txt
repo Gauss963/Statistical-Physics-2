@@ -1,0 +1,38 @@
+$9 Green’s Function of an Ideal Fermi Gas 39
+in terms of a complete set of functions y,,, the spinor wave functions of a free
+particle with momentum p (and spin projection 9), i.e. in plane waves
+G
+rma Ge, (2)
+where u, is the spinor amplitude normalized by the condition u,u* = 1; this
+choice of the functions ,, has no connection with the actual interaction of the
+particles in the system.
+For a system of non-interacting particles, the Heisenberg y operator can
+also be written in an explicit form. In this case, the change from the Schrédinger
+to the Heisenberg representation consists in placing in each term of the sum in
+(9.1) the corresponding time factor:
+Ln) = Seve, exp [-i (F-#) ‘|. (9.3)
+This is easily seen if we note that the matrix elements of the Heisenberg operator
+for every transition i + f must contain factors exp [—i(E;—E,)f], where Ey
+and Ey are the energies of the initial and final states (in this case, eigenvalues
+of the Hamiltonian A’ = A—yN). For a transition with decrease in the number
+of particles in the state p, « by one, the difference E/E; = p?/2m—, so that
+the condition stated is satisfied.
+However, instead of directly calculating the Green’s function by means of
+(9.3) from the definition (7.10), it is more convenient to begin by converting
+this definition into an equivalent differential equation. To do so, we differentiate
+G,g(X1—X2) with respect to ty. It is necessary to take account of the disconti-
+nuity of this function at t; = t2: according to the definition (7.10), the amount
+of the discontinuity is
+[Gep] = [Gupl—eq+0—[Gaplr=t.—0
+= iL (tay 01) Pp (ta, 82) + PF (th, a) Vata, 1)
+or, from (7.3),*
+[Gap] = —id.6(r1—r2). (9.4)
+The presence of the discontinuity gives rise to a term [G,,]5(t1—t2) on differ-
+entiation. Hence
+a
+Ot Gup = — (0 % aes BFK) )— ible, 8(—te). (9.5)
+For a system of free particles, the Heisenberg w operator satisfies the equation
+Ow, 1 .
+oe =~ Bmw OP Hes
++t It must be emphasized that the magnitude of the discontinuity does not depend on the
+interaction of the particles.

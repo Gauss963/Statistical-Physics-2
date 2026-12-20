@@ -1,0 +1,38 @@
+§ 26 The Wave Function of the Condensate 103
+the body. At the A-point of liquid helium, this change may be described macro-
+scopically as the appearance or disappearance of the superfluid component of
+the liquid. From the more profound microscopic viewpoint it is a matter of
+certain properties of the momentum distribution of the (actual) liquid particles:
+in a superfluid, a finite fraction of the particles (i.e. a macroscopically large
+number of them) have exactly zero momentum; these particles form the Bose-
+Einstein condensate, or simply the condensate, in momentum space. In an ideal
+Bose gas at T = 0, all its particles are in the condensate (see Part 1, §62); in an
+almost ideal gas, almost all the particles are in the condensate. In the general
+case of a Bose liquid with strong interaction between the particles, the fraction
+of particles that are in the condensate at T = 0 is not close to unity.
+We shall show how the property of Bose-Einstein condensation is formulated
+in terms of py operators. For an ideal Bose gas (a system of non-interacting
+bosons), the Heisenberg y operator is written explicitly ast
+Pon= FL aew [prez at (26.1)
+As explained in §25, we may ignore the non-commutativity of the operators
+Go and 4g, regarding them as classical quantities. In other words, part of the
+y operator (26.1) is an ordinary number, which we denote by &:
+§ = a/v. (26.2)
+To formulate this property of the y operators in the general case of an arbi-
+trary Bose liquid, we note that, since the condensate contains a macroscopically
+large number of particles, changing this number by 1 does not essentially
+affect the state of the system; we may say that the result of adding (or removing)
+one particle in the condensate is to convert a state of a system of N particles into
+the “same” state of a system of N+1 particles.* In particular, the ground
+state remains the ground state. Let & and &* denote the part of the y operators
+that changes the number of particles in the condensate by 1; then, by definition,
+E\m,N+1) = &|m,N),
+8+ |m, Ny = E*!m, N+1),
+where the symbols |m,N) and |m, N+1 ) denote two “like” states differing
+only as regards the number of particles in the system, and & is a complex
+number. These statements are rigorously valid in the limit N + oo. Hence the
+t Cf. (9.3). We assume the gas particles spinless, and so the spin suffix is omitted. In (26.1)
+we have also used the fact that for an ideal Bose gas at T’ = 0 the chemical potential u = 0,
+and so the term — yt/hin the exponents is omitted.
++ The addition or removal of the particle is to be regarded as occurring with infinite slow-
+ness. This prevents excitation of the system by the variable field,

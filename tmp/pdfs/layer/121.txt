@@ -1,0 +1,42 @@
+§29 Quantized Vortex Filaments lil
+whence g, oc (T,—T)?-*~*", Lastly, with the relation 3vy = 2—« (which follows
+from the hypothesis of scale invariance; see Part 1, §149), we have
+0, & (T,—T)2-3, (28.4)
+This establishes the relation between the temperature dependences of gs
+and the specific heat near the 2-point (B. D. Josephson 1966).*
+§ 29. Quantized vortex filaments
+An ordinary liquid enclosed in a cylindrical vessel rotating about its axis is
+carried along by friction against the vessel walls, and is ultimately caused to
+rotate as a whole together with the vessel. In a superfluid, only the normal
+component is brought into rotation; the superfluid component remains at
+rest, in accordance with the fact that this component cannot rotate as a whole,
+since this would make the superfluid motion no longer a potential flow.*
+For sufficiently large rates of rotation, however, such a state becomes ther-
+modynamically unfavourable. The condition of thermodynamic equilibrium is
+that the quantity
+Exot = E—-M.& (29.1)
+is a minimum; this is the energy in a rotating coordinate frame, with E and
+M the energy and angular momentum of the system in a fixed coordinate frame
+(see Part 1, §26). The term —M.Q in (29.1) causes (for sufficiently large $2) the
+state with M.Q > 0 to be thermodynamically more favourable than that
+with M = 0.
+Thus, as the rate of rotation of the vessel increases, superfluid motion must
+eventually occur. The apparent contradiction between this statement and the
+condition for superfluid motion to be a potential flow is removed by assuming
+that the potential flow is lost only at certain lines of singularity in the liquid,
+known as vortex filaments or vortex lines.§ The liquid executes a motion about
+these lines which may be called potential rotation, since curl y, = 0 throughout
+the volume outside the lines.
+The vortex filaments in a liquid have a thickness of atomic dimensions,
+and macroscopically they must be regarded as being of infinitesimal thickness.
+Their existence does not contradict the expression (26.12) for the velocity,
+Since the latter assumes that vy, varies sufficiently slowly in space, whereas it
+t The indices « and ¢ for liquid helium are very small, and so we have with high accuracy
+6 = 1/3,ando, o ng o (T,— 7)",
++ When the liquid rotates as a whole, the velocity v= $2Xr, where & is the angular ve-
+locity and the position vector r is drawn from some point on the axis. Then curl v=2& # 0.
+§ This assumption was proposed by L. Onsager (1949) and further developed by R. P.
+Feynman (1955).
+"| This statement does not apply, however, to the immediate nieghbourhood of the 4-point;
+there, the thickness of a vortex filament is of the order of the correlation radius of the fluctua-
+tions.

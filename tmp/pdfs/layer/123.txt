@@ -1,0 +1,38 @@
+§ 29 Quantized Vortex Filaments 113
+that are small compared with its radius of curvature, formula (29.4) of course
+reduces approximately to (29.3).
+As already mentioned, formulae (29.2)—(29.4) result simply from the fact
+that the motion of the liquid is a potential flow. The quantum nature of vortex
+filaments in a superfluid is shown by the fact that the constant can only have
+values in a certain discrete series. Using (26.12) for the velocity v, expressed
+in terms of the phase ® of the condensate wave function, we find as its circu-
+lation
+$v, -dl = (film) A®, (29.5)
+where A® is the change of phase on traversing the contour. Since the wave
+function is single-valued, its change of phase on returning to the original point
+must be an integral multiple of 2x, and so
+* = nh/m, (29.6)
+where n is an integer. We shall see below that in fact only vortex filaments
+with the lowest possible circulation (n = 1) are thermodynamically stable.
+We shall therefore put
+x= film. (29.7)
+Let us now determine the critical rate of rotation of the cylindrical vessel at
+which a vortex filament first appears. It is evident from symmetry that this
+filament will be along the axis of the vessel. The change in the energy of the
+liquid due to the appearance of the vortex filament in it is
+AE =  FQu2dV = F0,L | v3.20 dr = Lox { drjr,
+where L is the length of the vessel. The integration with respect to r is to be
+taken between the radius R of the vessel and some value r ~ a of the order
+of atomic distances, at which the macroscopic treatment ceases to be meaning-
+ful; because the integral is logarithmically divergent, its value does not depend
+greatly on the precise choice of a. Thus
+AE = Lae,(h?/m?) log (R/a); (29.8)
+this expression is said to have logarithmic accuracy, i.e. not only the ratio
+R/a but also its logarithm is large. The angular momentum of the rotating
+liquid is
+M = [avs dV = 9x dV = LxRXh/m),. (29.9)
++ The motion round the vortex filament is in general accompanied by a change in the den-
+sity of the liquid. The neglect of this change in the calculation given here is justified by the fact
+that the main contribution to the energy (29.8) comes (because of the logarithmic divergence
+of the integral) from large distances , at which the density change is small. For the same reason,
+we may neglect the contribution to 4E from the change in the internal energy of the liquid.

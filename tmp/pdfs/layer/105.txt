@@ -1,0 +1,36 @@
+§ 24 Phonons in a Liquid 95
+The subsequent quantization procedure could be carried out in an exactly
+similar way to that for phonons in solid crystals (see Part 1, §72). We shall
+take a somewhat different route, however, which illustrates some instructive
+points of methodology. Let us first consider the liquid density and velocity
+operators expressed in terms of microscopic variables, the coordinates of the
+particles.
+In the classical theory, the density 9 and the mass flow density j of the liquid
+can be written as sums
+oft) = x mab(ta—t), I(t) = x Para),
+taken over all the particles, where r, and p, are the position vectors and mo-
+menta of the particles. The integrals of these functions over any volume give
+the total mass and total momentum of the liquid in that volume. When we
+go to quantum theory, these functions are replaced by the corresponding oper-
+ators. The density operator has the same form:
+6) = ¥ m6(ra—1); (24.4)
+the current density operator is
+Kr) = 4D {P.8te—1) + 5(ta—1) Pa}, (24.5)
+where f, = —ifV, is the momentum operator of the particle.*
+Let us find the commutation rule for the operators j(r) and 6(r’) taken at
+points r and r’: for brevity, we may consider just one term in the sums (24.4)
+and (24.5), since the operators corresponding to different particles commute.
+In the expansion of the commutator, the operators of the form 8(r1—r) 716(r1—
+—r’) are transformed as follows:
+6% —1) V:6(,—F’) = 6(r,—¥)(VOr—1')) + 6(r, — 1) (4-1) V1,
+where in the first term (vé(r—r’)) denotes simply the gradient of the delta
+function ; because of the presence of the factor 6(r1—r), we can replace (v716(r1—
+—r’)) by (v6(@r—r’)) in that term. The result is
+ie) 60") — 60°) IG) = —ihe(Vdr—r’)). (24.6)
+Now, instead of j, we use the liquid velocity operator 9, defined by
+i= 3(@+90).
+t For simplicity, let the system consist of only one particle. Averaging the operator
+G(r) = mé(r,— 1) over the state with wave function y(r,) gives J v*(ep(rs)d?x,=m Iy(r)/?, as
+it should. Similarly, averaging the operator j(r) gives the correct expression for the current
+density,
+(h/2i)(p*@) V¥@)— yO) Vere).

@@ -1,0 +1,14 @@
+84 Green’s Functions in a Fermi System at T = 0
+For large momenta p >> pr (but still pa « 1), we have
+_ (BP WE . PrP
+é= (Sr + 35 pra) —'gn (pra). (21.20)
+In both cases the ratio im e/re € is small. The maximum value of this ratio
+is reached when p ~ pr, but even then it is ~(p,a)? « 1.
+Lastly, the value of the renormalization constant for the Green’s function
+of a slightly non-ideal gas, calculated as
+za-[ a
+VA do @=0, p= pp
+is
+8log2
+--
+Z=1 (pra). (21.21)

@@ -1,0 +1,41 @@
+§6 A Degenerate Almost Ideal Fermi Gas 25
+we note that the terms with products of four n cancel, because their numerators
+are symmetrical and their denominators antisymmetrical with respect to the
+interchange of pi, pe and pj, p,; and the summation over these variables is
+symmetrical. The final result is
+14 Na_(my 4 +N3-)
+Pi+ Pa Pe Ps
+2mg?
+E® = — V2 x
+Pi» Pas Py
+(6.12)
+This sum (in which all the n,, + 0 as p + ) is convergent.
+From these formulae we can calculate, first of all, the energy of the ground
+state. To do so, we must put all the 7,, equal to unity within the Fermi sphere
+(p < Pr= h(372N/V)"*) and zero outside. Here it should be noted that, al-
+though in the original Hamiltonian the eigenvalues of the operator products
+45.4,, give the occupation numbers of the states of the gas particles themselves,
+after diagonalizing the Hamiltonian by means of perturbation theory we are
+concerned with the quasi-particle distribution function (denoted, as in previous
+sections, by n,,).
+Since Yn, = Dn, = 3N, we find from (6.11) the first-order correction
+EM = gN4/AV.
+In (6.12) we replace the summation over three momenta, together with the
+condition p1+p2 = p;+p), by integration over
+ys yer ant
+Gane 6(p1+ P2— Pj — Ps) Hp Apo dp; dp,
+so that
+4mg*V_[ 8(p1+P2—Pi—Ps) * dip!
+BP = — “Cay | peat oe ape OP Ore Ph
+the integration being taken over the range p1, p2, P; <P. The calculation of
+the integral‘ gives the following final result for the energy of the ground state:
+_ y 3Pk 10 pra  4(11—2 log 2) (pra \*
+Fo= "ign [+55 Rt Bint 5 )]. (6.13)
+where the coefficient of the square bracket is the energy of an ideal Fermi gas
+(K. Huang and C. N. Yang 1957).
+The chemical potential of the gas at absolute zero is given by the derivative
+“ = (GE>/ON),. Expressed in terms of the limiting momentum pr, it is
+_ PF 4 pra , 4(11—2 log 2) (pra
+wa se [tg as ( -) : (6.14)
++ In practice, it is simpler to proceed in a different order, beginning with the calculation of
+the function f (see below),

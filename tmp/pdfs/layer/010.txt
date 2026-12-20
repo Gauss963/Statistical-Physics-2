@@ -1,0 +1,36 @@
+x Preface
+with the theory of magnetism, we must again stress that this book is part of a
+course of theoretical physics and in no way attempts to be a textbook of solid
+state theory. Accordingly, only the most general topics are discussed here, and
+no reference is made to problems that involve the use of specific experimental
+results, nor to methods of calculation that have no evident theoretical basis.
+Moreover, this volume does not include the transport properties of solids,
+with which we intend to deal in the next and final volume of the Course.
+Finally, this book also discusses the theory of electromagnetic fluctuations
+in material media and the theory of hydrodynamic fluctuations. The former was
+previously included in Volume 8, Electrodynamics of Continuous Media. Its
+transfer to the present volume is a consequence of the need to make use of
+Green’s functions, whereby the entire theory can be simplified and made more
+convenient for application. It is also more reasonable to treat electromagnetic
+and hydrodynamic fluctuations in the same volume.
+This is Volume 9 of the Course of Theoretical Physics (Part 1 of Statis-
+tical Physics being Volume 5). The logic of the arrangement is that the
+topics dealt with here are closely akin also to those in fluid mechanics
+(Volume 6) and macroscopic electrodynamics (Volume 8).
+L. D. Landau is not among those who have actually written this book.
+But the reader will quickly observe how often his name occurs in it: a consid-
+erable part of the results given here are due to him, alone or with his pupils
+and colleagues. Our many years’ association with him enables us to hope that
+we have accurately reflected his views on these subjects—while at the same
+time, of course, having regard to developments in the fifteen years since his
+work was so tragically terminated.
+We should like to express here our thanks to A. F. Andreev, I. E. Dzyalo-
+shinskii and I. M. Lifshitz for many discussions of topics in this book. We
+have had great benefit from the well-known book Quantum Field Theoretical
+Methods in Statistical Physics (Pergamon, Oxford, 1965) by A. A. Abrikosov,
+L. P. Gor’kov and I. E. Dzyaloshinskil, one of the first books in the literature
+of physics to deal with the new methods of statistical physics. Lastly, we are
+grateful to L. P. Gor’kov and Yu. L. Klimontovich for reading the book in
+manuscript and making a number of comments.
+April 1977 E. M. Lirsnitz
+L. P. PITAEVSKII

@@ -1,0 +1,34 @@
+64 Green’s Functions in a Fermi System atT = 0
+which they contain. Thus the total vertex part I” is represented by the following
+infinite ladder series of diagrams:
+SC JOJO os
+P+K BK
+Here the white circle corresponds to the required iI’, atid the shaded circles
+represent il”. The external lines in these diagrams do not enter into the deter-
+mination of I’, and serve only to indicate the number atid values of the ingoing
+and outgoing 4-momenta.
+All the internal lines in the diagrams (17.3) are thick, i.e. they correspond to
+exact G functions. Here it should be emphasized that the possibility of repre-
+senting I" in the form of these skeleton diagrams (and thefefore all the conclu-
+sions drawn from them) does not presuppose a pair interaction between par-
+ticles, since there are no explicit broken lines, and the nature of the interaction
+actually affects only the internal structure of the blocks represented by circles,
+which is of no interest in this connection.*
+The problem of summing the series (17.3) amounts to the solution of the
+integral equation; to derive this, we “multiply” the whole series by a further [°:
+Comparison with the original series (17.3) gives the equation
+i oom LF Rf
+- od - 4 (17.4)
+aoe 2 Bee Rte pk AER RAK
+This diagram equation, when written in analytical form, gives the required in-
+tegral equation
+Lys, «0(K3 Ps, Pa) = Dya,ep(Pr, Po)—i § Py¢,0(Pt» 0) G(Q+ K) GQ) x
+x Ds, ea(K3 Q, Pa) dQ) (2n)*. (17.5)
+In accordance with the above discussion, we have put K = On the functions P’,
+used the abbreviated notation for I” and I previously described, and also put
+Gig = GO,
+ab op
+t Only such general properties as the conservation of particle number are assumed. This
+latter is shown by the constant difference between the number of lines going right and left
+at each cross-section of the diagram (equal to zero for cross-sections of the type shown in
+(17.3)).

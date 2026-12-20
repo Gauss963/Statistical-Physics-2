@@ -1,0 +1,42 @@
+§ 13 The Diagram Technique for Fermi Systems 47
+These calculations are made largely automatic by the rules of the diagram
+technique, which, however, essentially depend on the nature of the physical
+system considered. The technique described in this section relates to non-
+superfluid Fermi systems, the particles being assumed to have a spin-independ-
+ent pair interaction. The corresponding interaction operator is
+Bolt) = Ff PEt, rr) P(t, v2) Ulr1— 12) Poa(t, v2) Poy (t, 11) x1 dx, (13.2)
+where U(ri—r2) is the interaction energy of two particles; the superscripts
+(2) to V and U are omitted.
+The mean value of products of p operators is calculated by Wick’s theo-
+rem: the average of the product of any (even) number of operators ¥ and ¥*
+is equal to the sum of products of all possible means (contractions) of pairs
+of these operators. In each pair, the operators are in the same order as the
+original product. The sign of each term in the sum is given by the factor
+(—1)?, where P is the number of interchanges of operators needed to bring all
+the averaged operators together.
+Only those contractions are non-zero which contain one operator ¥ and one
+W* sin the diagonal matrix element, all particles annihilated by the operator ¥
+must be created again by ¥*. It is therefore clear that the mean value of the
+product of several y operators can be non-zero only if it contains the same num-
+ber of operators Y and Yt.
+When applied to the average of the T product, Wick’s theorem enables it
+to be expressed in terms of the means of paired T products, i.e., according to
+(12.15), in terms of the Green’s functions of free particles. We shall do this for
+the first-order correction to the Green’s function of a system of interacting
+particles.
+First of all, let us note that, in expanding the expression in the numerator
+of (12.14) by Wick’s theorem, we get, in particular, terms of the form
+(T%.(X1) Pag(X2)) (S) = iGY(X1, Xe) (S), (13.3)
+in which the pair of p operators that are “outside” § are contracted; the ex-
+pression for «$) contains, in each term of its expansion, only contractions of
+“inside” operators. The factor (§) cancels entirely with the denominator in
+(12.14), and so all these terms give just the “unperturbed” Green’s function
+iG.
+ap *
+~ Retaining the first two terms of the expansion in (13.1), substituting (13.2)
+and renaming the variables, we find
+IGup(X1, Xz) = 1GY+ iG,
+where
+IGP = —E KT Pa X1) PG(X2) x
+x fay xy Px l(t, 15) P(t, r4) U(ts ta) Poalt, ra) Po,(t, r3))-
+t The proof is given at the end of the section so as not to impede the discussion here.

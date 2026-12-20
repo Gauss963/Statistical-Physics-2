@@ -1,0 +1,40 @@
+18 The Normal Fermi Liquid
+This case has more general significance than (4.15) (in which it is assumed that
+Fis a constant = Fo): it corresponds to zero sound in an almost ideal Fermi
+gas for any function F(8). An almost ideal gas has F(#) small in magnitude.
+It is seen from (4.12) that s is then close to 1, and » is appreciably different
+from zero only for small angles 9. Hence, considering only the range of small
+angles, we can replace F(#) on the right of (4.12) by its value when @ = 0
+(which corresponds to 6 = 9’ = 0). We then return to (4.14) and (4.16), with
+the constant Fo replaced by F(0).* In a slightly non-ideal gas, the velocity of
+zero sound exceeds that of ordinary sound by a factor »/3: for the former
+Ho © Up, and for the latter (2.17) gives (with F neglected and m ~ m*) 2 ~
+x pz[3m*? = vz/3.
+In the general case of an arbitrary function F(#), the solution of (4.12) is
+not unique. The equation, in principle, allows the existence of various types
+of zero sound differing in the angular dependence of the amplitude »(9, ¢) and
+propagated at various velocities. As well as the axially symmetrical solutions
+»(6), there can also exist asymmetric solutions in which v contains azimuthal
+factors e+'"* with integral m (see Problem). For all such solutions, the inte-
+gral f v do = 0, i.e. the volume within the Fermi surface is fixed. This means
+that the vibrations do not alter the density of the liquid.
+The possibility of wave propagation in a Fermi liquid at absolute zero im-
+plies that its energy spectrum may contain a branch corresponding to elemen-
+tary excitations with momentum p = 7k and energy ¢ = fiw = uop, which are
+“quanta of zero sound”. The fact that zero sound (with any k) can have an
+arbitrary (small) intensity means, in terms of the elementary excitations, that
+these can occupy their quantum states in any numbers; that is, they obey
+Bose statistics and form what is called the Bose branch of the spectrum of the
+Fermi liquid. It must be stressed, however, that in the Landau theory it would
+be improper to apply the corrections, corresponding to this branch, to the
+thermodynamic quantities for the Fermi liquid, since these contain higher
+powers of the temperature (7? in the specific heat) than even the first corrections
+to the approximate theory given above.
+The problem of the absorption of zero sound requires a consideration of the
+collisions of quasi-particles, and is outside the scope of this book.
+PROBLEM
+Find the velocity of propagation of asymmetric waves of zero sound when F= Fy + F; cos ®.
+SoLution, When
+F = Fo-+ F,(cos 8 cos 6’-+sin 8 sin 0” cos(p’—¢)],
+t Vibrations corresponding to zero sound in a slightly non-ideal Fermi gas were first
+discussed by Yu. L. Klimontovich and V. P. Silin (1952).

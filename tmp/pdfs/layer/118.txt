@@ -1,0 +1,39 @@
+108 Superfluidity
+be calculated below by a somewhat different method. Using (27.1), we can
+write the above-condensate part as
+No'(ty %) = sis xr A (68, en? +. (GE) ev Ceuta
+Pp
+= nom 1 1) gp .a-roa
+= D> (+z) e" ,
+Vn % DP
+where
+n= [er — 1)-4.
+Changing from summation to integration, we have
+21 a3;
+No'(ty t) = ae (> ein) Cae . (27.5)
+This expression applies, of course, only to the contribution from small p
+(i/p large compared with interatomic distances). The integrand in (27.5)
+immediately gives the particle momentum distribution
+Np) = am (+3) . (276)
+When T = 0, this becomes
+N(p) = nomu/2np (27.7)
+(J. Gavoret and P. Noziéres 1964); when T # 0 and up «T,
+N(p) = nom /np? 27.8)
+(P. C. Hohenberg and P. C. Martin 1965).
+We can now determine the temperature dependence of the condensate den-
+sity. By definition,
+n(T) = n— [N(p)d%p/(2hy. (27.9)
+If we substitute (27.6) here directly, the integral diverges because of the zero-
+point vibrations. This is related to the invalidity of (27.6) for large p, and means
+only that we cannot calculate in such a way the value of the condensate density
+at T = 0, which must here be regarded as a given quantity. To find the required
+temperature dependence, we must subtract from no(7) its value at T = 0;
+the integral is then convergent. The result is
+n(T)—nf0) __ mu (nm d'p
+C*()
+_ mT? xdx __ _ mT?
+~~ Qainuk® } eT ~~ T2nuhs *
+0
+In the calculation we have neglected the temperature dependence of the to-
+tal density of the liquid; this is legitimate, since the thermal expansion of the
+(27.10)

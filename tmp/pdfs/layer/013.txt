@@ -1,0 +1,43 @@
+§ 1 Elementary Excitations in a Quantum Fermi Liquid 3
+It is important to emphasize that the total energy E of the liquid is not simply
+the sum of the energies ¢ of the quasi-particles. In other words, E is a functional
+of the distribution function that does not reduce to the integral s ne dt (as it
+does for an ideal gas, where the quasi-particles are the same as the actual
+particles and do not interact). Since the primary concept is E, the question
+arises how the energy of the quasi-particles is to be defined, with allowance for
+their interaction.
+For this purpose, let us consider the change of E due to an infinitesimal
+change in the distribution function. It can manifestly be defined as the integral
+of an expression linear in the variation 6n, i.e. it has the form
+OE|V = | e(p)on de.
+The quantity « is the functional derivative of the energy E with respect to the
+distribution function. It corresponds to the change in the energy of the system
+when a single quasi-particle with momentum p is added. This quantity plays
+the role of the Hamiltonian function of a quasi-particle in the field of the other
+particles. It is also a functional of the distribution function, i.e. the form of the
+function e(p) depends on the distribution of all the particles in the liquid.
+In this connection it may be noted that an elementary excitation in the type
+of spectrum considered may in a certain sense be treated like an atom in the
+self-consistent field of the other atoms. This self-consistency is, of course, not
+to be understood in the sense usual in quantum mechanics. Here its nature is
+more profound; in the Hamiltonian of the atom, not only is allowance made for
+the effect of the surrounding particles on the potential energy, but the depend-
+ence of the kinetic-energy operator on the momentum operator is also modified.
+Hitherto we have ignored the possible spin of the quasi-particles. Since spin
+is a quantum-mechanical quantity, it cannot be treated classically, and we must
+therefore regard the distribution function as a statistical matrix with respect
+to the spin. The energy e of an elementary excitation is in general not only a
+function of the momentum but also an operator with respect to the spin
+variables, which may be expressed in terms of the quasi-particle spin operator
+8. In a homogeneous isotropic liquid (not in a magnetic field and not ferromag-
+netic) the operator § can appear in the scalar function « only in the form of the
+scalars $ and (§.p)?; the first power of the product §.p is inadmissible, since the
+spin vector is an axial vector and this product is therefore a pseudoscalar. The
+Square 8? = s(s+1), and for spin s = } the scalar (8.p)? = 4p? also reduces to
+a constant independent of §. Thus in this case the energy of a quasi-particle
+is independent of the spin operator, and all the energy levels of the quasi-
+particles are doubly degenerate.
+The statement that a quasi-particle has spin essentially expresses the fact
+that this degeneracy exists. In this sense we can say that the spin of the quasi-
+particles in a spectrum of the type considered is always +, whatever the spin
+of the actual particles in the liquid. For with any spin s other than + the terms

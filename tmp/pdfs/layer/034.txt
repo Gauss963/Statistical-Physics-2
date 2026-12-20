@@ -1,0 +1,44 @@
+24 The Normal Fermi Liquid
+term. The first term is diagonal, and its eigenvalues are
+EO = >) (p?/2m) Mas (6.8)
+Pa
+where ,, are the occupation numbers of the states p, at
+The first-order correction is given by the diagonal matrix elements of the
+interaction energy:
+Ep = 2 mane, (69)
+Par Pr
+where m, = M,,, etc.
+To find the second-order correction, we use the known formula of pertur-
+bation theory,
+! Bons
+E®= LE
+where the suffixes n and m label the states of the unperturbed system. A simple
+calculation (with the known matrix elements of the operators 4,, and 4) gives
+US miyne—(1—ni+) (L—n-)
+: 6.
+2. Upp eam 19)
+Pay Pry Pi
+The structure of this expression is very clear: the squared matrix element of the
+transition pi, P2 — P}, Ps is proportional to the occupation numbers of the states
+P1, ps, and to the numbers of unoccupied positions in the states pi, Ps.
+The integral Uo in (6.9) and (6.10) must be expressed in terms of a real phys-
+ical quantity, the scattering amplitude —a. In the second-order terms this can
+be done from (6.2); in the first-order terms, the more exact formula (6.5) is
+needed. After these substitutions, we find as the correction of the first order
+ina
+BO = 2 > nig (6.11)
+Vv
+Dy» Pe
+and as the second-order correction
+mizna—[(1—m4) -m-)-1) ,
+Pit pi— PP — pe ,
+E®= 2mg?
+x
+Pir Pas PE
+for brevity, we use in the intermediate formulae the “coupling constant” of
+the gas particles* g = 47h?a/m. In expanding the expression in the numerator,
++ By assuming that the particles have definite values of the spin component, we assume that
+the statistical matrix ,4(p) is also reduced to diagonal form; the functions n,(p) with « = +3
+are then its diagonal elements.
++ After the renormalization of the scattering amplitude, this quantity is no longer equal to
+the constant Us in (6.2).

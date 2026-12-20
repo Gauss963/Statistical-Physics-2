@@ -1,0 +1,39 @@
+§10 Particle Momentum Distribution in a Fermi Liquid 41
+§ 10. Particle momentum distribution in a Fermi liquid
+The Green’s function of a Fermi liquid cannot, of course, be calculated in a
+general form as was done for a Fermi gas. But the statement that a Fermi
+liquid has a spectrum of the type described in §1 implies that its Green’s func-
+tion has a pole at
+w= e(p)—4 © vF(p—pr), UF = prim". (10.1)
+It can therefore be written as
+Z
+“o= velp —Pr) +10. sgn@ 1 8B) (10.2)
+G, p)=
+where g(a, p) is a function finite at the point (10.1). As already noted in con-
+nection with (8.17), the coefficient Z (the residue of G at the pole) is positive.
+An interesting conclusion can be drawn from (10.2) about the nature of the
+particle (not quasi-particle) momentum distribution in the liquid. We calculate
+the difference between the values of the distribution function N(p) (which in
+practice depends only on the magnitude p) on the two sides of the surface of the
+Fermi sphere, i.e. the limit of the difference N(pp—q)—N(pr+q) as g + +0.
+The distribution N(p) is expressed in terms of the Green’s function by the
+integral (7.23). Since g(a, p) is finite, it is evident that the difference between
+the integrals of g tends to zero with q. It is therefore sufficient to consider the
+difference between the integrals of the pole terms in (10.2). Since, in this integ-
+ration, the term i0 in the denominator is important only near the pole, we can,
+as already mentioned in §9, replace sgn w by sgn(p—pr). Then
+N(pr—@)-Npr+@) = -f |
+Zz Zz dw |
+@+vpq—i0 o—vrq+i0{ Qn’
+since this integral of the difference converges, the factor e~' in it, with t = —0j
+may be omitted. Now, closing the contour of integration by an infinite semicircle
+in either half-plane, we find that the whole integral is equal to Z, and inde-
+pendent of g. Thus
+N(pr—0)—N(pr+0) = Z (10.3)
+(A. B. Migdal 1957).
+It has been mentioned above that Z > 0. Since N(p) < 1, it follows from
+(10.3) that
+0=<z<1; (10.4)
+the value Z = 1 is reached only in the limit of an ideal gas.
+The particle momentum distribution in a Fermi liquid at T = 0 therefore
+has, as in a gas, a discontinuity on the surface of the Fermi sphere, decreasing

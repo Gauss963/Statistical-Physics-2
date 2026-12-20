@@ -1,0 +1,95 @@
+vi
+§ 33.
+§ 34,
+§ 35.
+> &2 arr 60> 09 209 en Wr tO> %O> ton tar Kar eon eon
+YUYAZPaDRoRaeaR aR EY
+& 288
+SSSR SSeiga
+(22 or or Or a eon > OD LOD LOD Wor LD D2 won
+DARANAAAAQUUUMDY
+PRES
+BIRALISSSSSLRG
+Contents
+. Self-energy functions
+. Disintegration of quasi-particles
+. Properties of the spectrum near its termination point
+IV. GREEN’S FUNCTIONS AT NON-ZERO TEMPERATURES
+. Green’s functions at non-zero temperatures
+. Temperature Green's functions
+The diagram technique for temperature Green’s functions
+V. SUPERCONDUCTIVITY
+. A superfluid Fermi gas. The energy spectrum
+A superfluid Fermi gas. Thermodynamic properties
+Green’s functions in a superfluid Fermi gas
+Temperature Green’s functions in a superfluid Fermi gas
+Superconductivity in metals
+. The superconductivity current
+The Ginzburg~Landau equations
+Surface tension at the boundary of superconducting and normal phases
+The two types of superconductor
+The structure of the mixed state
+Diamagnetic susceptibility above the transition point
+The Josephson effect
+Relation between current and magnetic field in a superconductor
+Depth of penetration of a magnetic field into a superconductor
+Superconducting alloys
+The Cooper effect for non-zero orbital angular momenta of the pair
+VI. ELECTRONS IN THE CRYSTAL LATTICE
+. An electron in a periadic field
+Effect of an external field on electron motion in a lattice
+Quasi-classical trajectories
+Quasi-classical energy levels
+The electron effective mass tensor in the lattice
+Symmetry’ of electron states in a lattice in a magnetic field
+Electronic spectra of normal metals
+. Green’s function of electrons in a metal
+. The de Haas-van Alphen effect
+Electron-phonon interaction
+Effect of the electron-phonon interaction on the electron spectrum in a metal
+The electron spectrum of solid insulators
+- Electrons and holes in semiconductors
+The electron spectrum near the degeneracy point
+VIL. MAGNETISM
+. Equaiion of motion of the magnetic moment in a ferromagnet
+. Magnons in a ferromagnet. The spectrum
+. Magnons in a ferromagnet. Thermodynamic quantities
+127
+131
+135
+141
+146
+149
+153
+159
+164
+169
+171
+173
+178
+184
+190
+193
+201
+204
+208
+214
+216
+219
+223
+232
+236
+240
+243
+247
+251
+255
+259
+266
+270
+274
+277
+279
+284
+289
+294

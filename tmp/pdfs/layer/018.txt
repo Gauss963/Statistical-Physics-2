@@ -1,0 +1,37 @@
+8 The Normal Fermi Liquid
+§ 2. Interaction of quasi-particles
+The energy of the quasi-particles, being a functional of their distribution
+function, varies with that function. The change of energy for a small deviation
+6n of the distribution function from the step function (1.10) must be
+Seag(p) = i) Sey, paP; Dp’) Sne,(p’) dz’ (2.1)
+or, in a more symbolic form,
+da(p) = tr’ f /(p, p’)dA(p') ar’,
+where tr’ denotes the trace with respect to the pair of spin indices that cor-
+respond to the momentum p’. The function F may be called the interaction
+Junction of the quasi-particles; in a Fermi gas, S = 0. By definition, it represents
+the second variational derivative of the total energy E of the liquid, and is
+therefore symmetrical in the variables p, p’ and the corresponding pairs of
+spin indices:
+Say, p0P> B’) = Fre, o6(P', P)- (2.2)
+With the change (2.1), the energy of the quasi-particles near the surface of
+the Fermi sphere is given by the sum
+&(p)— er = ve(p—pe)+tr’ f f(p, p’) dap’) dr’. (2.3)
+In particular, for thermodynamic equilibrium distributions, the second term
+in (2.3) gives the temperature dependence of the quasi-particle energy. The
+deviation 6/’ is appreciably different from zero only in a narrow band of p’
+values near the surface of the Fermi sphere, and this contains the momenta
+p of actual quasi-particles. The function f(p, p’) in (2.1) and (2.3) can therefore
+be replaced in practice by its value on that surface, putting p = p’ = pr,
+so that f will depend only on the directions of the vectors p and p’.
+The spin dependence of the function f is due both to relativistic effects
+(spin-spin and spin-orbit interaction) and to the exchange interaction. The
+latter is the most important. When it is taken into account, the quasi-particle
+interaction function has (on the Fermi surface) the form
+(ppm" xh) f(p, p’) = F(8)+6.0'G(8), (2.4)
+where o and o’ are the Pauli matrices acting on the corresponding spin indices
+(i.e. corresponding to the variables p and p’), and F and G are two functions
+of the angle # between p and p’.t The form of this expression arises from a
+characteristic property of the exchange interaction, which is independent of the
+spatial orientation of the total angular momentum of the system, so that the
+t In explicit matrix form,
+(pem*/PH) fay, ps = Foap5ys+ Goag: Sya- (2.4a)

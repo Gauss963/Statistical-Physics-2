@@ -1,0 +1,40 @@
+§1 Elementary Excitations in a Quantum Fermi Liquid 7
+because of the linear dependence on T, S and C are the same. This follows
+because the expression (1.6) for the entropy in terms of the distribution func-
+tion is the same for a liquid and for a gas, and in the calculation of this integral
+only the range of momenta near pp is important, in which the quasi-particle
+distribution function in the liquid and the particle distribution function in the
+gas are given by the same expression (1.8).
+Before the theory is further developed, the following remark should be made.
+Although this method of defining the quasi-particles in a Fermi liquid by
+exact analogy with the particles in a gas is the most convenient in systematically
+deriving the theory, the corresponding physical picture has the disadvantage of
+involving the unobservable filled Fermi sphere of quasi-particles. This could be
+eliminated by a formulation in which the elementary excitations occur only
+when T + 0. In such a picture, the elementary excitations are represented by
+quasi-particles outside the Fermi sphere and “holes” within it; the former are
+to be assigned, in the approximation corresponding to (1.12), the energy
+€ = 0,(p—Ppp)s and the latter the energy « = 0;(pp—p). The statistical distri-
+bution of each is given by the Fermi distribution formula with zero chemical
+potential (in accordance with the fact that the number of elementary excitations
+is here not constant, but is itself determined by the temperature)’
+n= [elT+ 1]. (1.16)
+The elementary excitations in this picture appear or disappear only in pairs,
+and so the total numbers of excitations with p > pp and p < pr are always
+the same.
+With this definition of the elementary excitations, their energy is certainly
+positive, being the excess of the energy of the excited level over that of the
+ground Jevel of the system. The energy of the quasi-particles defined by (1.3)
+may be either positive or negative.
+Moreover, for a liquid at zero temperature and zero pressure, the quantity
+é, = gw is certainly negative, and the values of e close to ef are therefore
+negative also. This is clear, since, when T = 0 and P = 0, —uy is a positive
+quantity, the limiting value of the heat of evaporation of the liquid per particle.
+t For liquid He? at zero pressure, py/f = 0.8X 108 cm=!; m* = 3.1 m (He); pp is found
+from the density of the liquid, and m* from its specific heat.
++ It will be recalled (cf, Part 1, §63) that under such conditions the number of quasi-parti-
+cles Ny» is determined by the condition for thermodynamic equilibrium: the free energy F is a
+minimum as a function of Nye for given temperature and volume: (OF/ON,») r, r = 0. This
+derivative is, however, just the “chemical potential of the quasi-particles”; it should not be
+confused with the chemical potential 4 of the liquid, which is determined by the derivative
+of F with respect to the number of actual particles NV.

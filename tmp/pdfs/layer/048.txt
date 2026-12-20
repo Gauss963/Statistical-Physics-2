@@ -1,0 +1,37 @@
+38 Green’s Functions in a Fermi System at T = 0
+The description of the spectrum of a macroscopic system by means of the
+concept of quasi-particles with a definite dependence of ¢ on p is an approxi-
+mate one, whose accuracy diminishes with increasing 'e—'. The departure
+from the picture of independent quasi-particles is shown by the shift of the
+Green’s function pole into the complex domain, «(p) becoming complex.
+According to the general principles of quantum mechanics (see QM, §134),
+complex energy levels signify a finite lifetime t of the excited state of the sys-
+tem: t ~ 1/|im e'. The quantity im « itself represents the degree of “broaden-
+ing” of the quasi-particle energy values (the level width). Of course, this treat-
+ment is meaningful only if the imaginary part is sufficiently small, 'im |<
+<«|e—j!. As explained in §1, this condition is in fact satisfied for weakly
+excited states of the system, since 'im e! ~ 1/t oc (p—p,)*, whereas re(e— 4) oc
+o |p—prl-
+The required sign of im e is ensured by the fixed sign of the imaginary part
+of the Green’s function: near its pole, this function has the form
+Go, p) ~ Z/[w+ u—e(p)], (8.17)
+and the constant Z > 0, as follows from the fact that the coefficients A,, and
+B,, in the expansion (8.7) are positive; Z is often called the renormalization
+constant (by analogy with quantum electrodynamics). The imaginary part
+of the Green’s function is
+imG ~ Zim é/|@t+p—e".
+Since this expression relates to values of  ~ e—y, we find, on comparing its
+sign with the rule (8.14), that
+ime<0O when ane (8.18)
+ime>0O when ree<u,
+as it should be: this sign of im e corresponds in both cases (e+) and e(>) in (8.9))
+to the correct negative imaginary increment to the energy E,, of the excited
+State.
+The analytical properties of the Green’s function will be further discussed
+in §36, where this question will be considered for the general case of arbitrary
+temperatures.
+§ 9. Green’s function of an ideal Fermi gas
+To illustrate the general relations given in §8, let us calculate the Green’s
+function of an ideal gas.
+The Schrédinger y operators can always be written as an expansion
+Balt) = Y dpopal, 0) (9.1)

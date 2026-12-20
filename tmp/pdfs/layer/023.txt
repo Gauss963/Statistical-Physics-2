@@ -1,0 +1,38 @@
+§4 Zero Sound 13
+The susceptibility y is determined from the expression for the magnetic
+moment per unit volume of the liquid:
+WH = Btr [ 0 bade = Btr f 086(Gn/6e) de
+or, after integration with the step function n(p),
+°
+7H =-8 oe, tr 068 py).
+Finally, substituting (3.3) and (3.4), and noting that tr(¢.H)s = 2H, we find
+Bppm*_ _ yk
+a= FRITS) = PU+G)’ (3)
+where y is the coefficient in the linear specific heat law (1.15). The expression
+1, = 3B /r2 gives the susceptibility of a denegerate Fermi gas of particles with
+magnetic moment f; see Part 1, (59.5). The factor 1/(1+G) represents the
+difference between a Fermi liquid and a Fermi gas.*
+The stability condition (2.20) with / = 0 is the same as the condition x > 0.
+§ 4. Zero sound
+Non-equilibrium states of a Fermi liquid are described by quasi-particle
+distribution functions that depend not only on the momenta but also on the
+coordinates and time. These functions A(p,r, t) satisfy a transport equation
+daldt = I(A), (4.1)
+where I(A) is the collision integral, giving the change in the number of quasi-
+particles in a given element of phase volume because of collisions between
+them.*
+The total time derivative in (4.1) includes both the explicit dependence of
+4 on t and the implicit dependence due to the change in the coordinates, mo-
+mentum and spin variables of the quasi-particle in accordance with its equations
+of motion. The distinctive feature of the Fermi liquid is that, since the quasi-
+particle energy is a functional of the distribution function, in an inhomoge-
+neous liquid, ¢ as well as # depends on the coordinates.
+For distributions A that differ only slightly from the equilibrium distribution
+No, we write
+A(p, ¥, t) = no(p)+da(p, r, 1). (4.2)
+t For He®, G = — 2/3.
+? This section assumes familiarity with the transport equation and in that respect goes
+outside the scope of the book. However, the theory of Fermi liquids would be incompletely
+formulated without the transport equation (and its application in §§4 and 5). We shall here
+need only the equation without the collision integral; problems involving the specific form of
+that integral will be discussed in another volume which deals with physical kinetics.

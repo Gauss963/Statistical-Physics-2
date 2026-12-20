@@ -1,0 +1,39 @@
+§i7 The Vertex Function for Small Momentum Transfers 67
+Because of (15.8),
+Iss, op(P1, Po) = VG, p(P2, Pr). (17.14)
+We can eliminate [° from the two equations (17.11) and (17.13). The result is
+T'ya,ap(K3 Pi, Po) = 1%, ap(Pis Po)
+4 FP
+tay
+since, if we formally write (17.13) as ” = LI, (17.11) becomes
+Zp. Lkdo,
+r= 5 i) Pr tie
+Substituting here [’ = LI and applying the operator £~' to both sides of the
+equation, we get (17.15).
+We now define the function I by
+Tip,o(Pi» Ps) = lim Tya,ap(Ks Pty Ps) with afk +0. (17.16)
+Lid
+ve, aPis Or) Ta, ca K3 Or, Ps) = — oR’ (17.15)
+This function (multiplied by Z*) is the forward scattering amplitude (i.e. that
+of the transition P;, Pz - P:, Ps), corresponding to actual physical processes
+undergone by quasi-particles at the Fermi surface: collisions that leave the
+quasi-particles on that surface are accompanied by a change of momentum
+without change of energy, and therefore the passage to the limit of zero mo-
+mentum transfer (k -- 0) must be made with exactly zero energy transfer
+(@ = 0). The function I” defined above corresponds to the non-physical limit
+of “scattering” with a small energy transfer and exactly zero momentum trans-
+fer (k = 0).
+Putting w = 0 in (17.15), taking the limit k + 0 and multiplying both sides
+by Z?, we get
+ZT ap(Pi, P2) = ZT Ys, ap(Pi, Po)
+- aie eee a Ps, Or) ZT a, co Or, Pa) dor. (17.17)
+Thus there is a general relation between the two limiting forms of the forward
+scattering amplitude.
+The antisymmetry properties (15.8) for I" give some information about the
+behaviour of I“ and I when P; + Ps. Putting P; = Pz and « = f in this
+equation, we get
+Dys,02(Pit+K, Pi1—K; Pi, P:) = 0; (17.18)
+there is no summation with respect to « here.t The transition to J” or I*
+t When only theexchange interaction between the quasi-particle spins is taken into account,
+the only non-zero I’), a are the "zx, a2. This expresses the constancy of the spin vector in scat-
+tering, and may be verified directly from an expression of the type (2.4).

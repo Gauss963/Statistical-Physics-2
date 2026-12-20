@@ -1,0 +1,38 @@
+10 The Normal Fermi Liquid
+where n’ = n(p’); in the second integral, we have renamed the variables, and
+integrated by parts. Since én is arbitrary, this gives the required relation:
+p/m = de/Op— J f(p, p’) [an(p')/Ap'] az’. (2.9)
+For a step function n(p’) = 0(p’), the derivative Gn'/@p’ reduces to a delta
+function:
+©6(p)\@p = —(p/p) 6(p—pr). (2.10)
+Substituting the function e(p) from (1.12) in (2.9), and then replacing the
+momentum p = pn everywhere by the value pp = pn on the Fermi surface,
+and multiplying both sides of the equation by p,;, we get the following relation
+between the mass m of the actual particles and the effective mass of the quasi-
+particles:
+tad + hep f F(8) cos 8 do’, (2.11)
+where do’ is the element of solid angle in the direction of p’. If we substitute
+here the expression (2.7) for (8), this equation becomes
+m*/m = 1-+F(6) cos 8, (2.12)
+where the bar denotes averaging over directions, i.e. integration over do’ /4a =
+= } sind dd.
+Let us also calculate the compressibility of a Fermi liquid at absolute zero,
+ie. the quantity u2 = OP/d¢.' The density of the liquid is 0 = mN/V, so that
+u? = —(V®/mN) aP/aV.
+To calculate this derivative, itis convenient to express it in terms of the deriv-
+ative of the chemical potential. Since the latter depends on N and V only
+through the ratio N/V, and for T = constant = 0 the differential du = VdP/N,
+we have
+ou VV Oe OV? OP
+ON” N ON? eV”
+and hence
+N Ou
+2—
+wa ae (2.13)
+Since ju = e, for T = 0, the change 64 when the number of particles changes
+by 6N is
+du = J f(pr, p’) bn’ de’ +(Ber/Opr) dpr (2.14)
++ When T = 0, S = O also. and so there is no need to distinguish the isothermal and adia-
+batic compressibilities. The quantity u is defined by the usual expression for the velocity of
+sound in the liquid. It must be borne in mind, however, that at T = 0 ordinary sound in fact
+cannot be propagated in a Fermi liquid; see §4.

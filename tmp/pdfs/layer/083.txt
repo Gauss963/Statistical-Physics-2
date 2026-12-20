@@ -1,0 +1,33 @@
+§19 Identities for Derivatives of the Green’s Function 73
+Hamiltonian, if ¥ satisfies the “Schrédinger equation” (7.8), ¥” satisfies a sim-
+ilar equation with the changes
+P Cl] C] Ox
+a (WO op ae ar
+For an infinitesimal y = 5y, this change in the equation is equivalent to adding
+to the Hamiltonian an “external field”
+4 i .
+b0 = 5 + py (08% +2767.9).
+In particular, if
+64(X) = re yoe"KX, K =(w,k),
+where the symbol re can in fact be omitted, since the subsequent operations
+are linear, we have
+8U (Pa, Ps) = i(2x)* 708 P2—Py—K) {e -z k-(p: +ea} . (19.6)
+On the other hand, the Green’s function constructed from the p operators
+YW, = Wi tidy, Wr = ¥e(1- iby)
+differs from that constructed from YW and ¥* by
+8Gap(X1, X2) = iGeg(X1—X2)[54(X1) — 54(X2)]
+or, in Fourier components,
+8Gep(Po, P1) = J 8Gap(X1, Xa) tPF dANs dX
+= i[Gzp(P1) — Gea(P2)] 8x(P2— Pi), (19.7)
+where
+dx(P) = f dx(X)elP¥ MX = (27)! 45(P— K).
+Thus the same change 5G,, has been expressed in the two forms (19.7) and
+(19.4), where 8U is to be substituted from (19.6). Equating these two expres-
+sions, we get, after putting G,, = Gé,, and renaming some of the variables,
+d.1G(P+K)—G(P)] = G(P+K) ocr){[-o S| bap
++1 [Pon alB P, 0) 4(Q)G(0-) [oO] CEH
+The required identities are obtained by taking the limit of this equation as
+ow + 0,k + 0; then
+G(PLK)—G(P) > 0 22 4, 26
++k.——, 19.8)
+apy + ** Op (19.8)

@@ -1,0 +1,39 @@
+§ 26 The Wave Function of the Condensate 105
+where 7o is the number of condensate particles per unit volume of the liquid:
++8 is the operator of the particle number density in the condensate, and the
+mean value of this operator is just o.
+The existence of the condensate brings about a qualitative difference in the
+properties of the density matrix for particles in a Bose liquid in comparison
+with the density matrix in an ordinary liquid. In an arbitrary state of a homo-
+geneous Bose liquid, the density matrix is given by
+No(ty, ta) = (mn, N|L+(t, 1.) P(e, r1) | m, N), (26.7)
+and this function depends only on the difference r = r1—r23 cf. (7.13). Substi-
+tuting here the y operators in the form (26.4) and using the properties (26.3)
+and (26.5), we get
+No(t1, 82) = No +Ne'(ty, ¥2)- (26.8)
+The density matrix 0’ “above the condensate” tends to zero as |r1—Tr2| >;
+the density matrix g tends to the finite limit mo/N. This expresses the existence of
+“long-range order” in a superfluid, which is not present in ordinary liquids;
+in these, we always have 9 + 0 as |r1—ra| +. It is this symmetry property
+that distinguishes the superfluid and non-superfluid phases (V. L. Ginzburg
+and L. D. Landau 1950).
+The Fourier component of the density matrix determines the momentum
+distribution of the liquid particles by
+N(p) =N f o(t)e-#-* dx; (26.9)
+cf. (7.20). Substituting o from (26.8), we obtain
+N(p) = (27) 198(p) +N f o'(r) e-?-* dx. (26.10)
+The delta function term corresponds to the finite probability for the particle
+to have exactly zero momentum.
+If superfluid motion takes place in the liquid, or if it is in non-uniform and
+non-stationary external conditions (which, however, vary considerably only
+over distances large in comparison with interatomic distances), the Bose-
+Einstein condensation again occurs, but we cannot now assert that it will
+occur in the state with p = 0. The quantity ©, again defined by (26.3), will now
+be a function of coordinates and time, representing the particle wave function
+in the condensate state. It is normalized by the condition ||? = mo, and can
+therefore be expressed as
+E(t, 1) = V/[ndt, ret”. (26.11)
+Since there is a macroscopically large number of particles in the condensate
+state, the wave function of this state becomes a classical macroscopic quantity.*
+t Just as the field strength of an electromagnetic wave becomes a classical quantity for
+large photon occupation numbers in every state (cf. ROT, §5).

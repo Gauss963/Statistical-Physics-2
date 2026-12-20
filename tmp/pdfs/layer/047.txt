@@ -1,0 +1,43 @@
+§8 Energy Spectrum from the Green’s Function 37
+The chief property of the Green’s function in the momentum representation
+is that its poles can only be at the points w = €,,— #4, where ¢,, are the discrete
+excitation energies of the system, defined as shown above. Each of these energies
+corresponds to a definite value of the momentum P,,, of the system, as is evident
+from the presence of a corresponding delta function in each pole term of the
+Green’s function.
+We are interested here, however, in the Green’s function of a macroscopic
+body. This means that we are considering the limit in which the volume V and
+the number of particles N tend to infinity (for a fixed finite value of the ratio
+N/V). In this limit, the separations between the levels in the system tend to
+zero, the poles of the function G(w, p) merge, and we can say only that this
+function has an imaginary part for values of w+ y in the continuous range of
+possible values of the excitation energy of the system. Excitations in which the
+whole momentum p of the macroscopic system can be ascribed to one quasi-
+particle with a definite dispersion relation e(p) (in the ground state of the
+system, p = 0) form an exception; such values correspond to isolated poles
+of the Green’s function.
+If the momentum p is made up of the momenta of more than one quasi-
+particle, the energy of the system is not uniquely determined by the value of p:
+a given momentum of the system can be composed in various ways of quasi-
+particle momenta, with the total energy of the quasi-particles covering a con-
+tinuous range of values; the pole is removed by integration over all such states.
+Thus the quasi-particle dispersion relation is determined by the equation
+G-\(e—u,p) = 0 (8.16)
+(V. L. Bonch-Bruevich 1955).
+It should be emphasized that the definition of the excitation energy as in (8.9)
+in fact corresponds to the definition of the quasi-particle energy in the Landau
+theory: the difference e+) is the change in the energy of the system when one
+particle is added to it, and if the whole of this change is ascribed to one quasi-
+particle we have e defined in accordance with (1.3). Similarly, — «(>is the change
+in energy when one particle is removed, and so e‘~) is the energy of the quasi-
+particle removed. It is therefore natural that e‘-) < y, since in the Landau
+theory a quasi-particle can be removed only from within the Fermi sphere.'
+Since all the excited states that occur in the expansion (8.7) are obtained
+from the ground state by adding or removing one particle with spin 4, it is
+clear that, for a system of fermions, the poles of the Green’s function determine
+only the spectrum of Fermi-type elementary excitations. It will be shown in §18
+how the Bose branch is determined.
+t It should be noted that the excited level E,, of the system appears with the negative sign
+in the definition of the quasi-particle energy e‘>’, This is the reason why the momentum of
+these quasi-particlesp = — P,,,asis seen from the delta function (p+ P,,) in the corresponding.
+terms of the expansion (8.7).

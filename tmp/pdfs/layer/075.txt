@@ -1,0 +1,38 @@
+§17 The Vertex Function for Smal! Momentum Transfers 65
+To investigate this equation, let us first consider the product G(Q+K)G(Q)
+in its kernel. As already mentioned, for small K the poles of the two factors
+are close together. Near these poles, the G functions are represented by the
+pole terms in (10.2). Denoting the components of the 4-vectors K and Q by
+K = (@,k), Q = (go,4), (17.6)
+we can write in this region
+G(Q) GQ+K) ~ Z*[go— vr(q—pr)+ 181}"? [go+ @— vr(/q+k!—pr)+ 162],
+(17.7)
+where 6; and 6, are infinitesimal increments whose signs near the poles are given
+by
+sgn 5; = sgn(q—pr), } (178)
+sgn da = sgn(|q+k|—p).
+The signs of 6; and 5, determine the position of the poles in the upper or
+lower half-plane of the complex variable go. The singularity in the kernel of
+the integral equation, and therefore in the solution of the equation, arises from
+the pinching of the contour of integration with respect to go (the real axis)
+between the poles, for which the latter must be on opposite sides of the contour,
+i.e. in opposite half-planes.
+Let us first suppose that q.k > 0, i.e. cos 6 > 0, where 6 is the angle be-
+tween q and k. Then |q+k! > q, and 6, and 52 have opposite signs (4; < 0,
+62 > 0) if g < py, |q+k|> p,, which, in view of the smallness of k, is equiv-
+alent to the conditions
+Pr—k cos 6 < q < pr. (17.9)
+In the subsequent integration with respect to go in (17.5), the contour of inte-
+gration may be replaced by an infinite semicircle in either the upper or the lower
+half-plane; the integral is then given by the residue of the integrand at the cor-
+Tesponding pole. Because of the narrowness of the range (17.9) when k is small,
+we can take k = 0 in the factors I’ and f in the integrand, and similarly
+qo ~ 0 for the position of the poles when k and w are small.
+In other words, as regards its role in the kernel of the integral equation
+(17.5), the product of pole factors (17.7) is equivalent to the delta functions
+A8(go) 5(q—p,), with a coefficient A given by
+Az 2? dgo dq
+[go— 0r(q—pr) +161] [go+ O— Ur(\q+k|—pr)+ 102]
+When q is outside the range (17.9), both poles lie in the same half-plane of
+complex go; when the contour of integration with respect to go is completed in
+the other half-plane, we see that the integral js zero. In the range (17.9),

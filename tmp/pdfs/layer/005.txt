@@ -1,0 +1,73 @@
+en an on or or
+AYPYNE
+oh cen en en en en ean en
+ed 9 Sa Bo ep 1 ts fa Oo Oo
+SSSSRYERRBL
+CONTENTS
+Preface
+Notation
+I. THE NORMAL FERMI LIQUID
+Elementary exitations in a quantum Fermi liquid
+Interaction of quasi-particles
+Magnetic susceptibility of a Fermi liquid
+Zero sound
+Spin waves in a Fermi liquid
+A degenerate almost ideal Fermi gas with repulsion between the particles
+Il. GREEN’S FUNCTIONS IN A FERMI SYSTEM AT T= 0
+. Green’s functions in a macroscopic system.
+. Determination of the energy spectrum from the Green’s function
+. Green's function of an ideal Fermi gas
+. Particle momentum distribution in a Fermi liquid
+. Calculation of thermodynamic quantities from the Green’s function
+. Y operators in the interaction representation
+. The diagram technique for Fermi systems
+. The self-energy function
+. The two-particle Green’s function
+. The relation of the vertex function of the quasi-particle scattering amplitude
+|. The vertex function for small momentum transfers
+. The relation of the vertex function to the quasi-particle interaction function
+. Identities for derivatives of the Green’s function
+). Derivation of the relation between the limiting momentum and the density
+- Green’s function of an almost ideal Fermi gas
+Ill. SUPERFLUIDITY
+. Elementary excitations in a quantum Bose liquid
+Superfluidity
+Phonons in a liquid
+A degenerate almost ideal Bose gas
+The wave function of the condensate
+Temperature dependence of the condensate density
+Behaviour of the superfluid density near the J-point
+Quantized vortex filaments
+A vortex filament in an almost ideal Bose gas
+Green’s functions in a Bose liquid
+The diagram technique for a Bose liquid
+v
+ix
+xi
+12
+13
+19
+21
+28
+33
+38
+41
+42
+43
+53
+56
+63
+68
+7
+16
+78
+85
+88
+98
+102
+106
+109
+11
+117
+M18
+124

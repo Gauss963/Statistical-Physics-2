@@ -1,0 +1,39 @@
+116 Superfluidity
+‘so that
+v = (%/2Ro) log (Ro/a)
+= (ft/2mRo) log (Ro/a). a
+With the same logarithmic accuracy, the energy of the vortex ring is
+€ = 20°Rog,(f*/m") log (Ro/a), @)
+which is (29.8) with Ry and 27R, in place of R and L. The energy ¢ is related to the velocity v
+by de/dp = v, where p is the momentum of the ring. Hence
+dp = de/v
+= 4n*o(h/m) RodRo
+{with logarithmic accuracy, the large logarithm is to be regarded as constant in the differentia-
+tion), and so
+P = 2nXo,fi/m) Ri. @)
+Formulae (2) and (3) determine the function e(p) for vortex rings in parametric form (with
+Ry as parameter).
+It may be noted that, because of the logarithmic nature of the integration that leads to
+formula (1), this formula (with some changes of notation) remains valid also for the velocity
+vy with which any given element moves in a curved vortex ring of any shape:
+Vv = (%/2Rpo) b log (A/a). (4)
+Here b is a unit vector perpendicular to the tangent plane at the given point on the filament
+(the binormal vector), Ro is the radius of curvature at that point, and 2 is the characteristic
+distance over which the curvature of the filament varies.
+ProsteM 2. Find the dispersion relation for small vibrations of a straight vortex filament
+(W. Thomson 1880).
+SoLuTion. We take the line of the filament as the z-axis, and let r = (x, y) be a vector
+giving the displacement of points on the filament when it vibrates; r is a function of z and the
+time #, of the form exp[i(kz— wt)]. The velocity of points on the filament is given by formula (4),
+with / here taken as the wavelength of the vibrations (A ~ 1/k):
+The binormal vector b = tXn, where t and n are unit vectors along the tangent and the prin-
+cipal normal to the curve. According to a well-known formula of differential geometry,
+d*r/dl = n/Ro, where J is the length measured along the curve. For small vibrations, the fila-
+ment is only slightly curved, and we can therefore take / ~ z and t = t, (a unit vector along
+the z-axis); then
+b/Roy = t,Xd’r/dz* = — k*t,xr.
+The equation of motion of the filament is then
+ior =— «kt, xr log (1/ak).
+On expansion, this gives two linear homogeneous equations for x and y; equating the deter-
+minant to zero, we get the required relation between w and k:
+w = 4xk* log (1/ak).

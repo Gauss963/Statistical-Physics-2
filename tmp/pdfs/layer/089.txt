@@ -1,0 +1,40 @@
+§ 21 Green’s Function of an Almost Ideal Fermi Gas 79
+The diagrams (21.1a, b) include the first-order diagrams (14.10a) and (14.9a)
+and the second-order diagrams (14.10b, c) and (14.9b, c); the latter differ from
+the former only by corrections to the internal continuous line. These lines are
+shown thick in (21.1a, b) and must therefore be correlated not with the ideal-
+gas Green’s functions G® but with the functions G corrected as far as first-
+order terms. The diagrams (21.1c, d) are the second-order diagrams (14.10d, e).
+All the diagrams have been subjected to a deformation in order to clarify
+their structure; they are the first terms in a “ladder” series of diagrams with
+four external lines, in each of which a pair of external lines have been “short-
+circuited” in two different ways.
+We first calculate the diagram (21.1a). Its analytical expression is
+[-iZ(P)]. = J U(Q) G(P-Q) d*O/(22), |
+Q=(,4), P=(,p);
+the common factor 6,, is omitted. We first integrate over go. Since the factor
+U(Q) = U(q) does not depend on go, and G oc 1/go when ;go; + >, the manner
+of integration has to be more precisely described. For this, we must go back
+to the origin of the diagram (21.1a), and note that the continuous line there
+corresponds to the contraction of a pair of y operators arising from one
+operator V. This means that Y and ¥%* are taken at the same instant, and Y
+is to the left of ¥ in the contraction. That is to say, in the coordinate representa-
+tion the G function occurring is taken for t = t1—t2 + —0. In the momentum
+representation, this means including a factor exp (—/got) in the integrand of
+(21.2) and taking the limit as t->—0. Now using (7.23), we find
+[-iZ]. = if U@)N(p—a) a%q/(2n), (21.3)
+where N(p) is the particle distribution function.
+The Fourier component U(q) depends markedly onq only when g 2 1 /ro, where
+rois the range of action of the field U(r); these values are certainly large (for a
+rarefied gas) in comparison with pp. If we consider only values | p—pp <« 1/ro.
+then for these values of q we have N(p—q) ~ 0. Hence U(q) in (21.3) may be
+replaced by U(0) and taken outside the integral." The remaining integral is half
+(because of the specified value of the spin component) the gas density n(y):
+[2]a = — Fn) U(O).
+The diagram (21.1b), with the closed continuous line, gives [2], = n(u) U(0).
+Thus the contribution to X' from the two diagrams is
+[Z]o,0 = $n(2) UO) = (2a/m) n(u) a, (21.4)
+where a is the scattering length defined by (6.2).
+(21.2)
+t The resulting error is easily seen to be of the relative order of magnitude ~ (pprp)", and
+therefore has no effect even on the terms of the next order in ppro.

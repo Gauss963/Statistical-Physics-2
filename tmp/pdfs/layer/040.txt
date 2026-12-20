@@ -1,0 +1,36 @@
+30 Green’s Functions in a Fermi System at T = 0
+Differentiating the definition (7.2) with respect to time, we find that the
+Heisenberg y operator satisfies the equation
+-i 2%, n= AY (Lr) —E(4n) A's (7.5)
+cf. QM, (13.7).
+The Heisenberg and Schrédinger representations are identical for the oper-
+ator of any conserved quantity (i.e. an operator that commutes with the Hamil-
+tonian). This is true, in particular, of the Hamiltonian itself, and of the particle
+number operator, which also of course belongs to a conserved quantity. The
+expressions for these operators in terms of Schrédinger and Heisenberg yp
+operators are the same. For example, the particle number operator is
+N= [PEW hM) ax
+= f¥onhiandx. (7.6)
+The Hamiltonian of a system of interacting particles is
+H = HOLPoLpoay ..,
+HO=~, oe m [Ms 1) V(t, 1) Bx— uN,
+(°”
+VOx rm (1,1) U(r) V(t, v) Bx,
+VO = bf PHL V(t Fr) UM(r—r) PA, v') p(t, v) Bx Bx’, i
+where 7’ is the Hamiltonian of a system of free particles; 7 is the operator
+of their interaction with the external field U(r); ?® the operator of their
+pair interaction, U(r—r’) being the interaction energy of two particles. The
+omitted terms represent triple etc. interactions; cf. QM, (64.25). For simplicity,
+all interactions are assumed to be independent of the spins of the particles.
+The commutator of A’ and ¥, in (7.5) is calculated by means of the rules
+(7.3) and (7.4); the delta functions that appear are removed by integration.
+We thus obtain a “Schrédinger equation” for W(t, r), in the form
+2.2) = ( - oo Anat ume) PACE)
++f FEC 1) UO E-r) Plt, v) Bx P(t, r+... (7.8)
+The concept of the Green’s function for a macroscopic system is fundamental
+in the method described here. This function is defined by*
+Gap X15 X2) = —KTH(X1) Pp (X2)). (7.9)
+Here and and below, X denotes for brevity the time ft together with the position
+vector r. The angle brackets (. . .) denote averaging with respect to the ground
+* This definition is analogous to that of the exact Green’s functions (propagators) in quan-
+tum electrodynamics (cf. ROT, §§100, 102).

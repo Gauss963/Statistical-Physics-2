@@ -1,0 +1,31 @@
+42 Green's Functions in a Fermi System at T = 0
+towards the outside. Unlike the gas case, however, the magnitude of the dis-
+continuity is less than unity, and N(p) remains non-zero for p > pr, as shown
+in Fig. 1 by the continuous curve; the broken curve corresponds to a gas.
+Mp)
+Fic. 1.
+§ 11. Calculation of thermodynamic quantities from the Green’s function
+A knowledge of the Green’s function of a system is sufficient to describe its
+thermodynamic properties. When T = 0, these properties are expressed by the
+dependence of the energy of the system (which is the ground-state energy Eo)
+on the density N/V.
+When the quasi-particle dispersion relation e(p) has been determined (by
+solving equation (8.16)), this dependence can be found by using the fact that
+(pr) = did)
+Since the dependence of p; on N/V is known, from (1.1):
+pr = Gn O(N/V)S, (11.2)
+equation (11.1) determines the function u(N/V) (though in an implicit form,
+since the dispersion relation e(p) in general contains 4 as a parameter). At
+T = 0 (and therefore S = 0), the chemical potential 4 = (@Eo/@N),; integra-
+tion of this gives the required energy
+Eo = f NIV) aN; (113)
+0
+when N = 0, Eo = 0, of course.
+Another way of describing the thermodynamic properties at T= 0 is to cal-
+culate the thermodynamic potential 2. According to the general definition
+(see Part 1, §24), this potential Q = E-TS—uN = —PV, and its differential
+dQ = —SdT~—Ndw; when T = 0, S = 0 also and these expressions reduce to
+Q= E-uN, (1.4)
+dQ = —Ndu. (11.5)
+The significance of the potential 2 is that it describes the properties of the sys-
+tem at constant V.

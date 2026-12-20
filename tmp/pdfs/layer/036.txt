@@ -1,0 +1,43 @@
+26 The Normal Fermi Liquid
+According to the general ideas of the Landau theory, the spectrum of
+elementary excitations e(p) and the quasi-particle interaction function f,,(P, P’)
+are determined by the first and second variations of the total energy with
+respect to the quasi-particle distribution function." If E is written as a discrete
+sum over p and «, we have by definition
+BE = ¥en “7, Efron dre, (6.15
+(after differentiation of the energy, m,, is to be replaced by unity within the
+Fermi sphere and zero outside). There is, however, no need to calculate in this
+way the effective mass m" of the quasi-particles, since it can be found more
+simply (see below).
+To calculate the function f,,(p, p’) (on the Fermi surface), we twice differ-
+entiate the sum of the expressions (6.11) and (6.12), and then put p = p’ = pr.
+After making this simple calculation and changing from summation to integra-
+tion, we have
+4mg* f { 6(p+p’—Pi—P2)
+oP) = 8 oa | ~ IR — pp
+5(p + Pp: —p’ —P2) + (p' + pi— Pp — 2)
+Pp, a
+* 20 PD) pam
+J +(P, B') = f--(P, PB’)
+_ 2mg* ( 5(p+pi—p’ —p2)+6(p'+pi—P—Pe)
+= Gan | PR od Pe
+The integration in these formulae is comparatively simple, because of the lower
+multiplicity of the integrals.
+The final result is to be put in the form (2.4), which is independent of the
+choice of the spin quantization axis. In this form it is
+2nah® 2apr cos & 1+sini0
+ain ie 2 lo 2 )
+Fanos = {! ah ( Qsinbd -° sin bO
+| 3epdy0
+in +
+- f 4 2aPE (1- }sin $6 log re) oul , (6.16)
+ath® 1—sin 48
+where # is the angle between the vectors p, and pp (A. A. Abrikosov and I. M.
+Khalatnikov 1957).?
+* The matrix /,./(p,p’) in this section is made up of the elements of the matrix fay, ga(P, Pp’)
+that are diagonal in two pairs of suffixes (a, 8 and y, 5).
++ The function (6.16) becomes logarithmically infinite at # = =. This is because of the
+approximations made. A more exact analysis shows that, although @ = = is indeed a singular-
+ity of the function, the latter is zero there, not infinite; see the third footnote to §54. The
+invalidity of (6.16) near # = ~ is unimportant in subsequent applications, which invol ve in-
+tegrals convergent at this point
