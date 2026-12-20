@@ -1,0 +1,36 @@
+§ 73 Interaction of Magnons 307
+The remaining steps are to substitute (73.4) in (73.3) and equate the coeffi-
+cients of like functions y,,, on both sides of the equation. The calculations are
+laborious but elementary. They lead to the following set of equations for the
+Pmn*
+(2IS—E) Yan = SY) Jico'pta+ JiaYim) + Jman'P man
+I
+—As [Ya(Yam-+Yun)+28un Jina] (73.5)
+and J denotes the sum )\J,, which is obviously independent of the suffix ot
+I
+where
+In this equation, let us change from the coordinate representation (in which
+the independent variables are the coordinates r,,r,, of the atoms) to the mo-
+mentum representation, putting
+1 Cf, (Fa)
+Yaa =m Om te? YK, k) em (73.6)
+The vector K plays the role of the total quasi-momentum of the two magnons,
+and k that of the quasi-momentum of their relative motion; the summation is
+over N discrete values of k admissible for a lattice with volume Nw (where N
+is the number of atoms in the lattice and v the volume of the unit cell). As well
+as the p,,, the exchange integrals also have to be represented in the form of
+Fourier series:
+Jun = Hy LEO I,
+Jk) =F Jom ef 0-80) 5
+(73.7)
+since Jan = Jom» We have J(k) = J(—k).
+Omitting the straightforward intermediate steps, we shall pass immediately
+to the final result derived from (73.5):
+(eG K+k)+eGK-k)—] vk, k)
++f UG, k, k’) w(K, k’) V dk’ /(27) = 0, (73.8)
+where
+NU(K,k, k’) = AslJ(GK+k)+ JG K-k)+J(¢K+k)+J(¢K-k)]
+—PHIK-k)4+IK+k)], (73.9)
+t These equations are valid also for spin S = }, when all the y,, are arbitrary. It should be
+noted that for S = } all the “diagonal” quantities ya, disappear from the equations with
+m + n. The equations with m = n in this case are simply to be regarded as non-existent.

@@ -1,0 +1,39 @@
+290 Magnetism
+constant throughout its volume, and take only the case of wavelengths much
+less than the size of the sample. The medium may then be regarded as infinite.
+Let us first take account of the exchange interactions only, i.e. use equation
+(69.11). We put M = Mo+m, where m is small, and linearize the equation by
+omitting the terms of the second order in m; since M = Mo, in this approxi-
+mation m | Mo. The result is
+lel om
+“me * Bx, Oxy Ms (70.1)
+m=
+here and henceforward we take g = 2. For a coordinate and time dependence
+of m in the form exp[i(k.r—t)], we find
+jom = (|e|/mc) «km XMo, (70.2)
+where « = a(n) = «21,2, and n is the unit vector in the direction of the wave
+vector k. Expanding this equation in components gives
+iom, = ({e|/mc)aMk’m,,
+iomy, = —(|e|/mc) aMk*m,,
+the z-axis being in the direction of Mo. Hence the dispersion relation for spin
+waves ist
+= (lel M/mc) a(n) 2. (70.3)
+We see that, in accordance with the discussion at the beginning of §69, the fre-
+quency in the exchange approximation tends to zero as k - 0. The vector m
+in the spin wave rotates in the xy-plane with constant angular velocity w,
+remaining constant in magnitude.
+In the quantum picture, the formula (70.3) determines the energy spectrum
+of magnons (e = fiw):*
+e(k) = 2BMe(n) k?. (70.4)
+In the second-quantization formalism, the macroscopic quantities describing
+the ferromagnet are replaced by operators expressed in terms of the magnon
+annihilation and creation operators. We shall show how this is to be done for
+the magnons (70.4).
+We assign to the classical quantity M a vector operator M{ whose compo-
+nents satisfy certain commutation rules. Let S(r) 6V be the operator of the
+total spin of the atoms in a physically infinitesimal volume element 6V at the
+point r. The operators §(r:) Vi and S(r2) 6V2 relating to different elements
++ A quadratic dispersion relation for spin waves was first obtained by F. Bloch (1930),
+using a microscopic theory. The expression of this spectrum in terms of macroscopic param-
+eters was given by L. D. Landau and E. M. Lifshitz (1945).
++ In this chapter, 6 everywhere denotes the Bohr magneton, f = | e| #/2mec.

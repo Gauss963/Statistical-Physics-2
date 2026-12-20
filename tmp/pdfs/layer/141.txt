@@ -1,0 +1,37 @@
+§ 34 Disintegration of Quasi-particles 131
+p?\? 2 U, v2
+(2) = [(r) vm" | ;
+From the form of the denominators in these functions, it is clear that e(p) is
+the energy of the elementary excitations, in agreement with the result (25.10),
+(25.11) obtained previously by a different method.
+§ 34, Disintegration of quasi-particles
+The finite lifetime (decay) of a quasi-particle in a quantum liquid may be
+due either to collisions with other quasi-particles or to spontaneous disintegra-
+tion into two or more new quasi-particles. As the temperature T — 0, the first
+cause of decay disappears, since the collision probability tends to zero with the
+quasi-particle number density, and the decay is then due only to the disintegra-
+tion of quasi-particles.
+Let us consider the disintegration of a quasi-particle (with momentum p)
+into two. If q is the momentum of one of the resulting quasi-particles, that of
+the other is p—q, and the law of conservation of energy gives the condition
+e(p) = eq) +e('p—a!). (34.1)
+It can happen that in some range of values of p this equation is not satisfied
+for any q; the quasi-particles in such a range do not decay at all (if, of course,
+disintegration into a larger number of quasi-particles is also impossible). As p
+varies, decay begins at the value p = p, (disintegration threshold) for which
+equation (34.1) first has solutions.
+First of all, it should be noted that at the point p = p, the right-hand side of
+(34.1) has an extremum as a function of q. For let the extremum value of the
+sum e(g)+e(|p—q') for a given p be E(p); we shall take the particular case
+where this is a minimum. Then, in the equation
+e(p)-E(p) = eq) +¢(|p—4!)—E(p),
+the right-hand side is non-negative. The equation therefore certainly has no
+roots for values of p such that e(p)—E(p) < 0; a root appears only at the point
+P = p, for which e(p,) = E(p,).
+Putting equation (34.1) in the symmetrical form
+e(p) = (41) +292), +42 =P,
+we find that the condition for an extremum of its right-hand side may be
+written 0e/Oq, = O/Aq2, or
+Y= Vos (34.2)
+i.e. the two quasi-particles formed at the threshold point have equal velocities.
+Here we may distinguish various cases (L. P. Pitaevskii 1959).

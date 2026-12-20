@@ -1,0 +1,36 @@
+164 Superconductivity
+§ 41. Green’s functions in a superfluid Fermi gas
+Let us now set up the mathematical formalism of Green’s functions for appli-
+cation to superfluid Fermi systems.t
+We have seen in §26 that, in terms of y operators, the Bose-Einstein conden-
+sation in a Bose system is expressed by the existence of non-zero limiting values
+(as the particle number N + <) of the matrix elements between states that
+differ only in that N changes by unity. The physical significance of this statement
+is that the removal or addition of one condensate particle does not alter the
+state of a macroscopic system.
+For a superfluid Fermi system, the same must be true of the condensate of
+Cooper pairs: the state of the system cannot be altered when the number of
+pairs in the condensate changes by unity. This is expressed mathematically by
+the presence of non-zero limiting values (N + c) of the matrix elements for
+the product ¥,(X2) ¥%(X1), the two-particle annihilation operator, and its
+Hermitian conjugate, the pair creation operator Y+(X1) Yt (X2). These matrix
+elements relate the “like” states of systems, differing only by the removal or
+addition of one pair of particles:
+lim (mm, N| (Xe) L(X1) | m, N+2)
+Noo
+= lim (m, N+2| 23 (X1) ¥4t(Xe) | m, N)* # 0. (41.1)
+We shall henceforward omit the symbol for taking the limit, and for brevity
+also the diagonal matrix suffix m which labels the “like” states of systems with
+different numbers of particles.
+As with Bose systems (§31), the mathematical formalism of Green’s functions
+for superfluid Fermi systems involves several different functions. Together
+with the ordinary Green’s functions
+iGap(X1, X2) = (N | TL(X1) LF (X2) |N) (41.2)
+we need also the “anomalous” functions defined by
+iFag(X1, Xe) = (N|TP(Xi) Yo X2)| N-+2),
+iF G(X, Xo) = (N+2|TLH(X1) P(X) |N). (41.3)
+Since each of the functions F,, and F,, is composed of two equal operators,
+Fap(X1, X2) = —Foi(X2, X1),  Fep(X1, X2) = — Fii(X2, Xi). (41.4)
+The interchange of Fermi y operators with the factors in chronological order
+causes a change in the sign of the product.
++ The technique described in this section is due to L. P. Gor’kov (1958).

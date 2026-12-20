@@ -1,0 +1,40 @@
+132 Superfluidity
+(a) The quasi-particle velocity in the Bose liquid is zero for momentum
+P = po corresponding to the roton minimum on the curve in Fig. 2 (§22).
+Hence, if v, = v2 = 0, the quasi-particle disintegrates at the threshold into two
+rotons with momenta po and energies 4. Accordingly, the energy of the dis-
+integrating quasi-particle is e(p,) = 24 and its momentum p, is related to po
+by the condition p, = Ppo1tPoz, i.e. 2p0 cos 8 = p., where 26 is the angle be-
+tween the directions of the two rotons. Hence it follows that we must always
+have
+Pe < 2po- (34.3)
+(b) If the velocities are v1 = v2 + 0, and the corresponding momenta q.
+and qp are finite, the disintegration at the threshold yields two quasi-particles
+with collinear (parallel or antiparallel) momenta.*
+(c) If the velocities v; and v2 are non-zero but one of the momenta (qu, say)
+tends to zero near the threshold, the corresponding quasi-particle is a phonon
+and the velocity v; = u. We then have a threshold beyond which the creation
+of a phonon by the quasi-particle becomes possible. At the threshold itself,
+the phonon energy is zero, and the quasi-particle velocity reaches that of sound
+(equal to 0) = v2 = u).
+(d) There is one special case, in which there is a disintegration of one phonon
+into two, the threshold being at the start of the spectrum, p = 0. Such a dis-
+integration is, however, possible only for one sign of the curvature of the initial
+(phonon) part of the spectrum: we must have d?e(p)/dp? > 0, i.e. the curve of
+e(p) must turn upwards from the initial tangent « = up. This is easily seen by
+representing this part of the spectrum as
+e(p) = up+ap', (34.4)
+which includes both the linear term and the next term in the expansion in powers
+of the small momentum.’ The equation of conservation of energy (34.1) then
+gives
+u(p—q—|p—a|) = —a(p>—g*— | p—q|*).
+Near the threshold, the phonon is emitted at a small angle 0 to the direction
+of the initial quasi-particle momentum p; on the left-hand side we have
+p—q-|p—4| = — Fg lt 08 8), (34.5)
+t Because of the isotropy of the liquid, the directions of the quasi-particle momentum p
+and velocity v = ¢/@p are collinear, but they may be in either the same or opposite directions.
+* The dispersion relation for acoustic vibrations gives the squared frequency was a func-
+tion of the wave vector. Accordingly, the squared phonon energy ¢"(p) has a regular expansion
+in powers of the momentum p; the expansion begins with a term in p*, and continues in
+powers of p* because of the isotropy of the liquid. The expansion of e(p) itself therefore
+contains odd powers of p.

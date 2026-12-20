@@ -1,0 +1,36 @@
+250 Electrons in the Crystal Lattice
+terized by wave vectors (quasi-momenta) K, all non-equivalent values of which
+are in one cell of the magnetic reciprocal lattice.
+Let y™ be the base function of one such representation with quasi-momen-
+tum k® = K., For this function,
+f.,, yO(r) = ek an wA(r), (60.8)
+In a translation through the basic vector a2 (which is not in the magnetic sub-
+group), we obtain from ;"” a function y® with a different quasi-momentum.
+To determine the latter, we use (60.4) and (60.8) to write
+FO = Pat, (0)
+= exp(—ih.am X a2) Ts, Ts, YOR)
+= exp {— ian a, Xh+ian -kO}T,, yr)
+or finally
+Ta, POE) = eH -*m y(n),
+where
+k@ = KO —a,xh = K-2(p/q) by;
+in the last equation we have substituted (60.5) and the reciprocal lattice vector
+b, = 21a: Xa3/v. We must now take separately the cases of odd and even q.”
+Let q be odd. Repeating the translation through a2 a further g—2 times, we
+obtain a total of q different functions with quasi-momenta
+KO =K, k@) = K—2(p/q)b, ..., kK = K-2 ra) 5, (60.9)
+By subtracting an appropriate integral multiple of the vector bi, these values
+are converted (in some order) to the values
+k=K, K+bj/g, K+2b,/q,...,K+(q—1)b/g. (60.10)
+These g functions form a q-dimensional irreducible projective representation
+of the translation group. We obtain all the non-equivalent representations when
+K takes values in a cell with sides b:/g, b2/q, bs; the quasi-momenta k”,
+k®,... then take values in a cell with sides bi, be/g, bs.
+Now let q be even. Then, in the sequence (60.9), the ($q+1)th value, equal
+to K—pbn, differs from K only by an integral multiple of the reciprocal lattice
+vector b;. Thus there are only iq nonequivalent values of k, which are given
+by (60.10) with 49 instead of g. In this case, therefore, the irreducible represen-
++ When q = 1, the magnetic sub-group is the same as the complete translation group. Thus,
+if h is an integral multiple of 4:a;/v, the irreducible projective representations of the trans-
+lation group are the same as the ordinary irreducible representations, and the electron states
+are classified in the same way as in the absence of the field.

@@ -1,0 +1,40 @@
+180 Superconductivity
+Near the transition point, the difference (45.7) is a small addition to the free
+energy. According to the theorem of small increments (Part 1, §15), the same
+quantity, expressed as a function of temperature and pressure, instead of
+temperature and volume, gives the difference in the thermodynamic potentials,
+®,—®,. On the other hand, according to a general formula in the thermody-
+namics of superconductors (see ECM, (43.7)), this difference is — VH?/8n, where
+H, is the critical field which destroys the superconductivity. Thus we find for
+this field the following temperature dependence near the transition point:*
+Hy. = (42a?/by¥? = (4nau?/b)/?(T.—T). (45.9)
+When a magnetic field is present, the expression (45.3) for the free energy
+has to be modified in two ways. Firstly, the magnetic field energy density
+B2/82 (where B = curl A is the magnetic induction in the body) has to be added
+to the integrand. Secondly, the gradient term has to be changed so as to satisfy
+the requirement of gauge invariance. In the previous section it has been shown
+that this condition makes it necessary to replace the gradient V® of the conden-
+sate wave function phase by v®—2eA /fc. In the present case, this means making
+the substitution
+vy =e 7 |p| tip 7S + yy —(2ie/fic) Ay.
+Thus we have the following basic equation:
+Bf | 2ie
+F= Fo ( [Set as (° ~ Fes)
+where Fy) is the free energy of the body in the normal state in the absence of
+the magnetic field. It must be emphasized that the coefficient 2ie/fic in this
+expression is not arbitrary (in contrast to the above-mentioned conventional
+choice of the coefficient fi?/4m). The doubling of the electron charge is due to the
+Cooper effect (L. P. Gor’kov 1959); this coefficient could not, of course, be
+found by purely phenomenological means.
+The differential equations which determine the distribution of the wave
+function y and the magnetic field in a superconductor are now found by mini-
+mizing the free energy as a functional of the three independent functions »,
+yp’ and A.
+The complex quantity y is a set of two real quantities, so that y and y* must
+be regarded as independent functions in the variation. Varying the integral
+‘saiptezoiyitlay, 45.10)
+t In the BCS model,
+H, = 2.44 (mp,/®)"*(1,-T) as T+ T,.
+In the same model at T = 0,
+H, = 0.99T, (mp p/h)",
+as is found by equating — VH}/8z to the energy difference (40.9).

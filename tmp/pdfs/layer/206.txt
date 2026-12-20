@@ -1,0 +1,38 @@
+196 Superconductivity
+of A by Stokes’s theorem into an integral over a surface spanning the contour
+C, we find
+[B.df+6? 4 curlB.dl = oo, (48.5)
+and a similar transformation of the second integral gives
+§ B+ écurl curl B).df = do; (48.6)
+on the right we have written the lowest possible (non-zero) value, corresponding
+to a phase increase of only 27. If the contour C passes at distances r >> 5 from
+the filament, where the field and the currents may be regarded as zero, the second
+integral in (48.5) may be omitted, and we see that o is equal to the total flux of
+the induction concentrated around the isolated vortex filament. The filament
+axis itself is a line singularity, a passage around which alters the phase of the
+wave function.
+Since the equation (48.6) must be satisfied for any contour C that satisfies the
+conditions stated, it shows that we must have
+B+6%curlcurlB = B—82 AB = gy6("), (48.7)
+where r is the two-dimensional position vector in the plane of cross-section of
+the vortex filament. Writing the right-hand side of this equation as a delta
+function signifies that distances ~ & are here regarded as Zero. In all space ex-
+cept the line r = 0, equation (48.7) is the same as the London equation (44.11),
+but to describe the vortex filament we need a solution with a singularity at
+r=0.
+The field distribution at distances r from the axis in the range 6 >> r >» & can
+be found directly from (48.5). We take as the contour C a circle of radius r in
+this range. The flux of induction through this contour, the first term on the left
+of (48.5), is only a small part of the total magnetic flux, in the ratio ~ (r/6)?;
+it will be neglected. In the second term, dl is an element of length of the circle;
+since the vector B is along the z-axis (in cylindrical polar coordinates with the
+axis along the filament) and depends only on r, we have
+1.(7 XB) = (1xv).B = —0B,/ér = —dBladr,
+where | is a unit tangent vector to the circle. Thus we obtain the equation
+l.curl B = —dB/dr = $)/2nré*, (48.8)
+whence
+BY) = = tog ® tar«d, (48.9)
+2nd? FF” : "
+Because of the logarithmic dependence, the upper limit of integration (at which
+we should have B ~ 0) may be taken equal to the upper limit of the range of
+distances r under consideration.

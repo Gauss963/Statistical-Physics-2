@@ -1,0 +1,39 @@
+192 Superconductivity
+mechanical analogy, we recall that the above-mentioned problem of the motion
+of a particle in a uniform magnetic field is in turn equivalent to that of motion
+in a one-dimensional parabolic potential well
+U = $2mowz(x — x),
+where xo is a constant corresponding to the “centre of the orbit” (see OM,
+§112). Let us now consider a double well consisting of two equal parabolic
+wells lying symmetrically relative to the plane x = 0 (Fig. 8). The ground
+state of a particle in such a field corresponds to a wave function (x) that is
+Ax)
+N
+Ie
+“40 % *
+Fic. 8.
+even in x and has no zeros; such a function automatically satisfies the condition
+wy” = Oat x = 0. The ground level of a particle in the double well is, however,
+below that in the single well; when applied to the nucleation problem, this
+proves the above assertion about their easier formation near the surface.
+Numerical calculation of the level in a double well gives the result that its
+minimum value (as a function of the parameter xo) is 0.59£. Repeating the
+arguments that led to (47.2), we find that the upper limit of fields in which sur-
+face nuclei of the s phase occur is H,, = H,9/0.59, i.e.
+Hog = 1.7Heq = 2-4xH. (47.3)
+Thus, in the range of fields between H,. and Hs, there arises the phenomenon
+of surface superconductivity; the boundary of this region is shown by the
+broken curve in Fig. 7. The thickness of the superconducting layer at the surface
+of the normal phase is of the order of &(T). This estimate is easily derived from
+the same quantum-mechanical analogy: the wave function of a particle in a
+potential well (at the level Eo) is concentrated in the region x ~fi/+/(mEo). The
+corresponding dimension of the nucleus is obtained by replacing Eo by |a]
+and is, according to (45.17), &(T).
+The above discussion relates entirely to superconductors of the second kind,
+but the critical fields H.. and H,, defined here may have a certain physical
+significance for those of the first kind also.
+If x is in the range 1/+/2 = 0.71 > x>0.59/+/2 = 0.42, then H,. < H, but
+H., > H,. Although no mixed phase occurs in this case, there is surface super-
+conductivity in the range of fields between H, and H,,.
+t This is because the potential energy in the half-space x < 0 is less than it would be for
+a single well shown by the broken curve in Fig. 8; see, for example, QM,§50, Problem 3.

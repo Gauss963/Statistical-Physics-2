@@ -1,0 +1,36 @@
+148 Green’s Functions at Non-zero Temperatures
+Let us now expand G(r, r) as a Fourier integral with respect to the coordi-
+nates and a Fourier series in t (over the range (37.5)):*
+ap
+(p 404) PR.
+Qun=T >a fe 1-0) G(C,,p) ny (37.7)
+for Fermi systems
+= (2s+1)aT, (37.8)
+and for Bose systems
+Cs = 2saT, (37.8b)
+s = 0, +1, +2, ...; the condition (37.6) is then automatically satisfied. The
+inverse transformation to (37.7) is
+GCs p) = if fertet) Q(x, r) dx des (37.9)
+the integral over the range —1/T <t <1/T is converted into one from 0 to
+1/T, using (37.6) and (37.8).
+Calculations similar to those in §36 enable us to express G(C,, p) in terms of
+the matrix elements of the Schrédinger y operators, with the result
+Ln} 5 ,,, Anm(P— Kenn)
+Es, P) = - @) 24 Oma (lee), (37.10)
+Hence we see, first of all, that
+G(—Es, p) = B*(Es, p). (37.11)
+Next, comparing (37.10) with the expansions (36.6) and (36.20) for G®, we
+find that
+C., p) = GR, p),  o, > 0. (37.12)
+The condition ¢, > 0 is due to the fact that the expressions (36.6) and (36.20)
+are immediately valid only in the upper half-plane of «, as explained in §36.
+Similarly, we find that G(¢,, p) = G4(it,, p), ¢, < 0. Thus the temperature
+Green’s function in Fourier components is the same as the retarded or ad-
+vanced Green’s function at discrete points on the imaginary w-axis. In particu-
+lar, this result leads at once to an expression for the temperature Green’s func-
+tion in an ideal gas: replacing w by it,, we find from (36.17)
+GO, p) = [e—F + +] * (37.13)
+In the next section, the diagram technique for calculating the function
+GCé,, p) will be described. To determine G*(w, p) (and therefore, in particular.
+t This device is due to A. A. Abrikosov, L. P. Gor’kov and I. E. Dzyaloshinskii (1959) and
+E. S. Fradkin (1959).

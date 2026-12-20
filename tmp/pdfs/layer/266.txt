@@ -1,0 +1,42 @@
+256 Electrons in the Crystal Lattice
+in the electron liquid in an actual metal; there is only a certain change in the
+definitions of the quantities appearing in the relations (Yi. A. Bychkov and
+L. P. Gor’kov 1961, J. M. Luttinger 1961). The Green’s function formalism
+is suitable for a general treatment of the electron liquid.
+In Chapter II, this formalism has been developed for a “free” Fermi liquid.
+We shall now show how it must be modified for a liquid in a lattice.
+The Green’s function for an electron liquid (at T = 0) is defined in terms
+of the Heisenberg y operators of the electrons by the same formula (7.9), where
+the averaging is with respect to the ground state of the metal. Because of the
+homogeneity of time, this function depends on the arguments t; and tz only
+through the difference t = t;—te. The spatial homogeneity, however, is now
+destroyed by the presence of the lattice field, which is external to the liquid.
+Hence the Green’s function does not depend only on the difference r1—Te.
+All we can say is that it is invariant under a simultaneous shift of r, and re
+by the same arbitrary basic lattice vector. In the following we shall consider
+the Green’s function in the @, r representation, i.e. use its Fourier component
+with respect to t, G,s(@; t1, 12). This function enables us, in principle, to deter-
+mine the energy spectrum of the electron liquid in the metal. We shall repeat
+(without going through all the calculations again) the arguments of §8 as they
+apply to the present case.
+It has been shown in§8 that the homogeneity of the system allows a complete
+determination of the coordinate dependence of the matrix elements of the p
+operators and thus the formulation of a general expression for the Green’s
+function in the space-time representation in the form (8.5), (8.6); from this
+we can go to the momentum representation in the form of the expansion (8.7).
+For the electron liquid in a lattice, the invariance of the matrix elements,
+expressed by equation (8.3), occurs only for translations through basic vectors
+of the lattice, ie. for r = a. This naturally leads to less definiteness in the de-
+pendence on the coordinates: instead of (8.4), we can only say that
+(0| Y(t, r)| mk) = 4SX(r) exp [—i@mo(k) f], } (62.1)
+(mk | P(t, 1) | 0) = 15 ult) exp [ieomo(k) f], ;
+where
+tor) = cr atemete|
+ord) =e "Vemelt), G22)
+kis the quasi-momentum of the state, m is the set of all other quantum numbers
+describing the state, and 4 and v are some functions of the coordinates, period-
+ic in the lattice; we have written the matrix elements only for transitions from
+the ground state, i.e. state 0. The properties of the functions y+ and y‘~ are
+similar to those of the Bloch wave functions of an electron in a periodic field.
+Expressing the Green’s function in terms of these matrixelementsand then chang-
+ing to the Fourier components with respect to time (as in §8), we now obtain

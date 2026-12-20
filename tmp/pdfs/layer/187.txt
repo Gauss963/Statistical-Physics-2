@@ -1,0 +1,34 @@
+§ 44 The Superconductivity Current 177
+along the contour C is equal to the flux of the magnetic induction through a sur-
+face spanning the contour, i.e. the flux ¢ through the aperture of the torus:
+$A.dl = fcurlA.df = [B.df = ¢.
+On the other hand, equating (44.7) to zero and integrating it along the contour,
+we have
+fic fic
+pad =x hed = $69,
+where 8 is the change of phase of the wave function on passing round the
+contour. Since this function must be one-valued, it follows that the phase change
+can only be an integral multiple of 27. Thus we have the result
+$ = nb, bo = ahc/|e| = 210-7 G.cm?, (44.15)
+where n is an integer. The quantity do is the quantum of magnetic flux.
+The quantization of the magnetic flux has another aspect: it causes the values
+of the total current J that can flow along a superconducting ring (in the absence
+of an external magnetic field) to be discrete. This current J creates a magnetic
+flux through the ring equal to LJ/c, where L is the self-inductance. Equating
+this to no, we find as the possible values of the current
+J = chonlL = xthen/|e| L. (44.16)
+In contrast to the magnetic flux quantum, the “quantum of total current”, like
+the self-inductance L, depends on the shape and size of the ring.
+PROBLEM
+Determine the magnetic moment of a superconducting sphere with radius R « 6 ina mag-
+netic field, in the London case.
+Sotution. When R « 6, the magnetic field within the sphere may be regarded as constant
+and equal to the external field §. If the vector potential is taken in the form A = }xXr, we
+can put simply ; (netime) A
+=—(n,e"/mc) A,
+ie. take ® = 0 in (44.7): the boundary condition for the normal component of the current to
+be zero on the surface of the sphere (.j = 0) is then automatically satisfied. The magnetic
+moment is calculated as the integral
+M=1 [raar
+over the volume of the sphere, and is
+M =— R® §/306*.

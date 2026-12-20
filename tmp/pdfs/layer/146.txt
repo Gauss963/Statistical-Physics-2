@@ -1,0 +1,41 @@
+136 Superfluidity
+which may be cut across two continuous lines, i.e. which contain two-particle
+intermediate states. In these diagrams, there is integration with respect to the
+intermediate 4-momentum Q = (qo, q), and a decisive role (as regards the oc-
+currence of the singularity) is played by the range of values of Q and P—-Q
+with which quasi-particle decay products are formed near the threshold. The
+basic proposition in the theory given below is that this range of 4-momentum
+values is not special as regards the Green’s function G(Q), which has there the
+usual pole form
+G(Q) = Go. 9) & [go— £(9) + 10)", (35.2)
+where the function ¢(q) is the energy of the quasi-particles formed and has no
+singularity. The only physically distinctive feature of this range is that within
+it the quasi-particle can “stick” to another quasi-particle, but this process is
+impossible at zero temperature, because of the absence of real excitations. The
+only special region as regards the Green’s function is the range of P values
+(external lines in the diagrams (35.1)) near the decay threshold of the original
+quasi-particle.
+The two joining linesin the diagram (35.1)correspond to factorsG(Q)G(P—@Q),
+and there is integration with respect to Q. Here, since only a small range of Q
+values is important, the remaining factors in the diagram may be taken as
+constant in the integration and equal to their values at the threshold Q = Q,.*
+Thus the diagram includes a factor expressed by the integral
+i ao
+(2x) i} [qo— @(q) + i0][ — go— e(/p—4|) +20] *
+where P = (a, p). The integration with respect to go is carried out by closing
+the contour of integration with an infinite semicircle in one half-plane of the
+complex variable qo, and gives
+4 d%q
+WP) = oar | @— Ae pa) +10" (35:3)
+II(P) =
+We shall return later to the study of this integral; first, we must express in
+terms of it the required exact function G(P), summing for this purpose all dia-
+grams of the form (35.1).
+For the function G(P) we can write a Dyson diagram equation:
+ao (35.4)
+P-O
+t This statement needs to be made more precise. Since the factors G(Q)G(P—(Q) are inde-
+pendent of the angle @ which defines the position of the (p, q) plane. Hence the integration
+with respect to ¢ amounts to averaging the rest of the integrand with respect to @, and then
+a'Q can be taken as 2q%dqodq dcos 9. In this integration over d*Q, only a small range is
+important. This remark applies also to corresponding stages in the following calculations.

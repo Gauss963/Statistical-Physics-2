@@ -1,0 +1,38 @@
+156 Superconductivity
+In equilibrium, the quasi-particle occupation numbers are independent of the
+spin direction and are given by the Fermi distribution formula (with zero chemi-
+cal potential; cf. the last footnote to §1):
+Nyy = Mp = My = [T+ 1]-%. (39.14)
+Changing also from summation to integration over p-space, we can write this
+equation in the form
+_ ap
+2°| yay Wa Cane = (39.15)
+Let us now analyse the relations obtained above. We shall see that 4 plays
+a basic role in the theory of spectra of the type under consideration. We shall
+first calculate its value 4o for T = 0.
+When T = 0 there are no quasi-particles, so that n, = 0 and equation (39.15)
+becomes
+g 4np* dp
+2Oxhy ) WARE) (39.16)
+We may note immediately that this equation certainly could not have a solution
+for Ao if g < 0, i.e. in the case of repulsion, since the two sides would then have
+opposite signs.
+The main contribution to the integral in (39.16) comes from the range of
+momenta where 4o < vp | pp—p| < Upp ~ pL, and the integral is logarith-
+mic; the smallness of Ao relative to u is confirmed by the result. Cutting off
+the logarithmic integral at some 7 = & ~ u, we havet
+pi dp ES x 20F log é
+(45+ v¢(pr—pyP? or J (4¢-+n%)? tp ~~ Ay”
+Hence
+(gmpr/2n?h*) log (&/4,) = 1, (39.17)
+or
+My = Eexp (—2n°h®/gmpr) = Eexp(—zh/2pr | a}). (39.18)
+This expression may also be written
+4o = Eexp (—2/grF), (39.19)
++ When p>>py, np’, and the integral (39.16) as written diverges as p. In reality, however,
+this divergence is spurious, and is eliminated by renormalizing the relation between the con-
+stant g (i.e. the scattering length a) and the interaction potential, as in §§6 and 25. A consistent
+performance of this quite complicated calculation allows us to determine also the propor-
+tionality factor between the cut-off parameter @ and the chemical potential u: & = (2/e)"®u
+= 0.494 (L. P. Gor’kov and T. K. Melik-Barkhudarov, Soviet Physics JETP 13, 1018,
+1961).

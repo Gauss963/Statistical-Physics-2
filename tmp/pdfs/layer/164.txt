@@ -1,0 +1,39 @@
+154 Superconductivity
+and — refer to the two values of the spin component. Because of the isotropy
+of the gas, the coefficients u, and v, can depend only on the absolute magnitude
+of the momentum p. In order that these new operators should correspond to
+the creation and annihilation of quasi-particles, they must obey similar Fermi
+commutation rules to those of the old operators:
+bab + bby. = 1, (39.2)
+and all other pairs of operators anticommute (the suffix « labels the two values
+of the spin components). For this to be so, the transformation coefficients must
+be such that
+uz+oz = 1; (39.3)
+u, and », may be made real by a suitable choice of the phase factor. The inverse
+transformation to (39.1) is
+dys. = Upby, + Upbt,
+G,_ = Upb,_—vpb*,, 4.
+i (39.4)
+For the same reasons (the predominant role of the interaction between pairs
+of particles with opposite momenta and spins), we shall retain in the second
+sum in the Hamiltonian (6.7) only terms in which p; = —p2 = P, pj= —P2 =P:
+2
+= Fy ile E,W Ay, — Aap, — pss (39.5)
+again with the “coupling constant” g = 47h*\a|/m (the scattering length
+a< 0).
+In subsequent calculations, it will again be convenient to use the customary
+procedure for avoiding the need to take explicit account of the constancy of
+the number of particles in the system: as a new Hamiltonian, we use the differ-
+ence A’ = H—uN, where
+N= Bi hide
+is the particle number operator; the chemical potential is then determined, in
+principle, by the condition that the mean value N is equal to the given number
+of particles in the system.
+We shall also use the notation
+1p = Pldm—p. (96)
+Since u ~ p}/2m, we have near the Fermi surface
+nr = Ur(P—Pr), (39.7)
+where vp = pp/m. Subtracting uN from (39.5), we can thus write the initial
+Hamiltonian as
+BY yl dy —- Y Of, Oty, — Aan, — Ap: (39.8)
+a P

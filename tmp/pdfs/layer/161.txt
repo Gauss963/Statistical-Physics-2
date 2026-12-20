@@ -1,0 +1,41 @@
+§ 38 The Diagram Technique for Temperature Green’s Functions 151
+where the averaging is with respect to the states of a system of non-interacting
+particles:
+(. +o = tr {tb..-}-
+There is an evident analogy with (12.14).
+To change to the diagrams of perturbation theory, as in§13, we expand (38.7)
+in powers of the interaction operator Vo(t). For a system with pair interaction
+between particles, this operator differs from (13.2) only in that the Heisenberg
+operators Y%, Wy are replaced by Matsubara operators ym, ®™. The mean
+values of the products of y operators are again expanded by Wick’s theorem
+(i.e. by taking all possible ways of contracting pairs of operators); the validity
+of this theorem in the macroscopic limit is proved in this case by the same
+arguments as in §13.
+The rules of the diagram technique thus obtained are entirely analogous to
+the rules derived in §13 for T = 0. The graphical form of the diagrams is exactly
+the same. There is only a slight change in the rules for analytical reading of the
+diagrams.
+In the coordinate representation, each continuous line from point 2 to
+point 1 is associated with a factor -GQn, 11; T2,¥2) (with a minus sign).
+Each broken line joining points 1 and 2 corresponds to a factor — U(r1—r2) x
+x 6(t1—12). For all variables t and r of internal points in the diagram, there is
+integration over d°x through all space, and over dt from 0 to 1/T.
+In changing to the momentum representation, we must expand all functions
+@ in the form (37.7). After the integration with respect to all the internal
+variables r, a delta function appears at each vertex of the diagram, expressing
+the law of conservation of momentum (Zp = 0). There is also at each vertex
+an integral of the form
+T ia exp{—it(s,+6s,+6s,)} dt.
+0
+This integral is (from (37.8)) zero unless ZC, = 0, and in this case is equal to
+unity. Thus the law of conservation of discrete frequencies is also satisfied at
+each vertex. Each continuous line is now associated with a factor —-GQ
+(£,,p); a closed continuous line again has a factor n\(u, T), the ideal-
+gas density for given u and T. For each broken line there is a factor — U(q).
+There is integration and summation over all momenta and frequencies that
+remain undetermined by the conservation laws at all vertices, in the form
+- dp
+a ae Gar
+The coefficient of the whole diagram in —@,, is (— 1)* for Fermi systems,
+where L is the number of closed sequences of continuous lines in the diagram.
+For Bose systems, the coefficient is unity.

@@ -1,0 +1,40 @@
+§ 50 The Josephson Effect 205
+which differ by an integral multiple of 2x are physically identical, it is clear
+that the function
+j=j(n), Gn = O2,—-H, (50.1)
+must be periodic, with period 27. The operation of time reversal changes the
+sign of the current j and also that of the phase ®2,, since the wave functions are
+replaced by their complex conjugates. This means that the function (50.1) must
+be odd, and is zero when M2; = 0. Being bounded, of course, j(®21) has maxi-
+mum and minimum values, between which it varies with the phase difference;
+since the function is odd, these values are equal in magnitude, and will be
+denoted by +/j,,-
+The form (50.1) presupposes that the current is not affected by the magnetic
+field of the currents within the contact. In the contrary case, the difference Do;
+would have to be replaced by the gauge-invariant expression
+2
+0,0, [ A.dx.
+1
+Because the thickness of the insulating layer is very small, the condition for
+the integral of the continuous function A,(x) to be negligible is easily satisfied,
+and the values of A, itself on either side of the contact may be regarded as
+equal.
+The form of the function j(®2;) at all temperatures can be established only
+from the microscopic theory. We shall give here only a phenomenological
+treatment within the range of applicability of the Ginzburg-Landau theory.
+If the contact were entirely impermeable to electrons, the wave functions p
+in each superconductor would satisfy at the boundary of the contact the con-
+ditions (45.15):
+die 4 te
+The finite permeability of the barrier and the finite value of p at the boundaries
+of the contact lead to non-zero expressions on the right-hand sides of these
+conditions, depending on the values of y on the other side of the contact.
+Since y is small (near the transition point T,), we need consider only the terms
+linear in in these functions, putting
+ey, 2ie V2 Ow, 2ie yv
+a | =~ - = ft
+ax fe 7? a? ex he Awa i
+(50.2)
+the coefficient 1/2 being proportional to the permeability of the barrier. The
+equations (50.2) must satisfy the requirements of symmetry under time reversal,
+remaining valid under the transformation y ~ y*, A + —A, whence it

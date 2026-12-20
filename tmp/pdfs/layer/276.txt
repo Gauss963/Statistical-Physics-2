@@ -1,0 +1,32 @@
+266 Electrons in the Crystal Lattice
+In such a situation, the oscillations of the magnetization cause the curve of
+the macroscopic field H = B—4M(B) as a function of the induction B to have
+a series of bends, as shown diagrammatically in Fig. 16 (A. B. Pippard 1963).
+The condition of thermodynamic stability requires that*
+(OH/@B)z, » > 0.
+Fic. 16,
+Hence the states corresponding to parts of the curve such as be cannot occur.
+The resulting situation is exactly similar to the one which causes a phase tran-
+sition in a substance when there is such a bend on the curve of pressure against
+volume (cf. Part 1, §§84 and 152). The equilibrium H(B) curve will in fact include
+a straight horizontal section ad, drawn so that the two shaded areas in Fig. 16
+are equal; the sections ab and cd correspond to metastable states.
+Let a metal sample have the form of a cylinder with its axis along the exter-
+nal field §. Then the field H within the cylinder is the sameas §, and as the latter
+increases the body will undergo successive phase transitions with discontinuous
+changes of the induction: each time a point such as a is reached, the induction
+changes discontinuously from B, to B,.* If, however, the sample is a flat
+plate in a magnetic field perpendicular to it, the body separates into alternating
+layers (diamagnetic domains) with different values of the induction, exactly like
+the separation of a superconductor in the intermediate state into normal and
+superconducting layers (J. H. Condon 1966). The external field © is in this case
+equal to the magnetic induction averaged over all the layers. For example, in
+the range B, < % < B, the plate separates into layers with induction B, and B,
+and, as § increases, the volume of the latter increases at the expense of the vol-
+ume of the former.
+§ 64. Electron-phonon interaction
+So far, we have considered the conduction electrons in a crystal without refer-
+ence to their interaction with the lattice vibrations, i.e. the phonons. This in-
+teraction represents the fact that the deformation of the lattice alters the field
+t Cf. ECM, §18, where a similar condition is derived for the electric case.
+? We assume that the surface energy of the interface between the phases is positive.

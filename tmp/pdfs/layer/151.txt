@@ -1,0 +1,33 @@
+CHAPTER IV
+GREEN’S FUNCTIONS AT NON-ZERO
+TEMPERATURES
+§ 36. Green’s fanctions at non-zero temperatures’
+Tue definition of the Green’s function of a macroscopic system at non-zero
+temperatures differs from that at zero temperature only in that the averaging
+with respect to the ground state of a closed system is replaced by an averaging
+over the Gibbs distribution: the symbol (.. .) now denotes
+(205) = Lwin]... |n), wn = exp (2574), (36.1)
+where the summation is over all states of the system (distinguished both by
+the energy E, and by the particle number N,), E, = E,—uN» and (n|... |n) is
+the diagonal matrix element with respect to the nth state. The mean values thus
+defined are functions of the thermodynamic variables T, u and V.
+In the study of the analytical properties of Green’s functions at non-zero
+temperatures (L. D. Landau 1958) it is convenient to use what are called re-
+tarded and advanced Green’s functions, whose analytical properties are sim-
+pler.* We shall take the particular case of Fermi systems.
+The retarded Green's function is defined by
+CACOL FIC ORS FIC OL ACO) ME Eton
+iGR(X1, X2) =
+1Gio(Xy Xa) { 0, th < ty:
+} (36.2)
+For a microscopically homogeneous non-ferromagnetic system, in the absence
+of an external field, this function (like the ordinary G,,) feduces to a scalar
+function depending only on the difference X = ¥,— Xo:
+Gi(X1, X2) = 6pG%(X), G* = 7GR. (36.3)
+The change to the momentum representation is made in the usual way.
+But, since G¥(t, r) = 0 for t < 0, in the definition
+GR(w, p) = f f ekotad OGR(t, x) dt dx (36.4)
+0
+t In §§36-38, the units used are such that # = 1.
++ These functions are customarily denoted by indices R and A respectively.
+141

@@ -1,0 +1,34 @@
+§ 33 Self-energy Functions 129
+Solving these equations for G and F and substituting (31.22) for G, we obtain
+the required formulae
+GP) = 7 [a+ Fat En(—P)], FP) =F alP) (39)
+where
+= (Fa(PIP~ [2u(P)— 0-104 5 — 1] [Fa P)+0-04 2 - |.
+(33.10)
+It must be emphasized that these relations do not depend on the internal
+structure of the self-energy functions, and therefore are not connected with the
+assumption of pair interactions between particles; they.are thus valid for any
+Bose liquid.
+The energy of elementary excitations in the liquid, as a function of the
+momentum p, is determined by the poles of G and F as functions of the variable
+cw. For small p, these excitations are phonons, and their energy tends to zero
+with p. Hence the function (33.10) must vanish when p = 0 and w = 0. From
+this we find the equation
+[2n(0)— “uP = 23,(0).
+As an equation for , it has two roots, of which we must choose
+B = 2,(0)— X40). (33.11)
+For, in the long-wave limit, the y operator is given by (27.2), and its above-
+condensate part ¥ = Y—4/no ~ in/no®, so that ¥’+ =—W’ and F~—G;
+the latter equation is satisfied with the choice (33.11), when the numerators in
+(33.9) (in the limit P + 0) differ only in sign. The equation (33.11) is the second
+relation (see the end of §32), which, together with (31.6), enables us to express
+the parameters p and no in terms of the density n of the liquid.
+The subsequent expansion of (33.10) in series in w and p determines the form
+of the Green’s function for small values of the arguments. Here we must take
+into account that the scalar functions 21, and Yo2 are expanded in powers of
+p’, and the expansion of Yo2, an even function of all its arguments, contains
+only even powers of w also. Putting (33.10) in the form
+D = {o— F15y()—2u(—PI
+— [gy ety Bale) + Sad —Pl + PP),
+we can immediately conclude that the first non-vanishing terms in the expan-
+sion have the form D = constant X (w*—u*p?+ 10), where u is a constant, which

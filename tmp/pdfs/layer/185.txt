@@ -1,0 +1,38 @@
+§ 44 The Superconductivity Current 175
+The doubling of the charge in this term corresponds to the pairing of electrons
+in the superconductor.
+This expression is now sufficient to account for the fundamental macroscopic
+property of a superconductor; the displacement away from it of a magnetic
+field (the Meissner effect).*
+Let us consider a homogeneous superconductor in a magnetic field that is
+weak compared with the critical field H, at which the superconductivity is lost.
+This condition excludes any significant influence of the magnetic field on the
+value of n,. Let the body be in a state of thermodynamic equilibrium, so that
+there is no normal current and j, = j.* Taking the curl of both sides of (44.7)
+and noting that curl A = B, the magnetic induction in the body, we get the
+London equation
+curl j = —(e’n,/mc) B (44.8)
+(F. and H. London 1935).
+This equation is specific to superconductors. We shall also make use of the
+general Maxwell’s equations
+curlB = (4n/c) i, (44.9)
+divB = 0. (44.10)
+Substituting j from (44.9) in (44.8) and noting that, from (44.10), curl curl B =
+= —AB, we obtain an equation for the magnetic field in a sup erconductor:
+AB = B/3?, (44.11)
+where
+6? = mc*/4ne?n,. (44.12)
+We can use (44.11) to find the field distribution near the surface (assumed
+plane) of a superconductor. The surface is taken as the yz-plane, with the x-axis
+into the body. In these conditions, the field distribution depends only on one
+coordinate, x, and (44.10) gives dB,/dx = 0; then, from (44.11), we necessarily
+have B, = 0. Equation (44.11) now becomes d°B/dx? = B/é?, whence
+B(x) = Ge-*"*, (44.13)
+where the vector @ is parallel to the surface.
+We see that the magnetic field decreases exponentially into the superconduc-
+tor, penetrating only to distances ~ 6. This distance is macroscopic, but small
+compared with the usual dimensions of solid objects (6 ~ 10~*-10-5 cm), and
+t See ECM, Chapter VI, for the phenomenological electrodynamics of superconductors.
+? This will be assumed throughout the rest of Chapter V, and § will therefore everywhere
+denote the superconductivity current density.
+§ The derivation of (44.8) given here is due to L. D. Landau (1941).

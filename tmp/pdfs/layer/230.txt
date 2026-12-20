@@ -1,0 +1,40 @@
+220 Superconductivity
+the circle denotes —©. The transition point T, is determined, from the above,
+as the temperature at which © has a pole with
+os = Cs2 = 0, pitpe = 0. (54.1)
+The first equation states that the particles paired are on the Fermi surface,
+and that the binding energy of the pair is zero; the second equation states that
+the particles paired have opposite momenta.
+The pairing of particles occurs if they have any attraction, however slight.
+It is clear that, if a pole is to occur, the perturbation-theory series for the vertex
+function must include terms containing integrals that diverge with the condition
+(54.1) and as T, + 0 (T, is small when the attraction is weak); otherwise,
+all corrections to the (finite) first-approximation term would certainly be small
+in comparison with that term at all temperatures, and no pole could occur.
+This requirement is satisfied by the series of ladder diagrams
+3-1 3] 32 ee)
+SET STIS TTT. = 642)
+2 gale gett ge tettns
+4
+As will be seen below, in all these diagrams (from the second onwards) the
+smallness with regard to the interaction (from the adding of the broken lines)
+is compensated, in the sense mentioned, by the divergence of the integrals.t
+Applying to this series the procedure used to obtain (17.4) from (17.3), we
+find that the equation (54.2) is equivalent to the diagram equation
+ra
+oan 0 Zi eee eee]
+— * Ao} . 1n-B (54.3)
+-P; -P -R=—+—p
+4% 3
+The external and internal lines in the diagrams correspond to the arguments
+which are shown in (54.3) with (54.1) taken into account:
+Pi =(0,p1), Ps =(0,ps), Q = (2,4).
+The spin dependence of the Green’s functions of an ideal gas is separated in
+the form ZO = 6,,4 and the’ spin dependence of the vertex function (with-
+out antisymmetrization) in the form
+Gyo, (Ps, Pa; Pr, P2) = day5pO(Ps, Pa; Pr, Po).
+t The diagrams (54.2) should be supplemented by a further series of diagrams with the
+external lines 3 and 4 interchanged, making the vertex function antisymmetrical with respect
+to its spin and orbital arguments. However, for the present purpose of determining 7, this
+is not necessary, since the pole appears simultaneously in both these parts of the vertex func-
+tion.

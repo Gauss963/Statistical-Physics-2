@@ -1,0 +1,30 @@
+§ 48 The Structure of the Mixed State 195
+the critical value of the external field
+Hey = 48/0. (48.2)
+Let us now consider the structure of a single vortex filament. We shall take
+only the important case where
+xl, (48.3)
+i.e. 5 >> & The length determines the order of magnitude of the radius of
+the “core” of the filament, in which | p |? varies from zero (corresponding to the
+normal state on the filament axis) to the finite value corresponding to the main
+s phase; at large distances r from the filament axis, |p|? remains constant.t
+The induction B(r) varies much more slowly, decaying only at distances r ~
+~ 6>> & Thus essentially the whole of the magnetic flux passes through the
+region outside the core, where |p! = constant (Fig. 9).
+2
+lv
+Ar)
+“is
+8
+Fic. 9.
+The latter fact enables us-to use the London equation (whose validity, let us
+tecall, does not depend on the temperature’s being close to T,) in order to find
+the field distribution. To put it in the appropriate form, we first rewrite the rela-
+tion (44.7) between the superconductivity current density and the phase of the
+wave function:
+A+6écurlB = $) 7G/2n, (48.4)
+using the penetration depth 6 and expressing j in terms of the induction by
+j = ccurl B/4m. The London approximation corresponds to the assumption
+that 6 is constant. We integrate (48.4) along a closed contour C that embraces
+the filament and passes at distances r>>é from its axis. Transforming the integral
+t In this section, r will denote a cylindrical coordinate, the distance from the axis.

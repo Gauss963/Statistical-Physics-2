@@ -1,0 +1,42 @@
+§ 68 The Electron Spectrum Near the Degeneracy Point 281
+Forming and solving the secular equation from these matrix elements, we ob-
+tain two branches of the spectrum:
+&1,2(k) — e(0) = Ak®+ Blk4— 3(k2K3-+ k2k2 + K3K2 YP. (68.2)
+The degeneracy is removed on departure from the point k = 0 in any direction
+except the diagonal of the cube (k, = k, = k,).t
+As a second example, let us consider the spectrum taking account of elec-
+tron spin; the energy levels then correspond to two-valued (spinor) represen-
+tations of the symmetry group. Let the level be fourfold degenerate at the point
+k = 0, corresponding to the irreducible representation D, (or Dj) of the group
+0,7
+The base functions of this representation may be chosen so as to transform
+like the eigenfunctions y/, (m = —j, ...,j) of the angular momentum j = 3/2.
+This enables us to use the following procedure, which considerably simplifies
+the solution of the problem (J. M. Luttinger 1956).
+For a four-dimensional representation, the matrix of the operator (68.1) is
+4x4, with 16 elements. Any such matrix can be represented as a linear combi-
+nation of 16 given linearly independent 4 x4 matrices, which we take as the 15
+matrices comprising J, J2,LJysJjl4»J3UeJ2—S2]q and those obtained from these
+five by cyclic permutations of the suffixes x, y, z, together with [J,, ,.Jl4].;
+[...], denotes the anticommutator. Here J,, f,, f, are the matrices of the Car-
+tesian components of the angular momentum j = 3/2, taken with respect to
+the four functions y*”. On the other hand, with that choice of the base functions
+we must assume that the operators f,, j,,j, are transformed under rotations
+and reflections as the components of an axial vector. This enables us to write
+the operator PV, quadratic in k,, k, and k,, as a combination of expressions in-
+variant under all transformations in the group O,:
+D = B+ 4Bo(K2f2+ 133+ K2f2)
++Ba(kxkyL Ix, Ina t+ hykesl Sys Jel + heakel fos Sel), (68.3)
+where f3, B2, Bs are real constants.
+The matrix elements of the operator (68.3) with respect to the functions
+yi~ ee y~ vi p~ an w~ Pe Se
+t The same result (68.2) is obtained for the representation E, (at the point k = 0). The dis-
+persion relation near a given point is indeed always the same for representations differing only
+bya multiplication by any one-dimensional representation of the group (here, E, = E,X Ay).
+It is evident that in such cases the matrix elements for transitions between different base fune-
+tion are in one-to-one relation.
++ Such a situation occurs for the bottom of the hole band in diamond, silicon and germa-
+nium, which all have the same type of lattice.
+§ In QM,§99, Problem, it is shown that the irreducible representation D‘*/*) of the complete
+rotation group remains irreducible with respect to the group, and is the same as its represen-
+tation D’.

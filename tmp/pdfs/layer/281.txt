@@ -1,0 +1,40 @@
+§65 Effect of Electron-Phonon Interaction 271
+Because of the rapid convergence of the integral with respect to p1—pp, we Can
+extend the integration to + o ; with the variable 7 = v@(pi1—p,), we obtain
+the integral
+i} «+ Sap,
+__ @-wz f an
+iO) [n—(e—»—@)—i0.sgn(e—p—o)][n+o+i0.sgn o)
+If the two poles of the integrand are on the same side of the real axis, the
+integral is zero (as may be shown by closing the contour of integration in the
+other half-plane). The integral is therefore non-zero only if e—u >w >0
+or e—u < w <Q; it is —27iZ/v in the first case and 27iZ/v©) in the second.
+Thus, using also the fact that D(w, k) is an even function of w, we find
+feral]
+be = 2 1 1
+~ Saouri?) [scuexio o+uk—i0
+0
+| Kdw dk. (65.5)
+The real and imaginary parts of this expression determine respectively the
+correction to the spectrum of quasi-particles (conduction electrons) and their
+decay. Let us first consider the latter.
+Separating from (65.5) the imaginary part by the rule (8.11), we find
+: _ Zw ep.
+im de rol P fe dk; (65.6)
+the integration with respect to k is taken from 0 to je—«|/u, for which the
+pole w = uk of the integrand in (65.5) lies in the range from 0 to 'e—'. Thus
+(in ordinary units)
+Zw? |e—y!8
+24nBouty *
+For a rough estimate of this quantity, we note that the parameters vo)
+and w are of electronic origin and are expressed, in order of magnitude, in
+terms of only the interatomic distances a and the electron mass m: vf) ~
+~ prlm ~ hima, w ~ eg ~ fi2/ma?; see the last footnote to §64. The density
+e@ and the velocity of sound u depend also on the ion mass M: g oc M, u oc M” U2,
+and so gu oc 1/M. Hence an estimate of the decay may be written
+—imée ~ |e—p/3/(hwp)?, (65.8)
+~imée = (65.7)
+where the Debye frequency wp ~ u/a oc M-*?,
+Strictly speaking, the estimate (65.8) relates to values |e—pj «<fiwp, for
+which the integration in (65.6) is taken over the range k < !e—|/uh < wp/u,
+in which the phonon dispersion relation @ = ku which we have used is in fact

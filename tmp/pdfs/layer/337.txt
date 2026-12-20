@@ -1,0 +1,33 @@
+§ 79 Temperature Green’s Function of a Photon in a Medium 327
+In the classical case (hw « T).
+(Qo = TR). (78.3)
+We must again emphasize that these formulae are entirely independent of the
+nature of the phenomena responsible for the dispersion of the circuit resistance.
+§ 79. Temperature Green’s function of a photon in a medium
+The temperature Green’s function of a photon in a medium is constructed
+from the Matsubara operators of the electromagnetic field potentials in the
+same way as the time Green’s function (75.2) is constructed from the Heisen-
+berg operators: . .
+Die =— (Te AM (a1, 11) AM (e2, 12). (79.1)
+Here we have used the fact that, since the Schrédinger operators of the field
+are Hermitian, the Matsubara operators AM and A™ (defined as in (37.1)) are the
+same. These operators, however, unlike the Heisenberg ones, are not them-
+selves Hermitian: since the parameter 7 is real, we have
+[AM(z, n)l* = [eB MA (a) e— A] * = ef Ag) eth,
+or
+[AM(z, r)]* = AM(—1, nr).
+Since the function (79.1) depends only on the difference t = 1—T2 (cf. §37),
+we can write (taking, for example, 7 > 0)
+Dut; t1, 82) =—(AM(c, x1) ALO, 2),
+Duk —7; tay t2) = —(AM(t, %) AM(O, 11)).
+A comparison of these two expressions shows that
+Dik 7; try ¥2) = Des €2, 01). (79.2)
+The function D,, can be expanded in a Fourier series in the variable 7:
+Dultyry te) = TY Dulles ei 2) en", (79.3)
+the “frequencies” ¢, taking values such that Af, = 2xsT (because the photons
+obey Bose statistics; see (37.8)). For the components of this expansion, (79.2)
+gives the corresponding relation
+Dibs3 01, ¥2) = Dei —Ss3 to, ¥1)- (79.4)
+According to the general relation (37.12), these components are related to the
+retarded Green’s function by
+Dudbss ¥1, ¥2) = DR(s5 re, 01)

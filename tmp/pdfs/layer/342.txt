@@ -1,0 +1,42 @@
+332 Electromagnetic Fluctuations
+in the free energy of the medium due to a small change in its permittivity; the
+magnetic properties of the material will be neglected (the permeability 4 = 1).
+We shall suppose that the change in ¢ is caused by a small change 5A in the
+Hamiltonian of the system. Then the change in the free energy is
+aF = (8A), (80.1)
+where the averaging is taken (with given temperature and volume of the system)
+over the Gibbs distribution with the unperturbed Hamiltonian 7. We substitute
+the latter in the formt
+B= Bot+Viw, Vay =—fj-Ad>x, (80.2)
+where V,, describes the interaction of the particles with the long-wave electro-
+magnetic field, and Ao includes all other interactions together with terms cor-
+responding to free particles and photons. Strictly speaking, the integral in
+(80.2) should be regarded as cut off at a wave number ko « 1/a, but the cut-off
+parameter does not appear in the final result. The operator A is the long-wave
+field vector potential operator; it is important that the operator 577 responsible
+for the change in the permittivity does not contain A, since the permittivity is
+determined solely by the interaction of particles at atomic distances.
+Let us now change in (80.1) to Matsubara operators in what may be called
+the long-wave representation of the interaction: in this representation, the
+dependence of the operators on 1 is determined by all the terms in the Hamil-
+tonian except V;,,. By the same method as in the derivation of (38.7), we
+obtain
+1
+—— (T, 3A™G)o,
+(@o yr
+6=Trexp[ [j™.AM d%x dz,!
+om j
+6F =
+(80.3)
+where {...)o denotes averaging over the Gibbs distribution with the Hamilto-
+nian Mp. According to the meaning of the chosen representation, the Matsubara
+operators are defined as
+A™(z, r) = exp (tA) A(n) exp (7A), (80.4)
+and similarly for 5A™ and for the y operators from which the particle current
+operator j” is constructed.* Since Mo does not contain the interaction of the
+long-wavelength photons with anything else, A™ is the same as the (Matsubara)
+operator of the free photon field; for the y operators of the particles this is, of
+course, not so, since Mo includes the interaction between particles.
+t In this section we take fi = 1,c = 1.
++ The suffix 0 which should also be attached to the operators in this representation is
+omitted to simplify the notation.

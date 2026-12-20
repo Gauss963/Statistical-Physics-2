@@ -1,0 +1,39 @@
+302 Magnetism
+The expression in the braces is the energy Eo of the ground state. Replacing
+the summation over m and na by summation over m and q = n—m, we can
+finally write
+Ey =—4NS? Y Jq—28SNG. (72.8)
+aso
+The total magnetic moment of the system in this state is 285N.
+The next state of the system, in order of decreasing total-spin projection,
+corresponds to the value NS—1 of the latter, and to the excitation of one mag-
+non with magnetic moment — 28. This value of the total-spin projection occurs
+for a state with wave function
+(25)-**$5-x0, (72.9)
+in which the effect of the operator $,_ reduces by one the spin projection of
+one atom." This function is, however, not an eigenfunction of the Hamiltonian
+of the system; it does not yet take account of the translational symmetry of the
+lattice. The eigenfunction of the Hamiltonian must be constructed as a linear
+combination of the functions (72.9) with all n. Similar arguments to those which
+in §55 gave the Bloch functions for an electron in a periodic field show that,
+to take correct account of the translational symmetry, this linear combination
+must have the form
+te = (2NS)-#2 ¥) ef 0 $,_403; (72.10)
+the factor N-’? is for normalization. The constant vector k is just the quasi-
+momentum of the magnon.
+The energy e(k) of the magnon is the difference E,,—Eo between the energies
+of the excited and ground states of the system. Hence
+(AE) te = 0(K) Xu
+Substituting on the left-hand side the expression (72.10) and replacing Eoyo
+by Azo, we obtain
+e(k) 1 = (2NS)-¥?2 Ye -*0(4S, — SA) xo. (72.11)
+The commutator here is easily calculated by writing A in the form (72.6) and
+using the commutation rules (72.4). Again taking into account the symmetry
+of the coefficients J,,,, we find
+AS,-—S,—-B = Y! Ian(Sms$a—— Sa2Sm—)+2B9So— (72.12)
+t The normalization of the function (72.9) is easily verified by noting that
+(Sa—70)* Saxo) = 288i-Sa—10
+(S| Sa+Sa-| S)
+(S| Sas | S~1)(S—1 | Sa | S)
+= 2S.
+a)

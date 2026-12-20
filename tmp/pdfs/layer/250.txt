@@ -1,0 +1,40 @@
+240 Electrons in the Crystal Lattice
+typical pattern of trajectories in such cases; the gap dk between the trajectories is
+small compared with the characteristic dimensions of the orbits as a whole, and
+the radius of curvature R, of the trajectories near their points of closest ap-
+proach is in general of the order of dk. The transition from one orbit to the other
+takes place by quantum tunnelling. The probability of this process is (exponen-
+tially) small if 5k is large compared with the distance 4k, over which the wave
+function decays in the classically inaccessible region between the trajectories.
+An estimate of 4k, can be obtained by using the analogy between the motion
+of the electron in the magnetic field and a one-dimensional motion in a poten-
+tial field U(x). This analogy is based on the fact that, according to (56.10), the
+operators § = k,fic/|e| H and p = tk, obey a commutation rule that is the
+same as for the coordinate and momentum. Near the points of closest approach,
+the trajectories are parabolic, like the (x, p) phase trajectory of one-dimensional
+motion in a uniform field (UV =— Fx), whose equation is p?/2m = Fx if the
+coordinate x is measured from the turning point. In the latter case, the wave
+function decays over a distance Ax ~ (f?/mF)* beyond the turning point (see
+OM, §24); with the radius of curvature of the phase trajectory R ~ (d?x/dp®)"!
+~ mF, we find 1x ~ (#/R)'*. By the analogy mentioned, the 4k, sought can
+be found by making the changes Ax - ficAk,/|e| H, R-+ R,f\e| H/c. Thus we
+have -tk, ~ (|e| H/fic)** (6k)~*%, and the condition 4k, << 6k becomes
+le! H/tic < (8k). (57.11)
+§ 58. Quasi-classical energy levels
+We have seen that classical motion of an electron in a lattice in a magnetic
+field, along a closed trajectory in k-space, corresponds in ordinary space to a
+motion that is finite in a plane perpendicular to the direction of the field H.
+When we change to quantum mechanics, there are discrete energy levels for
+any fixed value of the longitudinal quasi-momentum k,. These are determined
+by the general rules of quasi-classical quantization.
+We choose the vector potential of the uniform magnetic field (along the
+z-axis) in the form A, =—Hy, A, = A, = 0. Then the components of the gen-
+eralized quasi-momentum are
+Ky =kx,+\e|Hy/ch, Ky=k, K,=k,. (58.1)
+The coordinate x is a cyclic variable, and the x-component of the generalized
+quasi-momentum is therefore conserved:
+K, = k,+!e| Hy/ch = constant. (58.2)
+According to Bohr and Sommerfeld’s quantization rule (see QM, §48), we
+can write the condition
+1!
+Bei fhe =m (58.3)

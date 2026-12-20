@@ -1,0 +1,39 @@
+§ 57 Quasi-classical Trajectories 237
+(57.2) by H gives d(H.k)/dt = 0. Thus for the motion of the electron in the
+lattice, as in the motion of a free electron in a magnetic field,
+€= constant, k, = constant, (57.3)
+the z-axis being in the direction of the field H. The equations (57.3) define the
+path of the electron in k-space. Geometrically, it is the outline of a cross-sec-
+tion of the constant-energy surface e(k) = constant by a plane perpendicular to
+the magnetic field.
+The constant-energy surfaces may have many different forms. They may
+include (in each cell of the reciprocal lattice) several disconnected sheets, which
+may be singly or multiply connected, open or closed. To illustrate the latter
+difference, it is useful to consider a constant-energy surface which continues
+periodically throughout the reciprocal lattice. In each cell, there will be equal
+closed cavities; the open surfaces pass continuously through the whole lattice
+to infinity.*
+The cross-sections of the constant-energy surface are made up of an infinity
+of contours. These include both cross-section contours of different sheets of the
+constant-energy surface within one reciprocal lattice cell and those of sheets
+repeated in different cells. If a sheet of the constant-energy surface is closed, all
+its cross-sections are closed curves. If it is open, its cross-sections may be either
+closed, or open (i.e. continuous throughout the reciprocal lattice).
+The quasi-classicality of the motion also presupposes the smallness of the
+probability of magnetic breakdown, i.e. a discontinuous change in the electron
+quasi-momentum as it passes from one contour to another; we shall give the
+condition for this smallness at the end of the section. If this probability is neg-
+lected, therefore, the electron moves only along one contour of the constant-
+energy surface.
+Let us consider in more detail the motion along closed trajectories in quasi-
+momentum space. It is evident that such a motion is periodic in time, and we
+can determine its period as follows. Taking the projection of equation (57.2) on
+the k,k,-plane perpendicular to the field, we obtain
+di, _ \e|H
+a ath V. = V%E+%),
+where dl, = +/(dk? + dk?) is an element of length of the k orbit. Hence
+p= —ch_ [ae
+~ lelH Ju
+t To avoid misunderstanding, we should mention that it may be impossible to choose the
+reciprocal lattice cell in such a way that all the essentially different (i.e. not periodic repetitions)
+closed cavities are within one cell and not cut by its faces,

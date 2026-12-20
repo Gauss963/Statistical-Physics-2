@@ -1,0 +1,39 @@
+244 Electrons in the Crystal Lattice
+The equation then becomes
+2 2
+|-3n a+Ue)+[Fa.p+5e ]} ea = 5000 ba, (59.3)
+where fp = —iA¥ is the operator of the actual momentum.
+In the neighbourhood of the point k = ko, the vector q is a small quantity,
+and the expression in the square brackets in (59.3) may be regarded as the
+operator of a perturbation. In the zero-order approximation, when q = 0,
+the functions ¢,,are the same as the p,,,. The usual perturbation theory therefore
+enables us to express the correction to the energy in terms of the matrix elements
+with respect to these functions.
+Since ko is an extremum point, there is no correction linear in q. This means
+that the diagonal matrix elements are
+(sKo |p| skp) = 0. (59.4)
+To determine the correction quadratic in q, we must take into account the q?
+term in the perturbation operator in first-order perturbation theory, and the
+q term in the second order. This leads to formula (59.1) for e,(k), where
+a1. Ste, 1 gv (piso (Pres (pidse (Pies.
+mn ee eayelkey 8)
+the summation is over all s’ + s.' To simplify the notation, the matrix ele-
+ments are written here and henceforward without the diagonal suffix ko:
+Psy = (Sko|p|5’Ko). When there are close bands (i.e. small differences e,—¢,),
+the second term in (59.5) may be large in comparison with the first, and the
+effective masses are then small compared with m.
+Now let a uniform magnetic field H be applied to the crystal. According to
+(56.7), the Hamiltonian acting on functions of the generalized quasi-momentum
+Q is obtained from (59.1) on replacing q by the operator
+@=Q-eA/ic, A= ZHXid/6Q. (59.6)
+The resulting Hamiltonian
+AO = e((Kq) + 51? in Gide (59.7)
+is, of course, valid only in the same energy range as the original formula
+(59.1). This means that, as well as the condition (56.3) for the field to be weak,
+it is assumed that the Landau levels considered are not too high. In this sense,
+the quantities q and Q are to be regarded as small; the increase of the potential
+A has the effect that, even in a weak field, we cannot suppose that A is small
+compared with Q.
+1 The summation over k’ does not appear, since, according to (55.15), the momentum.
+p = mv has only matrix elements diagonal in k, so that all the intermediate states pertain to
+the same quasi-momentum kg.

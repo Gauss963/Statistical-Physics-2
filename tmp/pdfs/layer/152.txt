@@ -1,0 +1,40 @@
+142 Green’s Functions at Non-zero Temperatures
+the integration with respect to fis actually taken only from 0 to «. The dis-
+placement of the variable w into the upper half-plane simply improves the
+convergence of such an integral. Hence the integral (36.4) defines an analytic
+function without singularities in the upper half-plane of w.* In the lower half-
+plane, where the function G¥ is defined by analytical continuation, it has poles
+(see below).
+We can obtain for G® an expansion similar to (8.7) for G at T = 0. Expand-
+ing the matrix element (| ...! ) of the product of y operators by the matrix
+multiplication rule and expressing the matrix elements in the form (8.4), we
+have
+IGR(t, n) = FY wrfenMemnt lena +n | Ha(O)| m){m | PE (0) nd
+am
+t-el@nnt—Kma +n | Pt(0)| m)(m | Pa(0)| ny},
+where mq = En—Epy Kmn = P,—P,. The summation over n and m has
+slightly different meanings for the two terms in the braces: in the first term,
+the numbers of particles in the states n and m are related by N,, = N,+1,
+and in the second term by N,, = N,—1. In order to eliminate this difference,
+we interchange the suffixes m and n in the second sum. Noting also that
+(| PaO)! mm) (rm | Px (0)! 2) = 1dr! PaO)! m2)? = Anns
+we can write the whole expression as
+IGR(t, ) = FY wpe7mntKnn Ag (L even), = t > 0. (36.5)
+mn
+Lastly, in calculating the integral (36.4) we replace @ (as in §8) by w+i0,
+obtaining finally
+4 Amn(p —Kmnn) — pl T
+GR(w, p) = 2 (2ap py Wn on ig (Lt e-emw?). (36.6)
+It should be noted that all the poles of this expression lie (in accordance with
+the above analysis) below the real axis, in the lower half-plane of w.
+The latter property is sufficient to establish a certain relation between the
+real and imaginary parts of the function, called the Kramers-Kronig relation
+or the dispersion relation:
+i Ry
+reGRo,p) = +P ) im GPP) gy; (36.7)
+u-@
+compare the similar relation for «(w) in Part 1, §123. The validity of this can
+also be verified directly, by separating the real and imaginary parts in (36.6)
+t Compare the analogous discussion for the function «(w) in Part 1,§123. The correspond-
+ence of the analytical properties of the functions G? and a is, of course, not due to chance.
+From Part 1, (126.8), a is expressed similarly in terms of a certain operator commutator.

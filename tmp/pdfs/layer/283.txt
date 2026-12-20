@@ -1,0 +1,44 @@
+§65 Effect of Electron-Phonon Interaction 273
+factor g in the denominator of (65.11) makes the whole expression oc 1/M, we
+arrive at the estimate
+re de ~ (hwp)?/(e—u) «x e—p.
+Thus in this case the correction to the spectrum is relatively small, and so the
+spectrum is given by
+e—px~ v(p—pr) for e—p> hop, (65.12)
+with the “unperturbed” value o® of the velocity on the Fermi surface.
+In the range e— 1 « fiwp, the logarithm in (65.11) is ~(e—u)/Auk, and the
+integral is estimated as (e—)k2.,,/fiu ~ (e—)/fiua®. The whole expression
+(65.11) is thus proportional to e—j, with a coefficient independent of the ion
+mass M (since the product 1? is independent of M). This means that the spec-
+trum in that range is again of the same type:
+é—u~vr(p—pr) for e—u~<hwp, (65.13)
+but with the velocity vz, which differs from »@ by an amount of the order of
+of itself.t
+Thus the Fermi-type spectrum for electrons in a metal has two different
+values of the velocity, vp and of, one in the immediate neighbourhood of the
+Fermi surface (¢— 4 <« fiwp) and the other at e— >> hw. The thermodynamic
+properties of the metal at low temperatures (T' < fiw) involve the parameter
+vp from (65.13). Such phenomena as the optical properties of the metal at
+frequencies @ >> wp are determined by the velocity of.
+PROBLEM
+Determine the decay of long-wavelength (k <p y) phonons in a metal due to their
+absorption by electrons.
+Sotution. The correction to the Green’s function of the phonons is given, according to
+(64.8), by
+i8D-\(K) = — (2w*/9*) f G(P) GO(P—K) d*P/(2x)',
+P=(Po,2), K=(,k).
+In the G functions, however, we must also include corrections due to the interaction of elec-
+trons with short-wavelength photons. According to the discussion in the text, these changes
+simply replace G® by a function G that differs from (65.3) only in that the velocity vi is
+changed to vy, and the renormalization constant Z to another one Z’. For small K, formula
+(17.10) may be used for the product G(P)G(P— K). The integration over dppdp reduces to
+the removal of the delta functions, after which there remains the integration over dcos 4
+(where 6 is the angle between p andk):
+1
+. Z'*wppk cos #dcos 8
+1 =A wre [| —cosidcos 4 —
+6D-* (w, k) = nig? @—Uzk COs O-+i0
+t In these conditions, of course, the use of the first approximation of perturbation theory
+is not, strictly speaking, legitimate. The use of higher approximations, however, cannot alter
+the nature of the result: when the first-order correction becomes of the order of unity, the
+remaining corrections are also of that order.

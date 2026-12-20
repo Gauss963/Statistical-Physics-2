@@ -1,0 +1,37 @@
+§ 36 Green’s Functions at Non-zero Temperatures 143
+through the use of (8.11). It may also be noted that the latter formula allows
+(36.7) to be rewritten as
+GR(e, p) = i [ DD a, (36.8)
+where
+O(u, p) = —42* YL WpAmnO(U— On) HP —Kmn 1 +e7 2nn'T),
+mn
+For real w, g = im G*.
+The representation (36.8) acquires a deeper significance if we take the
+“macroscopic limit” V - oo (for a given ratio N/V). In this limit, the poles
+mn Coalesce, and e(u) becomes non-zero for all u, and is not just a sum of
+delta functions at discrete points. Then formula (36.8) determines G¥(«) di-
+rectly in the upper half-plane of w and on the real axis. To determine G*(2)
+in the lower half-plane of «, it is necessary to make an analytical continuation
+of the integral, and this requires the contour of integration to be deformed in
+such a way that it always passes below the point 1 = w. Here G¥(w) may have
+singularities in the lower half-plane (at a finite distance from the real axis),
+and the contour of integration is then “pinched” between the pole u = @
+and the singularity of the numerator.
+The advanced Green’s function is defined similarly by
+0. th > te,
+CH) PO) LYE) VD), = I} (369)
+iGZ(%, X2) = {
+The function G4(w, p) in the momentum representation is an analytical function
+of the variable w, without singularities in the lower half-plane. Its expansion
+differs from (36.6) by a change of sign of i0 in the denominators. This means
+that on the real axis G4() = G®*(w), and throughout the w-plane
+G4(w") = G*(w). (36.10)
+As w +o, G® and G4 tend to zero in the same way as G:
+G®,G4—+1/o as |w| +o. (36.11)
+The coefficient unity in this asymptotic expression is determined (see the deri-
+vation of (8.15)) by the discontinuity of the function at te = hi, which is inde-
+pendent of temperature and is the same for all three functions G*, G4, G, as is
+clear from their definitions.
+To establish the relation between the functions G* and G4 thus defined and
+the ordinary Green’s function
+IGap(X1, Xo) = (T P(%1) 5(X2)), (36.12)

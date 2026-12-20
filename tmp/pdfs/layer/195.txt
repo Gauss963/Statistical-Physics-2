@@ -1,0 +1,39 @@
+§45 Surface Tension at Boundary of Phases 185
+between them is continuous over a certain layer and is described by the Ginz-
+burg-Landau equations with boundary conditions established only at large
+distances on either side of this layer.
+Let us considet a plane interface between n and s phases in a metal, taking
+the interface as the yz-plane and the x-axis into the s phase; the distribution of
+all quantities in both phases depends only on the coordinate x. The vector
+potential of the field, the choice of which is not yet uniquely specified, will
+now be subjected to the gauge in which div A = 0; in the present problem this
+gives dA,/dx = 0, whence we see that it is possible to take A, = 0. It is evident
+from symmetry that the vector A is everywhere in one plane; let this be the
+xy-plane, so that 4, = A; then the induction vector is in the xz-plane, with
+B=B,=A' (46.1)
+(the prime denoting differentiation with respect to x).
+Next, we rewrite (45.13) in the form usual in macroscopic electrodynamics,
+curl H = 0, with the field strength H given byt
+H = B—4xM,  ccurlM =j.
+From this equation, it follows in the present case that H = constant. Far from
+the interface, within the normal phase, the induction and the field are the same
+and equal to the critical field: B= H = H, (we neglect the magnetic suscepti-
+bility of the normal phase). Hence H = H, = H, in all space.
+Neglecting the change in the density of the material in the superconducting
+phase transition, we shall regard the density (and the temperature) as constant
+throughout the body.’ Let f denote the free energy per unit volume (in contrast
+to F, the free energy of the whole body). At constant temperature and density,
+and with surface effects neglected, the differential df is
+df = H.dB/4x; (46.2)
+cf. ECM, §30. Hence we see that the additional requirement of constant B
+would lead in these conditions to constancy of
+f = f-H.B/4z. (46.3)
+Thus the whole contribution to the integral F = f FdV from the variable part
+of F is due only to the presence of the interface. Taking this contribution per
+t To avoid misunderstanding, we may mention that the comment in ECM §41 about the
+unsuitability of using H referred to the electrodynamics of superconductors, where the range
+of penetration of the magnetic field was regarded as infinitesimally short. The Ginzburg~
+Landau equations, however, are applied to the structure of precisely this region.
+? Strictly speaking, in phase equilibrium the chemical potential, not the density, is constant
+throughout the system. When taking account of the change in the density it would therefore
+be necessary to consider the thermodynamic potential Q, not the free energy.

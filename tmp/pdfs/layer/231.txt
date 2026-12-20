@@ -1,0 +1,37 @@
+§ 54 Cooper Effect for Non-zero Orbital Angular Momenta 221
+Expanding the diagrams (54.3) by the rules given in §38 and cancelling the spin
+factors, we obtain for © the integral equation
+O(Ps, —Ps; Pi, — Pi)
++7 F | Vps—@) GC.) G%(-6,, -Ox
+sae
+xT, ~45 Pi —P) Ee = UP1—Ps). (64.4)
+In the sum and integrals here, small values of the discrete variable ¢, are
+important, and values of q near the Fermi surface (see below). Hence we can
+put ¢, = Oand q = prin the factors U and © in the integrand. The vectors p1
+and pg are also on the Fermi surface. Thus the functions “© and U in (54.4)
+will each depend on only one independent variable, the angle between any two
+of the three vectors pi, ps and q on the Fermi surface.
+Equation (54.4) can now be solved by expanding U and © in series of Le-
+gendre polynomials:
+U8) = F 2l+1)aPKcos ®),
+'= (54.5)
+THO) = F Ql+1) GPi(cos ®),
+[=o
+where #@ is any of the angles mentioned. Substituting these expansions in (54.4)
+and integrating by the addition theorem for spherical harmonics, we find
+Oitall) = a, (54.6)
+where
+= ~ . 12 .
+v4 =7T yO Qe.,q)! a “oF » late Ty es (54.7)
+the function @® is taken from (37.13), and 1, = q?/2m—y ~ v,(q—p;)-
+According to the summation formula (42.10),
+[taan hh Ze eq
+Ta Na
+Fhe divergence of the integral over dq = dy/v,at the upper limit is spurious
+(cf. the last footnote to §39), and the integral must be cut off at some 7) ~ é,.*
+As T + 0, however, the integral diverges logarithmically at the lower limit also,
+ice. behaves as log (1/T).
+I= (54.8)
+t Because of the rapid convergence of the sum over s in (54.7), only small values of ¢, are
+actually important, and the logarithmic form of the integral over dq justifies the assumption
+that q is close to py.

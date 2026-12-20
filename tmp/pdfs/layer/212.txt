@@ -1,0 +1,35 @@
+202 Superconductivity
+In the present case, the expansion is to be made with respect to the eigen-
+functions of the “Schrédinger’s equation”
+a (-# v- Za) = Bp, (49.3)
+corresponding to the Hamiltonian (49.1). It has been mentioned in §47 that this
+equation is formally identical with Schrédinger’s equation for the motion of a
+particle (with mass 2m and charge 2e) in a uniform magnetic field. Its eigen-
+functions are labelled by one discrete (”) and two continuous (p,, p,) quantum
+numbers, the eigenvalues depending only on n and p, (the z-axis is in the direc-
+tion of §) and being given by
+E(n+4, ps) = (n+4) |e] AO/me + p2/4m; (49.4)
+the number of different eigenfunctions for a given n with p, in the range dp, and
+any possible p, is
+[V. 2|e| O/(2ah)* c] dp.
+(see QM,§112).
+For brevity, we shall denote the set of numbers n, p,, p, by one symbol q, and
+write the expansion of the function y(r) as
+vy = Levelt), (49.5)
+where c, = ¢,-+ic,’ are arbitrary complex coefficients and the eigenfunctions are
+assumed normalized by the condition J \p,|?dV = 1 (with integration over the
+volume of the metal).
+Substitution of the expansion (49.5) in (49.1) allows, first of all, a change from
+integration over the volume to summation over q: integrating the first term by
+parts, we can bring (49.1) to the form
+AFty] = ) {a (-#7-%a) vegan ar.
+Substituting (49.5) here aid noting that each of the functions y, satisfies equa-
+tion (49.3) with E = E, and that the eigenfunctions with different g are ortho-
+gonal, we find
+AFI] = ¥|¢¢!*(Ey+a)- (49.6)
+@
+The functional integration in (49.2) denotes integration over all degdc’’. After
+the substitution of (49.6), the integrations over all these variables separate,
+giving
+aT
+exp (— 4F/T) = e+e

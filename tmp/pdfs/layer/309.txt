@@ -1,0 +1,41 @@
+§ 71 Magnons in a Ferromagnet. Thermodynamic Quantities 299
+we take a = constant, and My is the value of M for $ = 0. The final result is
+aM _ T
+“OH BxlaMy"G'
+Thus, under these conditions, M— My « $12.
+PROBLEM 3. Determine the dependence of the magnetization at 7 = 0 on a weak external
+field.
+Sorution. Differentiating the integral (71.11), with e(k) from (71.10), with respect to $,
+we obtain
+OM _ 4n*M$B sin‘ 0 ak
+HJ [eMok?+42Mp sin* 6+§) (Mok? +H)? (22)? *
+As § — 0, the integral over dk diverges logarithmically for small k. Hence, with logarithmic
+accuracy, we can put k = 0, § = 0 in the first factor in the denominator, and § = 0 in the
+second factor, but cut off the integral below at k? ~ $/aMp and above at k*? ~ 4n/a. The
+result is
+aM _ 8 log 47Mo.
+@ ~ 32V¥aMar Ss
+In (71.10), K is neglected. When § « KM, © is replaced by KM, in the logarithm.
+ProsLeM 4, In the exchange approximation, determine the spatial correlation function of
+the fluctuations in the magnetization at distances r >> a.
+So.uTion. The operators 7, and m, satisfying the commutation rule (70.6) and expressed
+in terms of the magnon annihilation and creation operators have the form (in the Schrédinger
+representation)
+Milt) = (BM/V YM? Y) (Gy ef ++ dt e- +4),
+x
+fife) = i(BM/V)* Y) (dy eft +" — dt e-™ +1),
+¥
+With these operators, we calculate the correlation function
+Peale) = Fey) alts) +A) Mt), T= M—-Tp
+the suffixes’ i and k taking the values x and y. Since only the products (4/4,) = m and
+(G43) = m,+1 (where mare the magnon state occupation numbers) have non-zero diagonal
+matrix elements, we find
+ult) = Oey § 2BM (m+ 4H) e+ dK (20).
+The integrand gives directly the Fourier component of the correlation function. The constant
+term may be omitted: it corresponds to a delta-function term in ¢,(r), whereas the whole
+analysis relates only to distances r >> a. Thus
+bulk) = 2BMmbn = 2BMle/F— 117? by.
+In the classical limit, when e <« 7, we find
+alk) = buT/ ak’.
+Ina cubic ferromagnet, « = constant, and
+u(t) = SuT/4nar, > (BMa/T)'/.

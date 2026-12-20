@@ -1,0 +1,38 @@
+§ 35 Properties of the Spectrum Near its Termination Point 137
+Here the thick lines represent the exact function iG, and the thin lines the
+“non-singular” part of this function, determined by the set of diagrams that
+cannot be divided across two lines. The second term on the right of (35.4)
+represents the set of diagrams of the form (35.1). The white circle stands for
+the exact “three-point” vertex function, which we denote by I'(Q, P—Q, P);
+the shaded circle is its non-singular part, which excludes diagrams that can be
+divided across two continuous lines.’ As explained previously, the integration
+over d'Q leads to the presence of a factor JJ(P), and the remaining factors in the
+diagram are replaced by their values at Q = Q,. Thus equation (35.4) signifies
+that
+G(P) = a(P) +b(P)G(P)I'(P) IT(P), (35.5)
+where I".(P) = ['(Q,, P—Q,, P), and a(P), b(P) are some functions regular near
+the threshold P = P,.
+In (35.5) there are two singular functions G and J’, and to express them in
+terms of IJ a further equation is therefore needed. This is found by noting that
+the exact vertex function I" is represented by a “ladder” series:
+similar to (17.3) for a four-point vertex function. Summation of this gives the
+equation
+° G °
+Jone = ye + yecp~=
+P-
+P-0 po PO
+P-0
+(cf. (17.4)); in analytical form, with Q ~ Q,, it gives
+TAP) = (P)+d(P)M(P)TAP),
+where c(P) and d(P) are regular functions. Now eliminating I’, from the two
+equations obtained, we find the required expression for the Green’s function
+in terms of IZ:
+A(P) IT(P)
+GMP) = TE BCPVITP)
++C(P), (35.6)
+where A, B and C are functions that are likewise regular (near P = P,).
+The subsequent calculations are different for the various types of quasi-
+particle disintegration.
+t The situation here is analogous to Dyson’s equation in quantum electrodynamics (see
+RQT,§104): as there, the whole required set of diagrams is obtained by applying corrections
+to only one of the vertex functions.

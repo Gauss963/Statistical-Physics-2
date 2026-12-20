@@ -1,0 +1,34 @@
+138 Superfluidity
+(a) Threshold for disintegration into two rotons
+In this case, the energy «(q) of the particles formed near the threshold is given
+by (22.6), and the integral (35.3) becomes
+(0,4) = | {o—24— ype lap +(1p—al —Patll eps 5.7
+For the integration, we use new variables q/, Te according to the definitions
+qx = (posin 8 +4) cos ,
+q = (posind +4q,)sin $,
+Gz = pocos8+gi,
+the z-axis being in the direction of p, and the angle 9 defined by the equation
+2po cos 8 = p. Near the threshold, g; and % are small, and we have with the
+necessary accuracy
+q © Pot sin 8+ q; cos 6,
+'P—4G) © Pot qesin 6 — gz cos 8,
+dq ~ posin 6 dq, dq; do.
+The expression in the braces in (35.7) becomes
+1
+m*
+fo—24- (qe2sin® 6 + gi? cos? a
+and after a further change of variables
+9o8in 8 = +/m* ecosy, g;cos@ = +/m* osiny
+we find, integrating with respect to y,
+= Po _[__¢de
+11(@, p) = mete | ota
+The divergence of this integral for large 0 is due only to the approximations
+made, and is not important; cutting off the integral at some value 0? >> |24—w|
+gives a contribution only to the regular part of 7. The singular part of this
+function, with which we are concerned, arises from the range near the lower
+limit of integration, and is found to be
+1
+24—-o°
+II o log (35.8)
+For small values of 24—w, this logarithm is large; substituting (35.8) in
+(35.6) and expanding in inverse powers of the logarithm, we obtain

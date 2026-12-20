@@ -1,0 +1,43 @@
+258 Electrons in the Crystal Lattice
+For an electron Fermi liquid in a metal, it replaces the ordinary Schrédinger’s
+equation. Its eigenvalues determine the spectrum, as already mentioned, with
+= &(k)—; the corresponding eigenfunctions are 7,,(r) from (62.4), as is
+evident from a direct substitution of (62.4) in (62.5). Since the decay of exci-
+tations near the Fermi surface is only slight, the operator £ is Hermitian for
+small « (up to and including terms of order w).
+To go to the case where a weak external magnetic field is present, we must
+note that, in a gauge transformation of the vector potential, the y operators
+are transformed as wave functions (cf. (44.3), (44.4)), and therefore the Green’s
+function G,,(w; r1, fz) is transformed as a product of y functions, (ry) p"(r2).
+This means that the function 4(r) in (62.6) must also be transformed as an
+ordinary y function. If the arguments of §56 are followed through, we easily
+find that they make use only of the periodicity of the crystal lattice, the general
+properties of the gauge transformation, and the fact that the energy spectrum
+is determined by the eigenvalues of a certain Hamiltonian; in the present case,
+the latter is the operator £ in (62.6).* It is therefore clear that the result, that
+is the rule for changing from the spectrum in the absence of the field to that in
+the presence of the field, will be the same; the new spectrum is determined from
+the eigenvalues of the Hamiltonian
+8
+(K-74), Reign, (62.7)
+where e(k) is the spectrum in the absence of the field. The significance of e(k)
+itself is now, of course, different from that in (56.7), since it takes account of
+the collective interaction of all the electrons in the system.
+Next, since the treatment of the quasi-classical case in §§57 and 58 was en-
+tirely based on the existence of a Hamiltonian of the form (62.7), the results
+obtained there are also directly applicable to an electron liquid. The question
+arises, however, of what is to be regarded as the field strength acting on a
+conduction electron (and thus what is to be taken as the vector potential A).
+Strictly speaking, it should be the exact microscopic value of the field at the
+point r due to all the electrons (and to the external field). In the quasi-classical
+case, however, the characteristic dimension rj, of the region in which interaction
+occurs (the Larmor radius of the orbits) is large compared with the order of
+magnitude of the distances between electrons, i.e. the lattice constant a. This
+causes an automatic averaging of the microscopic field. The origin of the aver-
+aging may be explained as follows.
+Let us represent the microscopic field strength as the sum of its mean value
+(which is, according to customary terminology of macroscopic electrodynamics,
++ There may seem to be an important difference here in that the operator £ in (62.6) itself
+depends on w. In fact, this merely causes the Hamiltonian to be written in an implicit form. For
+‘small w (near the Fermi surface) we can change to an explicit form by expanding £ ~ £5+of,
+and then multiplying the equation Ly = «(1~£,)y on the left by the operator (1 — £,)~1.

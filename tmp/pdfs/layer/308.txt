@@ -1,0 +1,41 @@
+298 Magnetism
+To conclude, we may note that, if we had attempted to investigate the tem-
+perature dependence of the magnetization in a two-dimensional ferromagnet by
+the same method as has been used in this section for the three-dimensional case,
+then (in the purely exchange approximation) we should have obtained instead
+of (71.6) a logarithmically divergent integral. This means that the spontaneous
+magnetization in a two-dimensional system with exchange interaction is ac-
+tually zero for all T’ = 0. This is analogous to the result found in §27 for a two-
+dimensional Bose liquid, and in Part 1, §137, for a two-dimensional crystal.
+Since the energy of the system is independent of the direction of the magnetic
+moment, the expression for it contains only the derivatives of the vector M;
+this in turn leads ultimately to the divergence of the fluctuations (in the two-
+dimensional case) that destroy the magnetization. The inclusion of the relativ-
+istic interactions, which depend on the direction of M, stabilizes the fluctua-
+tions and makes possible the existence of a two-dimensional ferromagnet.
+PROBLEMS
+Prostem 1, Calculate the magnon parts of the thermodynamic quantities at temperatures
+T< &(0).
+So.uTion. The important magnons are those with small quasi-momenta k propagated in
+a direction where the gap is least, ie. near 8 = 0 or 6 = 7; these two directions give equal
+contributions. For example, when 6 is small we have, with the necessary accuracy,
+e(k) = 28KM + Ak? + 42BM6,
+where A = 28Ma for cubic crystals and A = 28M@z for uniaxial crystals of the “easy axis”
+type. The magnon distribution at these temperatures may be taken as a Boltzmann distribu-
+tion (i.e. we may neglect unity in the denominators of the integrands) and e(k) may be replaced
+by «(0) everywhere in the coefficients of the exponentials. Integrations with respect to k
+and 6 are extended to infinity ; the result is
+KT*? 28KM
+Fung = V spares x? (~ 7 ). Mang =~ EB.
+In calculating the specific heat, only the exponential factor need be differentiated:
+Crag = (2BKM]T*) Exag:
+PROBLEM 2. Determine the dependence of the magnetization on the external field with the
+conditions § > 41M, T >> BS.
+| So.ution. Under these conditions, the relativistic terms may be neglected, and e(k) written
+in the form (70.11). Differentiating the expression (71.4), we find
+et dk
+("7-1 Qn)"
+The important values of k in the integral are small. Hence
+OM gman fl ek TP dk
+oS 46 7f E Qn) ~ Txt f (ak?M +9)?”
+a

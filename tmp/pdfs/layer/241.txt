@@ -1,0 +1,38 @@
+$55 An Electron in a Periodic Field 231
+limits of this well on either side; it may be either an odd or an even function of x. The correct
+wave function in the zero-order approximation for the motion of a particle in a periodic field
+is the sum
+vx =C FS eft yg(x—an), Oy
+where C is a normalization constant; the displacement x-» x+a multiplies this function by
+es, as it should.
+Schrédinger’s equations are
+pi + m/f? yfe(k)— UX) vz = 0,
+po’ + (2m/F*)[eo— U(x)] Yo = 0;
+we multiply the former by , the latter byy,, subtract corresponding terms, and integrate with
+respect to x from —4a to $a(Fig. 13). Since the products o(x)po(x—an) with n # 0 are
+everywhere negligible, we have
+a2
+J Pex) yolx) dx = C.
+=
+The result is
+ek)— £(0) = (7/2mC) [yoy —vovel nee.
+At x = da, only the terms with n = 0 and 1 need be retained in the sum (1); yo(—}4) =
++ po(} @), according as the function po(x) is even or odd:
+v(3a) = Cy(za) (1te**),
+¥, (Ea) = Cyo( a) (1 Fe");
+similarly, when x = — 4a, only the terms with n = 0 and —1 need be retained. The result is
+e(k)— & = £(2h*/m) yo @) wo @) cos ka.
+Here we must substitute
+ot
+ye 1
+pot) = [arcear| exp [-# f nis ,
+a
+vida) = ED yc40,
+where @ is the classical frequency of oscillations of the particle in the well, and x is the turning
+Point, corresponding to the energy 9. The final result is
+e(k)— & = + (fiw/x) VD cos ka,
+on
+D=exp [- f ino .
+Thus each energy level €) for the motion of a particle in an isolated well is broadened into a
+band with small width 2fw+/D/z, dependent on the transmission coefficient of the potential
+barrier between the two wells.

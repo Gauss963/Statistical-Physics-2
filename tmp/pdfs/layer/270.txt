@@ -1,0 +1,39 @@
+260 Electrons in the Crystal Lattice
+Let us now consider “strong” fields, for which
+TSbB«p, (63.1)
+i.e. the intervals between the Landau levels are comparable with the temperature
+but still small in comparison with the chemical potential. In this case, the para-
+magnetic and diamagnetic parts of the magnetization cannot be separated at all,
+but the situation is different in that the magnetization of the metal has an oscilla-
+tory dependence on the field (the de Haas-van Alphen effect).t The monotonic
+part of the magnetization depends in this case also on all the electrons in the
+metal and cannot be calculated within the theory of the Fermi liquid. But the
+oscillatory part of the magnetization is, as we shall see, determined only by the
+conduction electrons near the Fermi surface and can be considered in a general
+form (I. M. Lifshitz and A. M. Kosevich 1965); we shall now discuss this part.
+The oscillatory dependence of the magnetization on the field is a consequence
+of the quantization of the energy levels of the orbital motion of the electrons.
+But the quantization affects only states corresponding to the motion of elec-
+trons in trajectories that are closed (in k-space). Hence the contribution to the
+oscillatory part of the thermodynamic quantities comes only from the conduction
+electrons on closed cross-sections of the constant-energy surfaces by planes per-
+pendicular to the given direction of the field. We shall assume that the quasi-
+classicality condition is satisfied on these cross-sections, i.e. that the numbers
+n determined by equation (62.8) are large:
+hcS/|e| B >> 1. (63.2)
+For typical Fermi surfaces in metals, the linear dimensions of the cross-sections
+are ~ 1/a,sothat S ~ a~2, and the condition (63.2) is certainly satisfied ; cf. the
+first footnote to §57.
+The quasi-classical levels are given (with allowance for spin) by the expression
+(62.9), where «,(k,) are the solutions of equation (62.8); for each level there is
+a number of states given by formula (58.10). Hence the partition function which
+determines the thermodynamic potential Q (a function of 1, T and the volume V
+of the system) is as shown in
+e| BV = (ks
+Q=-r7! io LY bog {! +exp an ar dk; (63.3)
+The suffix s numbers the various sheets of the constant-energy surface; this
+suffix, and the sign of summation with respect to it, will be omitted for brevity.
+The integration with respect to k, is taken over an interval such as to include all
+different cross-sections (i.e. excluding periodic repetitions) of all sheets of the
+constant-energy surfaces.
+t Cf. Part 1, §60, where this effect has been discussed for an ideal electron gas.

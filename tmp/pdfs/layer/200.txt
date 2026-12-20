@@ -1,0 +1,31 @@
+190 Superconductivity
+§ 47. The two types of superconductor
+The sign of the surface tension «,, has a considerable influence on the prope
+erties of superconductors. This forms the basis for the division of all super-
+conductors into two classes: those of the first kind, with «,, > 0, and those of
+the second kind, with «,, < 0. Since the sign of «,, is governed by the value of
+the Ginzburg-Landau parameter x, values x < 1/+/2 correspond (near T,) to
+the former and x > 1/4/2 to the latter.t
+Let us consider a solid cylindrical superconductor in a longitudinal external
+magnetic field 9. If the superconductor is of the first kind, it undergoes a phase
+transition of the first kind as the field increases to a critical value H,. The role
+of the surface tension is then (as in any phase transition of the first kind) to
+impede the formation of the first nuclei of the new phase and thus make pos-
+sible a metastable continuance of the s phase at fields somewhat above H,.
+If the superconductor is of the second kind, however, the occurrence of
+“inclusions” of the n phase may be thermodynamically favourable even before
+H, is reached; the increase of volume energy is compensated by the negative
+surface energy of such a nucleus. The lower limit of fields for which this is
+possible is usually denoted by H,, and called the /ower critical field. Similarly,
+starting from a metal in the normal state in a high external field, we reach a
+value H.» > H,, the upper critical field, below which the occurrence of “in-
+clusions” of the s phase is thermodynamically favourable, again because of the
+advantage from the negative energy of the boundaries. Thus, over a certain
+range of fields, H,. < ) < H,., the superconductor is in a mixed state.*
+Its properties in this state gradually change from purely superconducting at
+Fic, 7.
+t The first kind includes superconducting pure metallic elements; the second kind includes
+superconducting alloys. The hypothesis that x > 1/+/2 in alloys was first put forward by L. D.
+Landau.
++ Not to be confused with the intermediate state of a superconductor of the first kind,
+which results from certain configurations of the sample in the external magnetic field.

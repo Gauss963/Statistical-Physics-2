@@ -1,0 +1,35 @@
+304 Magnetism
+combinations of orientations of the atomic spins relative to the lattice. Each
+spin has 2S'+ | different orientations; this number is therefore (2S + 1). Denoting
+by a bar the arithmetic mean, we can write
+=
+= (28+1)" [1p E+ at Bas BI.
+The mean value E™ = tr A”/(2S+1)%. According to a well-known prop-
+erty, the trace of the operator can be calculated with any complete set of
+wave functions; we take as these the functions corresponding to all possible
+combinations of orientations of the atomic spins. Then the averaging reduces
+to an independent averaging of each spin over its directions, and E = 0. Now
+taking the logarithm of Z and again expanding in powers of 1/T, we have to
+the same accuracy
+1s 1
+F =—TN log (2S+ N-zpEP+ 67?
+EB. (72.16)
+In this expression, only the terms containing ? contribute to the suscepti-
+bility. Omitting all other terms, and noting that the odd powers of the spin
+components give zero on averaging, we find
+p= OO 5 5g SEO SY, 2eal SS) (Sau).
+The mean values are
+SuSax = SusSxy = 0, SE = ZS(S+1).
+Thus
+x POINS(S + )- 5 pe PONS(S +1P ¥ Jy
+ano
+and hence we have finally for the susceptibility
+4PS(S+1 S(S is 1
+= ee [+ [1+ “ST ~axr 2, 4: (4)
+It should be noted that the sign of the correction term in the square brackets
+depends on the sign of the exchange integral.
+PROBLEMS
+ProsLeM 1. Find the magnetic part of the specific heat of a system described by the Hamil-
+tonian (72.1) at temperatures T >> J.
+SoLution, The first term in the expansion of the specific heat in powers of 1/T’ comes from
+the term — E?/2T in the free energy (72.16). Averaging by the same method the square of the

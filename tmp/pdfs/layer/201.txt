@@ -1,0 +1,42 @@
+§ 47 The Two Types of Superconductor 191
+H,, to purely normal at H,.; at the same time, the magnetic field gradually
+penetrates into it. The value of H, determined only by the relation between
+the bulk energies of the m and s phases has no special significance in this case.
+The two critical fields depend, of course, on the temperature, and become
+zero at T = T,. This gives a phase diagram as shown in Fig. 7 for super-
+conductors of the second kind. The broken curve in Fig. 7 is explained below.
+The upper critical field can be determined (in the Ginzburg-Landau theory)
+even without previously ascertaining the structure of the mixed state. We need
+only observe that in fields somewhat below H,. a nucleus of the s phase must
+have a small value of the order parameter y; it is evident that y + 0 when 9
+tends to H,.. Hence the state of these nuclei can be described by the Ginzburg-
+Landau equations linearized with respect to y. Omitting the non-linear term in
+(45.12), we obtain the equation
+1
+2e ,\*
+—— (img =Jal
+rm ( iAv A) p=laly, (47.1)
+where A is to be taken as the vector potential of the uniform field at yp = 0,
+when the body is in the normal state and the external field penetrates it com-
+pletely.
+But (47.1) is in form just the Schrédinger’s equation for a particle of mass
+2m and charge 2e in a magnetic field, with | a| as the energy level. The boundary
+conditions also agree: y = 0 at infinity. It is known (see QM, §112) that the
+minimum energy of a particle moving ina uniform magnetic field is Zo = ffi,
+where w,, = 2! e|/2mc; this is the energy value at which the continuous energy
+spectrum begins. The analogy between the two problems therefore shows that
+the s-phase nuclei described by (47.1) can exist only if
+ja] > |e|&H/2me,
+so that the critical field H,. = 2mc|a| /|e|f. By means of (45.9), (45.17) and
+(45.18) this formula may be written
+He = 24H. (47.2)
+(A. A. Abrikosov 1952).
+The solution of equation (47.1), with the boundary condition y = 0 at
+infinity, corresponds to the formation of an s-phase nucleus within the sample,
+far from its surface. We shall show that the presence of the surface favours
+nucleation, and that nuclei may thus be formed in a thin surface layer even if
+© > H, (P. G. de Gennes and D. Saint-James 1963).
+The solution of equation (47.1), describing an s-phase nucleus near the sur-
+face of the body (assumed plane), must satisfy on the surface the boundary
+condition 6y/Ox = 0, where x is the coordinate along the normal to the surface
+(the condition (45.15) with 4, = 0). To establish the required quantum-

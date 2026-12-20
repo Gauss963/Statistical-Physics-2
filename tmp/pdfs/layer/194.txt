@@ -1,0 +1,42 @@
+184 Superconductivity
+the current is zero, and taking the cur! of (45.13) gives B’ =6B/6?, where 9=y/Yo, Ys=|al/b.
+The solution of this equation, symmetrical in y, is
+_ «cosh (y6/5) ¥-Gdy
+BO) = © Sa aoy ~~ 8 [+ aE]
+where § is the external field. This corresponds to the current distribution
+j=), =—cB [4a = —c8* Oy/4n8*.
+In equation (45.12), however, we cannot completely neglect the dependence of y on y: the
+small derivative 0*p/dy* is here multiplied by 4?/m| a| ~ €*, and thus acquires the large (from
+the condition d « &) coefficient (¢/d)*. We can neglect the potential A = A,(y) in this equation,
+which here leads to terms of a higher order of smallness in d/é. In order to avoid the need to
+consider the dependence of y on y, we average equation (45.12) over the film thickness; the
+derivatives with respect to y then disappear, because of the boundary condition ép/dy = Oat
+the surface of the film. Noting also that
+ay mj__\*
+ae = ( Tara) °
+because of the z-dependence of the phase of y (and the relation between its gradient and the
+current), we find, after cancelling y,
+Ripe lately? =0,
+where
+, sd2Otg
+a1 dy = iz
+TOG f Pay =e
+~aj2
+Using also (45.9) and (45.16), we arrive at the equation
+t $d)\?_ ,_ ivr
+| (Gis) =
+which determines y for a film in a magnetic field. The critical field H/ for the film is that for
+which y = 0. It is related to the critical field H, for a bulk superconductor by
+Hi = V(24) HA/d.
+In the conditions considered, the removal of superconductivity by the field takes place
+through a phase transition of the second kind: y tends to zero continuously as © increases.
+This is entirely reasonable, since for d « 6 the field actually penetrates into the superconduct-
+ing film and there is no cause for a transition of the first kind, which would consist in a sudden
+penetration of the field into the body.
+§ 46. Surface tension at the boundary of superconducting and normal phases
+The Ginzburg-Landau equations allow, in particular, the calculation of the
+surface tension at the boundary of superconducting (s) and normal (”) phases
+(in the same sample) in terms of bulk characteristics of the material (V. L.
+Ginzburg and L. D. Landau 1950). Such boundaries exist in metallic samples
+that are in the “intermediate” state in a magnetic field. Since the only difference
+between the two phases is that pis zero in one but not in the other, the transition

@@ -1,0 +1,39 @@
+242 Electrons in the Crystal Lattice
+we take the particular case where the classically inaccessible region is in y < yo.
+This law is the same as the one covered by the usual derivation of the correction
+to the quasi-classical quantization (see QM §§47 and 48). The corrected rule
+(58.5) is consequently
+Sle, kz) = 2n(|\e| H/ch)(n+ 4). (58.7)
+As is clear from the derivation, which is based on the expansion of the func-
+tion (58.6), it is necessary for the validity of the corrected quantization rule
+that the trajectory should pass sufficiently far from the singular points of the
+function e(k) (including the complex branch-points). It is also necessary that
+the quasi-classicality condition should be satisfied at all points near the tra-
+jectory, and in particular that the xy-projection of the velocity 0e/0k should
+not be zero.t Lastly, it must be remembered that the Hamiltonian (56.7), on
+which the whole of the derivation is based, is itself approximate. If the lattice
+has a centre of inversion, the corrections to the Hamiltonian are quadratic in
+the field, and do not affect the condition (58.7), but if there is no centre of
+inversion they are linear in H; in the latter case the correction term $ in(58.7)
+is meaningless, since the approximate nature of the Hamiltonian implies an
+error of the same order.*
+The interval 4e between two successive levels corresponds to a change of
+unity in the large number 1. It is therefore determined by
+AS = (0S/de) Ae = 2n|e| Htc. (58.8)
+With the classical frequency w,, of periodic motion from (57.7), we have
+Se = hon. (58.9)
+It must be emphasized that the frequency , is itself a function of « (and of k,).
+Hence the successive energy levels ¢, (for given k,) are not strictly equidistant
+as in the case of free electrons (where w,, is a constant).
+The fact that the energy levels are independent of the conserved quantity K,
+means that they are degenerate (as are those of free electrons in a magnetic
+field; see QM §112). If we imagine a lattice with a large but finite volume V,
+the degree of degeneracy is finite. The number of states in the range dk, with
+a given value of n is VAS.dk,/(2), where AS is the area in the plane k, =
+= constant between the trajectories with quantum numbers n and n+1. This
+t Near points of anomalous approach of two trajectories, these conditions coincide with
+the requirement that the probability of magnetic breakdown is small.
++ For free electrons (see the last footnote to §57), the condition (58.7) gives
+€ = hog (n+})+AK/2m, wg = |e! Hime
+in agreement with the familiar Landau formula fora free electron in a magnetic field (QM,
+§112).

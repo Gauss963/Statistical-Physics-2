@@ -1,0 +1,33 @@
+128 Superfluidity
+In terms of perturbation theory, the difference G(P)—G(P) is expressed by
+a sum of an infinite number of chain diagrams
+{
+AO Oe 4-2
+|
+Or Os
+'
+consisting of various numbers of circles joined in all possible ways by forward
+and backward (relative to the two outermost) arrows. Similarly, the exact
+function F (the function F = 0) is represented by a sum of chain diagrams
+in which the two outermost arrows have opposite directions:
+If the end member (circle and arrow) is detached from each chain, as shown by
+the vertical broken line, the set of remaining diagrams with the outermost
+arrows in the same direction will again coincide with the exact function G,
+and the set of those with the outermost arrows in the opposite direction will
+coincide with the exact F.
+We shall introduce the graphical notation for these functions, of thick arrows
+in one or both directions
+iG(P) (FIP) iF(P) < (33.6)
+P Pe -P Po -P
+Then the foregoing assertions can be written as graphical equations consisting
+of skeleton diagrams:
+P P
+PP PPP
+st Oe + OO
+(33.7)
+-P P
+Cf. the analogous equation (14.4). In analytical form, these equations givet
+GP) = [1+ 2(P) GP) + Za0(P) F(P)] sort 33.8
+F(P) = GO(— P)[E(—P) F(P) + Zon(P) G(P)I.- (338)
++ A similar system of equations could be written for G and F*, differing from (33.8) only
+by the interchange of Zy.. and 249. Since F = Ft, this proves (33.2).

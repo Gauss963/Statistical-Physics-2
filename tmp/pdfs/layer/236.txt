@@ -1,0 +1,32 @@
+226 Electrons in the Crystal Lattice
+the electrons p(r1, rz) reduces to the product of the wave functions of the indi-
+vidual electrons, and is multiplied by e*e** on translation. Since the two
+forms of the factor must be same, we find that
+k=kitke+b. (55.10)
+In particular, it follows from this that, in a collision of two electrons moving
+in a periodic field, the sum of their quasi-momenta is conserved to within a
+reciprocal lattice vector:
+kitke =ki+k,+b. (55.11)
+A further analogy between the quasi-momentum and the actual momentum
+is shown by determining the mean velocity of the electron. The calculation
+requires a knowledge of the velocity operator 9 = f in the k representation.
+The operators in this representation act on the coefficients c,, in the expansion
+of an arbitrary wave function in terms of the eigenfunctions »,,:
+v= T feadac Bk. ($5.12)
+Let us first find the operator f. We have identically
+y= z i) Crk Poe Bk
+= 5 [eu (-1 se iets) a
+ok
+In the first term we integrate by parts, and in the second we expand the func-
+tion @u,,/0k, which is periodic (like u,.), in terms of the mutually orthogonal
+functions u,, with the same k:
+Btuy/OK = — 1 (sk| QI s'k) ton, (55.13)
+ra
+where (sk | 82| s‘k) are constant coefficients. We then find
+w= se oe Pry cadsk | 2! s'k) pyr dk
+= xf {! Ge +E (KI | ok) cal pa ke
+From the definition of the operator f, we must have
+rp = YJ (cau) pa dk.
+3
+Comparison with the above expression gives
+Fai £498, (55.14)

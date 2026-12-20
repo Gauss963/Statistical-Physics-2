@@ -1,0 +1,38 @@
+§ 32 The Diagram Technique for a Bose Liquid 125
+change of y operators in the product being averaged does not now involve a
+change of sign. The difference in the form of the terms into which the operator
+(32.1) separates leads, however, to new elements in the Feynman diagrams.
+These will be described in their final form in the momentum representation.
+At each vertex of the diagram we again have three lines meeting: a broken
+line associated with the factor —iU(Q), with 4-momentum Q = (go, q), and
+two particle lines, one ingoing and one outgoing. Here we must distinguish
+condensate and above-condensate particles. The continuous lines will now
+correspond to above-condensate particles, and such a line (with 4-momentum
+P = (@, p)) is again associated with a factor iG(P). The lines of condensate
+particles will be drawn as wavy lines; these have an assigned 4-momentum
+P = Oand an associated factor +/no.t Thus four kinds of vertices arise:
+(32.2)
+Vertices with one or two wavy lines are said to be incomplete. At each vertex
+there must be “conservation of 4-momentum”; in vertices (b) and (c), therefore,
+the 4-momentum of the broken line is equal to that of the continuous line, and
+in vertex (d) it is zero. The wavy lines are always external lines of the diagram,
+ie. are joined to it at only one end, the other end remaining free.
+Each diagram that occurs in the definition of the Green’s function G(P) has
+two continuous external lines with 4-momenta P (ingoing and outgoing), and
+may also have some (even) number of external wavy lines; the total numbers
+of ingoing and outgoing external lines are equal in every diagram (this expresses
+the conservation of the total number of particles, condensate and above-
+condensate, in the system). As for a Fermi system, and for the same reason
+(see §13), only those diagrams are admissible which do not separate into two
+(or more) disconnected parts. Unlike the case of Fermi systems, however, the
+diagrams in iG all have the same sign, i.e. rule 3 in §13 is eliminated.
+Each broken line in the diagram has a complete or incomplete vertex at its
+two ends. These, however, cannot be two vertices of the type (32.2d): having
+no continuous end, such a figure cannot be attached to a Green’s function
+diagram. They also cannot be vertices of the types (32.2d and c) or (32.2d
+and b): when there are three wavy external lines, the conservation of 4-momen-
+tum at the vertices would mean that the 4-momentum of the fourth external
+line would also be zero in such a figure, and we should have a figure with four
+condensate (wavy) external lines.
+t More precisely, a factor = is to be associated with a wavy line coming to a vertex, and a
+factor £* with one leaving; since © is real, these factors are actually the same.

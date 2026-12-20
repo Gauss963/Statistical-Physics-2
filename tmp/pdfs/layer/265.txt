@@ -1,0 +1,37 @@
+§ 62 Green’s Function of Electrons in a Metal 255
+where the integration is over all the sheets of the Fermi surface within one
+reciprocal lattice cell; for an open Fermi surface the faces of the cell itself are,
+of course, not part of the range of integration.
+The quantity (61.6) replaces in the thermodynamic quantities the expression
+which for a gas of free particles (with a spherical Fermi surface) was
+2 4npe _ ompr
+(2xhy prim x”
+For example, the electron part of the thermodynamic potential Q of a metal is
+(cf. Part 1, §58)
+Q, = Qoe— FE 2RVT?, (61.7)
+where Q,, is the value of the potential at J = 0. Regarding the second term
+in (61.7) as a small correction to Q),, by the theorem of small increments, we
+can write down a similar formula for the thermodynamic potential D:
+®, = Gy,—4-2%pVT?, (61.8)
+where », and V are now assumed to be expressed in terms of P (in the “zero”
+approximation, i.e. at T = 0).
+Determining from (61.8) the entropy and hence the specific heat, we find
+Ce = 4 x%pVT. (61.9)
+The lattice part of the specific heat is proportional to T? (at temperatures small
+compared with the Debye temperature @); hence, at sufficiently low tempera-
+tures, the electron contribution to the specific heat becomes predominant.t
+For the same reason, the electron contribution to the thermal expansion of
+the metal becomes predominant in this temperature range. Determining from
+(61.8) the volume V = 6®/@P and hence the thermal expansion coefficient x,
+we find
+_ 1 wv __ pt Ver)
+“=>(ar),= 1 oP (61.10)
+Here, as also in the range T >> @ (see Part 1, §67), the ratio
+aV/C = —Olog (Vvr)/OP
+s independent of the temperature.
+§ 62. Green’s function of electrons in a metal
+The discussion in §§56-58 related to the motion cf one electron ina lattice to
+which an external magnetic field is applied. We shall now show that the results
+obtained remain essentially valid for quasi-particles (conduction electrons)
++ The small parameter of the expansion in (61.9) is the ratio T/ep; in the lattice specific
+heat it is 7/@; thus the two parts of the specific heat beccme comparable when T? ~ @?/e,.

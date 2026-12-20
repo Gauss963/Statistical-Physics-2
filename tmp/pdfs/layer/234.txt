@@ -1,0 +1,41 @@
+224 Electrons in the Crystal Lattice
+A similar suffix, the number of the energy band, must be assigned to the various
+branches of the function e=: ¢,(k), the electron dispersion relation in the period-
+ic field. In each band, the energy takes values in a certain finite range.
+For different bands, these ranges are separated by “energy gaps” or partly
+overlap; in the latter case, in the overlap region, each value of the energy cor-
+responds to values of k that are different for the various bands. Geometrically,
+this means that the constant-energy surfaces corresponding to two overlapping
+bands s and s’ are in different regions of k-space. Formally, the overlapping
+of the bands signifies degeneracy : different states have the same energy, but this
+does not cause any peculiarity in the spectrum, because they correspond to
+different values of k. The general case of overlapping is to be distinguished from
+the intersection of bands, when the values of ¢,(k) and ¢,(k) coincide at par-
+ticular points k (the constant-energy surfaces intersect). Degeneracy is usually
+understood to refer only to such a case; intersection leads to the occurrence
+of certain peculiarities in the spectrum.
+All the functions py, with different s or k are, of course, orthogonal. In
+particular, the orthogonality of yy, with different s and the same k implies
+that the functions u,, are orthogonal. Because they are periodic, it is sufficient
+to integrate over the volume »v of one lattice cell; with the appropriate normali-
+zation,
+Juhu dv = by. (55.4)
+The significance of the vector k is that it determines the behaviour of the
+wave function under translation: the transformation r -r+a multiplies it
+ik.a
+by eK,
+var ta) = ebryy(r). (55.5)
+Hence it follows immediately thatkis by definition not unique: values differ-
+ing by any vector b of the reciprocal lattice give the same value of the wave
+function; the factor exp {i(k+b).a} = exp (ik.a). That is, such values of k
+are physically equivalent; they correspond to the same state of the electron,
+ie. to the same wave function. We can say that the functions y,, are periodic
+(in the reciprocal lattice) with respect to the suffix k:
+Ps, urv(K) = Pax(r)- (55.6)
+The energy also is periodic:
+e,(K-+b) = e,(k). (55.7)
+The functions (55.2) have a certain similarity to the wave functions of a free
+electron, the plane waves y = constant x exp (ip.r/h), the conserved momen-
+tum being replaced by the constant vector #ik. We again arrive, as with the
+phonon (see Part 1, §71), at the concept of the quasi-momentum of an electron
+in a periodic field. It must be emphasized that in this case there is no actual

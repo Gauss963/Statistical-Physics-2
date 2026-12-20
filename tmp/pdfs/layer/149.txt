@@ -1,0 +1,40 @@
+§ 35 Properties of the Spectrum Near its Termination Point 139
+where a, b and c are further regular functions of @ and p. At the threshold
+(p = p,), the energy of the disintegrating quasi-particle is 24. Since the energy
+of quasi-particles is determined by the zeros of G-!, this means that G-1(24, p.)
+= 0, and for this we must have b(24, p,) = 0. The regular function b(«, p)
+is expanded in integral powers of the differences p—p, and w—24; replacing
+also the regular functions a(w, p) and c(w, p) by their values at the threshold,
+we arrive at the following expression for the Green’s function in the region
+near the threshold:
+G-Xw, p) = B [r-pere (tos-5 aa) | , (35.9)
+where a, « and f are constants.
+Equating this expression to zero, we find the spectrum e(p) near the threshold.
+If the range in which disintegration is impossible lies at p < p,, € < 24, the
+constants « and a must be positive, and the equation G~! = 0 has the non-
+decaying solution
+a
+@ = 24—aexp(— : 35.10:
+»(-a55) (35.10)
+We see that the spectrum reaches the threshold with a horizontal tangent of
+infinite order. In the range p > p,, however, the equation G-} = 0 has no
+solutions, real or complex, with « ~ 24 for p ~ p,. In this sense the spectrum
+does not continue beyond the threshold, but terminates there.*
+(b) Threshold for disintegration into two quasi-particles with parallel momenta.
+Since at the threshold, with p = p,, the expression e(g)+«(|p—q|) as a
+function of q must have a minimum, its form near the threshold is
+eq) + e(|P—q|) = e+ ve(p—pe)+%(4—4o)’+AL(Q—4o)-Pel®, (35.11)
+where « and f are constants, v, is the velocity of each of the quasi-particles
+formed by disintegration at the threshold, and qo is the momentum of one of
+them. Substituting (35.11) in (35.3) and using new variables of integration
+defined by
+2 =4-Go, P-Pc = OPc COS p,
+we obtain
+H(@, p) =
+1 oe? dodcos yp
+(2a? | e—e.— vd p—p)—%9?—Bo*p? cos* yp *
+This integral has a square-root singularity at the threshold:
+TI x [vp—pe)—(e— ee)". (35.12)
++ As already mentioned in the third footnote to §34, the spectrum in liquid helium in fact
+ends at a point of this type; the curve in Fig. 2 approximates to the straight line e = 24, with
+a horizontal tangent.

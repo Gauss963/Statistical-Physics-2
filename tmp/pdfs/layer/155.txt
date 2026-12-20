@@ -1,0 +1,42 @@
+§ 36 Green’s Functions at Non-zero Temperatures 145
+The corresponding formulae for a Bose system are as follows. The retarded
+and advanced Green’s functions are defined by
+(2 (Xi) Bt (X2)— P(X) W(X), th > ty
+0. th < te}
+0 h>t, (36.19)
+—(2 (1) F(X.) - P+) P(X), ts < te.
+iG, Xs) = {
+iG, X4) = |
+For temperatures above the 4-point, these definitions involve complete y oper-
+ators; below the A-point, they relate to above-condensate operators. Instead
+of (36.6) we now have
+Go, p) = (22)? 5) wy ArmtP— Kee)
+(l—e-*=wT), (36.20)
+O—OmntiO
+This function is related to G by
+GR(w, p) = re G(a, p)+i tanh (@/2T).im G(a, p). (36.21)
+On the real axis,
+im G(@, p) < 0; (36.22)
+G is defined, according to (31.1), with averaging over the Gibbs distribution
+instead of averaging with respect to the ground state. For an ideal Bose gas,
+the function G* is given by the same formula (36.17), and G is
+2
+GO(c, p) = P eae —in coth oa 5(o- QE. +n) . (36.23)
+The physical significance of the Green’s functions at non-zero temperatures
+is essentially the same as at T = 0. The formulae relating G to the particle
+momentum distribution (7.23) and to the density matrix (7.18), (31.4), remain
+valid, of course.
+The basic propositions which assert the coincidence of the poles of the
+Green’s function with the energy of the elementary excitations also remain
+valid (but, since G itself is not analytic, it is here more convenient to refer to
+the poles of the analytic function G® in the lower half-plane of «, or to those
+of G4 in the upper half-plane). This statement again (as in §8) follows from the
+expansion (36.6). Although different terms of this expansion now contain the
+transition frequencies w,,, between any two states of the system, there still
+Temain (after taking the macroscopic limit) poles corresponding only to transi-
+tions from the ground state to states with one elementary excitation. Transitions
+between two excited states do not produce a pole in the macroscopic one-
+particle Green’s function, for the same reason that no pole results from tran-
+sitions from the ground state to states with more than one quasi-particle (see§8):
+the energy difference of such states is not uniquely determined by their momen-
+tum difference.

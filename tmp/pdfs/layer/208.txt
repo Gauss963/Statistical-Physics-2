@@ -1,0 +1,45 @@
+198 Superconductivity
+taken over this region. For, on varying this expression with respect to B (at a
+given temperature i.e. given 6), we immediately obtain the London equation
+(48.7) (for r #0).' The second integral in (48.13), which diverges logarithmically
+at both ends of the range 6 >> r >> &, is large in comparison with the first. Sub-
+stituting here |curl B' from (48.8), we obtain for the energy per unit length
+of the filament
+& = (0/476)? log (4/). (48.14)
+This expression has logarithmic accuracy, i.e. we assume not only 5/§ >> 1 but
+also log (6/£) >> 1; to this accuracy we can neglect the contribution to ¢ from the
+core of the filament.
+The result (48.14) allows, in particular, the proof of the statement made
+above, that the formation of vortex filaments with the lowest magnitude of the
+magnetic flux is thermodynamically favourable. Since the free energy of the
+filament is proportional to the square of the magnetic flux attached to the fila-
+ment, the energy for a filament with flux m@o would contain a further factor 72,
+and the break-up of such filament into 7 filaments with flux ¢o would lead to an
+n-fold gain in energy.
+Substituting (48.14) in (48.2), we find the lower critical field
+$o
+Ha = 4n6?
+log (6/6). (48.15)
+AsT + T,, this expression may also be written, by means of (45.19), as*
+log x
+2x *
+As the external field increases, so does the number of vortex filaments and
+therefore the penetration of the magnetic field into the superconductor. When
+the interaction between filaments is taken into account, thermodynamic equilib-
+rium corresponds to a certain ordered configuration of the filaments, forming
+a two-dimensional lattice in the plane of cross-section of the cylinder.§ For any
+number density of filaments, the axis of each remains a line such that passage
+around it alters the phase of the wave function y by 2x. The mean value (over
+the cross-section of the cylinder) of the induction is
+B= vo, (48.17)
+He = H.
+(48.16)
+t The second term in (48.13), expressed as a function of the current j, is
+Qed? f dV = f Lov? av;
+in the second expression we have also substituted 6° = mc*/4ze’n,, and the density and ve-
+locity of the superfiuid component according to j = €9,v,/m; see the first footnote to §44.We
+see that this term can be regarded as the kinetic energy of the superconducting electrons.
++ Since this formula has been derived on the assumption that log x >> 1, it cannot be used
+whenx ~ 1. In particular, forx = 1/+/2 the field H,, (like H,,) must be simply H,.
+$ The most favourable lattice seems to be that formed by equilateral triangles with vortex
+filaments at their vertices.

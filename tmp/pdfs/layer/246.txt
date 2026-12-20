@@ -1,0 +1,34 @@
+236 Electrons in the Crystal Lattice
+§ 57. Quasi-classical trajectories
+Let us apply the results of §56 to the important case where the electron motion
+in the magnetic field is quasi-classical. The condition for this is, as we know,
+that the de Broglie wavelength of the particle varies only slightly over distances
+of the order of itself. In the present case, this condition is equivalent to the
+inequality
+rH hd: (57.1)
+the radius of curvature of the orbit is large in comparison with the wavelength
+a~ ike
+In the quasi-classical case, the particle trajectory is a meaningful concept.
+This is determined by the equations of motion, which are obtained from (56.11)
+by replacing the operators by the corresponding classical quantities:
+iK =—0H/or, v= OH/ROK, H = (K-74) ;
+the suffix s is omitted, for brevity. We expand these equations by changing from
+the generalized quasi-momentum K to the “kinetic quasi-momentum”
+k = K-eA(r)/fic.
+We have
+dk edA(r)_ 0H _e 04;
+tae dt or ee
+Writing here dA/dt = (v.v) A and noting that
+(v7) Ai—(v. 7) A = vXcurlA = vXH,
+‘we obtain the equation of motion
+hop = GX v= (57.2)
+This equation differs from the ordinary classical Lorentz equation only as
+regards the function e(k), which instead of a simple quadratic function is a
+complicated periodic function, and the function v(k) is therefore also of this
+kind. There is consequently, of course, a considerable change in the motion
+of the electron.
+Let us consider this motion in a uniform magnetic field. Multiplying equation
+(57.2) by v, we find in the usual way that fiv.dk/dt = de/dt = 0. Multiplying
+t This condition is in general stronger than (56.3). But, if k ~ 1/a, as occurs for conduction
+electrons in a metal, the two conditions coincide and are in practice always satisfied: for
+tg ~ chk/\e|H ~ ch/a\e|H, the condition rg >> a@ leads to H « ch/|e|a* ~ 10°— 10° Oe.

@@ -1,0 +1,37 @@
+312 Magnetism
+magnetic moments, and also under a change in the sign of L. An expression
+satisfying all the conditions stated is
+tft aid al, am\,1 a at
+Foun = { {pam +30 (m Fe l. me) tye iss" Bas fo” (74.5)
+where the z-axis can be taken parallel tov, so that a change in the sign of vimplies
+a change in the sign of z. The coefficient a>0, in accordance with the fact that
+m must be zero in equilibrium. The term in I’ is absent here, since it would imply
+a dependence of the energy on the direction of the vector L = Lo+1 in the
+crystal which does not occur in the exchange approximation. The term con-
+taining the sum m.@1/0z+1.0m/0z reduces to a total derivative and would
+vanish on integration over the volume. Lastly, the terms quadratic in the deriv-
+atives Om/Ox, need not be considered, since they are certainly small in compar-
+ison with the term in m?.
+Varying the integral (74.5) (and integrating by parts), we obtain
+om Cat a
+H, = bate xix’ Hy = —am—b zz (74.6)
+For a plane monochromatic spin wave, the equations of motion (74.4) now
+give
+—iol = —yamXv—ikybl Xv, } (74.7)
+—iom = ik,ybmXv—ya(n) kX,
+where again (as in §70) «(n) = o4n,, and n is a unit vector in the direction of
+k. Multiplying the first equation vectorially by v gives
+yam = —iolXv—ik,ybl, (74.8)
+and substitution of this in the second equation leads directly to the following
+dispersion relation for spin waves:
+@ = yk{ac(n)—b(y .n)}2, (74.9)
+Thus the frequency of the spin waves, and thus also the magnon energy ¢ = fw,
+in an antiferromagnet in the exchange approximation are proportional to k,
+not to k? as in a ferromagnet.t
+Equations (74.7) establish a one-to-one relation between I and m, but the
+two components of I in the plane perpendicular to v remain arbitrary. This
+means that the spin waves in the antiferromagnet considered have two inde-
+pendent directions of polarization.
+t This dispersion relation for antiferromagnets was first derived by L. Hulthén (1936). The
+derivation using the macroscopic treatment of the magnetization of the sub-lattices was given
+by M. I. Kaganov and V. M. Tsukernik (1958).

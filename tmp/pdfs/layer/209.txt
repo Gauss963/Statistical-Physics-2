@@ -1,0 +1,41 @@
+§ 48 The Structure of the Mixed State 199
+where » is the number of filaments per unit area of the cross-section. For, if we
+integrate the relation (48.4) along the contour around the whole cross-section
+of the sample, we obtain equation (48.5) with Svo on the right (S being the
+cross-sectional area); on the left-hand side, the first integral is the total flux SB
+of the induction, and the second represents an edge effect that is small in com-
+parison with the first, in the ratio ~ 6/R, and is therefore negligible (R is the
+linear size of the cross-section); here it is important, of course, that the field
+around the filaments decays at distances ~ 6.
+So long as the distances d between the filaments remain large in comparison
+with the correlation radius , we can assert that the magnetic fields of the vortex
+filaments are simply additive: when d >> &, we can still draw a contour embrac-
+ing any number of vortex filaments in such a way as to pass everywhere far
+(at distances >> §) from their cores. On such a contour, the condition for the
+London approximation is satisfied (6 is constant), and we therefore again
+arrive at an equation that differs from (48.7) only in that the delta function on
+the right is replaced by a sum of delta functions of the distances from each fila-
+ment; since this equation is linear, the statement made is proved.
+When the external field approaches H,», the distances between vortex fila-
+ments become comparable with &. This is clear also from the expression (47.2)
+tor the critical field if it is written, by means of (45.9) and (45.16)-(45.18), in
+fhe form
+Heo = 0/28", (48.18)
+it corresponds to a flux $o concentrated on an area ~ &.
+The disappearance of the superconductivity at § = H,. takes place as a phase
+transition of the second kind. In accordance with the general theory of such
+transitions, we can assert that the order parameter y as a function of the exter-
+nal field vanishes as |p|? oc H,.—{. On the other hand, the magnetization of the
+substance M = (B—H)/4x, a quantity independent of the choice of the phase
+of y, is itself proportional to |p|? in this range. Since at © = H,» we must also
+have B = Hs, we thus obtain a linear relation between the induction B in a
+superconductor and the external field near the transition point:
+BH x §—He. (48.19)
+PROBLEMS
+PROBLEM 1. Calculate the energy of interaction of two vortex filaments at a distance d >> ¢
+apart.
+SoLuTion. We transform the expression (48.13) for the free energy of a system of two
+vortex filaments to a form in which the integrations are taken only near each separate filament.
+To do so, we write, using equation (48.7),
+B?+6%curl B)? = 6*{—B.curl curl B+ (curl B)"}
+= 6° div (BXcurl B).

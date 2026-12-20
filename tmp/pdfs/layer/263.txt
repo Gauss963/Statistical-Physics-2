@@ -1,0 +1,43 @@
+§61 Electronic Spectra of Normal Metais 253
+sheets, which may be singly or multiply connected, open or closed; cf. the
+discussion of constant-energy surfaces in §55.
+The closed sheets of the Fermi surface can be divided into two classes, accord-
+ing as they form the boundary of regions of filled (at 7 = 0) or empty states
+of quasi-particles (in the former case e < ¢, within the cavity, in the latter
+case & > eg). Both cases can, however, be described in a similar manner if we
+suppose in the second case that the “empty” cavity is filled with “quasi-holes”;
+the transition of the system to the excited state is then described as a transi-
+tion of quasi-holes from inside to outside the Fermi surface. The Fermi surface
+itself is then said to be hole-type, in contrast to electron-type in the first case.*
+The physical difference between the two types of quasi-particles (electrons and
+holes) is clearly seen when they move in external fields. For example, all
+cross-sections of a hole-type (or electron-type) Fermi surface, which determine
+the quasi-classical trajectories for motion in a magnetic field, are of the hole
+(or electron) type as defined in §57.
+In an isotropic “free” Fermi liquid, as considered in §1, the Fermi surface
+was a sphere whose radius was determined by the density of the liquid in accord-
+ance with Landau’s theorem (1.1). An analogous relation holds for the elec-
+tron liquid in a metal, but the specific nature of the properties resulting from
+the periodicity of the lattice causes some changes in its formulation.
+The number of electrons in the metal is conveniently expressed per unit
+lattice cell. Let n be the total number of electrons in the atoms in one cell, and
+t, the total volume per cell of the reciprocal lattice on the occupied side of the
+Fermi surface (i.e. the side where e < eg). The word “total” here signifies
+that if the occupied regions corresponding to different sheets of the Fermi
+surface partly overlap, they must still be combined independently. The volume
+tT, Will be measured in units of the reciprocal lattice cell volume itself, and the
+remark just made about overlapping regions means that t, thus defined may
+exceed unity.
+The requisite proposition (Luttinger’s theorem), which replaces Landau’s
+theorem (§20) for a metal, is expressed by
+nN, = 2tr = n—2! (61.4)
+where / is an integer ( > 0). In the model of an ideal gas in a lattice, this num-
+ber has a simple significance: complete occupation of each band corresponds
+to two electrons in the reciprocal lattice cell (because of the two spin states),
+so that 2/ is the number of electrons occupying the / lowest bands, and n—2/
+is the number of electrons in partly filled bands. Formula (61.4) expresses the
+far from trivial result that a similar situation continues to hold when the
+t We must emphasize, however, to avoid misunderstanding, that the term “hole” is not
+used here in the same sense as in the alternative method (see the end of §1) for describing the
+spectrum of a Fermi liquid; there, the holes were simply empty places formed in the filled
+region on excitation of the system.

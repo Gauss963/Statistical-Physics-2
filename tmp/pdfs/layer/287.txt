@@ -1,0 +1,41 @@
+§ 67 Electrons and Holes in Semiconductors 277
+sufficiently large, r.. ~ #ien®/me® >> a. This is certainly true for large n, but
+in crystals with large ¢ it may also be satisfied for n ~ 1.*
+To conclude this section, let us return to the assertion in §61 that there is a
+lower limit to the number density of conduction electrons in a semi-metal.
+In an insulator, where there are no electrons and holes at J’ = 0, the possibil-
+ity that they can form bound states means only the occurrence of new branches
+of the energy spectrum. In a compensated metal, this possibility would
+mean that a state with free electrons and holes is not the lowest state, i.e. a
+spectrum of the metallic type would be unstable. The possibility of forming
+bound states is eliminated by the screening of the Coulomb interaction be-
+tween the electron and the hole by other quasi-particles lying “between them”.
+That is, the mean distance between the quasi-particles must be of the order of
+or less than the exciton size r,, (in its ground state). The lower limit of electron
+and hole number densities in a metal, set by this condition, decreases with their
+effective mass.
+§ 67. Electrons and holes in semiconductors
+The energy spectrum of pure (or intrinsic) crystalline semiconductors differs
+from that of insulators only quantitatively: the gap 4 is smaller, and there is
+therefore a considerable carrier density (in comparison with an insulator) in a
+semiconductor at ordinary temperatures. The distinction is obviously arbitrary,
+and also depends on the temperature range concerned.* In impurity (or doped)
+semiconductors, the impurity atoms are a further source of electrons or holes,
+the energy gap of these atoms for electron transfer to the lattice (donor impu-
+rity) or from the lattice (acceptor impurity) being less than the energy gap in
+the original spectrum.
+Let us consider further the relation between the gap A and the density of con-
+duction electrons and holes in a semiconductor (or insulator).
+The formation or disappearance of an electron (e) and hole (h) pair may be
+thermodynamically regarded as a “chemical reaction” e+h = 0, the ground
+state of the crystal acting as a “vacuum”. From the general rules (see Part 1,
+§101), the condition of thermodynamic equilibrium in this reaction is
+e+ Un = 0, (67.1)
+where yu, and , are the chemical potentials of the electrons and holes. Because
+of the comparatively low densities of electrons (n,) and holes (n,) in a semicon-
+t It is noteworthy that, near the upper edge (maximum) of the band, where the effective
+masses are negative, bound states of two electrons (or two holes) may be formed. The energy
+of such states lies in the forbidden region above the maximum total energy of the electrons.
++ The values of the energy gap 4 for several semiconductors are: silicon 1.17 eV, germa-
+nium 0.74 eV, indium antimonide 0.24 eV, gallium arsenide 1.52 eV, lead sulphide 0.29 eV.
+For diamond, a typical insulator, 4 = 5.4eV.

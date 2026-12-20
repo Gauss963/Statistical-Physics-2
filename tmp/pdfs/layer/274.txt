@@ -1,0 +1,46 @@
+264 Electrons in the Crystal Lattice
+where m is the actual mass of the electron, and the plus and minus signs in the
+argument of the cosine relate to minimum and maximum cross-sections respec-
+tively.*
+The magnetization M (the magnetic moment per unit volume) is calculated as
+the derivative*
+M=-—<. (63.12)
+In (63.11), only the most rapidly varying factors, the cosines, are to be differen-
+tiated. Because of the anisotropy of the Fermi surface (m* and S,, depend on
+the direction of the field) the direction of M is not in general the same as that
+of B. For the oscillatory part of the longitudinal (along the field) magnetization
+we find
+2)
+M, = ¥(-1)'*1 mM; sin ( we +4) :
+M, = Bi2enBySex |_S(H, ks) |? _ 2
+Sqm Th Oke | sinh
+The expressions (63.11) and (63.13) are complicated oscillatory functions of
+the magnetic field, and in general contain terms of various periodicities: terms
+originating from each of the extremal cross-sections of the Fermi surface have
+different periods with respect to the variable 1/B, namely
+4amB _ 2x\e|
+WSex CRS ex
+cos Im*E,x/m. (63.13)
+(63.14)
+1
+45 =
+These periods do not depend on the temperature.
+The temperature dependence of the amplitude of the oscillations is given by
+the factor A/sinh 4. When 4 >> 1, the amplitudes decrease exponentially and the
+oscillations almost disappear. When 4 < 1, the factor 4/sinh 4 ~ 1, and the
+order of magnitude of the amplitudes is determined by the remaining factors in
+Q, and M,; all the following estimates refer to this case.
+t For a gas of free electrons, the Fermi surface is a sphere with radius kp = /(2mu)/h,
+Sex = stk, and formula (63.11) becomes that in Part 1, (60.5).
+3 The differentiation with respect to B needs explaining. Formula (63.12) may be derived
+as follows. The change in the Hamiltonian of the system due to an infinitesimal change in the
+vector potential of the field is
+off =— f j.sAdV/c,
+where j is the current density operator; see QM, (115.1). The change in the thermodynamic
+Potential 2 is found by averaging 8ff for given values of u, T and V. Since the quantization
+of the syste is determined (as shown in §62) not by the exact microscopic field H but by its
+macroscopic mean value B, this means that in bff also A is to be taken as the vector Potential
+of the mean field B. The variation 5A can therefore be taken outside the averaging, after which
+6Q = (5H) =~ f (j). dA dV/c.
+Now with the magnetic moment defined by (j) = c curl M, integration by parts gives
+6Q =~ 6B. f Mav.

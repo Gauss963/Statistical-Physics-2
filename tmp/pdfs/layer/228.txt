@@ -1,0 +1,38 @@
+218 Superconductivity
+for this formula to be valid, we must have 6>>/, which justifies the use of (53.1).
+The superscript “pure” denotes the value in the absence of impurities, and £o is
+also assumed to have its value for a pure superconductor. The expression
+(53.2) can also be represented by a London formula, taking the number density
+of superconducting electrons in it as
+ng ~ npere Eo/], (53.3)
+In terms of the coefficients « and b in the Ginzburg-Landau equation, the rela-
+tion (53.2) implies (see (45.16)) that
+dja. ~ (b/#)pure &o/1.
+Since also, as mentioned above, «?/b is independent of the presence of impurities,
+we find that
+a ~ Opure So/l, b ~ pure (50/1). (53.4)
+According to (45.17), we hence have for the correlation radius
+ET) ~ &(T)pare (I/Eo)!® (53.5)
+and for the parameter x (45.18)
+% ~ Ypure F0/1 >> Xpure- (53.6)
+When the mean free path is sufficiently short, x exceeds 1/+/2, and so sufficient-
+ly “dirty” superconductors are of the second kind.
+The range of applicability of the Ginzburg-Landau equations to “dirty”
+superconductors is limited at low temperatures, in practice, only by the con-
+dition T,-T « T,. The necessary inequality 6(7) > / is equivalent in this case
+to the weaker condition
+< Mure(Eo/l ~ #Eo/l.
+Finally, some comments on the properties of superconductors containing
+paramagnetic impurities. Such impurities destroy the symmetry of the system
+under time reversal, and therefore the pairing of electrons (when magnetic
+moments are present, time reversal implies a change in their sign, i.e. essen-
+tially replaces one physical system by another). A quantitative measure of the
+influence of these impurities on the properties of the superconductor is the
+mean free path /, for scattering with change of spin direction (due to the
+exchange interaction with impurity atoms). The superconductivity disappears
+when the concentration x reaches the critical value at which /, ~ &o.
+Actually, however, there are two critical concentrations, of the same order
+of magnitude. At the lower (x1), the gap 4 in the energy spectrum becomes zero;
+the condensate wave function 2, however, becomes zero only at some con-
+centration x2 > x,. At concentrations between x; and x2, there is zero-gap
+superconductivity. Since, in deriving the London equation in §44, we used only

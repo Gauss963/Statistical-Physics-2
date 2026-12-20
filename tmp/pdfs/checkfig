@@ -1,0 +1,7 @@
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+$P $Q/testfig.py "$1" "$2"
+tectonic -Z search-path="$PWD" --keep-logs $Q/test.tex >$Q/testout 2>&1 || { tail -25 $Q/testout;exit 1; }
+grep -E 'Warning:|Overfull|Underfull|Missing character' $Q/test.log || true
+$P $Q/crop.py "$1" "$3"

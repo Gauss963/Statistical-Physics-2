@@ -1,0 +1,14 @@
+140 Superfluidity
+Substituting this in (35.6), we find the Green’s function near the threshold:
+G-*(a, p) = A(o, p)+B(o, p)[ve(p—pe)—(o— e)]#?.
+Since G~'(e,, p,) = 0, and A and B are regular functions, we can expand the
+latter in powers of p—p, and w—«¢,, and finally obtain
+G-} o [vd p—pe)—(@— &)}"!?+- [al p—pe)+b(w—e) (35.13)
+where a and b are constants.
+The form of the spectrum is determined by the equation G-¥e, p) = 0.
+We seek its solution in the form e—«, = v,(p—p,)+constant x(p—p,)?; if this
+exists for p < p,, we must have a+bv, > 0, and then
+€ = &+ 0 p—Pc)—(at+bv,)?( p—pe)”. (35.14)
+With the same condition at p > p,, the equation G~! = 0 has no solution with
+€ = &, for p~p,. Thus in this case also the spectrum terminates at the thresh-
+old.

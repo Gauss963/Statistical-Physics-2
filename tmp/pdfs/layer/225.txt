@@ -1,0 +1,36 @@
+§52 Penetration of Magnetic Field Into a Superconductor 215
+The boundary conditions on this equation depend, however, on the physical
+properties of the metal surface as regards electrons incident on it. The simplest
+case is that of mirror reflection of electrons from the surface. It is evident that,
+with this law of reflection, the problem of a half-space is equivalent to that of an
+infinite medium in which the field A(x) is distributed symmetrically on either
+side of the plane x = 0: A(x) = A(—x). The derivative A’(x), an odd function
+of x, is discontinuous at x = 0, changing sign as x passes through zero. Thus
+the condition B = A’ = © on the surface of the half-space corresponds in the
+infinite-medium problem to the condition
+A(+0)—A'(—0) = 28. (52.2)
+We multiply (52.1) by e~** and integrate with respect to x from — © to ©.
+On the left-hand side, we write
+i" Al ev tke dy = i (A en they’ d+ f (A'e™y d+ ik i" Ale-ike dy,
+4 Fi J.
+The first two integrals together give — 2, and in the third integral we can sim-
+ply integrate by parts, since A(x) itself is continuous at x = 0. The result is
+204+kA(k) = 4nj(k)/c,
+where A(k) and j(k) are the Fourier components of the functions A(x) and j(x)
+defined through all space. They are related by j(k) = —Q(k) A(k), where O(k)
+is given by the formulae derived in §51. Thus we have for the Fourier compo-
+nents of the field
+= 29
+Ak) =~ ROE” (52.3)
+The penetration depth 6 is defined as*
+i ___ A(x = 0)
+b=5 [ Bx) dx = - (52.4)
+Expressing A(x = 0) in terms of the Fourier components A(k) and substituting
+the latter from (52.3), we have
+1 Poo dk if dk
+b=-—5 feos 7 ) R+4nQ( ke * (52.5)
+The important range of values of k in this integral is that for which k2~42Q/c.
+In the London case (when 6, >> &), these values are small in the sense that
+k&o « 1. Here Q(k) is given by the expression (51.8), which is independent of k,
+and the integration in (52.5) leads, of course, to the value 6 = 6,.
++ When the field decays exponentially, this definition agrees with (44.13).

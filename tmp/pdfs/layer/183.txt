@@ -1,0 +1,39 @@
+§ 44 The Superconductivity Current 173
+of the properties of superconductors, both qualitatively and quantitatively. As
+already mentioned, this theory is due to Bardeen, Cooper and Schrieffer; the
+model of a Fermi gas with weak attraction between the particles is therefore
+known as the BCS model.
+§ 44. The superconductivity current
+The two types of motion in an electrically neutral superfluid (liquid helium)
+correspond, in a superconducting metal, to two types of electric current that
+can simultaneously flow in it. The superconductivity current transfers no heat
+and involves no dissipation of energy; it can exist in a system in thermodynamic
+equilibrium. The normal current is associated with the evolution of Joule heat.
+We shall denote the two current densities by j, andj,; the total current density
+j=i4h,
+Several important conclusions about the properties of the superconductivity
+current can be drawn regardless of any particular model, simply from the exist-
+ence of a new macroscopic quantity, the condensate wave function 5(t, r).
+Asin §26, we use the phase © of this function:
+S(t, rn) = |Z}. (44.1)
+Just. as, in liquid helium, the gradient of ® determines the velocity v, of the
+superfluid flow by (26.12), so in a superconductor the gradient of the phase
+determines the observable quantity, the superconductivity current density. Be-
+cause of the anisotropy of the metal, the direction of j, does not in general coin-
+cide with that of 7®, and the components of these vectors are related by a ten-
+sor of rank two. To avoid inessential complications, however, we shall here
+consider only a metal crystal having cubic symmetry.
+The tensor then reduces to a scalar, and there is simple proportionality be-
+tween j, and V®, which may be written
+is = (Ch/2m)n, VO. (44.2)
+Here, by definition, e = —|e| is the electron charge and m its (actual) mass.
+The quantity 7, thus defined, a function of temperature, is called the number
+density of superconducting electrons, and acts here as an analogue of the density
+Of the superfluid component in liquid helium. It must be emphasized that this is
+not the same as the density of the condensate of Cooper pairs, just as in liquid
+helium o, is not the density of condensate atoms.*
+t The coefficient in (44.2) is written in such a way that in a free superfluid Fermi gas (BCS
+model) mn, is equal to g, as calculated in §40. The latter is defined so that the current j, must
+be expressed as en,y,, where v, is the velocity of superfluid motion. In turn, y, is related to the
+phase gradient by v, = (4i/2m) V®; twice the mass occurs here (instead of m as in (26.12))
+because the condensate consists of paired particles.

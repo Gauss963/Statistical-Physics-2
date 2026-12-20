@@ -1,0 +1,37 @@
+§ 45 The Ginzburg-Landau Equations 183
+In order of magnitude, ~ ~ 8o/fo, where £o is the coherence length (39.21), and
+80 is the London penetration depth at absolute zero. There is also a formula
+2 = 22le|/fic) H{T) A(T), (45.19)
+obtained from (45.9) and (45.16), expressing ~ directly in terms of observable
+quantities.
+Having established the form of the equations, let us now consider their range
+of applicability.
+At low temperatures, this range is in any case limited by the condition
+T,—T «T,, enabling the order parameter to be regarded as small, which is
+thus fundamental to the expansion that has been obtained for the free energy.
+The same condition ensures that (7) >> o, but it is not strong enough to ensure
+that 8(T) >> £0 in superconductors for which the parameter ~ is small; in such
+cases, the inequality 5 >> £0 gives the condition
+T.-T «2#T,. (45.20)
+As T ~ T,, the validity of the equations is limited only by the general con-
+dition for the validity of the Landau theory of phase transitions, relating to
+the occurrence of fluctuations in the order parameter. In the present case,
+however, this condition is extremely weak: it is expressed in terms of the coeffi-
+cients in the expansion (45.3) by the inequality
+T.—T > BT afh2/myP
+(see Part 1, (146.15)). For instance, an estimate of the expression on the right,
+using the values of b and « in the BCS model, gives
+(T.—T)/T. > (Te/p)*. (45.21)
+Since the ratio T,/ ~ 1073-10-¢ is very small, we can regard this condition
+as satisfied almost up to the transition point itself. The fluctuation region for
+the transition of the second kind between the superconducting and normal
+phases practically disappears.
+PROBLEM
+Find the critical magnetic field (parallel to the film plane) which destroys the superconduc-
+tivity for a plane film with thickness d« ¢, 6 (V. L. Ginzburg and L. D. Landau 1950).*
+So.uTion. We take the median plane of the film as the xz-plane, with the x-axis in the di-
+rection of the field. In equation (45.13) for the field B = B,(y) (which varies along the y-axis
+normal to the film), we can take y = constant. Then the first term in the expression (45.14) for
+t As examples, the values of x for some pure metals are: aluminium 0.01, tin 0.13, mercury
+0.16, lead 0.23.
++ See §47 for the corresponding problem of a small sphere.

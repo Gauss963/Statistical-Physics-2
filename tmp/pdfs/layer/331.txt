@@ -1,0 +1,37 @@
+§77 Electromagnetic Fluctuations in an Infinite Medium 321
+time (as it should be for two quantities of which one is even and the other odd
+under time reversal). Hence it follows that the values of E and B at any one in-
+stant are not correlated (an odd function of t is zero when t = 0). Together
+with the correlation function, the mean values of any expressions bilinear in E
+and B (taken at the same instant), for example the Poynting vector, are zero.
+This is in fact obvious, since, in a body in thermal equilibrium and invariant
+under time reversal, there cannot be any internal macroscopic energy fluxes.
+§ 77. Electromagnetic fluctuations in an infinite medium
+In a homogeneous infinite medium, the functions Df (w; r1, r2) depend only
+on the difference r = r,—rz and are even functions of r; equation (75.15) con-
+tains only second derivatives with respect to the coordinates, so that D(w; r)
+and D}(w; —r) satisfy the same equation. Taking the Fourier components
+with respect to r of both sides of (76.2), we find
+(APAP ax = 34 coth (fio/2T){Di(@, k)—[D§(@, k)]}. (77.1)
+For non-magnetoactive media, with (75.12), this becomes
+(APAP)ox = —coth (fi/2T) im DR(w, k). (77.2)
+In an isotropic non-magnetic (u = 1) medium, the function DR(a, k) is given
+by (75.20). The problem of finding the spatial correlation function of the fluc-
+tuations reduces to the calculation of the integral
+Dio; 1) = J DE@, k) e&-' 23k /(2n)'. (77.3)
+The integration is effected by means of the formulae
+eer dk ema
++2 (Qn) ~ aur’
+(ee ek em
+ete One ~~ Oxjix, aan’? (74
+the first of which is obtained by taking Fourier components of the known
+equation
+eo"
+(a-#) =— 46), (77.5)
+r
+and the second by differentiating the first. The result is
+fe ttm re? (~Ev-*)> (078)
+wre Ox;Ox,{ 7
+Dir) =—-h {bx
+where r = |ra—ri| and »/—e is to be taken with the sign that makes
+Te «/ — > 0; fora vacuum we must put e = 1, /—e = —i (see below).

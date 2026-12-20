@@ -1,0 +1,40 @@
+§ 68 The Electron Spectrum Near the Degeneracy Point 279
+In an intrinsic semiconductor, where all the electrons and holes are formed in
+pairs,
+a
+Ne = = Cae Tite ane, (67.6)
+Equating (67.6) and (67.3), we find the chemical potential of the electrons:'
+= F444T log (m/m.). (67.7)
+The contribution of the electrons and holes to the thermodynamic quantities
+in a semiconductor is exponentially small when T « A. Since the creation of
+one electron-hole pair requires an energy close to 4, we have as the electron-
+hole contribution to the internal energy Ey, ~ Vn_A with n, from (67.6). This
+may usually be neglected in comparison with the lattice contribution to the
+crystal energy.
+§ 68. The electron spectrum near the degeneracy point
+In this section, we shall use simple examples to show how symmetry argu-
+ments may give the form of the energy spectrum of electrons or holes in a semi-
+conductor or insulator near certain points in k-space (the reciprocal lattice)
+that are distinguished by their symmetry.*
+Let us consider a lattice of the cubic crystal class O,, and the properties
+of the energy spectrum near the point k = 0, a vertex of a cubic cell in the
+reciprocal lattice; this point has the symmetry intrinsic to the complete point
+group O,.
+As a first example, let us take the spectrum without allowance for the electron
+spin, and let the energy level in the band, belonging to the irreducible represen-
+tation E, of the group O,, be doubly degenerate at the point k = 0 itself.§
+Away from the point k = 0, the degeneracy is removed, and the problem is to
+find all branches of the dispersion relation e(k) near this point.
+It has been shown in §59 how the departure from some point k = ko in
+k-space may be regarded as a perturbation. The specific form of the perturbation
+operator is, in the present case, unimportant. It is sufficient to know just the
+structure of the expressions that give the correction to the energy in each order
+relative to the small quantity q = k—ko; in our case ky = 0, and so q = k. To
+the first order, the corrections are determined by the secular equation formed
+from the matrix elements (for transitions between states belonging to the same
+degenerate level) of an operator having the form k.¥, where ¥ is some vector
+t In the literature this is often called the Fermi level, but the chemical Potential of the elec-
+trons in a semiconductor does not have the significance | of a limiting energy as in metals.
++ When the electron spin is neglected, this problem is formally identical with that of the
+energy spectrum of phonons in a crystal; see Part 1, §136.
+§ For the notation for representations of point groups see QM, §§95 and 99,

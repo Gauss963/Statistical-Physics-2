@@ -1,0 +1,39 @@
+122 Superfluidity
+Hence it follows, of course, that in the momentum representation also F is an
+even function of its argument:
+F(P) = F(-P). (31.16)
+Next, a relation between F and F* results from the following property of the
+Heisenberg yp operator of a liquid at rest:*
+W+(,1) = W(—1, —v). (31.17)
+Taking, say, te > t1, we thus have
+iF *(Xy, Xp) = (N+2|P'*(X) O'+(X1) | N)
+= (N/E +(x) B'+(X4) | N42)
+= (N|Y(—X,) (Xs) | N +2)
+= iF(—X,, —X,),
+or F*(X) = F(—X). Using (31.15), we then obtain the required relation
+F+(X) = F(X). (31.18)
+Expressing F(X)in terms of the matrix elements of the py operators, we can
+derive for F(w, p) an expansion similar to (31.8), and thus determine the poles
+of the function, but we shall not pause to do so here, merely mentioning that
+the poles of F(«, p) coincide with those of G(, p).
+To conclude this section, let us calculate the Green’s function G of an ideal
+Bose gas. First of all, since in the ground state of such a gas all particles are in
+the condensate, the above-condensate particle annihilation operator ¥” acting
+on the wave function of the ground state gives zero. Hence the function G(t, r)
+is non-zero only for ¢ = t;—tz > 0 (when, according to (31.2), the creation
+operator ¥’* acts first).
+t This property may be proved as follows. All non-zero matrix elements of the operators
+4, and 4} can be defined as real quantities; see QM, (64.7), (64.8). In this sense the operators
+are real, ie. af = as = Ay. @ denotes the transposed operator; cf. QM, §3.) The Schridinger
+operator
+BO = VY dyeo-r
+.
+therefore has the property $+ (r) = in. Hence in turn we have the equation (31.17) for the
+Heisenberg operator
+Y(t, ) = exp (Ht) 9 (®) exp (—iHt),
+as is easily seen by noting that (for a system without spin interactions) the Hamiltonian #7 is
+real (so that At = BH) and unchanged by inversion. We must emphasize, however, that if the
+Hamiltonian is real, there can be no macroscopic superfluid motion in the liquid. For a Bose
+system with condensate, the Hamiltonian depends on a macroscopic parameter, the conden-
+sate wave function 2. In a moving liquid, this parameter is complex, and therefore the Hamil-
+tonian also is complex (but, of course, Hermitian).

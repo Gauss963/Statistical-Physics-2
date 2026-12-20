@@ -1,0 +1,39 @@
+§ 55 An Electron in a Periodic Field 229
+In the next barrier region III, the wave function can differ from (2) only by the phase factor
+e(e+), a+b being the period of the field:
+p= ete tb (ogetiate 8B 4 aig Mrle—e— My, @)
+The conditions of continuity of y and y’ at x=0 and x=a give four equations for cy, ...5 C43
+the condition for these equations to be compatible leads to the dispersion relation
+1 [#2 *1\ .
+cos k(a+b) = cos %34.c08 %2b—— (+2) sin #,a.sin 2b, (4)
+2 \iy He
+which implicitly determines the required relation e(k). For e < Up, 2 is imaginary, and the
+equation must then be written
+Iwel 1
+cos k(a+b) = cos ,a cosh mbl+ 5 (21-21) sin xa sinh | _b|. (5)
+2
+If we take in (5) the limit Up +0o, b + Owith Upb = constant = Pa, we obtain the disper
+sion relation
+Pma® sinx,a . ©
+cos ka = cos xya+——
+ma
+This solves the problem of energy levels in a periodic field composed of delta-function peaks:
+U(x) = aP, O(x—an).
+”
+Figure 11 shows a graphical plot of the distribution of roots of equation (6). The right-hand
+side is represented as a function of x,a; when it takes values between +1, the roots of the
+equation take values in the ranges shown by the thick segments of the horizontal axis.
+Fic. 11.
+PROBLEM 2. Find the dispersion relation for one-dimensional motion of a particle ina weak
+periodic field U(x).
+SoLuTION. Regarding the field as a small perturbation, we start from the zero-order
+approximation, in which the particle is in free motion described by a plane wave
+yp (x) = (Na)~¥? eft
+(with normalization to one particle in the length Na, where a is the period of the field); the
+Particle energy « = #?k*/2m. We write the periodic function U(x) as a Fourier series:
+UG) = YL Unermmels,
+noo
+The matrix elements of this field with respect to the plane waves are zero except for transitions
+between states with wave numbers k and k’ = k+2zn/a; for these, they are Uy, = U,.
+In first-order perturbation theory, the correction to the energy is given by the diagonal
+matrix element e” = Uy, = Uo, a constant independent of k, which merely shifts the origin.

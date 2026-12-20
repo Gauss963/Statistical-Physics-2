@@ -1,0 +1,35 @@
+208 Superconductivity
+and V3, from (50.6), we find
+af Pn _
+2'e| at
+The variable current described by this equation is not sinusoidal.
+Vo—RJq Sin Boy.
+§ 51. Relation between current and magnetic field in a superconductor
+Formulae have been derived in §44 which give the relation between the current
+and the magnetic field in a superconductor in the limiting (London) case
+where all quantities vary slowly through the body; the field was assumed to
+be much less than the critical value. Let us now consider this problem in the
+general case where the static field, though still assumed weak, varies in any
+manner in space. The words “varies in any manner” here mean that the field
+may vary considerably over distances ~ §o (but, of course, will still vary only
+slightly over distances of the order of the lattice constant; the inhomogeneity
+of the metal over atomic distances is therefore unimportant).
+In the general case, the relation between the current and the magnetic field
+in a spatially infinite medium is given by an integral formula of the type
+Jt) = — J Our) Auer’) dx’, (51.1)
+where the kernel Q,, depends only on the properties of the medium itself.*
+The linearity of (51.1) corresponds to the assumption that the field is weak.
+The current density may be regarded as the variational derivative of the
+energy of the system with respect to the vector potential: the change in the
+Hamiltonian of the system when A is varied is
+6H = —(l/c) f j.6A @x;
+see QM, (115.1). Hence the kernel Q,, in (51.1) is the second variational deriv-
+ative, and the symmetry as regards the order of the twofold differentiation
+(with respect to A,(r) and A,(r’)) has the result that
+Oi —1’) = Oxi’ —1). (51.2)
+Expanding A(r) and j(r) in Fourier integrals, we can write the relation (51.1)
+for the Fourier components as
+Jil) = — Dix(k) Ax(k), (51.3)
+where, from (51.2), Q,(k) = O,;(—k).
++ The problem of an infinite medium here has only formal significance. Its actual impor-
+tance lies in the subsequent application of the results to the problem of a finite medium (§52).

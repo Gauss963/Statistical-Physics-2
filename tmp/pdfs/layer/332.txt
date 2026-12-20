@@ -1,0 +1,45 @@
+322 Electromagnetic Fluctuations
+Hence, using (76.6) and (76.3), we have immediately
+fo . 1 few? e 71 or
+(EPEP). = f coth OF im |e [ a Sit aa | 7 oP (- 3 v-9
+(77.7)
+(S. M. Rytov 1953). Contracting this expression with respect to the suffixes i and
+k, and using formula (77.5), we obtain
+fio. (1 few? or
+@ ,E®), = = 7 pa —-—1V/-
+(EO B®), = 2h coth 2 im{ [Sex ( ar c) +2000]. (778)
+Similarly, a calculation from (76.4) gives expressions for the correlation func-
+tions of the magnetic field which differ from (77.7) and (77.8) by the absence
+of the factor 1/e in front of the square bracket; the delta-function term in (77.8)
+then has no imaginary part and does not appear in the result.
+The occurrence of the imaginary part of ein the expressions (77.7) and (77.8)
+shows clearly the relation between the electromagnetic fluctuations and the
+absorption in the medium. But if we take the limit im « + 0 in these expressions,
+we obtain non-zero results. This is connected with the order in which two limits
+are taken, those of an infinite medium and zero im «. Since in an infinite me-
+dium an arbitrarily small im ¢ eventually gives rise to absorption, with our order
+of taking the limits the result pertains to a physically transparent medium in
+which, as in any actual medium, there is still some absorption.
+For example, let us take these limits in (77.8). To do so, we note that for a
+small positive im e(withw > 0)
+V-e ®—ivree. (144 ime )
+2ree
+(using the condition that re \/—« > 0). Hence, in the limit as im e +0, we ob-
+tain
+20h . wnr fo
+or sin — coth ar» (77.9)
+(E® £2), = _ (H®.H®), =
+n
+where n = +/¢ is the real refractive index. Because the delta-function term is not
+present, this expression remains finite even when the points r; and re coincide:
+1 2w%fin fio
+2) = = =
+(©). = = HP). = coth =. (77.10)
+The passage to the limit of a transparent medium could also be made at an
+earlier point in the calculation, namely in the Green’s function. Since the sign
+of im e(w) is the same as that of «, we find that in this limit the function (75.20)
+becomes
+DR, k) =
+4h Ok
+[ te — |. (77.11)
+o*n®/c?—k? +10.sgno | on?

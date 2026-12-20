@@ -1,0 +1,41 @@
+§ 34 Disintegration of Quasi-particles 133
+and on the right-hand side it is sufficient to put |p—q' + p—g. Then
+1—cos 6 = 3a(p—q)*. (34.6)
+Hence it follows that necessarily « > 0.
+We shall see later (§35) that in cases (a) and (b) the function e(p) cannot be
+continued beyond the threshold, which is thus the end of the spectrum. In
+cases (c) and (d) the disintegration of a quasi-particle with emission of a long-
+wavelength phonon causes a slight decay which may be determined by means
+of perturbation theory.*
+Let us calculate the decay of a phonon due to its disintegration into two
+phonons (case (d)). The matrix elements for this process come from the third-
+order terms in the Hamiltonian, given by (24.12). For a transition from the
+initial () state with one phonon p to the final (/) state with phonons q; and qe,
+the matrix element of the perturbation operator is
+31(2nh)8 a2 2 gd ye
+Vp = 8-4-9) 56508 (5 pase) {! Hau > (34.7)
+the suffix 0 of the unperturbed density 09 is omitted. The factor (pqig2)"”
+should be noted; its smallness (in this disintegration of a long-wavelength
+phonon) ensures the applicability of perturbation theory.*
+The differential disintegration probability per unit time is given by
+Qn, V2d8q, d3
+dw = Fal Es B) te 3
+see OM, (43.1). When (34.7) is substituted, a squared delta function appears,
+which is to be interpreted as®
+[6(p— 4 — g2)]? = aapy HP-91- 4). (34.8)
+The remaining delta function is removed by integration over d°q»; putting also
+E, = up, E, = u(qi+qz), we obtain
+aq,
+=1f;,2 4) - —%-|p- ;
+wag flee qo ra} aap [Pal 9) (P9111) aa 3
++ Which of these cases can actually occur in practice depends on the specific form of the
+quasi-particle spectrum e(p). Empirical results for liquid He‘ indicate the presence (at
+Pressures below 15 atm) of a short initial section of the phonon spectrum in which is an
+instability of type (d). The spectrum in liquid helium terminates at a point of type (a).
+Tocalculate the matrix element (34.7), we must take into account that each of the phonon
+operators é, and é$ can be taken from any of three factors 0’ and 9; this is the reason for the
+factor 3!. The delta function in (34.7) arises from the integration of the factor exp[i(p—qi—2)-
+.t/h). Lastly, we have used the fact that the directions of p, q; and q2 are almost the same.
+§ The function 6(k) arises from the integral f eq x/(2n)3. If the other similar integral is
+calculated atk = 0 (because one delta function is already present), and the integration is taken.
+over a finite volume V, we get V/(27)*, as is expressed by formula (34.8).

@@ -1,0 +1,38 @@
+278 Electrons in the Crystal Lattice
+ductor (at T « A), the Fermi distribution for them is almost exactly the Boltz-
+mann distribution, so that the electrons and holes form a classical gas.t Then
+the law of mass action follows in the usual way (see Part 1, §101) from (67.1);
+according to this law, the product of the equilibrium densities is
+nen, = K(T), (67.2)
+where the right-hand side is a function of temperature depending only on the
+properties of the host lattice, at whose atoms the electrons and holes are creat-
+ed and annihilated; this function is independent of the presence or absence
+of impurities. Let us calculate the function K(Z’) for the particular case where
+the electron and hole energies are quadratic functions of the quasi-momentum
+(66.1).
+The quasi-momentum distribution of the electrons (per unit volume) is
+given by the Boltzmann formula
+exp [ cen eth | 2 a :
+the factor 2 taking account of the two directions of the spin. The energy distri-
+bution is given by the substitution
+ak ms!
+Qn ~ vane V@e—A) dee,
+2
+where m, = (mymgms)"3 and my, me, mg are the principal values of the effective
+mass tensor m2. The total number of electrons per unit volume is thus
+12 re
+Ne = ca euelT ) WV (€e— 4) e~*!T dee;
+4
+the integration can be extended to infinity, because of the rapid convergence.
+Calculation of the integral gives
+3
+me = 2( 35) ey, (67.3)
+Similarly, :
+mT 3/2
+M =2( San) en, (67.4)
+Finally, multiplying the two expressions and using (67.1), we obtain the re-
+quired result:
+mem)? 5
+nen, = Ca T3e-4l7, (67.5)
++ The electron and hole densities in semiconductors at ordinary temperatures are 10'?-
+10°? cm~, whereas in metals they are 10°*-10* cm,

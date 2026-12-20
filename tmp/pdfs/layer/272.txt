@@ -1,0 +1,43 @@
+262 Electrons in the Crystal Lattice
+and in the non-exponential factors taking the value at k, = k,, .,. The result is
+that each of the extrema contributes to the integral the term
+Mo—E | dnex 1 | On |-¥* ny 2 biG
+[toe {tte T tert | ae VUE exp { 27ilntex + 4% de.
+The replacement of On(e, k,)/Oe by dn,,/de is legitimate, since at the extremum
+6n/dk, = 0. The plus and minus signs in the exponent refer respectively to the
+cases where k, ., is a minimum and a maximum of n(e, k,).’ We transform this
+expression by integration by parts, with
+nex
+de
+exp (27ilnex) de = sr dexp (2ziIn.x(€))
+and using the fact that the slowly varying function '6%n/@k2',, need not be
+differentiated. The integrated term does not give an oscillatory dependence on
+the field; omitting it, we have
+etinit °e exp (2zilnex) de
+2 iT {7 [: Lexp (ook )] | 8%n/Ok2 [22 (63.9)
+0
+where the summation is over all the extrema (whose significance is further dis-
+cussed below).
+The factor exp (2ziln,,) in the numerator of the integrand is a rapidly oscillat-
+ing function of e. These oscillations reduce to nothing the integral with respect
+to e everywhere except in the region e— jz, ~ T, where the denominator varies
+rapidly. The function n,,(¢) itself varies smoothly in this region, and may there-
+fore be represented as
+Nex(€) © Mex(Ha) + Nex(Ha)(E — He)
+the factor | °n/@k2|="* is simply replaced by its value at e=y,. Then, changing
+from integration with respect to ¢ to one with respect to x = (e—p,)/T and
+replacing the lower limit — u,/T by — < (since /T >> 1), we obtain*
+Ie =- D2? [2ilnex(Wo) +4 in]
+ex 21? | O°n/OK2 em uo
+t The saddle-point integral of the form fee dz is calculated by putting z = ue'*/* or
+z= ue~*l* for a > 0 or a < 0, after which the integration with respect to u extends from
+— 00 to co,
++ We use the value of the integral
+sinh-} [27ITni(ue)]-
+_ ___ it
+Ts f er*- sinh wa *
+This formula may be derived by considering the integral along a closed contour in the complex
+z-plane, consisting of the real axis, the straight line im z = 27, and two “sides” at infinity; to
+‘ensure convergence on the latter, the real parameter « is replaced by «— 70. The integral along
+this contour is determined by the residue at the pole z = iz, whence we find J—e~*7*] =
+= —2nie~™*,

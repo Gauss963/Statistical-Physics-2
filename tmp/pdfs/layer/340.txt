@@ -1,0 +1,34 @@
+330 Electromagnetic Fluctuations
+In an inhomogeneous medium, the polarization operator is, like Di a
+function of the coordinates of two points. Repeating the derivation in the coor-
+dinate representation, we obtain instead of (79.14)
+Didtr, t2) = D1, t2)+ a | Dees ¥3) Dim (3s ¥4) Dmic(tay ¥2) d3x3 d5x45
+the arguments 2, are omitted, for brevity. Applying the operator
+ea
+Pry Oxy 7 ones t Gil) nt
+to the left of this equation, and noting that D© satisfies equation (79.8) with
+é= 1, we obtain
+J Dies, t') Duke’, v2) Bx! = [e(ex)— 1] (G3 /fic®) Dur, 2),
+whence
+Din(Es3 01, 02) = (22/fic?) 64.6(r1— re) [e(é 1051, t1)— 1]. (79.17)
+The structure of a condensed medium, and hence its dielectric properties,
+are determined by the forces acting between its particles at distances of the
+order of the atomic dimensions a. At these distances (if the particle velocities
+are non-relativistic) we can neglect the retardation of the interactions, which
+becomes important only for the long-wave components (ka « 1) of the field.
+That is, in calculating the polarization operator we can neglect the long-wave
+part of the field. In the diagrams for the Green’s function ‘D,, itself, however,
+the long-wave field occurs only through the thin broken lines on the right of
+(79.12).
+The three-dimensional tensor D,, considered in this section is, of course,
+only the spatial part of the polarization 4-tensor D,,,. We emphasize, to avoid
+misunderstanding, that its time component Doo and mixed components Do,
+are not zero. Moreover, as in quantum electrodynamics, this 4-tensor is inde-
+pendent of the gauge of the potentials. In non-relativistic theory the gauge in-
+variance is obvious from the possibility just mentioned of calculating the polar-
+ization operator with only the non-retarded forces, which are independent
+of the gauge of the long-wave field.
+The components Doo and Dy; can be found from the condition for the 4-
+tensor to be transverse: D,,,k" = 0, where k“ = (i¢,, k) is the wave 4-vector:
+Do» =—(e*/hic’)[eCF| 41) 1h, | (79.45)
+Poi = (iekiltic®)[e(é|fe1)— 1.

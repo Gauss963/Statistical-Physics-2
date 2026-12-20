@@ -1,0 +1,39 @@
+168 Superconductivity
+pole of the Green’s function, is given by e(p), and we recover the result (39.20).
+We also see that the energy gap 4 and the modulus of the condensate wave
+function for the motion of pairs as a whole are proportional to each other.
+The expression (41.17) for G(P) is, however, not yet complete, since the man-
+ner of passing round the poles has not been defined. That is, the imaginary
+part of G is not yet determined; it contains the delta function 6(w-t¢), and
+therefore disappears on multiplication by w?— é in (41.15).
+When T = 0, the rule for passing round the poles is established by direct
+comparison of (41.17) with the expansion (8.7): in terms with positive and
+negative poles, the variable is to be replaced by w+i0 and w—i0 respectively;
+then (41.17) becomes
+= ue v%
+GP) = Soa 410 * @tap)a1
+@+Np
+= = eFi\(w+e—W) * (41.18)
+Now expressing F* by means of the second equation (41.14), we find
+ye
+FY. P) = Gxeti)@ Pent) * (41.19)
+But, by definition,
+ice a de d
+ig = F(x=0)= [ eae (41.20)
+Substituting (41.19), we integrate with respect to w by closing the contour
+with an infinite semicircle in the upper half-plane, and so express the integral
+in terms of the residue at the pole w = «. Then, after cancelling 5*, we find
+equation (39.16) for Ao.
+When T 0, it is somewhat more complicated to determine the imaginary
+part of the Green’s functions. To construct G(w, p) with the correct analytical
+Properties with respect to the variable w, we first write down the retarded func-
+tion G¥(w, p); it must be analytic in the upper half-plane, and is therefore
+obtained from (41.17) by the substitution w + w-+i0. The imaginary part of
+this function is
+imGF = —7[u26(w—e) + v36(w+e)].
+The imaginary part of the required function G is found from this by means
+of (36.14), which gives
+im G(o, p) = tanh (w/2T) im G¥(o, p)
+= —(1—2n,) m[uZ5(o —2)— 088(@ +6)],
+where n, is the Fermi distribution function (39.14); by using this formula,
+we change from averaging with respect to a given stationary state of the system

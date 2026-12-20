@@ -1,0 +1,32 @@
+§ 39 A Superfluid Fermi Gas. The Energy Spectrum 155
+Here we make the transformation (39.4). Using the relations (39.2) and (39.3)
+and the possibility of replacing the summation suffix p by —p, we obtain
+A= 2 Linge + Z roles— 0) Ge, bys + Be by)
++ 2Y mobili bt, - +», — bys zy, By B,, (39.9)
+B, = upb_y, — by. — v3 by, bt, - + ptt (b_p, — bty, - — By, by).
+The coefficients u, and v, are now chosen from the condition that the energy E
+of the system be a minimum for a given entropy. The entropy is given by
+the combinatorial expression
+S = — J [rtp log Myo + (1 — Mp2) log (1 — ye) ]-
+The condition stated is therefore equivalent to minimizing the energy for given
+quasi-particle occupation numbers n,,.
+In the Hamiltonian (39.9) the diagonal matrix elements are zero except for
+terms containing the products
+BE Bye = Mpar Dye By, = 1— Mtg
+Hence
+E = 25 105+ Dplib—- OB) +My -£ [E441 —Mos —My-)}*- (39.10)
+Varying this expression with respect to the parameters u, and using the rela-
+tion (39.3), we find as the condition for a minimum
+6E 2
+oy -7,4 — My —My_) [2nur ~ FED tyrel TM + — r-)| =
+Hence
+Qn yUyUp = A(uZ— v3), (39.11)
+where 4 denotes the sum
+4= = ¥ uyv,(1 —np. — Mp). (39.12)
+.
+From (39.11) and (39.3) we can express u, and v, in terms of 7, and 4:
+| 1 z(I# “ atop): 39.13
+gio z(* yarn (19)
+Substituting these values in (39.12), we obtain an equation for 4:
+Bo lems —m _
+aw yaa ="

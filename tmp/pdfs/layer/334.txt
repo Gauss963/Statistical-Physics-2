@@ -1,0 +1,48 @@
+324 Electromagnetic Fluctuations
+PROBLEMS
+ProsieM 1. Find the electromagnetic field fluctuations at a large distance from a body
+embedded in a transparent rarefied medium with which it is thermal equilibrium; the wave-
+length of the radiation and the distance from the body to the point considered are large com-
+pared with the size of the body. The body has an anisotropic electric polarizability «,(w).
+So.urion. The rarefied transparent medium is regarded as a vacuum. The required fluctua-
+tions are determined by the change in the vacuum Green’s function due to the presence of the
+body; this change is small (at large distances). To calculate the change, we start from an
+analogy in which the vacuum function D%,(@; r, 1’) (for a given suffix k) may be formally
+regarded as the electric field E,(r, r’) at the point r due to a source at the point r’. This analogy
+is based on the fact that the field E,(r, r’), like its potential Ar, r’), satisfies for r # r’ a similar
+equation to D3(w; r, r’), namely (75.16) with « = 1. Let the body be at the point r = 0. The
+field
+E,(0, r’) = Dii(w; 0, r’) = DE(;r’),
+where D#(w; r) is the Green’s function in the vacuum in the absence of the body (given by
+(77.6) with e = 1), polarizes the body and thus creates at the point r = 0 a dipole moment
+d, = &gD}(w; 0, r’). The field created in turn by this dipole moment at the point r gives the
+required change 6D2(q; r, r’). According to a formula in electrodynamics (see Fields,§72), the
+field created at the point r by a dipole moment d (varying with time as e~*) is
+a elarle
+Ox, Ox; i} r
+a
+E=d, [> Oat
+where the distance r has to be large only in comparison with the size of the body, not with the
+wavelength. This expression may be written
+ow
+E= Ft Di(o;r) d,
+(the function D(w; r) is even inr). With the dipole moment as given above, we therefore
+have
+SDE@; ¥, ¥’) = — (@? ict) Di(@; Fr) ey Diu(o; ¥’).
+The required correlation functions of the fiuctuations are now found from the general formulae
+(76.3)-(76.6) with Df, instead of Dj,. The final result is
+HAMAR, =F {hs Si} im DEO DEE =D
+he? ehalt—1
+The body is at r = 0; r; and r, are two points remote from it. There is a contribution to the
+fluctuations not only from the imaginary part of the polarizability but also from its real part;
+the latter contribution may be regarded as the result of scattering by the body of black-body
+radiation occupying the transparent medium.
+ProseM 2. The same as Problem 1, but for a body with magnetic polarizability ¢a(w).t
+SoLuTIon. In this case we regard curlyD%(w;r,r’) as the magnetic field Hr, r’) created at
+the point r by a source at the point r’; an equation of the same form as for the function Di is
+satisfied not by the field H, but by its potential A,. This field magnetizes the body, creating
+at r = 0a magnetic moment
+My = — Gq CUtlin Dia; 0, )5
++ The presence of a magnetic polarizability does not necessarily mean that the body con-
+sists of a magnetic material; for example, we may be considering the displacement of the mag-
+netic field from the body because of the skin effect.

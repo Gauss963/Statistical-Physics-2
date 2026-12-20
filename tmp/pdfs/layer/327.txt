@@ -1,0 +1,35 @@
+§ 75 Green’s Function of a Photon in a Medium 317
+According to Kubo’s formula (see Part 1, (126.9)), the susceptibilities can be
+expressed in terms of the mean values of the commutators of the Heisenberg
+operators £,(t, r):
+a3, r’) = al et(24(f, 1) £4(0,1')—25(0,¥") Rat, x)) dt. (75.11)
+0
+We shall now regard the components of the current vector j as the “forces”
+Sa: Then it is seen by comparing (75.7) and (75.8) that the corresponding quan-
+tities x, are the components of the vector potential A/c of the field. A compari-
+son of (75.11) with the definitions (75.3), (75.4) shows that the generalized
+susceptibilities «,(w; r, r’) are the same as the components of the tensor
+—DR(; r, r’)/fic?. By (75.10), this immediately gives (for non-magnetoactive
+media)
+DE; ¥, 0’) = Dior’, r). (75.12)
+The relations (75.9) become
+Aio(t) = ~ Fe | PEs 10’) jeo(t’) Bx’. (75.13)
+The mean value A is just the vector potential of the macroscopic(fully aver-
+aged; see the beginning of this section) electromagnetic field in the medium;
+henceforward the bar will be omitted from A and the other macroscopic quan-
+tities. We now use the fact that the macroscopic field due to the classical current
+j satisfies Maxwell’s equation
+4: iw
+curl Hy = —j.-—D.,
+where D is the electric induction; in the general case of an anisotropic medium,
+D, is related to the field E,, by D,,, = &(@)E;..; if the medium is inhomogeneous,
+the permittivity tensor is also a function of the coordinates, e4(, r).
+In the gauge chosen for the potentials (75.1) we have
+B, = curl Ay, Ey = iwA,/c, (75.14)
+where B is the magnetic induction, related to the field H by B,. = MH eos?
+The potential therefore satisfies the equation*
+[outlin (47mm Cutln,)—(?/c¥) E14] Ano = 4tfre/c.
+t In macroscopic electrodynamics the mean value of the microscopic electric field is usually
+denoted by E, and the mean value of the magnetic field by B, called the magnetic induction.
++ Here and henceforward we use the notation curl; = eas0/Ox,, where ey, is the unit
+antisymmetrical pseudo-tensor; (curl A), = curly,A,.

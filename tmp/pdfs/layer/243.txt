@@ -1,0 +1,39 @@
+§ 56 Effect of an External Field on Electron Motion in a Lattice 233
+instead of continuous; it quantizes the levels (see §58). The weak field intensity,
+in contrast to the potential, gives only small corrections.
+We shall show that, when these corrections are neglected, the dependence of
+the Hamiltonian on the field potential may be ascertained in a general form by
+using only the requirements of gauge invariance. Since we are considering con-
+stant fields, it is sufficient to use the invariance of the equations under time-inde-
+pendent transformations of the potential and the wave functions, of the form
+A~A+Vf, y— vexp (ieffic), (56.4)
+where f(r) is an arbitrary function of the coordinates; see QM, (111.8), (111.9).
+In a weak field, the potential A(r) is a slowly varying function of the coordi-
+nates. In order to elucidate the significance of this slowness, let us first consider
+the limiting case of a constant potential, A(r) = constant = Ao (the constant
+potential is of course fictitious, there being then no actual field, so that a formal
+transformation is in question). The change from A = Oto A = Ao is equivalent
+to the transformation (56.4) with f = Ao.r; hence, instead of the original eigen-
+functions (for A = 0)
+Pac = ta, (56.5)
+the eigenfunctions of the new Hamiltonian will be
+Use (KF) EXP { («+ 7540) a :
+From this we see that, in order to give the quasi-momentum its previous signifi-
+cance as a quantity determining the change in the phase of the wave function
+in translations, we must put k+eAo/fic = K; the quantity K thus defined may
+be called the generalized quasi-momentum. Then the new eigenfunctions are
+aK = Us, K-edgiac(r) e™,
+and the corresponding electron energy values are e,(k) = ¢,(K—eAo/fic).
+We can now assert that, for a potential A(r) that is not constant but varies
+slowly in space, the wave functions of the “zero-order” approximation (with
+Tespect to the field) are
+Ysk = Us, K—eaceyine OR; (56.6)
+the functions u are no longer strictly periodic, because of the variability of
+A.‘ The energies e,(K—eA/fic) must now be regarded as operators forming the
+1 If the functions (56.6) are expanced in terms of the y,,, the expansion will in general in-
+clude functions with various s. It must be emphasized, however, that this does not signify an
+actual transition to a different band, but simply expresses the change in the wave function un-
+der the action of the constant field. In this connection it may be recalled that a constant field
+cannot cause an actual transition with change of energy. To understand the position, it should
+be remarked that, although the field is weak, the resulting change in the classification of states
+(including the relation between quasi-momentum and energy) is considerable.

@@ -1,0 +1,40 @@
+288 Magnetism
+where e = —!e| and mare the electron charge and mass, and g the gyromagnet-
+ic ratio of the ferromagnet (cf. Fields,§45). On the other hand, for uniform mag-
+netization H,q = H; hence it follows that the constant coefficient in (69.4) is
+g|e|/2mc, and the equation of motion is therefore
+Mn oll Hex, (69.9)
+with H,,_ from (69.8).
+To form a complete set of equations, we must add Maxwell’s equation relat-
+ing the field H to the distribution of the magnetization M. The spin waves, to
+be discussed in §70, are low-frequency waves in the sense that a « ck. Under
+these conditions, the field is quasi-steady; the time derivatives may be neglected
+in Maxwell’s equations, which become
+curlH =0, div B = div(H+42M) = 0. (69.10)
+The question may arise here of the legitimacy of varying the integral (69.5)
+with respect to M with H constant despite the fact that they are related by the
+second equation (69.10). The answer is that, if we put H = —V@ (from the
+first equation) and calculate the variation of the integral with respect to @, it is
+zero by the second equation, so that the variation with respect to H makes no
+contribution to 6F.
+If the body is not in an external magnetic field, the field within it is due entirely
+to the distribution of the magnetization, and is in general of the same order as
+M. In this sense, the term H in the effective field (69.8) is a relativistic effect (the
+atomic magnetic moments, and therefore the spontaneous magnetization M,
+are determined by the Bohr magneton B=|e|f/2mc, which has c in the denom-
+inator). In the purely exchange approximation so far considered, therefore,
+the second term in (69.8) is to be omitted, and the equation of motion is
+OM _ lel, OM _
+or Qme *"* Ox, Oxz
+This equation is not linear.
+Equation (69.11) may be rewritten as the equation of continuity for the mag-
+netic moment:
+XM. (69.11)
+6M, + oy
+ot ax, = %
+where the moment flux tensor is
+My = #1 za (Mx-gyr) .
+1
+2mc Oxx
+This was to be expected, since in the exchange approximation the total magnetic
+moment of the body is conserved.

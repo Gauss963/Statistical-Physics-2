@@ -1,0 +1,42 @@
+272 Electrons in the Crystal Lattice
+valid. For a rough order-of-magnitude estimate, however, we can apply (65.8)
+even at the limit of the range where e— ys ~ fiwp, obtaining
+—imée ~ hop ~ |e—p|. (65.9)
+Lastly, when e—u >> fiwp, the range of integration in (65.6) is independent
+of e—u, since the polew = uk < wp is always between 0 and e— y. In this case,
+s k? dk ~ (wp/u)’, and the decay is
+—imée ~ hop « e—p. (65.10)
+The expressions (65.8)-(65.10) give the specific decay due to the emission of
+phonons by electrons.' We see that, in the immediate neighbourhood of the
+Fermi surface, when |e— | <«<fiwp, according to (65.8), the decay is slight
+(jim (e— 4) |<«< | e—pl), so that the concept of quasi-particles (conduction
+electrons) has an entirely definite meaning. In the range |e—y| ~ fiwp, how-
+ever, the decay of the quasi-particle becomes comparable with its energy, and
+the spectrum is blurred and loses much of its meaning. At still larger distances
+above the Fermi surface, when e—y >> fiwp (but of course still e—u<« y),
+according to (65.10), the decay remains the same in absolute magnitude but
+again becomes small in comparison with the energy e—j, so that the quasi-
+particles recover a certain significance. Of course, as well as the phonon decay
+of the conduction electrons, there is always also the decay due to collisions
+between electrons. The latter decay, characteristic of any normal Fermi liquid
+(§1), is proportional to (e—y)? and in order of magnitude is ~(e—u)*/p, i.e.
+is always small in the range where the theory is applicable.
+Let us now estimate the correction to the real part of e, i.e. to the spectrum
+itself. The real part of the integral over w in (65.5) is given by its principal
+value:
+fe-a} |s—a]
+_ ok 11
+re f DO(w, k) dw = mye [ {one orak}
+0 }
+ok 9 | s— Kak |
+~2W 8 ew tuk |
+We therefore have for re de (in ordinary units)
+: _ ye '
+re de = Zo [ k2t0g! b= wa fuk i
+8xtqurf) J | ep +huk |
+dk. (65.11)
+When e—u > hwp, the logarithm in the integrand is ~ fuk/(e—j), and the
+whole integral is estimated as fiuk’,,,/(e—) ~ fiu/a*(e— 4). Noting also that the
+t The conservation of energy in the creation of a low-frequency phonon by a quasi-particle
+is expressed by (0¢/0k).6k = v.0k = uk; this can be true only if v > u. In a metal this con-
+dition is always satisfied, since vp >> u.

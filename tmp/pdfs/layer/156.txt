@@ -1,0 +1,39 @@
+146 Green’s Functions at Non-zero Temperatures
+We must also emphasize that at non-zero temperatures the lifetime of quasi-
+particles is governed not only by their intrinsic instability but also by their col-
+lisions with one another. The decay from both causes must be weak if the con-
+cept of quasi-particles is to continue to be meaningful.
+§ 37. Temperature Green’s functions
+To construct diagram techniques for calculating the Green’s function at
+non-zero temperatures, it would be necessary to change from the Heisenber ¢
+representation of the y operators to the interaction representation, as in §12.
+This would again lead to an expression differing from (12.12) only in that the
+averaging is not with respect to the ground state. This is, however, a very im-
+portant difference: the averaging of the operator $—! can no longer be separated
+from that of the other factors as was done in going from (12.12) to (12.14).
+The reason is that a state other than the ground state is not converted into itself
+by the operator $1, but into some superposition of excited states having the
+same energy (which includes the results of all possible mutual scattering pro-
+cesses of quasi-particles). This causes a considerable complication of the dia-
+gram techniques, and new terms arise from contractions involving also y oper-
+ators from $7},
+We can, however, alter the definition of the Green’s function in such a way
+that such complications do not occur. The mathematical formalism based on
+this definition, which was developed by T. Matsubara (1955), is especially
+suitable for calculating the thermodynamic quantities of a macroscopic system.
+We define Matsubara operators by*
+YM (x, x) = Gn) e~"®’, |
+PMc, x) = eM Gz ae™, | om
+where 7 is an auxiliary real variable; these operators formally differ from the
+Heisenberg ones in that the real variable ¢ in the latter is replaced by the ima-
+ginary variable —iz.* A similar change (+ ¥™, Wt ~ @™, iajat ~ —a/an),
+for example in (7.8), gives the equations satisfied by the operators (37.1). With
+these operators, a new Green’s function @ is defined similarly to the definition
+of the ordinary Green’s function G in terms of the Heisenberg » operators:
+Gap 1, ¥15 Ty Fo) = —(T, Y(t, 11) PM (co, 42), (37.2)
+t In this section we shall write the formulae simultaneously for Fermi systems and for
+Bose systems (above the A-point). When there are alternative signs, the upper signs correspond
+to Fermi systems and the lower ones to Bose systems. The spin indices are to be omitted for
+Bose systems.
+It must be emphasized that, because of this change, the operator WY is not the same
+as Wt

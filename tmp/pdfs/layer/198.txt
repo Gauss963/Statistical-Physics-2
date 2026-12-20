@@ -1,0 +1,35 @@
+188 Superconductivity
+which is to be solved with the condition yp = 0 at x = 0, taken somewhere in
+the region of decreasing field. This solution is
+y = tanh xx/,/2, (46.13)
+and a calculation of the integral (46.12) with this function (and A = 0) gives
+Ong mgt we FE 8 (46.14)
+32x 8a" x
+The error in this value is due to neglecting here the contribution to the inte-
+gral from the region where the field decreases. To estimate the width 6; of this
+region,’ we note, first, that 1/8; ~ y® from (46.9); second, that formula
+(46.13) must remain valid in order of magnitude even at the boundary of the
+region x ~ 61, whence p ~ ~6;. From these two relations we find 6 ~ 1/+/x.
+The contribution to the surface tension from this region is ~ H?6/+/x, i.e.
+is small in comparison with (46.14) only in the ratio ~ +/x (so that the accuracy
+of (46.14) is fairly low).
+When the parameter x increases, the surface tension coefficient passes
+through zero and becomes negative. This is evident from the fact that the
+inequality «,, < 0 is always satisfied for sufficiently large x: the characteristic
+distances of variation of p(x) in this problem cannot be less than those for A(x),
+since any change in A causes a change in ; hence, for large x, the term p’?/z*
+in the integrand in (46.12) may be neglected, and the integrand is negative since
+0<A' <1(ie.0 < B < H, in ordinary units). We shall show that «,, is zero at
+(46.15)
+To do so, we rewrite the expression for «,, aS
+Ons = Heb [ [(4’— 1)?— p4] dx, (46.16)
+which is obtained from the first integral (46.12) by integrating the term y’? by
+parts and then substituting yp’ from (46.8). The integral is certainly zero if the
+integrand is identically zero, i.e. if
+A-1=-y; (46.17)
+the opposite sign cannot occur, since the field B = A’ must decrease with
+increasing x. Eliminating y from (46.17) and (46.9), we find
+A” = A(-A), (46.18)
++ We must emphasize that 5, is not the same as the field penetration depth in a super-
+conductor adjoining a vacuum. In the latter case, y~ 1 in the field penetration region, where-
+as in penetration from the phase the field decreases in a region where y is small.

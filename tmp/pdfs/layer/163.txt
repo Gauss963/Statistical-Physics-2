@@ -1,0 +1,39 @@
+CHAPTER V
+SUPERCONDUCTIVITY
+§ 39. A superfluid Fermi gas. The energy spectrum
+Tue whole of the Landau theory given in Chapter I applies only to one class
+of Fermi liquids—those whose energy spectrum is not such as to lead to super-
+fluidity. This is not the only possible type of spectrum for a quantum Fermi
+liquid, and we shall now go on to consider Fermi systems with spectra of a
+different kind. The origin of such spectra and their basic properties can be most
+clearly perceived from a simple model which allows a complete theoretical analy-
+sis: a degenerate almost ideal Fermi gas with attraction between the particles.*
+A slightly non-ideal Fermi gas with repulsion between the particles has been
+discussed in §6. At first sight, the calculations given there are equally valid
+whether there is repulsion or attraction, i.e. whether the scattering length a is
+positive or negative. In fact, however, for the case of attraction (a < 0) the
+ground state of the system thus found is unstable with respect to a certain
+rearrangement that alters its character and lowers its energy.
+The physical nature of this instability consists in a tendency of the particles
+to “pair” by forming bound states of pairs of particles lying near the Fermi
+surface in p-space and having equal and opposite momenta and antiparallel
+spins—the Cooper effect (L. N. Cooper 1957). It is noteworthy that this effect
+occurs in a Fermi gas, however weak the attraction between the particles.
+Because of this effect, the set of operators 4,,, 4, used in the problem of a
+Fermi gas with repulsion, corresponding to free states of individual particles
+of the gas, cannot now serve as a correct initial approximation in perturbation
+theory.* Instead, we must use from the start new operators, which we shall
+seek in the form of linear combinations
+= ato.
+by = ale + tele } (39.1)
+By = Uppy — Upp,
+of the operators of particles with opposite momenta and spins; the suffixes +
+t This problem is the basis of the theory of superconductivity due to J. Bardeen, L. N.
+Cooper and J. R. Schrieffer (1957). The method of solution given below is by N. N. Bogolyu-
+bov (1958).
+? An indication of the inapplicability of perturbation theory (in the form used in §6) to
+Pairs of particles with spin components +4 and momenta p, ~ — py is already given by the
+Presence of the singularity at # = 7 of the expression given by this theory for the quasi-
+particle interaction function (6.16); this singularity exists only with antiparallel spins, corre-
+sponding to the eigenvalue — 3 of the operator 61.62.
+153

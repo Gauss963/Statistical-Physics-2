@@ -1,0 +1,36 @@
+§ 48 The Structure of the Mixed State 197
+To continue the distribution found above into the range r = 6, we use equa-
+tion (48.7), which is valid for all r >> £. Expanding the Laplacian operator in
+cylindrical polar coordinates (with B = B,(r)), we can rewrite the equation
+(forr # 0)as
+BY +B'/r+B/® = 0.
+The solution of this equation that decreases as r + oo is
+B(r) = constant x Ko(r/8),
+where Ko is the Macdonald function (the Hankel function with imaginary argu-
+ment). The constant coefficient is determined by “joining” to the solution
+(48.9), using the known limiting form Ko(z) ~ log (2/zy) for z« 1(y = e€ =
+1.78). Thus we have finally
+Bor) = bbe Kelri8), 75°. (48.10)
+By means of the known asymptotic expression Ko(z) ~ (s1/2z)!"e-* for z + ©,
+we therefore find, in particular, the law of decrease of the field far from the
+axis of the filament:
+%o -
+Br) = Cardy © le, (48.11)
+Attention may be drawn to the evident analogy between the properties of
+vortex filaments in superconductors and those in liquid helium (§29). In both
+cases, they are line singularities, a passage around which alters the phase of the
+condensate wave function. The circular paths of superfluid motion round
+vortex filaments in liquid helium correspond to circular currents in the super-
+conductor; in the former, the velocity v, of superfluid motion decreases as 1/r,
+and in the latter the superconductivity current density
+j= Flew) = 3h (48.12)
+decreases in the same way. This agreement is to be expected, since in both cases.
+the relation is a direct consequence of the existence of the line singularity. But,
+whereas in liquid helium this relation v,(r) extends to all distances, in a super-
+.. conductor the decrease of j(r) becomes exponential for r >> 5. The difference is
+due to the charged state of the electron liquid: the motion of charged particles
+creates a magnetic field, which in turn screens the field; if the particle charge
+is made to tend to zero, the penetration depth 6 + co.
+We can now calculate the free energy of a vortex filament. The contribution
+from the region of space outside the core (r >> §), is given by the integrals
+Fa = ax [Bg [Coot Bydv (48.13)

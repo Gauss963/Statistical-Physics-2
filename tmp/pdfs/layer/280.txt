@@ -1,0 +1,37 @@
+270 Electrons in the Crystal Lattice
+§ 65. Effect of the electron-phonon interaction on the electron
+spectrum in a metal
+Let us consider the influence of the electron-phonon interaction on the energy
+spectrum of electrons in a metal.*
+It has been shown in§14 that for a Fermi-type spectrum the correction to the
+dispersion relation «(p) (in comparison with the spectrum of a system of free
+fermions) is
+6e(p) = 2(e—p, p)—X(O, p), (65.1)
+where © = [G]-1—G-? is the self-energy function. In the present case, the
+correction is due to the interaction with phonons, and the “unperturbed”
+spectrum is that which takes account of the “direct” interaction of the particles
+(electrons). According to (64.6)*,
+X(P) = — 6G" = 6G/[GOP = i(w/e2) | GO(P—K) D(K) d*K/(2n)', (65.2)
+but G must now be taken as the Green’s function for electrons interacting
+with one another. Near its pole, such a function has the form
+G(e—p, p) = Zle—w—eP(p—pr)+i0.sen(e-w)I-*; (65.3)
+see (10.2). The superscript (0) to v; denotes that this quantity does not yet
+include the effect of the electron-phonon interaction.
+Our object is now to obtain an estimate of the quantity (65.1), ie. of the
+integral
+be = F [1% Bo, p—k)— G(— a, p—k)} D(a, k)d*K/(2m)4. (65.4)
+It will be seen from the subsequent calculations that the main contribution to
+this integral comes from the range in which the momentum p—k and the
+energy e—a (like p and ¢) lie within the Fermi surface, ie. k<p,, o< pm.
+For this reason we can take (65.3) as the functions G.
+In spherical polar coordinates in k-space, with the polar axis parallel to p,
+we have d'K = 2k? dk dw dcos 6, where @ is the angle between k and p.
+Instead of cos 6 we use the variable p: = 'p—k|; since p? = p?+k?—2pk cos 6,
+we have
+d‘K = 2k? dk dw p, dp,/pk ~ 2nk dk dw dp,
+putting pi ~ p ~ pr.
+In the integrand in (65.4), only the factor in the braces depends on p;; it is
+{...} =—(e—#) Zle—— @— oP (p, — pr) + 10.sgn (e— 4 —)]-? X
+X[-—eP(p,—pr)—i0.sgn @)}-?.
+t The results in this section are due to A. B. Migdal (1958).
++ In the intermediate formulae, we put f = 1.

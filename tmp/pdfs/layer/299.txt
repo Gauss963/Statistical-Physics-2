@@ -1,0 +1,40 @@
+§ 70 Magnons in a Ferromagnet. The Spectrum 289
+Let us now take into account the fact that in a ferromagnet there are not only
+exchange interactions but the considerably weaker relativistic interactions
+(spin-spin and spin-orbit) of the electron angular momenta. In the macroscop-
+ic theory, they are described by the magnetic anisotropy energy, whose den-
+sity U,,, depends on the direction of the magnetization vector relative to the
+crystal lattice; these interactions determine the equilibrium direction of the
+spontaneous magnetization in the ferromagnet. The relativistic interactions in-
+clude, as already mentioned, that of M with the magnetic field H.
+Ina uniaxial crystal, the anisotropy energy has the form
+Usn = —$KM?. (69.12)
+If K > 0, the equilibrium magnetization is along the axis of symmetry (the
+z-axis; a ferromagnet of the “easy axis” type); if K < 0, the direction of the
+spontaneous magnetization lies in the xy-plane (a ferromagnet of the “easy
+plane” type). In a cubic crystal, the anisotropy energy may be written
+U an = (K’/M?)(MiM3+ M3M?+ M3M}), (69.13)
+where the axes x,y,z are along the three fourth-order axes of symmetry (the
+edges of the cubic cells). If K’ >. 0, the equilibrium vector M is along one edge
+of the cubic cells; if K’ < 0, it is along one of the spatial diagonals of the cells.*
+We shall consider the particular case of a uniaxial ferromagnet. Adding to the
+integrand in (69.5) the term U,, (69.12), we obtain on variation an additional
+term —KM,yv.6M, where ¥ is a unit vector along the axis of symmetry of the
+crystal. Thus we find for the effective field
+Keg = ain Got KM +H (69.14)
+It is easily seen that beyond this change in the effective field there is no altera-
+tion of the equation of motion (69.9) due to the inclusion of relativistic effects
+the neglect of dissipation signifies as before that the right-hand side of the
+equation of motion must be perpendicular to Hyg, ie. must have the form
+M’ XH, where M’ can differ from M only by the inclusion of relativistic
+effects, which are always small in comparison with the large quantity M and
+are therefore unimportant. The relativistic terms in H,, are added to a quantity
+that is small because M varies only slowly through the body; these terms may
+become significant at sufficiently long wavelengths.
+§ 70. Magnons in a ferromagnet. The spectrum
+Let us apply the equations derived in §69 to the propagation of waves in
+which the magnetic moment density executes small oscillations, precessing
+about its equilibrium value Mo. We shall consider a one-domain sample with Mo
+t The dimensionless quantities K and K’ for various ferromagnetic substances have values
+in a wide range from several tenths to several tens. The order of magnitude of the ratio of the
+relativistic and exchange interactions is given by a°U,,/T,, which is usually 104-1075.

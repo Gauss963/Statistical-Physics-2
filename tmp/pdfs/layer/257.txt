@@ -1,0 +1,41 @@
+§ 60 Symmetry of Electron States in a Lattice in a Magnetic Field 247
+PROBLEM
+Find the quasi-classical energy levels for a particle with the quadratic dispersion relation
+(59.1) in a magnetic field acting in any direction.
+SOLUTION. We reduce the tensor mg, to diagonal form, and measure energy and momentum
+from anextremum point, say the minimum. Then
+_i KE KE KS"
+eh) = 5 (B+ e+ if), a)
+where mm, me, ms are the principal values of the tensor my (and are positive quantities). Let
+nbe a unit vector in the direction of the field H; then
+k, = nek = mky+ mgk,+ ngks, (2)
+where 1, Mg, ty are the direction cosines of the field relative to the principal axes of the tensor
+img. We have to find the area S of the part of the plane (2) that lies within the ellipsoid (1); it
+may be written as the integral
+S= J dm.k—k,) dk, @)
+taken over the volume of the ellipsoid (1).t By the change of variables Ak, = (2erm,)"” q,, the
+integral is brought to the form
+S = (20)? ~My)” f 5(v .a— k,) da,
+where the vector v in q-space has the components », = (2em,)"*n,/A, and the integration is
+taken over the volume of the sphere q* = 1. The integration is easily carried out in cylindrical
+polar coordinates with the axis along v, and gives
+S(6, ke) = (Qar/h#) ms (e— A#KE/2m,),
+where
+my = myn + man + mani,
+my, = (mymgm,/m)”. @
+Substituting in (58.7), we find the energy levels
+_\ _ lela 1), KE
+elk) = AEE (0-2) + Se )
+§ 60. Symmetry of electron states in a lattice in a magnetic field
+In this section we shall consider the exact general properties of translational
+symmetry of the wave functions of a Bloch electron in a magnetic field, which
+do not depend on any approximation (such as the condition for the field to
+be weak or the quasi-classicality condition).
+The application of a uniform magnetic field does not affect the physical
+translational symmetry of the system, which remains spatially periodic. A
+t Letf(x, y, 2) = constant be a family of surfaces occupying a certain volume. The distance
+dl between two of these surfaces, infinitely close to each other, is d/ = df/| Vf), and the volume
+between them is dV=S(/)dl, where S(f) is the area of the surface having a given value of f.
+Multiplying the equation S(f)df =| V1 dV by the delta function 6(/) and integrating over the
+volume and df, we find the area of the surface f(x, y, z) = Oas S(0)= J 1 VF16(f) d8x. In our
+case | Vf| =- 1, and this gives equation (3).

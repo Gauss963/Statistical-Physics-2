@@ -1,0 +1,38 @@
+214 Superconductivity
+In the opposite limit, when ko >> 1, the important range in the integral
+(51.20) is x < T,/hkvp<« 1. We can therefore neglect x? in comparison with
+unity in the numerator of the integrand, and then (because of the rapid con-
+vergence) extend the integration from — o to oo. The result is
+3neT = A
+QW) = sachiogk 2 CEEAE*
+Carrying out the summation by means of (42.10), we can write this ast
+Ok) = cB/Ank,
+_ Anne? 302 4 : (51.21)
+b= me Hw, Ah gp kEo > 1.
+When T< T, we have n, ~ n, 4 = do, and B ~ 1/87. When T,-T« T.,
+the gap // is small, so that tanh (4/27) ~ 4/2T,; using formulae (40.4) and
+(40.5), we again find 6 ~ 1/;&. Thus, at all temperatures from 0 to T,,
+B ~ 1/830. (51.22)
+The function Q(k) therefore remains approximately constant in the range
+k S 1/0 (and has a regular expansion in powers of k? near k = 0); outside
+this range, O(k) decreases, as 1/k when k > 1/&. This behaviour of Q(k)
+corresponds to a coordinate function Q(r) that decreases slowly (as 1/r?) in
+the range r < &o and rapidly (exponentially) outside that range. Thus the
+correlation between the field and the current always extends to distances ~ £.
+It should be emphasized that this statement is valid at all temperatures from
+zero to T,. We have thus justified the assertion in §44 that &o is universal as a
+characteristic length parameter for superconductivity.
+§ 52. Depth of penetration of a magnetic field into a superconductor
+Let us apply the results of §51 to the problem of the penetration of an external
+magnetic field into a superconductor, which has been analysed in the London
+approximation in §44,
+Let the superconductor have a plane boundary surface and be in the half-
+space x > 0; let the external field & (and therefore the induction B within the
+superconductor) be along the z-axis parallel to the surface. Then all quantities
+depend only on the coordinate x, and the current j and the vector potential A
+(in the gauge with div A = 0) are along the y-axis. Maxwell’s equation curl B =
+= —AA = 4xj/c reduces to
+A(x) = — 4xj(xyie,_ x > 0, ($2.1)
+where the prime denotes differentiation with respect to x.
+t A formula of this kind was suggested by A. B. Pippard (1953) from qualitative arguments,
+before the microscopic theory of superconductivity existed.

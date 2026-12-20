@@ -1,0 +1,41 @@
+§ 74 Magnons in an Antiferromagnet 311
+The form of the macroscopic “equations of motion” of the vectors L and M
+is established similarly to that for a ferromagnet (§69). The condition for ab-
+sence of dissipation leads to the requirement that, because of the equations of
+motion,
+af éL 6M _
+-F= [fee ap tHe, lw =0, (74.2)
+where the “effective fields” H, and Hy, are determined by the expression
+Ff =—f (Hz. 6L+Ha-6M) dV (74.3)
+for the change in the free energy when L and M are varied; in equilibrium
+H, = Hy = 0.
+In the exchange approximation, the required equations must be invariant
+under simultaneous rotation of all the magnetic moments relative to the crystal
+lattice. This implies not only the crystallographic equivalence of the positions
+of the two magnetic atoms in the cell but also the invariance under exchange of
+Mi and Mbp, i.e. under the transformation L + —L, M —> M. Because the
+free energy is unaffected by this transformation, we have also H, ~—H,,
+Hy + Hy-
+Considering small oscillations of the magnetic moments, we put L = Lo+]
+M = m, where 1] and m are small quantities. In the linear approximation,
+the equations of motion satisfying the conditions stated are
+al
+om
+an yHuxy, rn VHLXy, (74.4)
+where v is a unit vector in the equilibrium direction of the vector Lo; the trans-
+formation L + —L implies that v + —v. Here we have used the fact that H,
+and Hy, which are zero in equilibrium, are themselves linear in 1 and m, and
+that v is the only disposable constant vector. By analogy with §69 the coeffi-
+cient y could be written as y = (gle|/2mc)Lo, but unlike the ferromagnetic
+case we now have g = 2 even if relativistic effects are neglected. For mono-
+chromatic oscillations 01/8t = —iol, etc., and the vectors | and m defined by
+(74.4) are then perpendicular to v. In the approximation considered, this means
+that the vector L precesses about the direction of v with a constant magnitude
+Leo.
+To determine the effective fields H, and Hy,, we must establish the form of
+the free energy of the crystal. The terms needed are those of the second order
+in the small quantities 1 and m, or in the case of terms containing derivatives of
+these quantities with respect to the coordinates, those not above the second
+order in the wave number of the oscillations, whose wavelength is assumed large
+compared with the lattice constant (as in §70). In the exchange approximation,
+the free energy must be invariant under simultaneous rotation of all the

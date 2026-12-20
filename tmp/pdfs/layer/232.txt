@@ -1,0 +1,44 @@
+222 Superconductivity
+It is seen from (54.6) that ©, becomes infinite (i.e.“© has a pole) under the
+condition
+I+a]I = 0. (54.9)
+This equation has the same form as that which determines the transition point
+for pairing with / = 0, differing from it only in that the “coupling constant”
+g is replaced by —a, (cf. (42.11)); taking this as an equation to determine T,,
+we must put 4 = 0, and e(p) then coincides with 7,. We see, therefore, that the
+vertex function has a pole if any of the quantities a, is negative; the transition
+temperature is then
+T® = (yéi/m) exp (—2/! a! vF); (54.10)
+cf. (40.4) and (39.19). If a, < 0 for several different values of /, the transition
+occurs at a temperature 7.” corresponding to the largest | a,'.*
+It can be shown that for any Fermi gas (or liquid) consisting of electrically
+neutral atoms, the quantities a, must always become negative for sufficiently
+large / (L. P. Pitaevskii 1959). The reason is that, in the interaction of neutral
+atoms, there is always a range of (large) distances at which it is an attraction
+(the van der Waals attraction).
+In an actual liquid of this kind, the liquid isotope He, the occurrence of
+superfluidity seems to be due to pairing with | = 1.* We shall not consider
+here the structure of the superfluid phase, and shall discuss only briefly the
+choice of the order parameter which distinguishes this from the normal phase.
+The anomalous Green’s function F,9(t, 13 t, T2) = F,(t1—r2) is a quantity
+that is zero above the transition point but not below it; as already mentioned
+in §41, it acts as the wave function for bound pairs of particles. Its Fourier
+component F,,(p) on the Fermi surface (i.e. for p = 2p,n) is a function of the
+direction n, and not a constant as in pairing with / = 0. Since the y operators
+anticommute, the function F,,(n) is antisymmetrical, as it should be, with
+Tespect to the interchange of particles: F,,(n) = — F;,(—n).
+In pairing with / = 1, as with any odd angular momentum, F,, is an odd
+function of n, and so it is a symmetrical spinor. This means that the spin of the
+pair is 1, as it should be for a state of two equal fermions with odd /. A sym-
+metrical spinor of rank two is equivalent to a vector, which we denote by d.
+In the case / = 1, the dependence of d on n must correspond to the Legendre
+polynomial P,(cos 9), ie. must be linear, d; = p,m, The complex tensor y,
+of rank two (not necessarily symmetrical) describes the superfluid phase. There
+are in fact two different superfluid phases of liquid He, with different forms
+of the tensor y,,.
+T If all a, > 0 there is no transition, and formula (54.6) for ©, is valid at all temperatures
+down to zero. Then all ©, tend to zero as 1/|log T' when T-- 0. This is an instance of the fact,
+already mentioned in the last footnote to §6, that when 7 = 0 the function © (and therefore
+the quasi-particle interaction function) is zero for particles with opposite momenta.
+? The transition occurs at a temperature ~ 10~3°K.The smallness of T, ensures the existence
+of a range in which the theory of the normal Ferm: liquid is applicable to liquid He*.

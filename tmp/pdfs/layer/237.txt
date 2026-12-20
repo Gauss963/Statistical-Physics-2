@@ -1,0 +1,35 @@
+§ 55 An Electron in a Periodic Field 227
+where the Hermitian operator Q is specified by its matrix (s’k | 92! sk). It is im-
+portant to note that this matrix is diagonal ink, and the operator $2 therefore
+commutes with the operator k = k.
+The velocity operator is found, according to the general rules, by commuting
+the operator f with the Hamiltonian of the electron. In the k representation,
+the Hamiltonian A is a diagonal matrix (with respect to k and with respect
+to the band numbers s) with elements ¢,(k).' The operator 0/0k, which acts
+only on the variable k, is diagonal with respect to s. Hence, in the expression
+= ar—e
+1 Cis) é
+=-5 (Fae) + &
+the first ‘erm is a diagonal matrix with elements
+1 aa _ 1 @e,(k)
+-+ (200-5 ~ Hye) -_7 oe
+The matrix elements of $2 are related to those of 2 by
+(sk | 8! s'k) = (i/A) [es(k) — e(k)] (sk | 2 | s’k);
+this is zero when s = 5’, i. e. $2has no elements diagonal with respect to the
+band number. Thus we have finally for the matrix elements of the electron
+velocity
+(sk |v| sk) = 8e,(k)/fOk, (sk |v! s’k) = (sk|Qis'k) (s ¥ 8"). (55.15)
+The diagonal elements of this matrix are the mean values of the velocity in
+the corresponding states. These values are therefore given as functions of the
+quasi-momentum by
+¥, = e,(k)/h Ok, (55.16)
+which is entirely analogous to the usual classical relation.
+So far the discussion has ignored the existence of the electron spin. When
+relativistic effects (the spin-orbit interaction) are neglected, the inclusion of the
+spin simply causes a twofold degeneracy of each energy level with a given value
+of the quasi-momentum k, there being two values of the spin projection on any
+fixed direction in space. When the spin-orbit interaction is taken into account,
+the situation differs according as the crystal lattice does or does not have a
+centre of inversion.
+t More precisely, it is the ks representation. We may recall that the wave functions Cx in
+this representation are not completely arbitrary, but must be periodic in k.

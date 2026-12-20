@@ -1,0 +1,32 @@
+§ 57 Quasi-classical Trajectories 239
+gives on integration (with the appropriate choice of the origin of the coordinates
+r and the quasi-momenta k)
+fk = —'e'rXH/c. (57.8)
+From this wesee that the xy-projection of the orbit in ordinary space essentially
+repeats the k trajectory, differing from it only in orientation and scale: it is
+obtained from the k trajectory by the changes
+ky ~—e!| Hylhe, k, +e! Hx/he.
+Moreover, in ordinary space there is a motion along the z-axis with velocity
+v, = 0e/hOk,. If the trajectory in k-space is closed, in ordinary space it is a
+helix with the axis along the field. If the trajectory is open, so is its projection on
+the xy-plane in ordinary space, and the motion in this plane is therefore in-
+finite.
+Some comments may be added about the quasi-classical motion of an elec-
+tron when a constant and uniform electric field E is applied to the lattice.
+The quasi-classical equation fk = eE gives
+k = ky +eEt/h. (57.9)
+The law of conservation of energy gives
+e(k)—eE.r = constant. (57.10)
+But the energy e(k) takes values in a finite range 4e (the band width); it there-
+fore follows from (57.10) that the motion of an electron in a uniform electric
+field is finite in the direction of the field: the electron oscillates in that direction
+with amplitude 4e/|e! £. If the field is parallel to any basic vector b of the re-
+ciprocal lattice, the motion is periodic with frequency w = 27! e!E/fib; when
+b ~ 1/a, we have fig ~ | e| Ea. In the general case of an arbitrary direction of
+the field, the motion is quasi-periodic.
+Lastly, let us consider the condition for the magnetic breakdown described
+above to be negligible. The probability of transition from one trajectory (in
+k-space) to another is, of course, large if these trajectories anywhere pass
+unusually close to each other. Such a situation arises when the trajectory is close
+to a self-intersecting one, or if it passes near the intersection of two sheets of the
+constant-energy surface (i.e. near a point of degeneracy). Figure 14 shows a

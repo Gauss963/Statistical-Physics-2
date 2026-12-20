@@ -1,0 +1,37 @@
+§ 42 Temperature Green’s Functions in a Superfluid Fermi Gas 169
+to averaging over the Gibbs distribution. The function G with this imaginary
+part may be written
+2
+uz UA
+oneri0 + —orenio t 2nin,[uz6(@ —e) — v75(w +.6)]. (41.21)
+G, p) =
+We now find for the function F*(@, p)
+F+(o, p) = [F*(@, P)ir=o— 28 [w—e)+H(@+6)), (41.22)
+where the first term is the function (41.19), relating to T = 0. Substituting this
+expression in (41.20) and carrying out the integration, we return to equation
+(39.15) for A(T).
+Equations (41.14) can be put in diagram form, similarly to the representation
+of equations (33.7) for a superfluid Bose system. The functions G, F and Ft are
+represented by thesame graphical elements (33.6)—one-way and two-way arrows.
+The two equations (41.14) are written
+ss =a
+P
+oe
+A thin arrow corresponds to a factor iG(P), where G(P) is the Green’s func-
+tion of an ideal Fermi gas. The wavy lines entering and leaving a vertex corre-
+spond to factors ig and — ig" respectively. Comparing (41.23) and (33.7), we
+see that these latter factors correspond to the self-energy functions iX¢. and iso
+respectively, i.e. are first approximations to these quantities. The new elements
+(two-way arrows, wavy lines) are the only special features of the diagram tech-
+nique for superfluid Fermi systems; unlike the case of Bose systems, “triple”
+vertices do not appear. The diagram technique is therefore much simpler here
+and closer to the “ordinary” kind than for superfluid Bose systems.
+(41.23)
+§ 42. Temperature Green’s functions in a superfluid Fermi gas
+In§41 we have determined the energy spectrum of a superfluid Fermi gas by
+using the ordinary time Green functions. However, in order to solve more
+complex problems (in particular, to investigate the properties of the system in
+external fields), it is more convenient to use the mathematical formalism of tem-
+perature Green’s functions (A. A. Abrikosov and L. P. Gor’kov 1958).
+The temperature function @,,is defined by the same formula (37.3) as for
+a normal Fermi gas. The temperature functions (F,5 and (,, (corresponding

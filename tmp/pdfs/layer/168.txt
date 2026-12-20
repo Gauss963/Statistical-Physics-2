@@ -1,0 +1,43 @@
+158 Superconductivity
+relation is represented by the two straight lines ¢ = vp! p—pr|, in accordance
+with the treatment mentioned at the end of §1.
+The magnitude of the gap 4 depends on the temperature, i.e. the form of the
+spectrum itself depends on the statistical distribution of quasi-particles—a situ-
+ation analogous to that of a normal Fermi liquid. Since the quasi-particle
+occupation numbers increase (tending to unity) with increasing temperature,
+it is evident from (39.15) that 4 decreases, and becomes zero at some finite
+temperature T,, at which the system passes from the superfluid to the normal
+state. This point is a phase transition of the second kind, like the 4-transition
+in a Bose superfluid.
+The presence of the energy gap in the spectrum of a degenerate Fermi gas is
+a manifestation of the “pairing” effect mentioned at the beginning of this sec-
+tion. The quantity 24 may be regarded as the binding energy of the Cooper
+pair, which would have to be expended in order to break it up.
+The Hamiltonian (39.5) takes account (as already noted in §6) of the inter-
+action only between pairs of particles in the singlet s-state: the orbital angular
+momentum of the relative motion of the particles is zero, and their spins are
+antiparallel. The pairs, having zero total spin, behave as Bose objects and may
+accumulate in any numbers at the level (of their motion as a whole) with the
+least energy, namely that for which the total momentum is zero. In this intuitive
+treatment, the phenomenon is entirely analogous to the accumulation of par-
+ticles in a state with zero energy (Bose-Einstein condensation) in a Bose gas; in
+this case the condensate is the ensemble of paired particles.
+The concept of bound pairs must not, of course, be taken very literally. It
+would be more precise to speak of a correlation between the states of a pair of
+particles in p-space, leading to a finite probability of the particles’ having zero
+total momentum. The spread dp of the momentum values in the correlation
+range corresponds to an energy of the order of 4, ie. 6p ~ 4/vg. The cor-
+responding length  ~ h/ép ~ hv;/A determines the order of magnitude of
+the distances between particles with correlated momenta. When T = 0 this
+length, called the coherence length, is
+&y ~ hor/dy
+~ (fi/pr) exp (ach/2pr | a!). (39.21)
+Since, in a degenerate Fermi gas, fi/p; is equal in order of magnitude to the
+interatomic distances, we see that &o is very large in comparison with these.
+This shows particularly clearly the conventionality of the concept of bound
+pairs.
+The origin of the Cooper effect is closely connected with the existence of the
+Fermi surface which bounds (in p-space) a finite region of occupied states at
+T = 0; an important point is that the energy density of the number of states
+on this surface is not zero. The relationship is evident in formula (39.19) for
+the gap Ao, which becomes zero as vp + 0.

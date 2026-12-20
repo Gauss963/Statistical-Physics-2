@@ -1,0 +1,37 @@
+§ 40 A Superfluid Fermi Gas. Thermodynamic Properties 163
+The total density of the gas is related to pp by
+@ = mN/V = 8xp}m/3(2ah).
+Hence
+eo
+Qn _ of am
+fs 2 ae - (40.13)
+0
+This integral does not need to be calculated specially, since it can be reduced
+to the known function A(7). Differentiating (40.1) with respect to T and com-
+paring the resulting integral with (40.13), we see that
+A
+2 = —
+ane (40.14)
+Substituting here the limiting expressions (40.2) and (40.5), we obtain
+~  On_ lo\ 4? = 49/T
+T +0: e=(FR)e 7 (40.15)
+2 Moly Tt
+TT: &= (! nr): (40.16)
+Lastly, two comments are needed concerning the range of temperature in
+which the above formulae are valid.
+As the transition point T, is approached, processes of interaction of quasi-
+particles (not taken into account in the above theory) become important; they
+are responsible in this case for the occurrence of the singularities of the thermo-
+dynamic quantities that are characteristic of phase transitions of the second
+kind. Sufficiently close to such a point, the formulae derived above must
+become invalid. However, because of the presence of a small parameter (the
+coupling constant g) in the model considered, this happens only for extremely
+small values of T,—T; we shall discuss this in more detail in §45.
+As in a superfluid Bose liquid, sound can be propagated in the Fermi gas
+under consideration (unlike one with repulsion; cf. §4), with a velocity u ~ p/m
+determined in the usual manner by the compressibility of the medium. This
+means that, as well as the Fermi-type excitation spectrum dealt with here, the
+spectrum of such a gas also contains a phonon (Bose) branch. The specific
+heat due to phonons is proportional to T? with a small coefficient, but as T + 0
+it must ultimately predominate over the exponentially decreasing specific heat
+(40.6).

@@ -1,0 +1,40 @@
+§ 63 The de Haas-van Alphen Effect 259
+the magnetic induction B) and a rapidly varying part Hf. The vector potential
+corresponding to the uniform field B increases over the whole extent of the
+orbit, taking characteristic values ~ Bry. The potential corresponding to the
+field Ht which oscillates over distances ~ a does not increase steadily, and only
+teaches values ~ Ba, which are negligible in comparison with Br,. But, as
+shown in §56, it is the potential of the field which determines the quantization of
+the motion of the electrons. Thus we conclude that it is sufficient to take account
+of just the potential A of the uniform induction B = curl A, which will play the
+part of the field acting on the electron (D. Shoenberg 1962). We shall see later
+(at the end of §63) that this situation may lead to some new phenomena in the
+magnetization of metals.
+Thus the quasi-classical quantization rule (58.7) for the electron liquid in a
+metal is written
+S(e, kz) = (20 |e|/he) B(n+$), (62.8)
+where S(e, k,) is now the cross-sectional area of the actual constant-energy sur-
+faces of the conduction electrons in a metal (near its Fermi surface).
+As in the problem of one electron in a lattice having a centre of inversion‘,
+the inclusion of the conduction electron spin causes a splitting of the levels in
+the magnetic field into two components:
+Enolke) = 8n(kz) + oBE(kz)B, o=+l. (62.9)
+The quantity &(k,) results from the averaging of a function &(k) over the quasi-
+classical trajectory. We can with sufficient accuracy regard all trajectories as
+lying on the Fermi surface itself, so that the result of the averaging depends only
+on k,. We should emphasize that, for electrons in the Fermi liquid, the difference
+of &(k,) from the value unity which it has for free electrons is due not only to the
+spin-orbit interaction but also to the exchange interaction between electrons.
+§ 63. The de Haas—van Alphen effect
+The magnetic susceptibility of a metal in weak magnetic fields (@B«T,
+where f is the Bohr magneton and B the magnetic induction) cannot be calcu-
+lated in general form. The reason is that in the theory of the Fermi liquid we can
+only deal with the paramagnetic (spin) part of the susceptibility: this part is de-
+termined by the conduction electrons near the Fermi surface, since the electron
+spins within the distribution compensate one another. The diamagnetic (orbi-
+tal) part of the susceptibility, however, contains contributions from all the elec-
+trons, including those within the distribution, where the concept of quasi-
+particles in the theory of the Fermi liquid has no meaning. The two parts of the
+conductivity are in general of the same order of magnitude, and only their sum
+has an actual physical significance.
+t Asin fact do the crystal lattices of all metals,

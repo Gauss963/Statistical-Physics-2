@@ -1,0 +1,45 @@
+200 Superconductivity
+The volume in tegral is transformed to
+Fin = (6/82) [ Bxcurl B.df, qa)
+Wirt
+taken over the cylindrical surfaces f; and f; (of small radius ro: § «<r << 5) embracing the
+cores of the filaments. When d>»é, the filament fields are additive, ie. B = B,+B,. The
+filament interaction energy is then given by the part of the integral (1) that depends on both
+B, and B,:
+Leys = (6/82){ [ BXcurlBydf+ f B,Xcurl Bydf};
+the integrals of the form J Bexcurl B,-df, tend to zero with ro. Using (48.8) and (48.10),
+we now find
+2
+ban = 2 dary hte, Bd) = Eh Kul)
+In particular, at distances d > 6,
+2
+£12 = saa_arege Olde“ 4, Q
+PROBLEM 2. Determine the dependence of the mean (over the cross-section of a cylindrical
+sample) magnetic induction B on the external field § in the mixed state when the vortex fila-
+ments are at distances d >> 6 apart, forming (in the cross-section of the sample) a lattice of
+equilateral triangles.
+SOLUTION. The area of an equilateral triangle is »/ 3d*/4 (where dis the length of a side), and
+the number of filaments is half the number of triangles in the lattice (N triangles have 3N ver-
+tices, but each vertex in the lattice belongs to six triangles that meet there); hence »=2/+/3d".
+The thermodynamic potential f per unit volume of the body in the mixed state is
+Fah St Hat OFF Fm
+where the second term corresponds to the expression (48.1) with H.1 from (48.2); in the third
+term, 2 is the energy of interaction of two filaments, and the summation is over all filaments
+passing through a unit area. Because of the exponential decrease of €,. when d > 6, it is
+sufficient to consider only pairs of neighbouring filaments. In the triangular lattice, each fila-
+ment has six nearest neighbours, so that
+1 1
+Thy ta= 67 a= Fe.
+Substituting ¢;,. from (2), Problem 1, we find
+= do 9-H. 3, e*
+fa hiya [- z+ tyOne mop
+where a = d/é. The dependence of aon § is determined by the condition for the function
+F(@ tobea minimum, which gives
+9-H = aie vae*; (3)
+he term of higher order in 1/a« 1 is omitted. This equation, together with B = vo, ie.
+a = (2fo//38°B)"?,
+gives the required dependence B(Q). As > H,;, the derivative dB/d® tends to infinity accord-
+ing to
+dB 1 1
+Bd gga :
+dj“ §-H, °° O-Fa

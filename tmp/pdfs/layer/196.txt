@@ -1,0 +1,33 @@
+186 Superconductivity
+unit area of the interface, we can therefore calculate the surface tension coeffi-
+cient as the integral
+Ons = i (7 -fr) de, (46.4)
+where the constant f, is the value of f far from the interface, for example within
+the normal phase.
+For the normal phase, the free energy f, = fy + B?/8% = fy + H2/8z, so that
+Sn = fn— He/4
+= fo — He/8x
+= fro — @/2b,
+where the last expression is found by means of (45.9). The quantity f at any
+point is expressed in terms of the free energy density f by
+f = f-HB/4n.
+Now, using (45.10), we reach the following formula for the surface tension:
+_ Bh ng, 4¢ 1 «_ HB a?
+Ons = [[Se + ae(lv' pat vain) +35 91 th 55 |e
+7 (46.5)
+The integrand vanishes, as it should, both within the normal phase (x + — ~),
+where y = 0 and B = H,, and within the superconducting phase (x + ©),
+where |p|? = —a/b, B = 0.
+It should be noted that, in the integrand of (46.5), the term iA.vy does not
+appear, since A, = 0. The corresponding term also does not appear in (45.12),
+and so the equation remaining has real coefficients; its solution may therefore
+be taken real, as will be assumed below. The first term in the current density
+(45.14) disappears, leaving
+j = —(2e?/mc) p?A. (46.6)
+We shall use instead of the variable x and the functions A(x) and y(x) the
+dimensionless quantities
+F=x/6, P= py(bllal), = A4/HS, B= ddldz = B/H.. (46.7)
+In the rest of this section, only these quantities will be used, and the bars over
+the letters will be omitted, for brevity. In these variables, equation (45.12)
+becomes
+vy" = 2.421) pty). (46.8)

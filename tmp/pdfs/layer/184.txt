@@ -1,0 +1,38 @@
+174 Superconductivity
+Formula (44.2), like (26.12) for liquid helium, presupposes that the phase varies
+sufficiently slowly in space. However, in a Bose liquid ® had to vary only slightly
+over interatomic distances, but the condition here is considerably stronger.
+The characteristic dimension for a superfluid Fermi liquid is the coherence
+length £0 ~ fvg/Ao, and the phase ® must vary only slightly over this distance,
+which is large in comparison with interatomic distances. We must emphasize
+that this is a constant (not temperature-dependent) length parameter £0. A rig-
+orous justification of the above condition will be given later (see the end of §51).
+The relation between j, and ® becomes more complicated if the superconduc-
+tor is in an external magnetic field. We shall consider here the case of a field
+constant in time. The necessary changes in formula (44.2) can be ascertained
+from the condition that the theory is gauge-invariant.
+This condition states that all observable physical quantities must remain un-
+changed by a gauge transformation of the vector potential of the magnetic
+field:
+A+A+x(r), (44.3)
+where z(r) is an arbitrary function of the coordinates. The y operators are trans-
+formed in the same way as the wave functions:
+W — Pexp(iex/ic), + ~ ¥+ exp(—iex/iic), (44.4)
+where e is the charge of the particles described by the p operator; see QM,
+(111.9). The Green’s functions G(X, X’) and F(X, X’ ’), as matrix elements of the
+products ¥Y"* or #°", are transformed according to
+GC, 4°) ~ en [Fete)—xte91} 0, 3°,
+(445)
+FX, X°) ~ exp {$n + ate9]} FOX, 2°.
+Here
+& = iF(X, X) ~ exp (2iez/hic) ,
+i.e, the phase of the condensate wave function
+D ~ D+ (2e/fic) x(n). (44.6)
+The relation (44.2) is not invariant under such a phase transformation. To
+obtain the required invariance, this relation must include a further term contain-
+ing the vector potential of the magnetic field:
+i= fin nm (00—FEA). (44.2)
+t Since the y operators appear in the second-quantized Hamiltonian (7.7) as pairs YX)
+and F(x), it is transformed by the changes (44.3), (44.4) in the same way as the ordinary
+Hamiltonian for a similar transformation of ordinary (not operator) wave functions. A trans-
+formation in the form (44.3), (44.4) has in fact already been used in §19.

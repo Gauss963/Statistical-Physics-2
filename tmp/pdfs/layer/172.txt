@@ -1,0 +1,36 @@
+162 Superconductivity
+The negative sign indicates that, as mentioned at the beginning of this section,
+the “normal” ground state is unstable when there is attraction between the gas
+particles. The difference (40.9) per particle is ~ A?/u.
+Let us now take the opposite case, 7 + T,. Differentiating (40.3) with respect
+to g, we find
+703) AdA= dAy _ 27*h® dg
+4n°T? Ao mpp g?-
+From here we substitute dg/g? in (40.8), regarding it as the difference of free
+energies:
+4
+__1@)mpr
+F,—F, = —V Goat | a dd
+and finally obtain, using (40.5),
+_ _y2mprT? T\?
+E.-F,= mALOTAU -r): (40.10)
+The difference of entropies is therefore
+_ 4mprT. T
+S,-S,=- ener d a
+As T ~ T,, the difference of specific heats tends to a finite limit,
+AmprT.
+Ci Cn =V EGS (40.11)
+i.e. there is a discontinuity at the transition point, with C, > C,,. The specific
+heat of the normal state is given (in the first approximation) by the ideal-gas
+formula (see Part 1, (58.6); expressed in terms of pp, it is C, = Vmp,T/3n'.
+The ratio of specific heats at the transition point is therefore
+CAT.) _ 12
+CAT.) 763)
++1 = 2.43, (40.12)
+As regards its superfluidity, the gas is characterized by the division of its
+density g into normal and superfluid parts. According to (23.6), the normal part
+of the density is
+82
+On = ~ 3am? We dp
+~ Ph fae
+~ "37 Bvp i) de dn.

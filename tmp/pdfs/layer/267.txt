@@ -1,0 +1,39 @@
+§62 Green’s Function of Electrons in a Metal 257
+instead of (8.7) the expansion
+(+) ood
+with the same notation e‘*? and e‘~ as previously, and the change k +—-kin
+the second term.
+The presence of non-decaying one-particle elementary excitations near the
+Fermi surface of a metal has the result that, when e is near p, the energy of the
+state depends only on k. For such states the function G,,(w; r1, 2) has a pole
+at » = e(k)—y. Near the pole, it has the form
+: Heac( Fx) 254(T2) ’
+Gop; Bas Fe) = —D— o(k) + 10.sen@ (62.4)
+When there is degeneracy with respect to spin, we must also sum over the two
+spin states.
+The determination of the energy spectrum from the Green’s function reduces,
+in principle, to an eigenvalue problem for a certain linear integro-differential
+operator.
+The basic ideas of the diagram technique in coordinate space remain the
+same in this case as for an ordinary Fermi liquid. In particular, with the self-
+energy function 2,,(t, r1, 2) as the sum of the set of diagrams determined in
+§14, we can write the Green’s function G,,(t, r1, rz) as the series (14.3), which is
+summed as the diagram equation (14.4). The thin continuous line in these
+diagrams represents the Green’s function G9)(t, r1—r2) of free electrons that
+interact neither with one another nor with the lattice. According to (9.6),
+this function satisfies the equation
+(i e+e 0+ Om at #) GY(t, t,—T) = bap6(t) 6(r — te).
+Applying the operator (...) to the left of (14.4) and then changing to Fourier
+components with respect to time, we obtain the required equation
+(+ wt Ay/2tm) Gag 5 Ray Fo) — J LaylOs Ray) Gps 8, Re) dx”
+= 6,96(r, — 12). (62.5)
+Near the pole of G (with respect to the variable w) the right-hand side of
+the equation may be omitted, leaving a homogeneous integro-differential
+equation whose eigenvalues determine the energy spectrum of the system. The
+suffix 8 and the variable r2 are not affected by any operations here, i.e. they
+act as unimportant parameters in the equation. To determine the spectrum,
+we can therefore use the equation’
+(@+ pt d4/2m) rat) — f E.(03 ¥, r') H(t’) dx! = (w—L) x(x) = 0. (62.6)
+t Fora microscopically homogeneous Fermi liquid, this equation in the momentum repre~
+sentation reduces to (14.13):
+o+ p= &%(p)+Z(@, p).

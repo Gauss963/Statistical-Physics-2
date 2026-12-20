@@ -1,0 +1,39 @@
+§ 72 The Spin Hamiltonian 301
+A system described by the Hamiltonian (72.1) is ferromagnetic if the ex-
+change integrals J,,, > 0. Let us determine the ground-state energy of such a
+system, and suppose that an external magnetic field § is also present, by adding
+to (72.1) the operator
+=~ 289 2 Snr (72.2)
+the z-axis being parallel to the field. The operator Z$,,, of the projection of the
+total spin of the system commutes both with A,,., and with VD; the states of
+the system may therefore be classified by the eigenvalues of this quantity.
+In the ferromagnetic case, the ground state corresponds to the greatest
+possible value NS of the total-spin projection, where N is the number of atoms
+in the system; this result is, of course, independent of the presence of an ex-
+ternal field, which simply distinguishes the direction of the axis.
+Let yo be the normalized spin wave function of the ground state. The maxi-
+mum value NS of the total-spin projection can be reached only if the spin
+projection of every atom also has its maximum value S. Hence yo is an eigen-
+function of each of the operators $,,:
+Suto = Sxo- (72.3)
+In the following, we shall need the operators §,, = $,+i8,, which obey the
+commutation rules
+$,$_-S_S8, =28,, $:8,—-S28, =+5Ss; (72.4)
+see QM, (26.12). Their matrix elements are
+(Sz|S4|S:—1) = (S:—1|S_| Sz) = VU(S+S2)(S—Sz+ 1]; (72.5)
+see QM, (27.12). The operator $,, increases by one the value of the component
+S,, and $_ decreases it by one. We also write
+Sma = SmurSns+#(Sm+Sn-+Sm—So+)
+and
+H=-4 YL Inn(SmsSar+ Sm—Sa+)— 280 Y Suz, (72.6)
+mon
+using the symmetry J,,, = Jg_ and the commutativity of operators pertaining
+to different atoms.
+Since the operators §,, have matrix elements only for transitions with in-
+crease of the numbers S,, for the state with the maximum values of these
+numbers we have
+Saito =0, (72.T)
+as is seen also from the explicit expressions for the matrix elements (72.5).
+Hence, when the Hamiltonian (72.6) acts on the wave function 4o, the result is
+Ayo = { -: > JnoS?— 2BSNS\ Yo
+men

@@ -1,0 +1,35 @@
+§ 68 The Electron Spectrum Near the Degeneracy Point 283
+Let us briefly consider the form of the equations describing the behaviour of
+particles near the degenerate bottom of a band in a magnetic field. We shall take
+a particular case, the second of those considered in this section, i.e. the spectrum
+(68.6).
+The direct application of the Hamiltonian formed from (68.6) by the general
+tule (56.7) would encounter difficulties because the spectrum is not analytic
+near k = 0. These difficulties can be avoided by making the change k — k=
+K—eA/fic not in (68.6) but in the matrix Hamiltonian (68.3) (with symmetriza-
+tion with respect to the components of k, in order to preserve the Hermitian
+property). Each matrix element of the Hamiltonian is then converted into a lin-
+ear differential operator which acts not only on the spin indices but also on
+the arguments of the functions ¢,(K) in the equations (68.5); these are thereby
+transformed into a set of four linear differential equations.
+To take account of spin effects in the presence of a magnetic field, we must
+add to the Hamiltonian (68.3) terms which depend directly on H and are not
+determined by considerations of gauge invariance. Since the field is assumed
+weak, the terms added must be linear in H; also, because k is assumed small,
+they must be independent of k (cf. §59). In the present case, the general form of
+such terms, invariant under all symmetry transformations of the crystal, is
+BH [+B (HsS8+ H,S3+ HS). (68.7)
+To conclude this section, we may mention the interesting situation that arises
+if one of the bands meeting at the degeneracy point ko is the conduction band
+and the other the valency band. The energy gap in such a spectrum is zero; an
+infinitesimal amount of energy is enough to create an electron and a hole with
+momenta close to ko. Such crystals are in a certain sense intermediate between
+insulators and metals. There is no energy gap, but the electron and hole states are
+separated except at one point in k-space. We may say that it is a metal in which
+the Fermi surface is shrunk to one point ko. At T = 0, such a gapless semicon-
+ductor’ has no carriers, but at low temperatures their number increases by a
+power law (not exponentially). The form of the spectrum near the point ko can-
+not be established from symmetry arguments alone; the Coulomb interaction
+of the electrons and holes causes a singularity in the matrix elements of the per-
+turbation at that point.
++ One example is a modification of tin called grey tin.

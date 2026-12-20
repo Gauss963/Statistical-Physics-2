@@ -1,0 +1,31 @@
+§51 Current and Magnetic Field in a Superconductor 211
+= g= = A in the linearized equations, where 4, the gap in the energy spec-
+trum of the gas in the absence of the field, is a real quantity.
+The linearized equations (51.9) then become
+(&. + = + +) BOCs 3 4, r+ AF OE; 8, ¥')
+= (elm) AW).VE%CE—F | 51 19)
+(-t+ hte +) FHCs 1, )-AGOCE; vv’)
+= —(ie/mc) A@). VFL; r—r’).
+Since these equations are linear in A, it is sufficient to solve them for one
+Fourier component of the field, i.e.
+A(r) = A(k) eM, k.A(k) = 0. (51.13)
+With this A(r), the dependence of @ and (Ff onr+r’ can be separated imme-
+diately by putting
+EOE 4, r') = elas r—r'emet?, (51.14)
+FOC GH) = fos rv) eet ye,
+For example, the first equation (51.12) then becomes
+[®+5 ai V+ zi) +H] ase r)+4fCssr-r)
+= (ie/mc) A(k).e "4-27 GOL; r—r’),
+and similarly for the second equation. We now make a Fourier transformation
+of the functions g and f with respect to r—r’. We finally arrive at the following
+pair of algebraic equations:
+[#—g5 (Pte) +H] eC P+4/Co) |
+|
+== (elmp.8(8) B® (CPZ)
+(51.15)
+[tgp (Brg) +H] Com) Aecen)
+= (c/me)pA(k) F (tPF)
+After some simple calculations using (42.7) and (42.8) for @ and F,
+the solution of these equations is found to be
+e (&s+0,) s+n_)+ 4?
+8(C B) = ———p.A(k) = ae ; ee ; (51.16)

@@ -1,0 +1,36 @@
+182 Superconductivity
+The boundary conditions for the field are as follows. From equation (45.13),
+since j is finite in all space (up to the surface of the body), the tangential com-
+ponent B, of the induction is continuous. The equation div B = 0 shows that
+the normal component B, of the induction is continuous. Thus the boundary
+conditions require the continuity of the whole vector B.
+In a weak magnetic field, we can neglect the influence of the field on |p |2, and
+take the latter to have the value (45.6) at all points in the body. Then the substi-
+tution of (45.14) in (45.13), followed by taking the curl of both sides, gives the
+London equation (44.11), with penetration depth
+d= me] = [eatery |. (45.16)
+The Ginzburg-Landau equations contain another characteristic length be-
+sides this: the correlation radius of the fluctuations of the order parameter p
+(in the absence of the field), which we denote by &(7). From the formulae of
+fluctuation theory (see Part 1, §146), this radius is expressed in terms of the
+coefficients in the free energy (45.3) by
+&(T) = f/2(m | a |?
+= h/2(ma)"2(T.—T)!2. (45.17)
+The characteristic lengths (45.16) and (45.17) determine the order of magni-
+tude of the distances over which there is a significant change in the order param-
+eter yp and the magnetic field, as described by the Ginzburg-Landau equations.
+The length 6 is in general characteristic of the magnetic field, and £(T) of the
+distribution of y. Both these lengths must be large in comparison with the
+“dimensions of the pair” £o, in order to satisfy the assumption that all quantities
+vary sufficiently slowly in space. Since both lengths increase as the transition
+point is approached (in proportion to(T,—T)~*”), this condition is in general
+satisfied near the transition point (see below).
+In the theory given here, the Ginzburg-Landau parameter is important; it is
+defined as the constant (temperature-independent) ratio of the two lengths:
+x = A(T)/E(T) = meb¥2/(2n)"? | e| fi. (45.18)
+face between different metals (one superconducting, the other normal), since it does not take
+into account the partial penetration of superconducting electrons into the normal metal. In
+this case, (45.15) is replaced by a more general condition compatible with n.j = 0:
+a. (- it vp Ay) = iy/t, (45.15a)
+where A is a real constant (with the dimensions of length); however, an estimate of this con-
+stant would need a more detailed microscopic investigation.

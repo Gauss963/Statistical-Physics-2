@@ -1,0 +1,38 @@
+280 Electrons in the Crystal Lattice
+operator. In the present case, because the symmetry group contains a centre
+of inversion, all the matrix elements of ¥ are certainly zero, so that there is no
+effect of the first order in k (cf. Part 1,§136). To the second order in k, the cor-
+rections to the energy are determined by the secular equation formed from the
+matrix elements of an operator having the form
+P = Fukike, (68.1)
+where },, is an Hermitian tensor operator (symmetrical in the suffixes i and k).
+These include the corrections from the terms linear in k in the Hamiltonian in
+second-order perturbation theory and the corrections from the terms quadratic
+in k in first-order perturbation theory. The matrix elements of the operator
+(68.1) certainly include some that are not zero, but relations exist between them
+because of the requirements of symmetry.
+As regards their transformation law under the symmetry operations, the
+wave functions which form the basis of the representation E, can be taken in
+the form
+pi ~ P+toy+o%2, pe ~ x7 +07? +02",
+where
+o= ei, w=", 1+o+o? = 0,
+and ~ denotes “is transformed as”. The rotation Cs about a diagonal of the
+cube transforms the coordinates by x, y, z + z, x, y; the functions p; and pe
+are transformed as shown by
+Cs: Yr Op, Yr + wpe
+The rotation C% about an edge of the cube (x, y, z + x, —Z, y) transforms the
+functions as follows:
+CE pis yp, ype Ys
+and so on. Under inversion, the coordinates x, y, z change sign; y: and yz
+are unchanged.
+From this, we easily conclude that all the matrix elements of the non-diago-
+nal components 7, are zero, and the matrix elements of the diagonal compo-
+nents reduce to two independent real constants:
+(ll yxx| 1) = (2 yxxl 2) = (yy! 1) =...
+(lyex1 2) = 2] yee] 1) = B,
+(ll yyy12) = @B, (1 | yez| 2) = w*B.
+4,
+The matrix elements of the operator (68.1) are now
+(IVI 1) = 21712) = AR,
+(V2) = 2/V|1)* = BU +ok2+0%2).

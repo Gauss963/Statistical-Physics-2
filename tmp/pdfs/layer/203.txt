@@ -1,0 +1,42 @@
+§ 48 The Structure of the Mixed State 193
+Finally, in the sense of the above derivation, the value of H,, (47.2) deter-
+mines (for any x) the upper limit of fields in which the formation of s-phase
+nuclei with arbitrarily small y is possible. Hence, in a superconductor of the
+first kind (where H,. < H,) in fields § < Hg, the thermodynamically un-
+favourable normal phase is absolutely unstable; but in the range H.» < § <
+< H, the normal phase can exist as a metastable phase. In this range, the phase
+transition of the first kind from the 7 to the s phase can only occur by the for-
+mation of s-phase nuclei with finite values of y, which is opposed by the posi-
+tive surface tension at their boundaries (V. L. Ginzburg 1956).
+PROBLEM
+Determine the critical field for a superconducting sphere of small radius R« 6 (V. L.
+Ginzburg 1958).
+So.uTIon. In this case (as in a thin film; see §45, Problem) the superconductivity is de-
+stroyed by a phase transition of the second kind. The critical field for a sphere may be found
+as that below which the n phase ceases to be stable with respect to the formation of s-phase
+nuclei. As in the text, this amounts to finding the lowest eigenvalue of the Schrédinger’s equa-
+tion (47.1). With the condition R « 6, this may be sought by means of perturbation theory
+with respect to the external field, the unperturbed wave function being y=constant (the nuc-
+leus occupies the whole volume of the sphere). The eigenvalue is then simply the mean value
+of the perturbation operator (2eA/c)*/4m (the mean value of the operator (ieh/mc) A.V for
+p=constant is zero). The vector potential of the uniform field must here be taken as A=} Xr;
+with this gauge, the solution y = constant satisfies on the surface of the sphere the boundary
+condition (45.15), which reduces ton.A = 0. The result of the averaging is
+_ @ 2e5 Agr
+Fo = met 3 FP = “Tomer *
+The critical field is found, as in the text, from the condition Ey = |a!, which gives
+HP = »/20H,6/R.
+The legitimacy of using perturbation theory is confirmed by the fact that the value found
+for Ey (at § = H!»), with the condition R « 4, is in fact small compared with the next eigen-
+value, which would correspond to a wave function varying within the sphere and would be of
+the order of f?/mR®.
+§ 48. The structure of the mixed state
+We shall again consider (as in §47) a cylindrical sample of a superconductor of
+the second kind in a longitudinal magnetic field , and ascertain the structure
+of the mixed state of the body in fields slightly exceeding the lower critical
+field H,,.°
+In this case there are nuclei of the normal phase in the main superconducting
+phase. To attain the maximum thermodynamic favourability they must have
+(with negative surface tension) the largest possible surface. The structure ex-
+pected is therefore one in which the n-phase nuclei are filaments parallel to the
+t The results in this section and in the Problems are due to A. A. Abrikosov (1957).

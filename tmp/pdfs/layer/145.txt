@@ -1,0 +1,40 @@
+$35 Properties of the Spectrum Near its Termination Point 135
+states (plane waves) with momenta p and p’. Near the threshold, the phonon momentum
+gq « p,, and the direction of q is almost the same as that of p.t We then find
+Yn = Wah) 9 —a,-a») Az (SA),
+where
+Hence the differential phonon emission probability is
+qu dq
+dw =
+= Fo P(e 2)— e(\P—a)— ua) Ge
+the delta function of momenta is removed by the integration over d°p’. Writing the argument
+of the delta function in the approximate form —uq(1— cos @) and integrating over d3g, we
+obtain
+w = 2A4*(p— p,)3/310h".
+§ 35. Properties of the spectrum near its termination point
+In this section we shall consider the properties of the spectrum of a Bose
+liquid near the decay thresholds (thresholds of disintegration) of elementary
+excitations into two quasi-particles, neither of which is a phonon (cases (a)
+and (b) in §34).* In contrast to phonon-creating disintegrations, these cases do
+not allow the application of perturbation theory, and in order to investigate
+them it is necessary to elucidate the nature of the singularities of the Green’s
+functions of the liquid at the threshold points. On the other hand, since we are
+interested only in these singularities, we can to a large extent schematize and
+thus simplify the calculations. In particular, we need not distinguish between
+the functions G and F (since their analytical properties are the same), and can
+proceed as if there were only one type of Green’s function; taking account of
+the difference between G and F would simply produce some terms with analo-
+gous analytical properties in the equations, which would not affect the results.
+The fact that the relevant singularity of the Green’s function is related to the
+disintegration (decay) of a quasi-particle into two others means, in terms of the
+diagram technique, that it arises from diagrams of the type
+Q
+=f os (35.1)
+P-O
+t We are taking the particular case where the phonon is emitted in that direction (and not
+the opposite one). For this to be so, e(p) near the threshold must have the form
+e(p) = e(p,.)+(p—p.) u+a(p—p,)*,
+with a plus sign in the linear term. From the law of conservation of energy, we easily see that
+phonon emission is then possible if « > 0, and occurs when p > p,; the momentum of the
+emitted phonon takes values in the range 0 << q « 2(p—p,).
++ The results in this section are due to L. P. Pitaevskil (1959).

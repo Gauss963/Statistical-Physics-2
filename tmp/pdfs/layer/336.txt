@@ -1,0 +1,38 @@
+326 Electromagnetic Fluctuations
+where T is the temperature of the body. Only the thermal term has been written here: the zero-
+point oscillation term in (1) remains unchanged. It should be noted that the expression (4) for
+the thermal radiation of the body depends only on the imaginary part of the polarizability.
+The energy flux calculated from (4) is not zero; it gives the intensity of thermal radiation from
+the heated body into the surrounding cold medium.
+§ 78. Current fluctuations in linear circuits
+Another interesting application of the fluctuation-dissipation theorem is the
+problem of current fluctuations in linear circuits, first discussed by H. Nyquist
+(1928).
+The current fluctuations are free electrical oscillations in the conductor (i.e.
+they occur in the absence of any externally applied e.m-f.). In a closed linear
+circuit the oscillations of greatest interest are, of course, those in which a non-
+zero total current J flows in the conductor. In what follows we shall assume
+that the condition for a quasi-steady state holds: the dimensions of the circuit
+are small compared with the wavelength 2 ~ c/w. Then the total current J is
+the same at every point in the circuit, and is a function of time only.
+This current J may be taken as the quantity x(t) which appears in the general
+formulation of the fluctuation—dissipation theorem (Part 1, §124). In order to
+ascertain the meaning of the corresponding generalized susceptibility «, let us
+suppose that an external e.m.f. & acts in the circuit. Then the rate of dissipation
+ofenergy in the circuitisQ = J&. A comparison with the expression Q = — xf,
+which serves to define the “force” f (see Part 1, (123.10)), shows that # = —&,
+or in Fourier components &,, = iwf,. On the other hand, the current and the
+e.m.f. in a linear circuit are related by &, = Z() J, where Z(w) is the im-
+pedance of the circuit. We therefore have
+Jo = CufZ = ieaf[Z,
+and comparison with the definition of the generalized susceptibility in the rela-
+tion (), = «(w)f gives a(c) = iw/Z(w). The imaginary part of « is
+ima = im (io/Z) = (w/| Z|?) R@),
+where R = re Z.
+According to the fluctuation—dissipation theorem,
+(%%)o = A coth (fico/2T).im a(w),
+‘we now find as the spectral function of the current fluctuations
+(J) = [ie/| Z(@) [2] R(c) coth (ia/2T). (78.1)
+This formula can be put in another form by regarding the current fluctuations
+as resulting from the action of the “random” e.m.f. £,, = ZJ,. This gives
+(Lo = foR(o) coth (fiw/27). (78.2)

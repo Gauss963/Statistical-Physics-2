@@ -1,0 +1,38 @@
+246 Electrons in the Crystal Lattice
+the term linear in q in equation (59.3): the operator p in this term is replaced by
+= p+ (#2/4m'e2) o X VU. (59.12)
+The operator 7 has a simple physical significance: on directly commuting the
+Hamiltonian (including #,,) with r, we find, in the absence of a magnetic
+field,
+B= i/m. (59.13)
+Similarly, in the presence of a magnetic field, by making the usual substitu-
+tion p + p—eA/c in the original Hamiltonian (including A7,,), we find that the
+term linear in A has the form —e7.A/mc, which differs from (59.8) only in
+that p is replaced by 7. The magnetic moment (59.11) must be supplemented by
+the spin magnetic moment of the free electron, giving
+My = Ske | | she) + 5 y (ee (Ree be tes, (59.14)
+With the spin-orbit interaction included, the second term in this expression is
+not zero even if the crystal has a centre of inversion: simultaneous time reversal
+and inversion yield a state with the opposite spin direction, so that the whole
+expression (59.14), if it changes sign under this transformation, must reduce
+to the mean value of the operator fo;,&,(k); cf. (56.12).
+Let us calculate the tensor &, for the case where the spin-orbit interaction
+may be regarded as a perturbation.t We can rewrite (55.17) as
+Ay =0.% X= (i2/4m2e2) VUXV. (59.15)
+Regarding (59.9) and (59.15) as a perturbation, we find the correction to the
+energy in second-order perturbation theory, retaining only the cross-terms from
+(59.9) and (59.15). This correction (which still is an operator, a matrix with re-
+spect to the spin variables) has the form (56.12), with the tensor é, given by
+— gly (hiss (Ladys + (Le dse (Kies
+Bie = Baty Fy eel has (59.16)
+where iL =rXp.
+The above discussion has related to states that are not degenerate (except
+with respect to the spin). If there is degeneracy at k = Ko, the energy has to
+be determined by setting up the secular equation which takes account of the
+perturbation (the square brackets in (59.3)) as far as the second-order terms,
+i. e. according to QM, (39.4). The properties of the resulting secular equation
+depend on the symmetry at the point ky. We shall return to this topic in §68.
+t The expression (55.17) for Fy is the first term in an expansion in powers of the relativistic
+ratio (v/c)*, and is therefore, in a certain sense, always small. This smallness, however, is irrel-
+evant to the applicability of perturbation theory in any particular band. Hence H,,, in the
+problem under consideration, cannot always be regarded as a small perturbation.

@@ -1,0 +1,38 @@
+238 Electrons in the Crystal Lattice
+If the trajectory is closed, the period of the motion is given by the integral
+ch dl,
+ano se (57.4)
+T=
+taken along the whole contour. This expression may now be converted into
+a more obviously significant form.
+We use the area S(e, k,) of the cross-section of the constant-energy surface
+€ = constant by the plane kK, = constant. The width of the annulus in this plane
+between the contours e = constant and e+de = constant is at each point
+de de
+[Oe/Ok1{ ivy’
+so that the area of the annulus is
+dS = de $ dhy/tiv..
+Hence we see that the integral in (57.4) is just the partial derivative 0S/e. Thus
+the period of the motion is
+ch? dS(e, kz)
+T= Re (57.5)
+(W. Shockley 1950). Here it is natural to introduce the quantity
+m* = (f2/2n) 0S/de, (57.6)
+called the cyclotron mass of the electron in the lattice. The orbital revolution
+frequency of the electron is expressed in terms of this quantity by
+ox = |e| H/m*c, (57.7)
+which differs from the usual formula for the Larmor frequency of free electrons
+in that their mass is replaced by m*.t
+We must emphasize, however, that for electrons in a lattice the cyclotron mass
+is not a constant, but a function of e and k,, and is therefore different for differ-
+ent electrons. Moreover, it may be either positive or negative, the electron
+moving in its orbit as a negatively charged particle or positively charged hole
+respectively. Accordingly we speak of electron and hole trajectories.
+Hitherto we have discussed the trajectory of an electron in k-space. It is easy
+to see, however, that there is a close relationship between the trajectories in
+quasi-momentum space and ordinary space. The equation of motion (57.2),
+written in the form
+hdk = —\e' de XH/c,
++ For a free electron, the constant-energy surface is the sphere € = f°k*/2m. Its cross-sec-
+tions are circles with area S = 2(2me/h*—k?), and so the derivative 6S/de = 2am/h*, and
+m* =m.

@@ -1,0 +1,43 @@
+§ 66 The Electron Spectrum of Solid Insulators 275
+acterized by the existence of a limiting Fermi surface in k-space, near which
+the electron quasi-momenta lie. In the present case, however, there is no such
+surface, and the electron and hole that appear simultaneously can have any
+quasi-momenta.
+The distinction between the two types of spectra can be more fully understood
+by considering the decay of elementary excitations. In a Fermi liquid, any quasi-
+particle outside the Fermi surface can create pairs of new excitations (a particle
+and a hole), and therefore has a finite lifetime which decreases rapidly away
+from the Fermi surface (an electron in a metal can also emit phonons; see
+§65). The decay of an individual electron (or hole) in an insulator, in an ideal
+lattice (at T = 0) is, however, precisely zero in a finite range of energies above
+its minimum value:* the formation of an electron-hole pair always requires a
+finite expenditure of energy, because of the energy gap 4 (see below). The
+emission of an acoustic phonon by a quasi-particle is possible only if the latter’s
+velocity v is not less than the velocity of sound u; see the third footnote to §65.
+The possible values of the conduction electron energy e(k) and hole energy
+e(k) also occupy bands. The width of the energy gap in an insulator is usually
+taken as the sum 4 = e¢), + e), of the smallest possible values of the electron
+and hole energies. Since the electron and the hole appear or disappear together,
+it is this sum which has a real significance, not e¢), or e“), separately; it is
+usual to take arbitrarily e“), = 0. The minimum energy values can be reached
+for electrons and holes with the same or different values of the quasi-momen-
+tum k = ko; the gap is said to be respectively direct and indirect. If the energy
+levels in the band are not degenerate (or have only double degeneracy with
+respect to the spin because of the symmetry under time reversal), e(k) near its
+minimum has the form
+eO(k) = A+ 5¢mO-Ygign, ek) = 3m, ggK, (66.1)
+where q = k—ko, and m) and m{) are the electron and hole effective mass.
+tensors.
+In the literature, the electron band is often called just the conduction band,
+and the hole band is referred to as the valency band, which in the ground state
+of the crystal is completely filled with electrons. The formation of a pair of
+quasi-particles (electron and hole) is then regarded as the result of the passage
+of an electron from the valency band to the conduction band, leaving a hole
+at its original position.
+At large distances (compared with those between the atoms), the electron
+and the hole attract each other in accordance with Coulomb’s law. They can
+therefore form bound states. The electron and the hole together constitute an
+electrically neutral quasi-particle, i. e. an exciton. Fora given quasi-momentum,
+the bound states correspond to discrete energy levels of the electron-hole system,
+t At finite temperatures there is, of course, always a decay due to scattering by other quasi-
+particles.

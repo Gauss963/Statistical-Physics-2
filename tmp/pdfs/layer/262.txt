@@ -1,0 +1,40 @@
+252 Electrons in the Crystal Lattice
+bands such that e,(k) < e; for all k are fully occupied; those with e,(k) > e
+are empty, and those for which the equation
+e(k) = er (61.1)
+has a solution are partly occupied. Equation (61.1) determines in k-space the
+limiting Fermi surface which (for each band) separates the filled and empty
+states.
+Similarly, in an actual metal there is a surface in k-space which separates
+the region of quasi-particle states that are filled (at 7 = 0) from the unoccu-
+pied states; on one side of this surface the quasi-particle energies ¢ > e,,
+and on the other side e < e,. However, the concept of quasi-particles in a
+Fermi liquid has a real physical significance only near the Fermi surface, where
+the decay of the elementary excitations is relatively slight (see §1). Hence the
+idea of occupied energy bands which occurs in the description of the spectrum
+of an ideal Fermi gas has no literal meaning in an actual electron liquid.
+The quasi-particles near the Fermi surface are called conduction electrons.
+Their energy is in general a linear function of the quasi-momentum; similarly
+to (1.12), we have
+e(k)— ep © A(k—kp).ve, (61.2)
+where ky is a point on the Fermi surface and
+Ive = (0¢/OK)y = ky (61.3)
+gives the conduction electron velocity at such a point."
+Near the Fermi surface there must also be a “transitional zone” in the con-
+duction electron distribution at non-zero temperatures. Hence we have as the
+condition for the Fermi-liquid theory to be valid T«“k,v,, where k, and vp
+are the characteristic values for the dimensions of the Fermi surface and the
+velocity on it. The dimensions k,are usually of the same order of magnitude
+as those of the reciprocal lattice cell, so that ky ~ 1/a; an exception occurs
+for the semi-metals (see below). Putting also as an estimate vy ~ fikp/m, we
+get the condition 7 < 104—10®°K, which is always satisfied in practice.
+Almost all metals have crystal lattices with a centre of inversion. According
+to the discussion at the end of §55, all energy levels of the conduction electrons
+(with given k) are doubly degenerate with respect to the spin (the metals re-
+ferred to are neither ferromagnetic nor antiferromagnetic).
+The shape and configuration of the Fermi surface are important charac-
+teristics of any particular metal. In various metals they are quite different and
+in general complicated. The Fermi surface may consist of several separate
++ Formulae such as (2.11) for the effective mass, derived in §2 for the “free” Fermi liquid
+from considerations of Galilean invariance, of course do not apply to the electron liquid in a
+crystal lattice.

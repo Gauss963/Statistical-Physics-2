@@ -1,0 +1,38 @@
+§41 Green’s Functions in a Superfluid Fermi Gas 165
+According to the fundamental principles of statistical physics, the result of sta-
+tistical averaging does not depend on whether it is with respect to the exact wave
+function of a stationary state of a closed system or by means of the Gibbs
+distribution. The only difference is that in the first case the result of the averag-
+ing is expressed in terms of E and N, the energy and number of particles in the
+body; in the second case, in terms of T and p, the temperature and the chemical
+potential. The first method is the more convenient for the discussion that fol-
+lows in this section.
+In the model of a Fermi gas considered in §39, the bound pairs are in a singlet
+state. The spin dependence of the matrix elements of the creation and anni-
+hilation operators of such a pair reduces to a unit antisymmetric spinor:
+ep = (| 0): (41.5)
+The functions (41.3) may be written
+Fp = 80pF(X1, X2), Fog = BF *(X1, Xs); (41.6)
+from (41.4), F and Ft are symmetrical in X; and X2. The spin dependence of
+the Green’s function G,, for a non-ferromagnetic system reduces to a unit
+matrix 4,5:
+Gap = 8apG.
+In a homogeneous system macroscopically at rest, the Green’s functions G, F
+and F* depend only on the differences of the coordinates of the points and the
+difference of times (see the sixth footnote to §31).
+Just as the function &(X) defined in §26 had the sense of a wave function for
+particles in the condensate, so the function iF(t,11; t, 2) may be regarded as
+the wave function of particles bound in Cooper pairs in the condensate. Then
+the function
+&(X) = iF(X, X) (41.7)
+will be the wave function for the motion of these pairs as a whole. From the
+definitions (41.3) and (41.5) it is easily seen that then F*(X, X) = i£*(X). In a
+stationary system macroscopically at rest, the function 5(X) reduces to a
+constant, which may be made real by a suitable choice of the phases of the py
+operators.
+Let us now calculate the Green’s functions thus defined for the model of a
+Fermi gas with weak attraction between the particles.
+The Heisenberg y operator satisfies the equation (7.8). Because the range of
+the forces between particles in the gas considered is small, in the integral term
+t Cf. the fifth footnote to §7. Whereas Gag in its spin structure is a mixed spinor of rank two,
+F,g and Fg are contravariant and covariant spinors respectively.

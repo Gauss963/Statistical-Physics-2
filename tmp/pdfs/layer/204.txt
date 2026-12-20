@@ -1,0 +1,42 @@
+194 Superconductivity
+field. The magnetic field that penetrates into the body and the annular super-
+conductivity currents surrounding these vortex filaments are concentrated near
+the filaments.
+As the external field approaches H,,, the number of such filaments in the
+body decreases and the distance between them increases. When this distance
+is sufficiently great, the arguments given at the end of §44 become applicable
+to the individual vortex filaments, whereby the total magnetic flux concentrat-
+ed near a filament must be an integral multiple of the flux quantum ¢o =
+= ahc/|e!; we shall see later that filaments with the lowest possible flux, do
+itself, are thermodynamically favourable. The fact that do is not zero is what
+sets a limit to the further fragmentation of the n-phase nuclei.
+When the external field, increasing from low values, reaches H,,, one vortex
+filament appears in the cylinder. We can write down the thermodynamic con-
+dition that determines this point without for the present investigating the struc-
+ture of the filament itself, but merely using the fact that it is associated with
+some (positive) energy; this energy per unit length of the filament will be denot-
+ed by e (and calculated below).
+It is evident that, in a cylindrical body in a longitudinal external field, the
+induction B also will be everywhere parallel to the axis of the cylinder. The
+same is true of the macroscopic field H = B—4xM defined in §46. The equa-
+tion curl H = 0 then shows that H is constant over the cross-section (and
+therefore throughout the volume) of the cylinder; because of the boundary
+condition that the tangential component of H is continuous, this constant value
+must be equal to the external field: H = %. Thus we have to consider the ther-
+modynamic equilibrium of the body for given volume, temperature, and field
+strength H. The condition for such an equilibrium is for F, the thermodynamic
+potential with respect to these variables, to be a minimum (see ECM, §30).
+Let F, be this potential for a superconducting cylinder; since B = 0 in the
+superconducting phase, F, is the same as the free energy F,. Then the potential
+F for a cylinder with one vortex filament will be
+F = F.+Le—fH.BdV/4x
+= F,+Le—§ | Bav/4n.
+The term Le is the free energy of the filament (L being the length of the fila-
+ment, which is equal to that of the cylinder), and the last term is the difference
+between the potential F and the free energy F. Since the induction B is entirely
+concentrated near the vortex filament in the body, we have J Bd = Ldo,
+where @o is the flux of the induction through the cross-section of the filament.
+Thus 5
+F =F, +Le—Lo,/4z. (48.1)
+The occurrence of vortex filaments becomes thermodynamically favourable
+when the quantity added to F, is negative. Equating it to zero, we thus have as

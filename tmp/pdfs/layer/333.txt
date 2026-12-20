@@ -1,0 +1,41 @@
+§77 Electromagnetic Fluctuations in an Infinite Medium 323
+The imaginary part of this function depends only on the way in which the poles
+@ = +ck/n are avoided; separating it by means of (8.11) and substituting in
+(77.2), we obtain
+(PER) = 2 (S bu— se )fo(" -k)-3(2 +4) coth fi
+or
+(77.12)
+The arguments of the delta functions in this expression have a simple physical
+significance: they show that the field fluctuations with a given value of k are
+propagated in space with velocity c/n, equal to that of propagation of electro-
+magnetic waves in the same medium. The inverse Fourier transformation of
+(77.12) leads us back to (77.7), of course.
+The energy of the fluctuation electromagnetic field in a transparent medium
+(with » = 1)in the spectrum range dw is, per unit volume of space,
+dor)
++208).1 5°
+see ECM, §61.' Substitution of (77.10) readily gives
+= = [CE
+1 orn?
+[x foo+ ait wy Ae aw do. (77.13)
+The first term in the square brackets is due to the zero-point oscillations of the
+field; the second term gives the energy of electromagnetic radiation in thermo-
+dynamic equilibrium in a transparent medium, i.e. the energy of black-body
+radiation. This part of the formula could also have been obtained without con-
+sidering fluctuations, by means of a generalization of Planck’s formula for
+black-body radiation in a vacuum. According to this formula, the energy of
+black-body radiation per unit volume in the wave vector range d°k is
+foo 2dk
+a n> ;
+the factor 2 takes account of the two directions of polarization. Correspondingly
+to obtain the spectral energy density we must replace d*k by 4ak°dk and sub-
+stitute k = w/c. To change from a vacuum to a transparent medium, it is
+Sufficient to write k = nw/c, i.e.
+2
+Ke dk = I2(dk|dw) doo = oe AO) dey
+dw
+which gives the required result.
+t The total energy is found by integrating with respect to from 0 to oo; the factors of
+2 in the square brackets arise because, by our definition of the spectral functions of the fluctua-
+tions, the mean value (x*) is obtained by integrating (x*),, with respect to w/2n from — co to co
+{see Part 1, (122.6).

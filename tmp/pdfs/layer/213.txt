@@ -1,0 +1,37 @@
+§ 49 Diamagnetic Susceptibility Above the Transition Point 203
+or
+=- : (49.7
+AF = TY log E,+a (49.7)
+In terms of the quantum numbers x and p,, this expression becomes
+! a
+apa _y 22/79 a0 (49.8)
+1 dp.
+Qahyre © } °8 En tata
+This sum diverges for large E, but the divergence is in fact spurious and due
+only to the fact that the original formula (49.1) is applicable only for slowly
+varying functions (r): the change in p over distances ~& must be small. In
+terms of the eigenvalues E,, this means that only EZ, << #?/m& are allowable.
+Cutting off the sum over n at some large N which satisfies the condition stated,
+we use Poisson’s formula
+N N
+LIM+4) = [fO)ax—a VOM
+n=0 é
+see Part 1, (59.10). When applied to (49.8), the integral term here is easily seen to
+give a contribution to the free energy that is independent of ; this term is not
+needed in calculating the magnetic susceptibility, and we shall omit it. In the
+second term, we can now let N + oo, so that the cut-off parameter does not
+appear in the result :*
+=v orf __: _
+4F =V 48202hmc? ( a+p?/4m ~
+Finally, calculation of the integral gives
+eT S
+AF = V ap dy" (49.9)
+Hence the magnetic susceptibility is
+1 AF eT,
+“= — VR = 7 Tima TT
+(49.10)
+(H. Schmidt 1968, A. Schmid 1969). We see that the susceptibility increases
+as (T—T,)~’” near the transition point. In this range, (49.10) is the principal
+contribution to the magnetic susceptibility of a normal metal.
++ In the coefficient we have put 7’ ~ 7,. For 7 close to 7,, the important values in this in-
+tegral are p, ~ +/(ma) ~ i/é(T) « h/&5, i.e. satisfy the requirement stated.

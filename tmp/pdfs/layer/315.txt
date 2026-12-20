@@ -1,0 +1,37 @@
+§73 Interaction of Magnons 305
+Hamiltonian (72.1), we get
+Fa}2 » Size, SpSean SasSat
+mn
+SUS+1¥ 1
+= 3
+since 5S; = 35(S+1)8q. The specific heat is then
+__NSHS+1)?
+Cou = Gp
+in agreement with Part 1, (73.4).
+ProsieM 2. Neglecting the interaction between spins, calculate the magnetization of a
+paramagnet with any relation between O and 7.
+Sotution. The partition function (for one spin in the field) is
+s
+z= 3 4 OP (—2BHS/T)
+— Sin 289(S + $)/T
+sinh BQ/T = *
+A calculation of the free energy, followed by differentiation with respect to §, gives the magnet-
+ization
+M= Fry kez
+= Zin {(s+f) comm 22OS+® _ 1 cotn fey
+{L. Brillouin 1927). When P< T, this expression becomes (72.15). In the opposite limit,
+when £Q >» T, the magnetization tends to its nominal value according to
+w= 2S {1-e00(-22P)}
+§ 73. Interaction of magnons
+There is considerable methodological interest in the problem of the contribu-
+tion from magnon interaction to the magnetic part of the thermodynamic
+quantities in a ferromagnet. The calculations in §71 were based on an ideal
+gas of non-interacting magnons. Let us consider this problem for a system
+described by the exchange spin Hamiltonian (72.1).
+Having in view the determination of only the contribution of the lowest
+order in the small ratio T/T,, we need only consider the pair interaction of
+magnons. This means that we have to consider two-magnon states of the system
+in which the total-spin projection is NS—2.
+This corresponds to the wave functions
+Yaa = [4S(2S—1)]-¥? $, S70, \
+Yun = (2S)-? $a—Sa-%o, 1 # D; (73.1)

@@ -1,0 +1,39 @@
+$54 Cooper Effect for Non-zero Orbital Angular Momenta 219
+the existence of the condensate function and considerations of gauge invar-
+iance, it is clear that the basic properties of the superconductor (the supercon-
+ductivity current, and the Meissner effect) will continue to exist in this range.
+The absence of a gap in the spectrum is shown (in the equilibrium properties of
+the superconductor) by a non-exponential temperature dependence of the spe-
+cific heat. There is no conflict with the Landau condition for superfluidity
+(§23), because in disordered systems (such as the alloys in question) this condi-
+tion does not apply, the elementary excitations having no definite momentum."
+& 54. The Cooper effect for non-zero orbital angular momenta of the pair
+It has been mentioned several times that the occurrence of superfluidity in a
+Fermi system is due ultimately to the Cooper effect, the formation of bound
+states (pairing) by mutually attracting particles at the Fermi surface. For a
+Fermi gas, the condition of attraction is formulated as that of a negative
+scattering length a = f U dix, ie. a positive scattering amplitude for two
+particles in a state with zero orbital angular momentum of their relative motion,
+/ = 0 (this state makes the main contribution to the scattering at low energies).
+A much stronger statement is valid, however: pairing (and therefore super-
+fluidity) occurs if the interaction is attractive even for just one value of the
+angular momentum / (L. D. Landau 1959). We must emphasize that the
+system in question is an isotropic one (liquid or gas), in which the states can be
+classified according to the value of /.
+The statement will be proved for a Fermi gas bya method that in principle
+allows us to determine the temperature T, at which the transition to the super-
+fluid state occurs, using only the properties of the system (normal Fermi gas)
+at temperatures T > T,.
+It has been noted in §18 that, in the mathematical formalism of Green’s
+functions for a normal Fermi system, the energy of the bound state of the pair
+of particles appears as the pole of the vertex function I’; the same is true (when
+T = 0) of the temperature vertex function, which we denote by t. When such
+2 pole appears, the whole formalism in fact becomes inapplicable, but it is still
+applicable at the instant when, with decreasing temperature at T = T,, a pole
+appears; the binding energy of the pair must then be zero, and the states of the
+superfluid and normal phases coincide.
+In the skeleton diagram
+4 2
++ See also the fourth footnote to §39. The theory of zero-gap superconductivity is
+described in the original paper by A. A. Abrikosov and L. P. Gor’kov, Soviet Physics JETP
+12, 1243, 1961.

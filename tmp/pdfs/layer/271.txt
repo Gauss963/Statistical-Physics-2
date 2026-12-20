@@ -1,0 +1,33 @@
+§ 63 The de Haas-van Alphen Effect 261
+Let us first separate from 2 the part @ that is an oscillatory function of the
+field, transforming the sum (63.3) by means of Poisson’s formula:*
+2F(0)+ 5. Fn) = f F)dx+2re ¥ f Feeds. (63.4)
+° =" 0
+The first term in this formula when applied to (63.3) gives the non-oscillatory
+contribution to Q; we omit this, and write
+BYT, =
+O=a- dearer are Dt (63.5)
+where J,, is the oscillatory part of the integral
+Iw = j an [ioe {Ite fe ee Ne erin dk, (63.6)
+and we have used the notation uy, = y—oBéB.
+For the further analysis we define the function
+chS(e, kz) 1
+me ke) = —SelelB 2
+(63.7)
+(cf. (62.8)), and change from integration over 7 in (63.6) to integration over €:
+Tre = } [ toe { l+exp oe £ } em dk, de; (63.8)
+the choice of the lower limit of integration over e, which has been arbitrarily
+taken as zero, is immaterial, since in any case only the neighbourhood of
+€ = y, is important in the integral.
+Since the function n(e, k,) is large, the exponential factor in the integrand in
+(63.8) is a rapidly oscillating function of k,. These oscillations reduce to nothing
+the integral with respect to k,, and so the main contribution comes from the
+ranges of the variable k, in which n(e, k,) varies least rapidly and the oscillations
+are therefore slowest. Thatis, the main contribution to the integral comes from the
+regions near the extrema of » as a function of k, for any given e. Let k,, ex(é) be
+one such point; near it, we calculate the integral by the saddle-point method,
+putting in the exponent of the exponential
+ne, Kes) % tex(e)-+2 2 (a), fs kee
+Nex(€) = n(e—kez,ex(£)),
+t See Part 1,§60. It is not important that the term F(0) in the sum in (63.4) has a coefficient
+4, since only the terms with large ” are significant in the sum (63.3).

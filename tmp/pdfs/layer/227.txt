@@ -1,0 +1,43 @@
+§53 Superconducting Alloys 217
+Let the impurity atoms have no angular momentum, and therefore no mag-
+netic moment (non-paramagnetic impurities). In such a case, they only slightly
+affect the thermodynamic properties of the superconductor in the absence of a
+magnetic field. The reason is that such impurities do not destroy the symmetry
+under time reversal: the interaction between impurity atoms (distributed in
+some manner) and electrons can be described by specifying a potential field
+U(r). According to Kramers’ theorem, the electron energy levels in such a field
+remain doubly degenerate, and the states corresponding to these levels are
+changed into each other by time reversal, so that electrons in them can form
+Cooper pairs. This will happen, as before, near the sharply defined Fermi
+surface, with the difference that this surface itself now forms the boundary of
+the occupied states not in momentum space but in the space of quantum
+numbers in the field U(r); at low impurity concentrations, the density of quan-
+tum states near the Fermi surface changes only slightly.
+It is therefore clear that, after averaging over the positions of the impurity
+atoms, we must obtain formulae that differ from those of the theory of pure
+superconductors only by corrections that are of the same order of smallness as x.
+When these unimportant corrections are neglected there is, in particular, no
+change in the temperature T, of the transition point and the discontinuity of
+the specific heat at that point (P. W. Anderson 1959). There is therefore also no
+change in the ratio «2/b of the coefficients in the Ginzburg-Landau equation
+(see (45.8)); the form of this equation is independent of the presence or absence
+of impurities, and it is equally valid for pure superconductors and for super-
+conducting alloys.
+On the other hand, the magnetic properties of a superconductor, and in
+particular the magnetic field penetration depth, change considerably even when
+1 ~ &, Let us estimate the penetration depth, assuming that the mean free
+path / < & although the concentration x « | (A. B. Pippard 1953).
+The collisions of electrons with impurity atoms annihilate the correlation in
+the motion of electrons at distances r 2 /. This means that the kernel Q(r)
+in the integral relation between the current and the field in the superconductor
+will decay exponentially at distances r ~ / < &. Accordingly, in the momen-
+tum representation, the function Q(k) will remain constant in the range k < 1/l.
+The value of this constant may be found by “joining” at kJ ~ 1 to formula
+(51.21), which remains valid for k >> 1// >> 1/&. Thus we find that
+ne? IA 4
+Q0) ~ re op MoE for kl <1. (53.1)
+The penetration depth 6 is determined by the relation k? ~ Q(k)/c when
+k ~ 1/8 (see §52). Using (53.1), we find
+_ & we
+8 ~ pn(T = 0) [rear earer7 |
+~ dE(T) (Eo/1)?s (53.2)

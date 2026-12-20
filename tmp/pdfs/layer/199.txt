@@ -1,0 +1,38 @@
+§ 46 Surface Tension at Boundary of Phases 189
+the solution of which (with the boundary conditions A’ = 1 at x = — oo and
+A =O at x = o) determines the field distribution; by virtue of (46.17), the
+boundary conditions (46.10) for y are then satisfied automatically. We need
+not actually solve (46.18), but simply verify that for »* = } the equation (46.8),
+which has not yet been used, or equivalently its first integral (46.11), must
+necessarily be satisfied. Substituting (46.17) in (46.9), we obtain p’ =—}4y;
+this value of y’, with A’ from (46.17), in fact satisfies equation (46.11) identically
+with x? = >.
+PROBLEM
+For a superconductor with x <« 1, find the first field correction to the penetration depth in
+weak fields.
+SoLUuTION. We take the surface of the superconductor as the yz-plane, with the z-axis in the
+direction of the external field, and the x-axis into the body. The distribution of the field and
+y in the superconductor is given by equations (46.8), (46.9), which are to be solved with the
+boundary conditions
+yp =0, B=A’'=G at x=0,
+y=1, A=0 at x=0o;
+the first of these is (45.15). We seek the solution in the form
+p= l+pi), A=-He-*+ Ai),
+where , and A, are small corrections to the solution at x = 0, which corresponds to the Lon-
+don decay of the field (44.13). The correction y, is given by the equation
+VY = Bt pt getgren®,
+whence, with the boundary conditions,
+1 1 =:
+Pi = 7 PG ere Ty? npr, (ty
+For A, wecan now write the equation
+Af = A,-29 ey,
+and substitute for ; only the second term in (1), which is of the first order in x. Using the
+boundary condition (4j = 0 when x =0) and neglecting where possible the higher-order
+terms with respect to in the coefficients, we find
+A, =—$910+ v2gers—e tv), @
+This gives the corrections to the field decay within the superconductor. The effective pene-
+tration depth 6,41 is, by definition, such that
+Hb.u = f BX) dx =-AQ) = $-A,(0).
+°
+Returning to ordinary units, we find from (2)
+w= [1+ 99 (Ge) |

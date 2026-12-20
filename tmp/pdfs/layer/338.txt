@@ -1,0 +1,36 @@
+328 Electromagnetic Fluctuations
+for positive ¢,. It has been shown in §75 that the functions DR (w; 11, t2) may
+in a sense be regarded as generalized susceptibilities occurring in the general
+theory of the response of a macroscopic system to an external interaction. Hence
+there followed the symmetry property of these functions expressed (for non-
+magnetoactive media) by equation (75.12); because of the relation between
+DR and D,,, the latter have a similar property,
+Dik bs3 1, 82) = Dui(ls3 Fa, 01)» (79.5)
+From this equation together with (79.4), it now follows that the functions
+D,{C,3 1, ¥2) are even functions of the discrete variable ¢,, so that for all its
+values (positive and negative) we have
+Did Gs3 ta, ¥2) = DRG |Cs 15 02, r2)- (79.6)
+Furthermore, the function D®(w; r1, r2), like any generalized susceptibility, is
+real on the positive imaginary w-axis (see Part 1, §123); it therefore follows from
+(79.6) that the function D,(¢,; r1, F2) is real for all values of ¢,. Lastly, it follows
+from these properties that the original function ‘D,,(t; r1, F2) is real and an even
+function of 7:
+Dit; ¥1, ¥2) = Dif —T3 tr, 82). (79.7)
+The relation (79.6) between the temperature Green’s function and the re-
+tarded Green’s function enables us to write down immediately the differential
+equation that must be satisfied by the function D,, in an inhomogeneous me-
+dium; to do so, it is sufficient to replace w by i|¢, | in equation (75.15) or (75.16).
+For example, with an isotropic non-magnetoactive medium having p = 1,
+we find the equation
+[ on bu at4t ei|2e|,8) ou] Dudes t) 0’) =—ArhdyS(e—¥'). (79.8)
+For a homogeneous infinite medium, the function D,y(¢,; r, r’) is expanded as
+a Fourier integral with respect to the difference r—r’. The components of this
+expansion satisfy the algebraic equations
+wr [ests buk?— but ei [05 0] Dudbss k) = Sits (79.9)
+and are given byt
+__ 4ach ike
+Pal ® =~ eae ere | Bagley |
+Since the function D,(¢,,k) is expressed (in the long-wavelength range
+ka<« 1) in terms of e(w), the diagram technique for calculating it becomes a
+t In practical applications (cf. §80), the function D,, always occurs as a product with C2,
+and this removes the divergence at?, = 0.

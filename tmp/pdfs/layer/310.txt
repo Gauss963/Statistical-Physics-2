@@ -1,0 +1,45 @@
+300 Magnetism
+§ 72. The spin Hamiltonian
+To derive the magnon dispersion relation for all values of the quasi-momen-
+tum, and not only in the long-wave limit, we must naturally make use of more
+detailed information about the microscopic structure of a ferromagnet.
+Let us consider an insulator consisting of atoms with zero orbital angular
+momentum but non-zero spin S. If we are not concerned with highly excited
+states resulting from excitation of the electron shells of the atoms, we can
+average the Hamiltonian of the system over the orbital variables of the electrons
+of atoms in the ground state (with the atomic nuclei fixed at the lattice sites).
+This gives the spin Hamiltonian of the system, containing only the operators
+of the total spins of the atoms.*
+If we take into account just the exchange interaction, which depends only
+on the relative orientations of the spins, the operators of the atomic spin
+vectors must appear in the Hamiltonian as scalar combinations. It is of con-
+siderable methodological interest to investigate a system described by the
+simple Hamiltonian
+exces =-4 DY JamSeSay Jam = J(ta—Tm), (72.1)
+meo
+where the summation is over all atoms; the “vector” suffixes m and n (with
+integral components) label the lattice sites, and r, are their position vectors.
+The numbers J,,, are called exchange integrals; cf. QM, §62, Problems.* With
+independent summation over m and n, each pair of atoms appears twice in
+the sum (72.1), and of course Jun = Jan
+In (72.1), all the magnetic atoms in the lattice are assumed to be the same
+(one in each unit cell). The basic assumption underlying this Hamiltonian is,
+however, that the atoms in the lattice are sufficiently far apart. The exchange
+integral is determined by the “overlap” of the wave functions of two atoms, and
+decreases very rapidly (exponentially) as the distance between them increases.
+For a system of atoms far apart, we can therefore assume a pair interaction,
+and (72.1) then contains no terms with products of spin operators of more than
+two atoms. To the same accuracy, we may suppose that the exchange inter-
+action between two atoms comes about through a single pair of electrons, one
+in each atom. Then the interaction operator is formed bilinearly from the
+electron spin operators, and after averaging over the states of the atoms, biline-
+arly with respect to the atomic spins (C. Herring 1966).*
+t The procedure is similar to the construction of the Hamiltonians of individual atoms
+describing the fine structure of the atomic levels; cf. QM, §72.
++ The description of the exchange interaction by means of the spin Hamiltonian is due to
+P. A. M. Dirac (1929). The Hamiltonian (72.1) was introduced by J. H. van Vleck (1931), and
+is usually called the Heisenberg Hamiltonian, because it corresponds to a ferromagnet model
+first discussed by Heisenberg.
+§ In such conditions, the summation in (72.1) must of course be taken only over pairs of
+adjacent atoms. This, however, does not simplify the formulae, and it will therefore not be
+shown explicitly.

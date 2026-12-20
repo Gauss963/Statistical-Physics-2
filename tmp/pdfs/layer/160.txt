@@ -1,0 +1,32 @@
+150 Green’s Functions at Non-zero Temperatures
+We substitute this expression in the definition (37.3) of the Green’s function;
+taking the particular case t, > T2, we find
+Gas ty %) = — te {96-1(r1, 0) PAE(x) 6(%4, 0) 6-1(r2, 0) PiGe2) (2, 0};
+the arguments r, and re are omitted, for brevity. Noting that, when t, > tz >T3,
+G(T, Ts) = G(Ty, Tr) G(T» Ts)>
+(Tq, T) ENT, T) = (Tay Ts)
+we obtain
+Gules 19) = 1180 (7-50) [6 (7) Hae oar Pea a¢e00)|
+The factors in the square brackets are already in order of increasing t from right
+to left. We can therefore write
+Geely, %) = — tr {-1[T, P(x) PY (a) s}}, (38.5)
+where
+6 = G(1/T, 0).
+It is easily verified that in this form the expression remains valid for t < te
+also.
+In contrast to (12.12), equation (38.5) contains an extra (Gibbs) factor,
+and the averaging is over states of a system of interacting particles. We shall
+show that these two differences cancel out, and a complete analogy with (12.14)
+exists. To do so, we use the formula
+en? — eB a(x, 0), (38.6)
+which is obtained by substituting (38.1) in (38.4) and then comparing the re-
+sulting expression with the definition of ¥™ (37.1). By means of (38.6) we can
+substitute in (38.5)
+en BT g-] /T, 0) = e-A0r,
+The factor e®” is taken outside the trace, moved from the numerator to the
+denominator, and put in the form
+e- OT = tre AT — tr e~ RUT G(1/T, 0).
+Lastly, multiplying the numerator and denominator by exp({o/T), where Qo
+is the thermodynamic potential of an ideal gas for the same values of u, T and V,
+we find
+Gash 2) =~ Fy TPC) PAC) Ae (38.7)

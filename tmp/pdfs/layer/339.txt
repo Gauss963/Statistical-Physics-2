@@ -1,0 +1,36 @@
+§ 79 Temperature Green’s Function of a Photon in a Medium 329
+technique for calculating the permittivity of the medium. The latter quantity
+also has a definite diagram significance, which will now be elucidated.
+We shall represent the exact D function by a thick broken line, and the va-
+cuum function D by a thin one:*
+------9, —-----9 (79.11)
+The whole set of diagrams representing the D function can be expressed as a
+series exactly analogous to the series (14.3) for the function G:
+mene = --= § --O--- t-te (79.12)
+where a circle stands for the set of diagram blocks that do not fall into two parts
+joined only by one broken line; this set will be denoted by —D,,/47. The func-
+tion D,, (analogous to the self-energy part of the Green’s function of the par-
+ticles) is called the polarization operator.
+The diagram equation (79.12) is equivalent to
+wane - + H+: (79.13)
+cf. the derivation of (14.4) from (14.3). In analytical form, this is
+Diz = DPQ+DP(Diml 4a) Dats (79.14)
+where all the factors are functions of the same arguments ¢, and k. Multiplying
+this equation on the right by the inverse tensor D~! and on the leftby[D]-},
+we can rewrite it as
+D4 = (D7 \n—Dix/4e. (79.15)
+Finally, taking D~",, from the left-hand side of equation (79.9), and a similar
+expression with e = 1 for [D]~*,, we find
+Die Ses k) = (CE /fic?\feGE|Cs1)— 1] Sits (79.16)
+which determines the diagram significance of the function e(w)—1 at a discrete
+set of points on the positive imaginary w-axis. The analytical continuation of
+e(i!C,|) to the whole of the upper half-plane must, in principle, take account
+of the facts that e(w) cannot have a singularity in this half-plane and that
+ew) + Las |w| +o?
++t The use of broken lines to denote the D functions cannot cause any misunderstanding
+here, since this and the following section do not explicitly involve the energy of pair interaction
+of the particles in the medium (for which that notation was previously used).
+= In an anisotropic medium, we must write
+Dukes, ky = (Citic?) [eal | Os 1)— Sua).
+In this form, the expression remains valid when there is spatial dispersion and ¢4 depends on
+the wave vector as well as on the frequency.

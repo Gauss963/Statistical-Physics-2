@@ -1,0 +1,29 @@
+§ 46 Surface Tension at Boundary of Phases 187
+Equation (45.13) with j from (46.6) is
+A" = Ay’. (46.9)
+The boundary conditions on these equations in the problem considered
+(corresponding to the m and s phases as x -— oo and x + oo) are
+=0, =A'=1 at x=—@
+y=0, B=A at x . (46.10)
+p=1, A =0 at x=.
+It is easily verified that equations (46.8), (46.9) have the first integral
+(2/x2) p'2-+ (2— A?) y?— t+ A’? = constant = 1, (46.11)
+the value of the constant being determined from the boundary conditions.’
+Lastly, the expression (46.5) becomes
+5
+One = He [Fev +d 2) pty (a'— pel de
+= a i) [erttacr—p| dx, (46.12)
+with the second equation obtained by taking p* from (46.11).
+Let us now examine the above equations, and take first the case x < 1 (which
+usually occurs in superconducting pure metals). This inequality signifies that
+6(T) « &(T), ie. the magnetic field varies considerably over a distance small
+compared with the characteristic distance of variation of the function (x).
+Figure 6 shows diagrammatically the distribution pattern for the field and y
+in this case. Where the field is large we have y ~ 0; then the field falls abruptly
+and (x) begins to change slowly (over distances ~ 1/x) in the absence of the
+field. Putting A = 0 in (46.11), we find the equation
+4
+Fic. 6.
+t From the conditions (46.10) it necessarily follows that y’ = 0 at x = +o, and from the
+same conditions and (46.9), that A” = O and A = Oat x = oo; the definite value of A(co) is
+the result of takingy real.

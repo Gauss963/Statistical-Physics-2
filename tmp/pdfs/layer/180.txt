@@ -1,0 +1,39 @@
+170 Superconductivity
+to the time functions F,, and F;4) will be defined by the analogous formulae
+Feoltay 13 Tay Be) = Ym, NT, PMOL m, N+2),
+— 42.1
+Fahey, t15 tests) = Fm N42 | 07, OMPE| mw). | 2D
+The spin dependence of these functions is separated (as in (41.6)) in the form of
+factors g,g:*
+Fup = 808F, Fup = — 80h F- (42.2)
+Like G, the functions (F and (F depend only on the difference t = t1—T,
+and satisfy the relations (37.6) with the upper sign:
+Flt) = —Fe+ WT), Fe) = -—F(x+ 1/7). (42.3)
+The Fourier series in t for these functions therefore contain only odd “frequen-
+cies” (37.8a):¢, = (2s+1) aT.
+The Matsubara yp operators for t = 0 are the same as the Heisenberg opera-
+tors fort = 0:
+Mr = 0,r) = M(t = 0,0).
+Comparing the definitions of F, F with those of F, F*, we thus find that
+FO, 4: 0,1) = 2), F(0, 7; 0, 1) = 5*(n), (42.4)
+where J is to be understood as the condensate wave function averaged over the
+Gibbs distribution, i.e. expressed in terms of the temperature of the system.
+We shall show how the temperature Green’s functions may be used to obtain
+again the energy spectrum of a superfluid Fermi gas at non-zero temperatures.
+The equations for the temperature functions GZ, F, F are derived in an exact-
+ly analogous way to equations (41.12) and (41.13); differentiation with respect to
+t replaces that with respect to t, and equations (41.8) and (41.9) are replaced by
+others which differ by the substitution of r for it. As in (41.11), we separate from
+the mean value of the product of four Matsubara y operators the terms con-
+taining matrix elements for transitions in which the number of particles changes
+by 2. The resulting equations are
+a Aa _
+(- ot imt #) Ar, 3 0, + g8F(z, vr; t', v’) = i(t—1') de—r’),
+oA = et
+(Z+f+4) F(t, v3 0’, ')—gS"* Q(z, v3 7’, r’) = 0.
+(42.5)
+After the change to Fourier components, these equations become
+(5-1) BCs, p)+8EF Cn P) = 1, | (42.6)
+— (s+ 1p) F (Ss p)- 85" GCs, p) = 0.
+t The different signs in the definitions of (Zand 7 (in contrast to the same signs in (41.5))
+are appropriate because the factor / in (41.3) does not appear in (42.1).

@@ -1,0 +1,42 @@
+§75 Green's Function of a Photon in a Medium 315
+In this gauge, the Green’s function is a three-dimensional tensor of rank two,
+DulX1, X2) = KTA(X1) A X2)), (75.2)
+where i, k = x, y,z are three-dimensional vector suffixes and the angle brackets
+denote (as in (36.1)) averaging over the Gibbs distribution for a system consist-
+ing of the medium and the radiation present in it in equilibrium; since the
+photons are bosons, there is no change in the sign of the product when the
+operators 4,, A, are interchanged by the chronological operator. Moreover,
+the operators 4, are self-conjugate (since the photon is a strictly neutral par-
+ticle); no distinction is therefore made between A, and A} in (75.2).
+The basic concept in the construction of all photon Green’s functions must,
+however, be not (75.2) but the retarded Green’s function, defined by
+DRX, Xs) = {aan A(X2)— Ax(X2) A(Xi)), th > ta, ; (15.3)
+0 h<he;
+the minus sign between the two terms in the angle brackets corresponds to the
+definition (36.19) for Bose statistics.
+For a closed system, the Green’s function depends on the times ft: and te
+only through their difference f = t— f2. The coordinates r; and re, in the general
+case of an inhomogeneous medium, appear in the Green’s function independ-
+ently: D3(t; r1, r2). Accordingly, the Fourier expansion will be made only
+with respect to time, the component being
+DR(o3 11, 12) = f mR; 1, F2) dt. (75.4)
+0
+By considering quantities averaged over physically infinitesimal volumes, we
+restrict ourselves to considering only the long-wavelength part of the radiation,
+in which the photon wave numbers satisfy the condition
+ka «1, (75.5)
+where a denotes the interatomic distances in the medium. In this frequency
+range, the photon Green’s function can be expressed in terms of other macro-
+scopic characteristics of the medium, the permittivity e(w) and the permeabil-
+ity u(o).
+To do so, we write the operator of the interaction of the electromagnetic
+field with the medium,
+P= (haar, (75.6)
+c
+d
++ In the general case of an arbitrary gauge of the potentials, the photon Green’s function
+is a 4-tensor D,y; in the gauge (75.1), Doo = 0, Do; = 0. The general tensor and gauge proper-
+ties of the photon Green’s function in statistical physics are the same as in quantum electro-
+dynamics of a field in the vacuum. The definition (75.2) differs in sign from that used in ROT.
+It is chosen here so as to correspond to the definition of the Green’s functions of other bosons,
+including phonons.

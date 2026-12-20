@@ -1,0 +1,35 @@
+§ 64 Electron-Phonon Interaction 269
+face. It can be intuitively described as resulting from the emission of a virtual
+phonon by one electron and its absorption by another (J. Bardeen 1950,
+H. Fréhlich 1950).
+Let us consider the diagram
+a vA
+'x (64.9)
+aN
+Pes PoK Pe
+representing the scattering of two electrons by the exchange of virtual phonons;
+the 4-momenta P = (e—y, p), K = (w,k), and yu is the chemical potential of
+the electrons at T = 0, which is equal to the limiting energy e,. This diagram
+corresponds to the vertex function
+Ty,28 = Tbuy8ps, iT = (—iw/e)?iD(K),
+or
+wk?
+P= ~ ga FID)”
+(64.10)
+with fo = e;— e1, Ak = pi—pi.
+The momenta of electrons near the Fermi surface are in order of magnitude
+DP ~ Dr ~ hija. Scattering of electrons through an angle ~1 corresponds to a
+phonon momentum 4k ~ fi/a and phonon energy fuk ~ hula ~ fwp, where
+@p is the Debye frequency; for metals, fwp «< ey. On the other hand, the
+electron cannot transfer an amount of energy greater than e—e,. Hence, if for
+both electrons | e—er| << wp, we certainly have
+I = wou? > 0. (64.11)
+Taking into account the significance of I as a scattering amplitude (§16), we see
+that its sign corresponds to attraction between particles. It must be emphasized
+that this result is valid only for electrons in a comparatively narrow shell (with
+energy thickness ~ Aw p) in momentum space near the Fermi surface. This fact
+has already been used in §43 to determine the value of the cut-off parameter in
+the theory of the superconductivity of metals*.
++ For a rough estimate of the constant w in metals, we may note that the change in the
+electron energy must be of the order of the energy itself (~ ep) when the density change
+@ ~ o;hence w ~ ey.

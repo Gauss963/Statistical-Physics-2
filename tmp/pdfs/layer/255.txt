@@ -1,0 +1,38 @@
+§ 59 The Electron Effective Mass Tensor in the Lattice 245
+The next terms in the Hamiltonian after (59.7) contain the field H in the
+“pure” form (i.e. without acompanying operators @/8Q). Such terms cannot be
+found simply from considerations of gauge invariance. Let us determine the
+first of these terms, which is linear in H. Because of the relative smallness of this
+correction, we can calculate it with Q = 0.
+Let us first investigate this problem without the spin-orbit interaction. The
+term of interest, linear in H, can only arise from the term linear in A in the
+original exact Hamiltonian (56.2) of the electron, i.e. by averaging with respect
+to the wave function »,,, the expression
+—(e/2mc)(p-A+A.p) =—(e/me)A.p; (59.8)
+the equality depends on the gauge already chosen, with div A = 0. This adds
+to the Hamiltonian (59.7) the term
+H® =—M.H, (59.9)
+where
+M = (€/2mc)(sko |r Xp| Sko) (59.10)
+is just the mean value of the magnetic moment of the electron in the state sko.
+We must emphasize that the correction (59.9) may be added to the Hamiltonian
+(59.7) without any fear that this effect has already been partly taken into account
+by the substitution (59.6): the terms linear in H in (59.7) do not occur when
+Q=0.
+We expand the expression (59.10) by the matrix multiplication rule, using
+the fact that, from (59.4), p has no diagonal matrix elements:
+Mz = rz YU Q)er (Peder (Qe)or(Py)es]
+(and similarly for M, and M,); the correction to the Hamiltonian (59.7) is,
+as it should be, expressed in terms of matrix elements of the operator 2. Using
+the relation
+Qys = pesli(ey— es),
+we can put M in the form
+— 16 yy (Peas (Dy) e's — (By) a0 (Da)es
+Me ame Yer kya) OD
+If the crystal has a centre of inversion, M is zero, and therefore so is the whole
+correction (59.9): under simultaneous time reversal and inversion, the state of
+the electron is unchanged (if its spin is ignored), and the right-hand side of
+(59.11) is therefore unchanged, whereas the magnetic moment must change sign
+under this transformation.
+We now take into account the spin-orbit interaction in the crystal by adding
+to the Hamiltonian (56.1) the spin-orbit term A, from (55.17). This changes

@@ -1,0 +1,39 @@
+§ 64 Electron-Phonon Interaction 267
+in which the electron moves; this change in the field is called the deformation
+potential.
+The electron-phonon interaction plays a decisive role in transport phenomena
+in semiconductors and metals, but here we shall be interested only in the quali-
+tative influence of this interaction on the energy spectrum of the electrons.
+To study it, we may usefully ignore the complications due to the anisotropy of
+the lattice and its microscopic inhomogeneity. Thus we regard the medium as
+a microscopically homogeneous isotropic liquid, and accordingly only longi-
+tudinal acoustic vibrations can occur in it.
+In the first approximation with respect to the deformation, the potential
+corresponding to this simplified model may be written
+Vae(t) = + [ Wer) oe) ax’, (64.1)
+where 0’ is the variable part of the density of the medium (and 9 is its constant
+equilibrium value). The function W(r—r’) decreases over distances of the order
+of the interatomic distances a. We shall simplify the expression (64.1) further
+by noting that, for interaction with phonons with wave numbers k« 1/a,
+these distances may be taken as zero, i.e. we assume that W = wé(r—r’) with w
+a constant. Then U,.¢ = wo’(r)/o. In the quantum theory in the second-quanti-
+zation representation, this potential is written as the Hamiltonian of the elec-
+tron-phonon interaction,
+Bey = (wle) J E(t, 6, PACE, ny asx, (64.2)
+where the operators Y and ¥* refer to the electrons, and 6’ is the Heisenberg
+density operator describing the phonon field; for free phonons (not interacting
+with electrons), it is given by (24.10).
+In the mathematical formalism of Green’s functions, as applied to the elec-
+tron-phonon interaction, we have not only the electron Green’s function G but.
+also the phonon Green's function defined by
+D(X, Xo) = D(X,— X2) = — KT 6%) 6X2), (64.3)
+the chronological product being expanded by the rule (31.2), which corresponds
+to the case of bosons. For free phonons, the Green’s function in the momentum
+representation is
+ok i 1
+(0) = -
+Do, k) Qu \a=aer area}
+—_ ss,
+w—wk2+i0 ”
+(64.4)
+see §31, Problem. (In these intermediate formulae, we put f = 1.)

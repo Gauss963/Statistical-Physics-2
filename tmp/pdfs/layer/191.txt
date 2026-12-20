@@ -1,0 +1,36 @@
+§ 45 The Ginzburg-Landau Equations 181
+with respect to p* and integrating by parts in the integral of the term (Vvp—
+2ieAlhic)7dy", we find
+OF = {{-ay (o- Fea) v+ap+biviy} oy* av
+he 2ie ° ae.
++ $ (v9 Fe Ay) ov at; (45.11)
+the second integral is taken over the surface of the body. Putting 6F = 0,
+we obtain as the condition for the volume integral to be zero for arbitrary dy*
+oh (_ing-a)’ p+ ap+o|ylty = 0; (45.12)
+im cA) ptap+biply =0; .
+varying the integral with respect to p gives the complex conjugate equation,
+and therefore nothing new.
+Similarly, varying the integral with respect to A gives Maxwell’s equation
+curl B = (4x/c)j, (45.13)
+and the current density is
+a FF oy oy 2eF ie
+j=-a, VY Vee vy)—T ler A, (45.14)
+which agrees with (44.7); we have written j for j,, since in thermodynamic equi-
+librium there is no normal current. From (45.13) we have the equation of conti-
+nuity divj = 0, which may also be obtained by direct differentiation of (45.14),
+using (45.12).
+Equations (45.12)-(45.14) form the complete set of Ginzburg-Landau equa-
+tions.
+The boundary conditions on these equations are found from the condition
+that the surface integrals in the variation 6F are zero. Thus we get from (45.11)
+the boundary condition
+n.(—i vy ay) =0, (45.15)
+where n is the normal vector at the surface of the body. As a result of this con-
+dition, the normal component of the current (45.14) is also zero, as it should be:
+nj = 0.7
+t With the boundary condition (45.15), y itself is not zero, as the wave function apparently
+ought to be at the boundary of the body. This is because p actually falls to zero only at dis-
+tances ~ from the surface, but such distances are regarded as negligible in the Ginzburg-
+Landau theory.
+The condition (45.15) has been derived here essentially for a superconductor-vacuum
+boundary. It remains valid for a boundary with an insulator, but it is not correct for an inter-

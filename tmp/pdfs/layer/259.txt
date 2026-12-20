@@ -1,0 +1,40 @@
+§ 60 Symmetry of Electron States in a Lattice in a Magnetic Field 249
+tion of the energy levels must consequently be based on the irreducible projec+
+tive representations of the translation group, just as, in the absence of the field,
+they are based on the irreducible ordinary representations of this group.
+The translation group is Abelian (all its elements commute), and therefore
+all its irreducible ordinary representations are one-dimensional. The base
+function » of each such representation is simply multiplied by a phase factor
+under translation; for two successive translations, this factor must be equal to
+the product of the factors for each translation separately. This means that
+Ty = e&-+y,
+where k is a constant vector, the quasi-momentum of the electron, which is the
+parameter classifying the irreducible representations.
+A complete classification of the irreducible projective representations of the
+translation group can be made (E. Brown 1964, J. Zak 1964) if the magnetic
+field satisfies the condition
+h = 4xpa,/qv, (60.5)
+where p and q are any two relatively prime integers, and a3 is one of the three
+arbitrary chosen basic vectors a1, a2, as of the lattice; v = a; Xag.as is the
+volume of a unit cell of the lattice. Thus the magnetic field must be along one
+of the lattice vectors, and hv/4mas must be a rational number. Multiplying
+(60.5) by a1 Xa2, we can also write this condition as
+h.a, Xa, = 4zp/q. (60.6)
+To classify the irreducible projective representations of the translation group
+it is important to note that we can select from this group a sub-group (the
+magnetic sub-group) with respect to which the representation is not projective
+but ordinary. With the condition (60.6), such a sub-group is the set of transla-
+tions of the form
+Bm = MyAy + MpGBe + Neg (60.7)
+with integral coefficients 1, m2, 13. For, when the vector h is along as and
+satisfies the condition (60.6) for all translations of this form, the exponent in
+(60.3) is zero or a multiple of 2x, so that all the factors w(a, a’) == 1.+ The set of
+translations (60.7) forms a lattice with basic vectors a1, ga2, a3, Which we call
+the magnetic lattice. The magnetic reciprocal lattice correspondingly has basic
+vectors by, be/q, bs, where bi, be, bs are basic vectors of the original reciprocal
+lattice.
+The irreducible ordinary representations of the magnetic sub-group, like
+those of the whole translation group, are one-dimensional; they are charac-
+t The choice of the magnetic sub-group is in general not unique: instead of (60.7) we can
+take any set of translations of the form a,, = 1918, +12922+ M83, Where qj, g2 are integers
+such that 9192 = @.

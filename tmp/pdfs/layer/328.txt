@@ -1,0 +1,41 @@
+318 Electromagnetic Fluctuations
+Substituting A,, in the form (75.13), we find that the function D® must satisfy
+the equation
+[eurl miu mn COLI) — (0? /c*) €u] Dik(w3¥, ’) = — 4ahbuS(r—r'). (75.15)
+This equation is considerably simpler for media that are isotropic (in each
+volume element), where the tensors ¢,, and sy, reduce to scalars. The permeabil-
+ity is usually close to unity, and we shall take u = 1 in the rest of this section.
+Putting e, = 26, and 4, = d,, we get the equation
+2
+(ream, 800 bu Selo; 2) DR(o; r, r’) = —4ahby5(r—r’). (75.16)
+Thus the calculation of the retarded Green’s function for an inhomogenous
+medium amounts to the solution of a certain differential equation (I. E. Dzya-
+loshinskii and L. P. Pitaevskil 1959).
+At the interfaces between different media, the components of the tensor DR
+must satisfy certain conditions. In equation (75.16), the second variable r’ and
+the second suffix k are not involved in the differential and algebraic operations
+on the tensor DR, i.e. they act only as parameters. Hence the boundary condi-
+tions are to be imposed only with respect to the coordinates r for the function
+D(w; x, r’), regarded as a vector with the suffix /. These conditions correspond
+to the requirement that the tangential components of E and H be continuous, as
+given by macroscopic electrodynamics.* Since E = —A/c, the role of the vector
+E is here played by the derivative —(1/c) @D}(t; r, r’)/Ot or, in Fourier com-
+ponents,
+i(w/c)DR(@; r, r’). (75.17)
+Similarly, the role of the vector H (which is the same as B when y= 1) is played
+by ‘
+curl); Di; r, 8’). (75.18)
+For a spatially homogenous infinite medium, the function DR depends only
+on the difference r—r’. For the components of the Fourier expansion with re-
+spect to this difference, the differential equation (75.16) becomes a set of alge-
+braic equations
+2
+— [aki uk? +61 o(@)| D&(@,k) = bx. (75.19)
+a
+t The function D2 is the Green’s function of Maxwell’s equations in the sense familiar in
+mathematical physics, namely the solution of the field equations with a point source, satis-
+fying the retardation condition. The advanced function D4 satisfies the same equation with
+e* instead of e.
+3 The boundary conditions for the normal components of B and D give nothing new in this
+case, because in a field that varies with time as e~*' the equations div D = 0 and div B = 0
+are implied by the equations curl E = ‘wB/candcurlH = —iwD/c.

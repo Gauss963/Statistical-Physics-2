@@ -1,0 +1,31 @@
+§ 37 Temperature Green’s Functions 147
+where T, is the “t-chronological operator”, which places the operators from
+right to left in order of increasing t (with change of sign when operators are
+interchanged for Fermi systems); the brackets {...) denote averaging over the
+Gibbs distribution. This averaging may be written explicitly if the definition
+(37.2) is expressed as
+Gap = —te (WT, $M(ry, 3) PM (x, r2)}, = exp (27) » (37.3)
+where tr denotes the sum of all the diagonal matrix elements. This is called a
+temperature Green's function, in contrast to the “ordinary” function G, called in
+this connection a time Green’s function.
+Like G,5, Gs for a non-ferromagnetic system in the absence of an external
+magnetic field reduces to a scalar: G,, = @6,,. For a spatially homogeneous
+system, its dependence on r; and re again reduces to a dependence on the dif-
+ference r = r—r2.
+It is also easily seen that, by its definition (37.3), @ depends only on the differ-
+ence t = t;—Z2, For example, let t: < 72; then’
+Gea is eT ty {e-AT 1 (49) eet # G(r) ey,
+or, with a cyclic interchange of factors in the trace,
+@= tert fe OTF G+ (ro) Gr), 1 < 0, (37-4)
+which makes evident the truth of the statement.
+The variable t in practice takes values only in a finite range
+-UT<t<1/T. (37.5)
+The values of G(r) for t < 0 and t > O are related in a simple manner. When
+T = T—T > 0, we find, similarly to the derivation of (37.4),
+eo a eT te fe OT-OP G05) e-™ HE(e)}
+= -aye" tr fe GH (r2) ec“ OUT-OF' GED}, = 0,
+and comparison with (37.4) gives
+QB) =FGC+I/T), 1<0; (37.6)
+from (37.5), the argument of the function on the right is positive when 7 < 0.
+t The factor 2 in parentheses applies to Fermi systems; it is to be replaced by 1 for Bose
+systems.

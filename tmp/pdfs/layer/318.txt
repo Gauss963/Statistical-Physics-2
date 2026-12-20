@@ -1,0 +1,37 @@
+308 Magnetism
+and «(k) is the energy of one magnon, determined by (72.13); the summation
+over k’ is replaced by integration over one reciprocal lattice cell.
+Thus the exact problem (for the Hamiltonian (72.1)) of the two-magnon
+states of the system reduces to the solution of an equation exactly similar to
+Schrédinger’s equation for a system of two particles in the momentum repre-
+sentation; cf. QM, (130.4). The functions e(k) play the part of the kinetic
+energies of the particles, and the kernel U(K, k, k’) of the integral equation
+that of the matrix element of the energy U of their interaction for a transition
+(scattering) from states with momenta k;, ke to states with momenta k;, k;,
+where
+ki = $K+k, =$K-k, k= $K+k, ke =iK-4&’.
+Then U(K, k, k’) is suitably written in the form
+NU (Ki, ke; ki, ke) = As[J(k1)+J(ke)+ J(ki) + J(k2)]
+—FVki— ki) + J(k1— ks). (73.10)
+In the general case, equation (73.8) with (73.9) is very complicated. We shall
+calculate only the correction to the thermodynamic quantities when S > 1.
+The simplicity of this case is due to the fact that the magnon energy e(k) is
+proportional to S, and the interaction U of the magnons is independent of S;
+for S >> 1, the coefficient in (73.9) is Ay ~ +. Hence U may be regarded as a
+small perturbation, and the correction Q;,, (from the magnon interaction) to
+the thermodynamic potential Q is given by just the mean value of U. By taking
+the “diagonal matrix element”
+U(k1, ke; ki, ke) = a [J(k1)+J(ke)—J(ki—ke)—J(0)], (73.11)
+we average over a state with given magnon quasi-momenta. The statistical
+averaging over the equilibrium distribution of magnons is then carried out by
+integration:
+= {ks mk) ease a) EEE, 3.12)
+where n(k) = [exp (e(k)/T) —1]~} is the Bose distribution function.
+At low temperatures, the integral is governed by the range of small k, and
+ks, and accordingly all the e(k) and J(k) are to be expanded in powers of k.
+Then e(k) is given by the quadratic expression (72.14). Since J(k) is an even
+function of k, the first terms in its expansion are also quadratic:
+Ik) © J(0)+ankike.
+Then
+1
+UK, ke; ki, ke) = W aixksikox.

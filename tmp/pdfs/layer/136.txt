@@ -1,0 +1,40 @@
+126 Superfluidity
+A considerable number of diagrams in each order of perturbation theory,
+constructed by the above rules, are identically zero, however. This is due to
+the absence of above-condensate particles in the ground state of an ideal Bose
+gas, as is particularly clear if we trace back to the origin of the diagrams in the
+coordinate representation: all contractions of the form wor, in which the
+above-condensate particle annihilation operator is to the right and acts first
+on the ground state, are zero; this leaves only contractions of the form (ryt
+Diagrams with a closed continuous line are zero: such a line arises from a
+contraction (Y’*(t, r) ¥“(t,r)), which is the above-condensate particle density.
+Diagrams containing a continuous line closed by a broken line
+—
+are zero: such a line arises from a contraction eet, ro) Y(t, 3) of two p
+operators within the same interaction operator P(2), in which W'* is to the left
+of &.
+Lastly, all diagrams are zero in which a closed circuit is formed by any
+sequence of continuous and broken lines with all the continuous lines in the
+same direction. Such a circuit can be represented as follows, with the time
+arguments of the p operators shown at the end-points of the lines:
+ral te
+Neg o”
+4 ts
+The arguments at the ends of each broken line are the same.* Those of the
+functions G corresponding to the continuous lines are equal to the differences
+te—th, t3—ta, ta—ts, ti— ta; for each closed circuit their sum is Zero, so that at
+least one of them is negative and the corresponding function G™ is zero.
+The above rules relate also to the diagrams which determine the anomalous
+Green’s function, the only difference being that both the continuous external
+lines must be outgoing (for F) or both ingoing (for F*). Accordingly, in these
+diagrams the numbers of ingoing and outgoing wavy lines are no longer equal,
+but the total number of outgoing lines remains equal to the total number of
+ingoing ones. The 4-momentum P is assigned to one of the continuous external
+lines, and —P to the other, where P is the argument of the required function
+F(P) or F*(P);5 the sum of the 4-momenta of these two lines must be zero, by
+the “law of conservation of 4-momentum” applied to the whole diagram.
+* For a similar reason, some diagrams were zero for two-particle scattering in vacuum;
+cf. §16.
+? Jn the space-time representation of the diagrams, a factor {U(X;— Xz), which contains
+the delta function 6(t;— 2), corresponds to a broken line between points 1 and 2.
+$ Since F is an even function of its argument, the choice of sign for P is here unimportant.

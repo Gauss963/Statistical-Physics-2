@@ -1,0 +1,39 @@
+232 Electrons in the Crystal Lattice
+§ 56. Effect of an external field on electron motion in a lattice
+Let us consider the motion of an electron when a constant magnetic field
+His applied to the lattice. If we start from the Hamiltonian of an electron in a
+periodic field U(r) in the coordinate representation,
+A = p/2m+ U(r), (56.1)
+where p = —ifv is the operator of the actual momentum, the external mag-
+netic field is introduced in the usual way:
+A= 3(p-£a) +00, (66.2)
+where A(r) is the vector potential of the field. The problem is, however, great-
+ly simplified (in the case of a sufficiently weak field) by changing to the quasi-
+momentum representation.
+Because of the great variety of the possible forms of the band structure in
+the energy spectrum of an electron in a lattice, the condition for the external
+field to be small can be generally formulated only in a fairly crude way. Let
+the electron be in some sth band before the field is applied. Let e9 denote the
+smallest of the energy characteristics for this band, such as its characteristic
+width, or the distance to the neighbouring bands, i. e. the difference e,(k)—
+—e,(k) for given k. If the magnetic field may be supposed weak, the following
+condition must certainly be satisfied :
+how « £0, (56.3)
+where the “Larmor frequency” wy ~ |e|H/m*c, and m* ~ hk/v is the effec-
+tive mass of the electron.t
+In the absence of an external field, the Hamiltonian of the electron in the
+lattice in the k representation is, as already mentioned, a diagonal matrix with
+elements ¢,(k). In the presence of the field, the Hamiltonian will also contain
+the potential A(r) and its derivatives with respect to the coordinates, the field
+H (and in a non-uniform field also the derivatives of the field); in the k rep-
+resentation, the function A(r)is replaced by the operator A = A(f), where f
+is the operator (55.14).
+The potential A(r) is an increasing (for a uniform field, linearly increasing)
+function of the coordinates. Because of this increase, the potential is not, even
+for a weak field, a small perturbation in the Hamiltonian of an infinite system
+(an electron in a lattice). For this reason, even a weak magnetic field consid-
+erably alters the properties of a large system, making the spectrum discrete
+t A more precise definition of the frequency is given in (57.7) below. For conduction elec-
+trons in a metal (see §61), the characteristic values of k ~ 1/a (where a is the lattice constant);
+putting also ¢y ~ f?/m*a®, we find that the condition (56.3) is equivalent to rg > a, where the
+“orbit radius” rg ~ vag.

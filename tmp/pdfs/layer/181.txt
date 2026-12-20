@@ -1,0 +1,35 @@
+§ 43 Superconductivity in Metals 171
+The solutions are
+—_ stn
+G(bs p) = — pe > (42.7)
+Fs P) = gE*/(2 +62) = Frits, p), (42.8)
+where again e? = +n, A = g&; this solution is uniquely defined, and con-
+tains no,delta functions, unlike G and Ft.
+The condition which determines the energy gap in the spectrum is now ob-
+tained from the equation
+E* = F(t =0,r=0)=T 5 Fon PAS a’
+sitoo ek (2a?
+or, after the substitution of (42.8),
+dp
+=1. 42.9
+Gr 2. | ae (29)
+The summation with respect to sis given by the formula’
+F [Qs+1)2a2+a%]-1 = Fp tanh 5a (42.10)
+and leads to
+e dp
+38[- hor Goo 1, (42.11)
+in agreement with (39.15).
+§ 43. Superconductivity in metals
+The phenomenon of superconductivity in metals is a superfluidity of the
+electron Fermi liquid in them, similar to that of the degenerate Fermi gas con-
+sidered in the preceding sections. Of course, in many important respects the elec-
+tron liquid and the Fermi gas are quite different physical systems. The basic
+physical aspects of the energy spectrum are, however, the same for both. Let us
+examine qualitatively which features of the above model can be applied to
+electrons in metals, and to what extent.
+t This may be derived by writing
+1
+Gstiyatta® ~ 2a aemarry * FEET
+= a J en Mfe— inte + De 4 ghnlte + Dy dy
+o
+and summing the geometrical progression before integrating.

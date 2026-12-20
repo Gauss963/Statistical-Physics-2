@@ -1,0 +1,39 @@
+§71 Magnons in a Ferromagnet. Thermodynamic Quantities 297
+Accordingly, the “zero-point” magnetization is
+M(0) = -J $ (0e/09) Bk /(2x). (71.9)
+This integral diverges for large k, i.e. is determined mainly by the short-wave-
+length magnons (ka ~ 1), which cannot be treated macroscopically. However,
+the change in the magnetization under the influence of relativistic effects is
+determined, as we shall see, by the long-wave region of the magnon spectrum,
+and can be calculated by means of the formulae derived in §70.
+For simplicity, we shall consider a cubic crystal, and neglect the anisotropy
+constant, which is small in that case, i.e. write the magnon spectrum (70.10)
+in the form
+e(k) = 26[(bk?-+ ©) (bk? + 9+ 400M sin? 6)}42, (71.10)
+where b = aM; in this expression, the term 47M sin? 6 coming from the mag-
+netostatic energy corresponds to the relativistic effects. The required change 5M
+in the magnetization under the influence of relativistic effects is found by sub-
+tracting from (71.9) a similar integral with ¢,,.(k) = 28bk?+28 in place of
+ek):
+aM = - z| a [2 — con] a (71.11)
+This integral is convergent for large k.*
+In the calculation, it is convenient first to differentiate with respect to M at
+constant b, and the notation b has been used in (71.10) for this purpose. A simple
+rearrangement gives
+26M __4n2BM sin‘ 0. 2nk? dk.sin 6 d0
+1)
+aM ~ (2x) +)? (0k? + +40 sin? 65? *
+oO
+Since the integration with respect to k converges, it can be extended to «.
+The integral with § = 0 is easily evaluated; then, integrating with respect
+to M, we obtain
+8M =—v/n B/8a3!". (71.12)
+This is a very small quantity: 8M/M ~ 10-8.
+If the external field is large ( >> 4M), we can neglect the term 47M sin? 0
+in the denominator of the integrand. The result is then
+8M = —27BM¥2/15e3/2 G2, (71.13)
+When § + co, 6M tends to zero, as it should.
+t To avoid misunderstanding, we may note that the correction to the ground-state energy
+cannot be determined in this way: without the differentiation with respect to $, the integral
+of &— gz, is divergent when the long-wavelength expressions for the magnon spectrum are
+used.

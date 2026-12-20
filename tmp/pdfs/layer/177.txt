@@ -1,0 +1,35 @@
+§41 Green’s Functions in a Superfluid Fermi Gas 167
+After the substitution (41.11), equation (41.10) becomes
+(: at teate) G(X) + gS FH(X) = 64(X); (41.12)
+the argument X--X’ is replaced by X, and the constant iF(0) is denoted by =,
+in accordance with the definition (41.7). Here there are two unknown functions,
+G(X) and F*(X), and another equation is therefore needed to calculate them.
+It may be found by calculating the derivative
+OFX X) _ (42! +2! 7 SEED aWz(X) Pex") |N
+or ot
+a delta-function term (similar to the second term in (9.5)) does not arise here,
+since the function F;,(X—X’), unlike G,,(X—X’), is continuous at t = rt
+Substituting (41.9) and again separating the condensate term as in (41.11), we
+obtain the equation
+(ae -=- r) F¥(X)+g8"G(X) = 0. (41.13)
+It contains the same two functions G and F* as (41.12); the two equations are
+therefore sufficient to calculate these functions. To calculate F, a further equa-
+tion would have to be derived in a similar way.
+In these equations we can change to the momentum representation by using
+the Fourier components G(P) and F*(P) in the customary way:
+(w—1p) G(P)+gSF*(P) = 1, | (41.14)
+(w+ 1p) Ft(P)+8&"G(P) =
+where P = (, p) and, = p?/2m— yu. Since F*(X)is an even function, so are its
+Fourier components: F*(P) = F*(—P).
+Eliminating F* from the two equations, we find the equation for G
+(w?—13—A°)G(P) = +p, (41.15)
+with the notation
+A=g|&!. (41.16)
+The formal solution of (41.15) is
+o+Np “5 %
+G(P) = = ; 41.1
+)= ep) ~ Oe) * OAD) any)
+where e(p) = +/(4? +72) and u, and », are given by (39.13). It is evident from
+this that the spectrum of elementary excitations, determined by the positive
+t This is easily seen by calculating the discontinuity of Fag in the same way as for G,g in§9,
+and noting that the operators Prt, rand Pre, r’) anticommute.

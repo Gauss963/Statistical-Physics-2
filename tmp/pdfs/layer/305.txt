@@ -1,0 +1,38 @@
+§71 Magnons in a Ferromagnet. Thermodynamic Quantities 295
+this means that at temperatures T << T, magnons are excited with quasi-mo-
+menta k «(T,/BMa)"”. Using the estimate (69.7) for « and estimating the mag-
+netization as M ~ B/a? (the magnetic moment per unit cell is of the order of
+a few times £), we find ak « 1, i.e. the condition for the results of §70 to be
+valid.
+The “magnon” parts of the thermodynamic quantities in a ferromagnet are
+calculated as the thermodynamic quantities in an ideal Bose gas with zero
+chemical potential. For example, the magnon part of the thermodynamic po-
+tential Q is
+Quag = T f log (1—e-*!7) V d5k/(22); (71.2)
+see Part 1, (54.4). The magnon contribution to the internal energy is then’
+Emag = Qmag—T OQmag/OT
+V ak
+= [ wo a. (71.3)
+The magnon contribution to the spontaneous magnetization determines its
+temperature dependence. It is calculated as the derivative
+Mowe = MOM) “7 ("| +o
+with respect to the external magnetic field; cf. ECM, (31.4). Differentiating the
+expression (71.2), we obtain
+ae 1 dt
+Mag =~ as], err oF: (11.4)
+The derivative —@e/@% is the intrinsic magnetic moment of the magnon.
+Let us calculate the integrals (71.3) and (71.4) for temperatures T >> 2%8M;*
+then the limiting expression (71.1) may be used for the magnon spectrum. In
+view of the rapid convergence of the integrals, the integration may be extended
+over all k-space instead of over one reciprocal lattice cell. Taking « as constant
+{for cubic crystals) and replacing d°k by 4k? dk, we get after an obvious
+substitution
+VTsz re xl dx
+6 At Ae ( e—1
+é
+= VIP2T'(5/2) 0(5/2)/4n2A3!2,
+Esai
+t With the chemical potential 4 =0 (and therefore also ® = Nu = 0) we have
+£= O+TS—PV = TS+Q; the entropy S = — @2/8T. The expression (71.3) could also, of
+course, be written down directly without using (71.2).
++ For the typical value M = 2 10° G, this condition gives T > 1°K.

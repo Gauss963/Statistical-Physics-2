@@ -1,0 +1,40 @@
+286 Magnetism
+where S2is the angular velocity of precession of the moment, which we shall now
+determine. We write the equation of motion as a differential equation of the
+first order in the time, since at low frequencies the higher derivatives may be
+neglected.
+To determine 2, we must use the fact that, at long wavelengths and low tem-
+peratures, the dissipation of energy when the magnetization varies is small and
+may be neglected; this assumption will be justified at the end of §70. To deter-
+mine the form of the condition for dissipation to be absent, we shall regard the
+magnetic moment of the magnet as an independent parameter whose equilib-
+rium distribution is found by minimizing the free energy. We shall carry out the
+minimization for constant temperature, constant volume of the body, and con-
+stant field H at every point of the body; the thermodynamic potential with re-
+spect to these variables is the free energy F. The variation 6F for an infinitesi-
+mal change of M may be written
+oF =— | Hee. dMaV, (69.2)
+with the notation H,, for the “effective field” by analogy with the expression
+for the energy of the magnetic moment in an external magnetic field. In equi-
+librium, H.g = 0.
+The dissipation of energy when the magnetization varies with time is calcu-
+lated as the derivative
+Q =TAS/at =—ORmig/Ot = — OF /At,
+where S is the entropy of the body and R,;, the minimum work needed to
+bring the body into a given non-equilibrium state. From (69.1) we thus have
+Q = J Her-(OM/01) dV = f Hor- 2XM dV. (69.3)
+Hence it is seen that in the absence of dissipation the vector $2 must be parallel
+to the vector Hyg, so that we can put 2 = constant XH,,. Then equation
+(69.1) becomes
+M = constant XHeeXM; (69.4)
+he significance and value of the constant will be ascertained below.
+According to the definition (69.2), the explicit form of the effective field is
+found by varying the total free energy of the body. This energy is
+F=f (6(0)+ Unonu-M -H—H?/82} dV; (69.5)
+see ECM, §36. Here fo(M) is the free energy density of a uniformly magnetized
+body at H = 0, which takes account only of the exchange interactions and is
+* See ECM, §36, where the thermodynamic quantities relating to the body as a whole are
+denoted by script letters. For an inhomogeneous distribution, it is more correct to speak of the
+free energy of the body (for a given volume), not of the thermodynamic potential S. We shall
+not be concerned here with striction effects, i.e. stresses and strains that occur in the crystal
+when the magnetization varies.

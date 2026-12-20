@@ -1,0 +1,56 @@
+<div data-bbox="79 17 112 34" data-label="Page-Header">10</div>
+<div data-bbox="360 19 639 38" data-label="Page-Header">The Normal Fermi Liquid</div>
+<div data-bbox="78 52 939 94" data-label="Text">
+<p>where <math>n' \equiv n(\mathbf{p}')</math>; in the second integral, we have renamed the variables, and integrated by parts. Since <math>\delta n</math> is arbitrary, this gives the required relation:</p>
+</div>
+<div data-bbox="295 104 939 128" data-label="Equation-Block">
+<math display="block">\mathbf{p}/m = \partial \varepsilon / \partial \mathbf{p} - \int f(\mathbf{p}, \mathbf{p}') [\partial n(\mathbf{p}') / \partial \mathbf{p}'] d\tau'. \quad (2.9)</math>
+</div>
+<div data-bbox="79 143 939 184" data-label="Text">
+<p>For a step function <math>n(\mathbf{p}') = \theta(\mathbf{p}')</math>, the derivative <math>\partial n' / \partial \mathbf{p}'</math> reduces to a delta function:</p>
+</div>
+<div data-bbox="343 183 939 203" data-label="Equation-Block">
+<math display="block">\partial \theta(p) / \partial \mathbf{p} = -(\mathbf{p}/p) \delta(p - p_F). \quad (2.10)</math>
+</div>
+<div data-bbox="81 220 939 325" data-label="Text">
+<p>Substituting the function <math>\varepsilon(\mathbf{p})</math> from (1.12) in (2.9), and then replacing the momentum <math>\mathbf{p} = p\mathbf{n}</math> everywhere by the value <math>\mathbf{p}_F = p_F\mathbf{n}</math> on the Fermi surface, and multiplying both sides of the equation by <math>\mathbf{p}_F</math>, we get the following relation between the mass <math>m</math> of the actual particles and the effective mass of the quasi-particles:</p>
+</div>
+<div data-bbox="313 323 939 368" data-label="Equation-Block">
+<math display="block">\frac{1}{m} = \frac{1}{m^*} + \frac{p_F}{(2\pi\hbar)^3} \int f(\theta) \cos \theta do', \quad (2.11)</math>
+</div>
+<div data-bbox="81 377 939 419" data-label="Text">
+<p>where <math>do'</math> is the element of solid angle in the direction of <math>\mathbf{p}'</math>. If we substitute here the expression (2.7) for <math>f(\theta)</math>, this equation becomes</p>
+</div>
+<div data-bbox="370 434 939 455" data-label="Equation-Block">
+<math display="block">m^*/m = 1 + \overline{F(\theta)} \cos \theta, \quad (2.12)</math>
+</div>
+<div data-bbox="81 473 937 515" data-label="Text">
+<p>where the bar denotes averaging over directions, i.e. integration over <math>do'/4\pi = = \frac{1}{2} \sin \theta d\theta</math>.</p>
+</div>
+<div data-bbox="81 515 939 557" data-label="Text">
+<p>Let us also calculate the compressibility of a Fermi liquid at absolute zero, i.e. the quantity <math>u^2 = \partial P / \partial \varrho</math>.<sup>†</sup> The density of the liquid is <math>\varrho = mN/V</math>, so that</p>
+</div>
+<div data-bbox="377 568 641 588" data-label="Equation-Block">
+<math display="block">u^2 = -(V^2/mN) \partial P / \partial V.</math>
+</div>
+<div data-bbox="81 602 940 685" data-label="Text">
+<p>To calculate this derivative, it is convenient to express it in terms of the derivative of the chemical potential. Since the latter depends on <math>N</math> and <math>V</math> only through the ratio <math>N/V</math>, and for <math>T = \text{constant} = 0</math> the differential <math>d\mu = V dP / N</math>, we have</p>
+</div>
+<div data-bbox="332 686 686 724" data-label="Equation-Block">
+<math display="block">\frac{\partial \mu}{\partial N} = -\frac{V}{N} \frac{\partial \mu}{\partial V} = -\frac{V^2}{N^2} \frac{\partial P}{\partial V},</math>
+</div>
+<div data-bbox="83 730 199 748" data-label="Text">
+<p>and hence</p>
+</div>
+<div data-bbox="419 750 939 787" data-label="Equation-Block">
+<math display="block">u^2 = \frac{N}{m} \frac{\partial \mu}{\partial N}. \quad (2.13)</math>
+</div>
+<div data-bbox="85 810 940 851" data-label="Text">
+<p>Since <math>\mu = \varepsilon_F</math> for <math>T = 0</math>, the change <math>\delta \mu</math> when the number of particles changes by <math>\delta N</math> is</p>
+</div>
+<div data-bbox="291 848 941 872" data-label="Equation-Block">
+<math display="block">\delta \mu = \int f(\mathbf{p}_F, \mathbf{p}') \delta n' d\tau' + (\partial \varepsilon_F / \partial p_F) \delta p_F. \quad (2.14)</math>
+</div>
+<div data-bbox="83 892 942 958" data-label="Footnote">
+<p><sup>†</sup> When <math>T = 0</math>, <math>S = 0</math> also, and so there is no need to distinguish the isothermal and adiabatic compressibilities. The quantity <math>u</math> is defined by the usual expression for the velocity of sound in the liquid. It must be borne in mind, however, that at <math>T = 0</math> ordinary sound in fact cannot be propagated in a Fermi liquid; see §4.</p>
+</div>

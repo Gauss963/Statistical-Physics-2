@@ -1,0 +1,39 @@
+234 Electrons in the Crystal Lattice
+Hamiltonian in the K representation. In this representation, moreover, f is to
+be understood as the operator f = i0/0K, the second term (£2) in the definition
+(55.14) being omitted. For, when the operator /0/8K acts on the wave function,
+the effect, in order of magnitude, is to multiply it by the “orbit dimension” ry,
+which increases as the field decreases; the result of the action of the operator 2
+on the wave function does not contain such an increasing factor. In this sense,
+Q in a weak field is small compared with i@/@K. Since, on the other hand, the
+operator 0/€K is diagonal with respect to the band numbers, the Hamiltonian
+also is diagonal.
+We thus conclude that the motion of an electron in a weak magnetic field is
+described by the Hamiltonian (in the K representation)
+CG]
+e :
+=e (K-7A®), Paige (56.7)
+(R.E. Peierls 1933). In this approximation, therefore, there is a complete anal-
+ogy with the introduction of the magnetic field in the Hamiltonian of a free
+particle in the momentum representation.
+The expression (56.7) is still not fully determinate, as the order of action of the
+non-commuting operators (the components of the vector { = K—eA/hc) has
+not been specified. This must be determined in such a way as to make the Hamil-
+tonian Hermitian, which can in principle always be achieved by expressing the
+function e,(k), which is periodic (in the reciprocal lattice) as a Fourier series
+ek) = D Anes; (56.8)
+the summation is over all vectors a in the original lattice. After the change
+k--&, the exponent of each term in this series will contain only one operator
+(the projection of the vector A on a), so that the question of the order of action
+does not arise, everything reducing to powers of this one operator. This method
+of “Hermitianization” is, of course, not the only one, but it is important that
+the difference between the different methods lies beyond the range of the approx-
+imation considered, since the commutators of the operators k,, k,, k, are small
+quantities in this approximation. For instance, in a uniform field the operator
+A= +H xf = 1iHXx2/0K; (56.9)
+a direct calculation easily shows that the commutators
+kik, —kyk» =i(elfic) Hz, -.-, (56.10)
+are proportional to the low field strength H.
+The operators f = /0/@K and K = K obey the same commutation rules as the
+coordinates and generalized momenta of a “free” particle (without the lattice).
+It is therefore natural that the calculation of the commutators of these operators

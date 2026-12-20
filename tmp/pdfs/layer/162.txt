@@ -1,0 +1,14 @@
+152 Green's Functions at Non-zero Temperatures
+In these techniques also, of course, as when T = 0, we can make a partial
+summation and define various “blocks” in the diagram. In particular, we can
+determine the vertex part, which is expressed in terms of the two-particle Green’s
+function. This vertex part is related to @ by a Dyson equation analogous to
+(15.14). We shall not write out the corresponding formulae, whose derivation is
+entirely similar to that in the diagram technique for T = 0.
+When we make the transition to the case T = 0, the sums over s in the
+Matsubara diagrams become integrals over ¢, and the Matsubara techniques
+become very reminiscent of the ordinary ones described in Chapter II. There
+is a difference, however, in that for real ¢ the Matsubara functions are the same
+as the values of G® and G4 on the corresponding halves of the imaginary
+axis; see (37.11), (37.12). In changing to the ordinary technique for T = 0,
+we must also rotate the contour of integration until it becomes the real w-axis.

@@ -1,0 +1,39 @@
+$31 Green’s Functions in a Bose Liquid 123
+Although the chemical potential 1 = 0 for an ideal gas, we shall not assert
+this here, regarding « as a free parameter not specified beforehand; such a
+procedure is necessary with a view to the subsequent application of G in the
+diagram technique for an arbitrary liquid, where acts as such a parameter.
+Accordingly, the operator #(t, r) is written as
+1 . 2
+MOK.) = yD agen ( (p-e- f tut) »  @GLI9)
+differing from (26.1) by the term ist in the exponents. When this expression is
+substituted in the definition of G©, in accordance with (31.2), we note that on
+averaging (i.e. taking the diagonal matrix element) we can obtain a non-zero
+result only from the products 4,4* and 4; 4,. But, since in the ground state of
+the gas the occupation numbers of all particle states with p ~ 0 are zero, we
+have
+(454) = 0,  (Gpdg") = 1.
+Now changing in the usual way from summation over p to integration, we get
+“if enp | 12 ints pn] £?
+GO(t, 1) = if ew itn tue ip or] os for t>0, (31.20)
+0 for t<0.
+Hence the Green’s function in the momentum representation is
+p
+GO(w, p) = —i ( exp (-'Se thipt+ iat) dt.
+oe
+The integration is effected by means of the formula
+i
+a+i0 ”
+f elst dt = (31.21)
+3
+derived by including in the integrand a factor e~* with 2 > 0 and then taking
+the limit as 4 + 0. Finally we have
+2
+-1
+Go, p) = [o— Sa tH ti0| . (31.22)
+For an ideal gas the function F(X) = 0, as is evident from the definition
+(31.13), in which both operators annihilate above-condensate particles. In the
+momentum representation also, therefore,
+FO(o, p) = 0. (31.23)
+This equation expresses the fact that particles appear above the condensate
+(at T = 0) only as a result of interaction.

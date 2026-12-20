@@ -1,0 +1,40 @@
+120 Superfluidity
+For the Green’s function of a Bose system in the momentum representation
+we can derive an expansion similar to the one obtained in §8 for a Fermi sys-
+tem. Exactly analogous calculations lead first to the formula
+_ Amd(p — Pim)
+Go, P) = ony @FE(N)—En(N +1) +a +10
+B,6(p + Pm)
+~ QT E{N)+Emg(N= 1) a=W |, GL
+where
+Am = \(0|#'(O)| mm)", Bm = | (m|H'(0)| 0) 1%,
+}’() being the Schrédinger above-condensate operator.’ To bring this expan-
+sion to the final form, we note that the excitation energies ¢,(N) in a Bose
+system are determined as the (always positive) differences between the energies
+of the excited states of the system and the energy of its ground state for a con-
+stant particle number N. Since Eo(N)+p ~ Eo(N+1), we therefore find that
+En(N +1)—E(N)— pb © En(N+1)—Eo(N +1) = &m(N +1) > 0,
+En(N—1)—E(N) +4 * Em(N—1)—Eo(N— 1) = Em(N—1) > 0.
+But the addition or removal of one particle changes the properties of the system
+only in the terms of relative order ~1/N; for a macroscopic system these terms
+are negligible, and so the excitation energies «,,(N+1) are to be regarded as
+coinciding with each other and with ¢,,(N). Thus we have finally
+_ AmIr(P—Pm) _ BriOm(P+ Pm)
+Go, aca @—Emt+i0 ®+Em—i0 \.
+By the same method as in deriving (8.14), we easily find from this that for
+Bose systems the imaginary part of the Green’s function is always negative:
+im G(@, p) < 0. (31.9)
+The asymptotic form of the Green’s function for @ -- o> remains the same
+as for Fermi systems:
+Ga, p) + 1/o as |w! +o; (31.10)
+(31.8)
+cf. (8.15). In deriving this, we must use the commutation rule
+Ye, P(e, 12) — P(e, re) PO 2) = tm),
+in which the commutator of the operators % and ¥+ now replaces the anti-
+commutator.*
+t Formula (31.7) corresponds to (8.7). The factor } is absent here, because the particles
+are spinless. It should be noted that the sign of the second term in (31.7) is the opposite of that
+in (8.7).
+The fact that the condensate part of the y operators is separated in the definition of G is
+here unimportant: the constant term — ing in (31.3) corresponds in the momentum represen-
+tation to the delta function 5(w) 5(p), which does not affect (31.10).

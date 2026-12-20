@@ -1,0 +1,40 @@
+§ 45 The Ginzburg-Landau Equations 179
+pansion of the total free energy of a superconducting body:*
+FaFit [[gylvpttalptty bi vit ay. (45.3)
+Here F, is the free energy in the normal state (i.e. for y = 0); b is a positive
+coefficient depending only on the density of the substance (not on the temper-
+ature); a is a function of the temperature given by
+a=a(T-T.), (45.4)
+and is zero at the transition point; the coefficient « > 0, in accordance with the
+fact that the superconducting phase corresponds to the range JT <T,; the
+coefficient of | 7y|? in (45.3) is chosen so that the expression (45.2) is obtained
+for the current (see below).* The fact that (45.3) contains only the first deriva-
+tives of y is the result of assuming sufficient slowness of spatial variation of y.
+In a homogeneous superconductor, with no external field, the parameter y is
+independent of the coordinates. Then the expression (45.3) reduces to
+F = F,+aV |pP+4bV |yié. (45.5)
+The equilibrium value of | y|? (for T < T,) is determined by the condition for
+this expression to be a minimum:
+|p|? = —a/b = a(Te—T)b; (45.6)
+the superconducting electron density, as a function of temperature, decreases
+linearly to zero at the transition point.
+Substituting (45.6) back into (45.5), we find the difference in the free energies
+of the superconducting and normal states:
+F,—F, = —V(0?/2b)(T.—T). (45.7)
+From this, by differentiating with respect to the temperature, we can find the
+difference in the entropies, and then the discontinuity in the specific heat at the
+transition point :§
+C.-C, = VeT Jb. (45.8)
++ We shall only mention again that this form of the gradient term depends on the assump-
+tion that the crystal has cubic symmetry. With lower symmetry, it would have a more general
+quadratic dependence on the derivatives dy/Ox;.
+This choice (including the identification of m with the actual mass of the electron) has,
+of course, no deep significance, and is conventional to the same extent as the definition of n,
+in (44.2).
+§ Comparison of (45.6) and (45.8) for |p |? = ,/2m and for the discontinuity in the specific
+heat with (40.16) and (40.11) for the same quantities in the BCS model gives the values of the
+coefficients a and b in that model (L. P. Gor’kov 1959):
+@ = 6n°T,/70(3) uw = 7.047, /u, b = aT,/n;
+here we have used the relation between the particle number density n = @/m, the chemical
+potential 4 (at 7 = 0) and the limiting momentum for an ideal gas:
+n= p}/3n°h*, bw = p3/2m.

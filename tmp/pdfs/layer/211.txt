@@ -1,0 +1,39 @@
+§ 49 Diamagnetic Susceptibility Above the Transition Point 201
+§ 49. Diamagnetic susceptibility above the transition point
+It has been mentioned at the end of §45 that the range of temperatures T, in
+which the fluctuations of the order parameter p become large is extremely
+narrow in superconductors. Outside this range, the fluctuation corrections to the
+thermodynamic quantities are in general very small. They may, however, be
+important as regards the magnetic susceptibility of a metal above the transition
+point: the occurrence, because of fluctuations, of even a relatively small number
+of superconducting electrons may give a contribution to the susceptibility that
+exceeds the ordinarily very small susceptibility of the normal metal far from
+the transition point.*
+Let us consider a metal in a weak (9« H,) external magnetic field at a tem-
+perature above but close to T,,. The equilibrium value of the order parameter is
+here y = 0, and to calculate its fluctuations we can use the free energy from the
+Ginzburg-Landau theory. In the expression (45.10), since the fluctuations are
+small, we need retain only the terms quadratic in y, omitting the term in |p!4
+and taking A to be the vector potential of the uniform field 9. The fluctuations
+of the induction B due to those of yp are quadratic in yp (since the current den-
+sity j is quadratic). Hence, in the term B?/8z, we can take B to be the mean
+(thermodynamic) value of the induction, and neglect its fluctuations. Thus the
+change in the total free energy of the metal in a fluctuation is given by the follow-
+ing functional of p:*
+arwl = { [5,;( —ito— FA)e saiviel a. (49.1)
+To calculate the fluctuational contribution AF to the free energy, we must
+regard the functional (49.1) as the “effective Hamiltonian”, which determines
+-AF from the formula
+exp(—4F/T) = { exp (—AF[p]/T) Dy. (49.2)
+where the (functional) integration is taken over all distributions y(r); see Part 1,
+§147. In practice, it is carried out by expanding y in terms of some complete set
+of eigenfunctions and integrating over the infinite number of coefficients in this
+expansion. For a homogeneous system (without external field), the expansion is
+made simply with respect to plane waves (see, for example, the calculation of the
+fluctuational correction to the specific heat in Part 1,§147, Problem).
+t This effect was pointed out by V. V. Shmidt (1966).
++ To avoid misunderstanding, we should mention that the magnetic field is not, with regard
+to the superconductor, the “external field” A in the sense in which it was defined in Part 1,
+§144. The latter would have to appear in the free energy as a term — —h(y+y*), which in the
+Present case is certainly impossible because such a term is not invariant with respect to the
+choice of the phase of y.

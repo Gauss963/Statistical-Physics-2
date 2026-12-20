@@ -1,0 +1,37 @@
+CHAPTER VII
+MAGNETISM
+§ 69. Equation of motion of the magnetic moment in a ferromagnet
+Tue magnetic structure of crystals generates specific branches of the energy
+spectrum. In proceeding to investigate such spectra, let us first recall some fea-
+tures of interactions in magnetic bodies.
+The chief form of interaction in ferromagnetic substances is the exchange in-
+teraction of the atoms, which establishes the spontaneous magnetization. A char-
+acteristic property of this interaction is that it is independent of the orienta-
+tion of the magnetization relative to the lattice: the exchange interaction results
+from the electrostatic interaction of the electrons and the symmetry of the wave
+function of the system, and does not depend on the direction of the total spin.t
+The simplest ferromagnetic system is an insulator whose crystal lattice con-
+tains atoms having a magnetic moment, the sign of the exchange interaction
+being “ferromagnetic”, i.e. such that the parallel position of the moments is
+energetically favourable. The ground state of the system is then the one in
+which all the spins are parallel. More precisely, in this state the projection of the
+total spin of the system on some direction has its greatest possible value 2s,
+(summed over all atoms), where s, is the spin of one atom. For the exchange in-
+teraction Hamiltonian H,,.., commutes with the operator § of the total spin of the
+system, and therefore with its component S,, as follows from the facts that H..cn
+is independent of the direction of the spins, and § is the rotation operator in
+spin space. Hence the ground state must have a definite value of S,, and the
+maximum S, corresponds to the minimum energy. Then s, and the component
+5, of the spin of each atom have their maximum values, so that the mag-
+netic moment in the ground state is equal to its “nominal” value Zu,, where
+H, is the magnetic moment of one atom. This property however, is destroyed
+by weaker (relativistic) interactions.
+In more complex cases, the magnetization of the body is not equal to its
+nominal value. In particular when the interaction is not ferromagnetic between
+all atoms, structures can be formed of two oppositely magnetized sub-lattices
+whose magnetizations are different and which therefore are not completely
+compensated; substances with such a structure are called ferrites, while the case
+of complete compensation corresponds to the antiferromagnets.
+t Experimental results on the gyromagnetic ratios g, which are very close to 2 for ferro-
+magnets, indicate that ferromagnetism is of spin origin.
+284

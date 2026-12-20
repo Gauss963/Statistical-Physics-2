@@ -1,0 +1,37 @@
+320 Electromagnetic Fluctuations
+quantities x,(r) (functions of the coordinates of the point in the body), this for-
+mula becomes
+(xPxP)., = ih coth (o/2T) [ab.(@; te, t1)—¢as(M3 t1, Fa], (76.1)
+where the superscripts (1) and (2) denote that the values are taken at the points
+riandre,
+In §75 it has been shown that, if the quantities x, are the components of the
+vector potential A(r)/c, the corresponding generalized susceptibilities are the
+components of the tensor — DR(co; ri, r2)/fc2. We therefore find immediately
+(APAP)» = Fi coth (Fico/2T){Di(o5 r1, t2)—[DB(o; ra, t1)}"}- (76.2)
+The spectral functions of the field fluctuations are easily found from (76.2).
+Let $/.(t2, r13 fa, ra) be the correlation function of the fluctuations of the vector
+potential; the expression (76.2) is the component of the Fourier expansion of
+this function with respect to t = t1— tz. Since the electric field E = —A/c, the
+corresponding function for the components of Eis
+1 @ , 18,
+Gh = Orth 9h = — or oe Oe
+or, in Fourier components,
+(EPEP )o = (@*/c?)(APAP)o (76.3)
+Similarly, since B = curl A, we have
+(BPBP)» = curl curlg, (4f?A®)a, (76.4)
+(EPBP)o = (ia/c) curlB(APA®).. (76.5)
+By expressing the correlation functions of the electromagnetic fluctuations in
+terms of the retarded Green’s function, formulae (76.2)-(76.5) reduce their
+calculation to the solution of the differential equation (75.15) or (75.16) wth
+the appropriate boundary conditions at the specified interfaces.*
+We shall suppose henceforth that the medium is not magnetoactive. Then the
+function DF has the symmetry property (75.12), and (76.2) becomes
+(APAP),, = —coth (fo/2T) im DE(w; v1, r2). (76.6)
+It should be noted that the expression (76.6) is real, and therefore so are
+(76.3) and (76.4), while (76.5) is imaginary. This means that the time correla-
+tion functions between components of E, and between those of B, are even func-
+tions of the time tf = t,—t (as they should be for a correlation between quanti-
+ties that are both even or both odd under time reversal). But the time correla-
+tion function of the components of E with those of B is an odd function of the
+t The theory of electromagnetic fluctuations was developed in another form by S. M. Rytov
+(1953), and in a form equivalent to (76.2)-(76.5) by M. L. Levin and S, M. Rytov (1967).

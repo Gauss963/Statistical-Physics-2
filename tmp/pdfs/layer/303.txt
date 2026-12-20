@@ -1,0 +1,43 @@
+§ 70 Magnons in a Ferromagnet. The Spectrum 293
+The first term here is the same as the purely exchange expression (70.4). The
+external field simply adds the term 286 to the magnon energy. In this approxi-
+mation, therefore, the magnon has a moment projection on Mo equal to —28.
+The excitation of each magnon reduces the total magnetic moment of the body
+by 28.
+In the opposite case, as k + 0, the expression (70.10) tends to a non-zero
+quantity, which for = 0 is
+4a 12
+«(0) = 28MK ( + sin* 0) . (70.12)
+Thus the inclusion of the magnetic anisotropy causes an energy gap in the mag-
+non spectrum. (The corresponding frequency w(0) = «(0)/f is called the ferro-
+magnetic resonance frequency.) This is natural, since in the presence of aniso-
+tropy even a rotation of the magnetic moment as a whole (i.e. for k = 0)
+involves a finite energy. We see that for small k the relativistic effects, though
+small, cause relatively large corrections to the spectrum.
+The concept of magnons as elementary excitations applies to weakly excited
+states of the body, and therefore to low temperatures. Hence, in the formulae
+relating to magnons, the values of all the constants of the material (including
+the magnetization M) must be taken for T = 0.
+Let us now return to the assumption made in §69 that the dissipation is weak.
+In the quantum picture, the dissipation means that the lifetime of the magnons
+is finite because they interact with one another and with other quasi-particles.
+If we take first of all the interaction between magnons, we must begin by
+noting that in the exchange approximation the number of magnons is constant:
+each magnon makes the same contribution —26 to M,, and the exchange inter-
+action conserves M,. In this approximation, therefore, only scattering processes
+can occur. Their probability, however, decreases with the temperature, simply
+because of the decrease in the number of scatterers, so that the exchange decay
+always tends to zero at T = 0. We shall see later (§72) that a state with one mag-
+non in the exchange approximation is in fact a strictly stationary state of the
+system.*
+At T = 0 the decay of magnons is due only to their disintegration. Such
+Processes can occur only because of relativistic interactions, and their proba-
+bility is therefore small. Moreover, for small k the disintegration probability
+is always decreased by the smallness of the statistical weights (phase volumes)
+of the final states of the process.
+The decay of magnons is also caused by their interaction with phonons;
+here the part of the exchange interaction Hamiltonian that depends on the
+t It may also be noted that the cross-section for mutual scattering of two magnons in the.
+exchange approximation tends to zero as their energy decreases (see §73). This further reduces
+the exchange decay of magnons at low temperatures. At sufficiently low temperatures, relativ-
+istic effects are important also for scattering processes.

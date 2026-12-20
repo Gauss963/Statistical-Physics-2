@@ -1,0 +1,40 @@
+306 Magnetism
+since the spin operators of different atoms commute, yon = Yam’ The func-
+tions (73.1) are normalized by the condition 7a%ma = 1, as is easily seen by
+expanding the product in the same way as was done in verifying the normaliza-
+tion in (72.9). The same procedure can be used to show that different functions
+Yon 2F¢ mutually orthogonal.
+The functions (73.1) are not themselves eigenfunctions of the Hamiltonian.
+The wave functions of the two-magnon stationary states of the system must be
+certain linear combinations of the functions 7m,, Which we write as
+> Vota + 5 tn (73.2)
+mAo
+(since Yun ANd Yom_ are the same, we must also take Yun = Yam) The set of
+coefficients y, forms the wave function in the representation in which the
+independent variables are the numbers labelling the atoms in the lattice. The
+factor 1/4/2 in the first sum in (73.2) is included so that the squared modulus
+:z? shall be equal to the sum 2! p,_!%, in which each of the different y,,
+appears once only.
+The same method as was used to derive equation (72.11) for the wave func-
+tions of one-magnon stationary states shows that the functions (73.2) must
+satisfy a similar equation:
+n= y PF, Sa S10
+mon 225
++ z WSs DEF 1, $,-So-] x0, (73.3)
+where now & = E—Ep is the energy of the two interacting magnons, and the
+brackets [ ] denote the commutator.
+To expand the commutators on the right of (73.3), we note that
+(4, Sm—Sa-] = (4, Sa-] Ss-+SalF, Sxl,
+and use the expressions (72.12) for the commutators [A, $,_]. Then, taking
+account of the commutation rules (72.4), we transpose the operators §, to the
+extreme right-hand position, where, acting on the function yo, they multiply
+it by S. The result is
+(4, Sa—Sa-] 40 = SY Ve(Sm—— S,-) Sa + Ina(Sa-— Si-) Sn} 0
+t
++n > JatSa—Si-4o— Juma Sm—Sn—10+4 BOS m—Su—Xo; (73.4)
+1
+to simplify the formulae, the limitations imposed on the summation variables
+are not shown. The summations are over all values of I, it being implied that
+all the “diagonal” Jy = 0.
++ If the spin S = 3, a twice repeated application of the same operator $,_ to the ground-
+state function 7» gives zero. In this case, therefore, all the “diagonal” functions yan = 0.

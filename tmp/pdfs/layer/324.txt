@@ -1,0 +1,36 @@
+CHAPTER VIII
+ELECTROMAGNETIC FLUCTUATIONS
+§ 75. Green’s function of a photon in a medium
+TuRNING now to study the statistical properties of an electromagnetic field in
+material media, let us first recall the significance of the averagings of electro-
+magnetic quantities in macroscopic electrodynamics.
+If we start, for ease of visualization, from the classical standpoint, we can
+distinguish the averaging over a physically infinitesimal volume with a given
+arrangement of all the particles in it, followed by averaging the result with
+respect to the motion of the particles. Maxwell’s equations of macroscopic
+electrodynamics involve fully averaged quantities. In considering field fluctua-
+tions, however, we are concerned with the oscillations in time of quantities
+averaged only over physically infinitesimal volumes.
+From the quantum-mechanical standpoint, we can of course speak of aver-
+aging over a volume only for the operator of a physical quantity, not for the
+quantity itself; the second step is to find the mean value of this operator by the
+use of quantum-mechanical probabilities. The operators that occur in this
+chapter will be understood to be averaged only in the first sense.
+The statistical properties of electromagnetic radiation in a material medium
+are described by the Green’s function of a photon in the medium. For photons,
+the » operators are replaced by the operators of the electromagnetic field po-
+tentials. The photon Green’s functions are defined in terms of these operators
+in the same way as they are for particles in terms of the p operators.
+The field potentials form a 4-vector A“ = (A°, A), where A° = ¢ is the scalar
+potential and A the vector potential. The choice of these potentials is not
+unique in classical electrodynamics: they allow a gauge transformation, which
+has no effect on any observable quantities (see Fields, §18). Correspondingly,
+in quantum electrodynamics there is a similar non-uniqueness in the choice
+of the field operators, and therefore in the definition of the Green’s functions
+of the photon. We shall use the gauge in which the scalar potential is zero:
+=o =0, (75.1)
+So that the field is determined by the vector potential only. This gauge is usually
+convenient for problems involving the interaction of the electromagnetic
+field with non-relativistic particles, as in the case of a field in ordinary material
+media.
+314

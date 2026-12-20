@@ -1,0 +1,40 @@
+§ 80 The van der Waals Stress Tensor 333
+Following the general construction principles of the diagram technique, we
+expand the exponential in (80.3) in powers of V,.‘ In each term of the expan-
+sion, the product of the free-field operators A™ is averaged in the usual way as
+pair contractions, using Wick’s theorem. The zero-order term in the expansion,
+which does not contain A™, gives 5Fo, the change in the free energy without
+allowance for the long-wave fluctuations. The next term, linear in A™, gives
+zero on averaging. In the term quadratic with respect to the field, the contrac-
+tion of two operators (AMAM) gives Df, the free-photon Green’s function;
+this term may be represented by the diagram
+wang B, (80.5)
+Nard
+with the numerical factor 1 /2!, which occurs in the expansion of the exponential,
+shown separately. The thin broken line denotes the function D™, and the
+shaded circle denotes the result of averaging all other factors. The explicit
+form of the latter quantity will not be given here; the only important pointis
+that it is just 6D,,/47, where 5D,, is the change in the polarization operator
+when the Hamiltonian of the system changes by 6. This is easily seen by
+considering similarly the change in the function D. In the same representation
+of the operators, this function is
+DiAt1, 815 T2, 82) = ty CT, AM(ci, 11) AM (2, £2) )o,
+where now
+yr
+6 = Trexpf (— VM—68A™) dz;
+0
+the “interaction” includes 6A as well as V,,. The required change 6D,, is
+given by the linear term in the expansion of this expression in powers of 5A™;
+Din, = the (1 [on dt. AM(t1, 11) AM(z2, r2) ex [0 dx ae) .
+0
+(80.6)
+In the expansion of the remaining exponential in powers of V,,, the zero-
+order term is to be omitted, as corresponding to a detached diagram (the
+contraction (4M A™) is separated from the other factors, which do not contain
+the variables r; and rq). The first-order term contains an odd number of A
+operators and gives zero on averaging. Lastly, the second-order term gives in
+6D,,, an expression represented by the diagram
+30----Q--- (80.7)
+t It is sufficient to show the expansion of the numerator in the expression for OF. Asusual,.
+the role of the factor (6)) in the denominator is just to exclude diagrams that separate into
+two or more disconnected parts.

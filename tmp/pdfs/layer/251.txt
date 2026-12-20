@@ -1,0 +1,38 @@
+§58 Quasi-classical Energy Levels 241
+where the integration is taken over the period of the motion, and x is a positive
+integer, assumed large.* Substituting here from (58.1) and (58.2) K, =k, and
+dy =—(ch/e | H|) dk,, we obtain
+ch
+I
+ey | $ ky dkeg, =, (58.4)
+where the integral is now taken along a closed trajectory in k-space. This in-
+tegral is just the area enclosed by the trajectory, i.e. the area S(e, k,) of the cross-
+section of the constant-energy surface by the plane k, = constant, as defined
+in §57.
+Thus we have finally
+Se, kz) = 2n('e! H/ch)n (58.5)
+(I. M. Lifshitz 1951, L. Onsager 1952). This condition implicitly determines
+the energy levels ¢,(k,). Thus the energy band (whose number s is omitted, for
+brevity) consists of a discrete set of Landau sub-bands, each of which is a range
+of energy levels distinguished by the value of the continuous variable k,.
+The quasi-classical quantization condition can be refined by including a cor-
+rection which amounts to adding a number of the order of unity to the large
+quantum number n. The determination of this correction involves a considera-
+tion of the motion near the “turning points” which form the limits of the range
+of integration in (58.3).
+The dependence of K,=k, on yon the electron trajectory is determined by the
+equation
+e(k) = («= elt Y, ky, t.) = constant (58.6)
+for given k, and with K, = constant; the turning point y = yo is determined
+by the condition for the velocity v, = Oe/hOk, to be zero. Near this point, an
+expansion of (58.6) in powers of y—yo gives
+lel (Ge 1(®e)\
+th (e.),0-99+2 (Fe), © kyo)? = 0,
+where kyo = k,(yo). Hence we see that the turning point is approached accord-
+ing to a square-root law:
+ky — ky = tAV(y—Yo);
+t For motion in a uniform magnetic field, the integral 4K. dr/2z is an adiabatic invariant
+independent of the choice of the vector potential, K, being the projection of the generalized
+quasi-momentum on the plane perpendicular to the field; cf. Fields,§21. With our choice of A,
+the integral $Kadx = K,fdx = 0, so that the adiabatic invariant is the same as the integral
+in (58.3).

@@ -1,0 +1,38 @@
+$63 The de Haas-van Alphen Effect 265
+For a rough estimate we put m* ~ m, u ~ fk? /m, S ~ k}, where kp ~ 1/ais
+the linear dimension of the Fermi surface. Then
+@ ~ V(mBB)52/18 ~ Vnu( BB/u)s?, Mf ~ nB(BB/u)¥2, (63.15)
+where n ~ k3, is the number density of electrons. The part M of the magnetiza-
+tion that varies monotonically with the field may be estimated by putting
+M ~ ZB ~ fPmkpBli? ~ nB.BB/p, (63.16)
+where ¥ is the “monotonic” part of the magnetic susceptibility, estimated, for
+example, by means of the formula for the susceptibility of an electron gas in
+weak fields (see Part 1, §59). Accordingly, the monotonic part of the thermo-
+dynamic potential is 2< VMB ~ Vnu(BB/u)*. A comparison of the above
+expressions shows that the oscillatory part of the thermodynamic potential is
+small in comparison with its monotonic magnetic part:
+O/B ~ (BB/uy? «1,
+and therefore in comparison with its value 2xo ~ Vnu in the absence of the
+field: Q/Qo « (8B/u)*”. The oscillatory part of the magnetization, on the other
+hand, is large in comparison with the monotonic part:
+M/M ~ (u/BBy? > 1.
+Regarding the whole of the above theory of the oscillations of the magnetiza-
+tion, it should be noted that this applies to an electron liquid in an ideal crystal,
+and takes no account of a possible influence from processes of conduction elec-
+tron scattering by phonons and by lattice defects (e.g. impurity atoms). These
+processes cause an uncertainty in the electron energy, Je ~ h/t ~ fiv,/l, where
+t is the time between collisions, / is the mean free path, and v, is the electron
+velocity. The blurring of the sharp energy levels in turn smooths out the oscil-
+lations of the magnetization. The condition for it to be permissible to neglect
+scattering processes is that the uncertainty 4e is small in comparison with the
+intervals between the levels:
+hoop > hvg/l. (63.17)
+When T - 0 the values of B allowed by the condition (63.1) become arbitra-
+rily small, and only the condition (63.17) sets a limit. The magnetization M may
+in principle become comparable with the induction B itself (since M/B ~
+~ 4(u/BB)'?), but the magnetic susceptibility y = @M/@H becomes large (in
+modulus) sooner:* since again only the oscillating factors need be differentiated,
+we have
+\X1 ~ ZH/BBY. (63.18)
++ To avoid unnecessary complications, the influence of anisotropy will be ignored in the
+following qualitative treatment.

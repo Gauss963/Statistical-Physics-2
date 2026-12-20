@@ -1,0 +1,40 @@
+310 Magnetism
+Hence
+,
+Tey Meas as he) = S70. che Ri hy + ABKBDs
+the terms that are odd functions of k, and k, are omitted. The magnon energy is, according
+to (72,14), elk) = SIyath*+ 268.
+The calculation of the integral (73.12) gives the results
+Mos _ _ 320(3/2) (5/2) ( T , ,
+M 2s? 4x5Jo
+_ 15%0%(5/2)N T \‘
+Cun = Ss ( 4nSJo ) ,
+where? denotes the zeta function.
+§ 74. Magnons in an antiferromagnet
+Antiferromagnets have the characteristic that the magnetic moments of all
+the electrons in each unit cell in the crystal lattice compensate one another
+(in the equilibrium state in the absence of a magnetic field). The magnetic
+moment density is, strictly speaking, distributed throughout the volume of the
+cell. However, in antiferromagnetic insulator crystals, we can suppose with good
+accuracy that this density is practically localized at the individual atoms, to
+each of which a certain magnetic moment may be assigned. These moments,
+periodically repeated in all cells, form the magnetic sub-lattices of the antiferro-
+magnet.
+Different antiferromagnets vary greatly in structure. We shall discuss the
+question of their magnetic energy spectrum for the typical example of a crystal
+with two magnetic atoms at equivalent points in each unit cell (i.e. at points
+that are changed into each other by some symmetry transformations of the
+crystal). The mean magnetic moment densities of the sub-lattices formed by
+these atoms are denoted by Mi and Mz, and we shall use the two vectors
+M=Mi+M2, L=Mi—Mz. (74.1)
+In the ground state of the antiferromagnet M = 0 and L + 0, whereas for
+a ferromagnet M + 0 and L = 0. We must emphasize a fundamental difference
+between the ground states in the two cases. In the exchange approximation,
+in the ground state of the ferromagnet, the spin components of all the magnetic
+atoms have definite (the largest possible) values S, = S, corresponding to the
+nominal value of the magnetization M. In the ground state of the antiferro-
+magnet, the magnetizations of the sub-lattices certainly cannot have their
+nominal values, since the total projections of the spins of each sub-lattice
+separately are not conserved (even in the exchange approximation), and there-
+fore do not have definite values (in a stationary state). The spin components
+of the individual atoms therefore also do not have definite values.

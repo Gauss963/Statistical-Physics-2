@@ -1,0 +1,37 @@
+248 Electrons in the Crystal Lattice
+distinctive feature is, however, that the electron Hamiltonian (56.2) does lose
+its symmetry, because it involves not the constant field strength H but the
+vector potential A(r), which depends on the coordinates and is not periodic.
+The non-invariance of the Hamiltonian naturally complicates the transfor-
+mation law for wave functions under translation. We take the vector potential
+of the uniform field in the gauge
+A=+Hxr, (60.1)
+and let (r) be an eigenfunction of the Hamiltonian A(r). Under a translation
+r-—-r-+a (where a is any of the basic lattice vectors), this function becomes
+y(r-+a), and is then an eigenfunction of the Hamiltonian A(r-+a), which is not
+the same as A(r), because the vector potential has changed:
+A(r) ~ A(r+a) = A(r)+$HXa.
+To find the required transformation law, we must go back to the original
+Hamiltonian by the gauge transformation
+A+A+T/, f=—-}Hxa.r.
+The wave function is then transformed according to (56.4): yp + yp exp (ief/fic).
+Denoting the result of all these operations by f(r), we thus find
+Tap(r) = y(r +a) exp (Lir.hXa), (60.2)
+where h = |e| H/fic; T, is called the magnetic translation operator. If (r) is
+a solution of Schrédinger’s equation A(r)y = ey, then (60.2) is a solution of
+that equation for the same energy e (R. E. Peierls 1933).
+From the definition (60.2), we easily find that
+Ty =Tiywo(a, a’), (a, a’) = exp(—Lih.axa’). (60.3)
+When a and a’ are interchanged, the exponent in the factor w(a, a’) changes
+sign, and the operators 7, and 7, therefore do not in general commute:
+T.Ty = TyT, exp (—ih.axa’). (60.4)
+Thus the product of two operators T, and 7, generally differs by a phase
+factor from the operator 7,,,. In mathematical terms, this means that the
+operators Tr, give not an ordinary but a projective representation of the trans-
+lation group; the basis of these representations is formed by the wave functions
+of the stationary states of a Bloch electron in a magnetic field.t The classifica-
+t Projective representations of groups have already been met with in Part 1,§134. The pro-
+jective representations of a group G are those given by operators @ such that the relations
+between them are the same as those between the corresponding elements of G only to within
+phase factors: if GyG_ = G,, we have for the operators GG; = @42G,, where w;, need only
+have unit modulus.

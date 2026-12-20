@@ -1,0 +1,38 @@
+§ 40 A Superftuid Fermi Gas. Thermodynamic Properties 161
+Thus, as T -- 0, the specific heat decreases exponentially—a direct consequence
+of the presence of the gap in the energy spectrum.
+In subsequent calculations it is convenient to start from the thermodynamic
+potential Q, since the whole analysis is for a given chemical potential of the
+system, not for a given number of particles in it.t We use the formula
+(82/6A)r,v,, = (OH/6%), (40.7)
+where 4 is any parameter characterizing the system (cf. Part 1, (11.4), (15.11));
+in this case we take as the parameter the coupling constant g, which appears
+in the second term in the Hamiltonian (39.8). The mean value of this term is
+given by the last term in (39.10), which by (39.12) is —VA%g oc g. Hence
+OQ/0g = —VA?/g*.
+As g ~ 0, the energy gap 4 tends to zero. Hence, integrating this equation with
+respect to g from 0 to g, we find the difference between the thermodynamic
+potential Q in the superfluid state and the value it would have in the normal
+state (4 = 0) at the same temperature :*
+g
+a
+2,-2, =~ "le dg. (40.8)
+According to the general theorem of small increments (Part 1, (24.16)), the
+correction (40.8), when expressed in terms of the appropriate variables, is the
+same for all the thermodynamic potentials.
+At absolute zero 4 = 4, and from (39.18)
+dAo/dg = 2n°h3 Ao/mprg?.
+Changing in (40.8) from integration over dg to that over dAo, we find the fol-
+lowing expression for the difference between the ground-state energies of the
+superfluid and normal systems:
+E,-E,=—V we a. (40.9)
+t The chemical potential of the gas itself is not to be confused with the zero chemical poten-
+tial of the quasi-particle gas.
+? A comment is necessary here in connection with the approximations made throughout.
+When g = 0, no interaction between particles remains in the Hamiltonian (39.8), and one
+might suppose that we then have an ideal Fermi gas, not a “normal” non-ideal gas. In reality,
+however, approximations have already been made in the Hamiltonian (39.8), after which one
+cannot speak of calculating the absolute value of the energy. Interaction terms (which are not
+important in finding the form of the spectrum and the difference 2,—2,) have been omitted
+whose contribution to the energy is large compared with the exponentially small quantity
+(40.8); this is the contribution proportional to Ng given by (6.13).

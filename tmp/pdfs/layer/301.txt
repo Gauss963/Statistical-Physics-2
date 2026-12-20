@@ -1,0 +1,36 @@
+§ 70 Magnons in a Ferromagnet. The Spectrum 291
+oV, and dV, commute, but the components of one and the same operator
+S(®)SV obey the usual commutation rules for angular momentum:
+§, 8V.S, 8V—S, 8V.S, BV = iS, BV,
+or $,8,—$,8, = i§,/8V (and similarly for the other commutators). In the
+limit as 5V + 0 these rules can be written for any r, and re
+$.(01) Sy(t2)— $(t2) Str) = i8,(r1) 8(r1—12).
+Now multiplying this equation by 46? and noting that the magnetization opera-
+tor M = —288, we obtain
+M01) M,(2)—M,(02) M(e1) = — 2i8M1.(01) 6(r1— 12). (70.5)
+For spin waves in which M executes small oscillations round the z-axis, in
+the first approximation with respect to the small quantities m, and m,, we can
+replace the operator §/, by the number M, ~ M; then
+M,(01) m,(P2)— mM, (2) (01) = — 2i8BM6(r1—r2). (70.6)
+From this it is clear that m, and m, are in this case (apart from constant factors)
+the canonically conjugate “generalized coordinates and momenta”, like }
+and 9’ in the quantization of sound waves in a liquid (§24). There is, however,
+an essential difference between the two cases. The commutation rule (24.7) for
+the phonon operators is exact, and does not depend on the smallness of the
+oscillations (i.e. the smallness of the phonon state occupation numbers). The
+tule (70.6) is approximate and is valid only in the first approximation with
+respect to the small quantity m.
+From the commutation rule (70.6) and the relation between the operators
+wh, and m, that corresponds to the linear equations (70.1), we can find expres-
+sions for these operators in terms of the magnon annihilation and creation
+operators, as was done for phonons in §24 (see §71, Problem 4).
+Let us return to the study of the magnon spectrum and the influence on it of
+Telativistic effects. It is now necessary to take account also of the magnetic
+field H that results from the oscillations of M. This will be of the same order of
+smallness as m; it will be denoted here by h.
+Maxwell’s equations (69.10) give
+kxXh=0, k.h=—4zk.m.
+From this we see that h is parallel to the wave vector, and is
+h =—4x(n.m)n. (70.7)
+Substitution of (70.7) in the last two terms of the integrand in (69.5) leads to
+—m.h—/?/8x = 2n(n.m)*; (70.8)

@@ -1,0 +1,40 @@
+206 Superconductivity
+follows that the constant 4 is real; then, under the transformation mentioned,
+equations (50.2) simply become their complex conjugates.
+The relation between the superconductivity current through the contact and
+the difference between the phases of can be determined by applying formula
+(45.14) to either side of the contact, say side 1:
+om «Ops Sty
+- _ 2e 4 ye
+T= Bia Pox Ox) ne OY
+mc
+Substituting Oy:/x from the boundary condition (50.2), we find
+, __ leh
+J = Fy PIP. — Prva)
+For contacts of the same metal, y; and ‘pe differ only in phase, and we then
+have for the current density
+j= Jn Sin Gn, jm = (Ch/md)|y | (50.3)
+As the transition point is approached, |p|? tends to zero asT,—T, and there-
+fore so does the maximum current density through the contact.*
+Now let a potential difference be applied from an external source to the
+tunnel contact, so that there is an electric field E in the contact. We shall describe
+this field by a scalar potential, denoted by V:E = — VV. The influence of
+this field on the superconductivity current through the contact can be ascer-
+tained from the requirements of gauge invariance.
+In the absence of the field (V = 0), the phase of the wave function is inde-
+pendent of time: 60/6 = 0.* To generalize this equation to the case where
+the electric field is present, we note that the general relation must be invariant
+under the gauge transformation
+vy ~v—1 SO. (50.4)
+of the scalar potential, which does not affect the vector potential (assumed in-
+dependent of time). Just as in the derivation of the transformation (44.3),
+(44.6), we find that together with V, the phase of the wave function must be
+transformed, by
+© ~ D+ (24e/fic) x(t). (50.5)
+t The microscopic theory based on the BCS model shows that a relation of the type (50.3)
+between j and ®,, is valid at all temperatures. The same theory gives a relation between jn,
+and the electrical resistance of the contact between two metals in the normal state. This
+theory is described by I. O. Kulik and I. K. Yanson, The Josephson Effect in Superconductive
+Tunneling Structures, Israel Program for Scientific Translations, Jerusalem 1972.
+t The time factor exp (—2iyt/fi) is eliminated from the wave function because the Hamil-
+tonian Af of the system is replaced by H’ = H— uN; cf. the sixth footnote to §31.

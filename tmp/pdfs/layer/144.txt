@@ -1,0 +1,38 @@
+134 Superfluidity
+with independent integration over d°g; and d°g2, the result must be halved,
+because of the identity of the two phonons. Finally, expressing the argument
+of the delta function in the form (34.5) and carrying out the integration over
+@q, = 27g? dgid cos 6 (in the range q: <p), we find the total disintegration
+probability
+_ __3p8 oe d ut)?
+w= apna (I+ Sar dp ef. (349)
+The phonon decay coefficient y = —im e = } Aw. In particular, for an almost
+ideal gas, according to (25.11), u2/o ~ 4zh?a/m’ is independent of the density.
+In this case
+y = 3p°/640xh%0 (34.10)
+(S. T. Belyaev 1958).
+For phonon emissio by a quasi-particle near a threshold of type (c), the
+form of the perturbation operator is established by considering the change in
+the quasi-particle energy in the sound wave. This change consists of two parts:
+a.
+de(p) = ae TYP
+The first term is due to the change in the density of the liquid, on which the
+quasi-particle energy depends as a parameter. The second term, in which v is
+the liquid velocity in the sound wave, is the change in the energy of the quasi-
+particle because of the macroscopic motion of the liquid; since the wavelength
+of the phonon emitted (near the threshold) is large compared with the wave-
+length of the quasi-particle, we may suppose that the latter is in a uniform flow
+of liquid, and the change in its energy is then determined as shown at the begin-
+ning of §23. The perturbation operator is found from de by replacing v = V@
+and 9’ by the second-quantized operators (24.10), and p by the quasi-particle
+momentum operator fp = —ihV:
+Oe ., 1 .
+P=aaé +z O-P+P.%)5
+in the second term, the product has been symmetrized in order to bring it to
+Hermitian form. The phonon emission probability is then calculated as pre-
+viously for phonon disintegration (see Problem).
+PROBLEM
+Determine the probability of phonon emission by a quasi-particle whose momentum p is
+close to the threshold value p, at which the quasi-particle velocity reaches that of sound.
+Sotution. The matrix element of the operator (34.11) is taken for the creation of one
+phonon (with momentum q) and the simultaneous transition of the quasi-particle between

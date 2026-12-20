@@ -1,0 +1,44 @@
+204 Superconductivity
+PROBLEMS
+PRosLeEM 1. Determine the magnetic moment of a thin film (thickness d« &(T)) in a weak
+magnetic field perpendicular to its plane at temperatures T > T, with T—T, « T,.
+Sotution. The finite thickness of the film makes the quantum number p, in (49.4) discrete;
+for a thin film, we must take in (49.7) only the value p, = 0; even the first non-zero value
+PD, ~ h/d,so that E ~ ?/md? » h?/m&* ~ a, The number of eigenfunctions with given n and
+P, (and any possible p,) is 2|e|{S/2he, where S is the area of the film; hence the summation
+over q in (49.7) is to be taken as QS/aho)y. Applying Poisson’s formula to the sum, we get
+_ ¢ STS
+AF = 8 emc%a *
+The magnetic moment of the film is
+= =--s— “TS _.
+M= -604F/dg = -S Taamota(T—T)
+It should be noted that this increases faster, as T -> T,, than for an infinite metal.
+PROBLEM 2. The same as Problem 1, but for a sphere of radius R « 3(T) (V. V. Shmidt
+1966).
+Soturion. In this case, of all the eigenvalues of equation (49.3), only the lowest is impor-
+tant, corresponding to the eigenfunction y = constant, and equal to Ey= e*R*)*/10mc*; see
+the discussion in §47, Problem. The sum (49.7) reduces to a single term, and the magnetic
+moment is
+Te 0& _ _— eT. RD
+M*—F 3B = Smea(T—Ty °
+§ 50. The Josephson effect
+Let us consider two superconductors separated by a thin layer of an insulator.
+For electrons, this layer is a potential barrier, and if it is sufficiently thin there
+is a finite probability that they will penetrate it by quantum tunnelling. Even if
+the transmission coefficient of the barrier is small, its difference from zero is of
+fundamental importance: the two superconductors become one system de-
+scribed by a single condensate wave function. This leads to effects first predic-
+ted by B. D. Josephson (1962).
+Because there is a single condensate wave function of the system, a super-
+conductivity current can flow through the contact between the two supercon-
+ductors even when no external potential difference is applied. Just as the cur-
+rent density within the superconductors is determined by the gradient of the
+phase ® of the condensate wave function, so the density j of the superconduc-
+tivity current through the contact depends on the difference of the phase values
+®, and®, on the two sides of the contact.' Since values of the difference®,—®,
++t In order that the superconductivity current through the contact should have an appreci-
+able value, the thickness of the insulating layer must in fact be very small, ~10-7 cm. Such
+distances are small even in comparison with the smallest characteristic length parameter of the
+superconductor, the coherence length &). In this sense the layer is to be regarded as of in-
+finitesimal thickness, and the behaviour of the phase within it does not appear in the theory
+atall.

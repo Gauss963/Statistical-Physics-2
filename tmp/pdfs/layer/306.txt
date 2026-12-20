@@ -1,0 +1,40 @@
+296 Magnetism
+where for brevity A denotes 28M« (so that e = Ak?).' For the specific heat
+Crag = CEmag/OT, we hence find
+5115/2) 25/2) ae
+8x2 As?
+= 0.113(T/A)*? V. (71.5)
+This expression gives only the magnon part of the specific heat; the specific
+heat of the crystal also contains the usual phonon part.
+Returning to the integral (71.4), we substitute the value —28 for the magnetic
+moment of the magnon according to (70.11). The result is, for T >> 2nBM,
+Cmsg = V
+Maay = ~ Pre [os (71.6)
+whence
+M(T) = M(0)—6T? (3/2) 0(3/2)/2n2.A3!
+= M(0)—0.1178(T/A)??s (71.7)
+the magnon contribution is, of course, the whole of the change in the magneti-
+zation, since the phonons carry no magnetic moment. Thus the change in the
+spontaneous magnetization in the temperature range 2nBM « T « T, follows
+a T** Jaw (F. Bloch 1930).
+The presence of the gap (70.10) in the magnon spectrum leads to an expo-
+nential dependence of C,,.¢ and Mya on T at still lower temperatures: when
+T «BKM,
+Crag, Mag & Exp (—28KM]/t). (71.8)
+The quantity in the numerator of the exponent is the least value of the energy
+gap, reached at 0 = 0 and 6 = 7; see also Problem 1.
+If the spontaneous magnetization of a ferromagnet in the ground state is
+equal to the greatest possible (nominal) value, corresponding to the case where
+all the atomic moments in the body are parallel, this value is unchanged by the
+application of an external magnetic field in that direction, i.e. the susceptibility
+7 in that direction is zero.
+The inclusion of relativistic interactions reduces the spontaneous magnet-
+ization (at T = 0) in comparison with its “exchange” value, and causes the
+appearance of a non-zero susceptibility (T. Holstein and H. Primakoff 1940).
+Although this effect is very small, its calculation is of fundamental interest.
+In the foregoing calculation of the magnetic part of the thermodynamic quan-
+tities, we have omitted the zero-point energy of the “magnetic oscillators”,
+which makes no contribution to the temperature dependence of these quantities.
+The zero-point energy corresponds to magnon state occupation numbers of +:
+[EO)laag = f 3k) V dk /(2n).
+t See Part 1, §58, regarding the calculation of such integrals.

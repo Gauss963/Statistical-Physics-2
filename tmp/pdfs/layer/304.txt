@@ -1,0 +1,39 @@
+294 Magnetism
+deformation of the crystal acts as the perturbation operator. At T = 0 the
+creation of a phonon by a magnon is possible, but the magnon quasi-momen-
+tum must be sufficiently large: the magnon velocity de/f @k must exceed the
+velocity of sound (cf. the third footnote to §65). The probability of the process
+is small, because the statistical weight of the final state is small.
+Finally, in a ferromagnetic metal there can always occur excitation by a
+magnon of an electron from below the Fermi surface, because of the exchange
+interaction with conduction electrons. Here again, the probability of the pro-
+cess at small k is small, because the statistical weight of the final states is small.
+PROBLEM
+Find the magnon spectrum in a uniaxial ferromagnet of the “easy plane” type (K < 0).
+SOLUTION. The equilibrium magnetization Mg lies in the plane perpendicular to the axis
+of symmetry of the crystal (the z-axis); let its direction be taken as the x-axis. The linearized
+equation of motion of the magnetic moment in this case has the form
+—iem = 2B{ak* n,Xm-—| K| m,ny—0, xh},
+where n, and n, are unit vectors along the coordinate axes, and the vector m lies in the yz-plane,
+which is perpendicular to Mp. Substituting bh from (70.7), writing out the equation in compo-
+nents, and equating to zero the determinant of the resulting system, we obtain the magnon
+spectrum
+e(k) = 2BM[ak*(ak?-+-| K|)+42 sin*® 6 (ak?+| K | sin? p)}¥",
+where 0 and ¢ are the polar angle and the azimuth of the direction of k relative to that of Mo,
+the azimuth being measured from the xz-plane. When ak? >>1, we return to the same quadrat-
+ic spectrum (70.4), and when k - 0 the magnon energy tends to
+20) = 4(| K |)!" BM |sin 6 sin } |,
+which is zero when the vector k is in the xz-plane which contains the axis of symmetry and the
+spontaneous magnetization of the crystal. This vanishing is, however, only approximate: the
+inclusion in the anisotropy energy of terms of higher order causes anisotropy in the xy-plane
+and therefore a finite energy gap for all directions of k.t
+§ 71. Magnons in a ferromagnet. Thermodynamic quantities
+Magnons excited in a ferromagnet make a certain contribution to the ther-
+modynamic quantities in it. The results obtained in §70 enable us to calculate
+this contribution at temperatures that are low in the sense that T« T,. For,
+in thermal equilibrium at a temperature J, most of the magnons have energy
+e ~T. For a quadratic spectrum
+e(k) = 28Me(n) k?, (71.1)
+t It may be recalled (see ECM, §37), that the expansion of the anisotropy energy in powers
+of M is really an expansion in terms of the relativistic ratio v/c (and is not due to the smallness
+of M, i.e. to the closeness of the Curie point).

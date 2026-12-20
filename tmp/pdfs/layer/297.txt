@@ -1,0 +1,41 @@
+§ 69 Equation of Motion of the Magnetic Moment in a Ferromagnet 287
+therefore independent of the direction of M; Unop.u is the additional exchange
+energy density due to the slow change of direction of M through the non-uni-
+formly magnetized body.
+The first terms in the expansion of this energy in powers of the derivatives of
+the moment M with respect to the coordinates are
+1 @M OM.
+Unon-u = 2" Ox, Ox, >
+(69.6)
+this form (quadratic in the derivatives) is positive-definite. The expression (69.6)
+is constructed so that itis independent of the absolute direction of M (in accord-
+ance with the properties of the exchange interaction). In uniaxial crystals, the
+symmetrical tensor a, of rank two has components «,, = @,, = @1, &,, = a2
+(where the z-axis is the axis of symmetry of the crystal); in cubic crystals,
+Oy, = 06g.
+The order of magnitude of the coefficients «,, may be estimated by noting
+that the non-uniformity energy relative to the volume of one unit cell in the
+crystal lattice would have to equal the characteristic atomic values of the ex-
+change interaction energy if the direction of the moment varied considerably
+over distances of the order of the lattice constant a. The characteristic exchange
+energy is equal, in order of magnitude, to the Curie temperature T, (the point
+at which the ferromagnetism disappears). From the condition T,/a® ~ «M?/a*
+we find
+a ~ T,/aM?. (69.7)
+Varying the integral (69.5) for given values of H at every point of the body,
+and integrating by parts in the second term, we obtain
+af = [ {a0 MIM~2n-5 pe, Hh eM dV.
+According to the definition (69.2), the expression in the braces is —Hjg. The
+first term is parallel to M, but disappears on substitution in the equation of
+motion (69.4), and may therefore be omitted.’ Thus we find
+aM
+ok Ox: Oxx
+Hes = +H. (69.8)
+When only the exchange interactions, independent of the direction of the
+magnetic moment, are taken into account, for a uniformly magnetized body
+equation (69.4) must reduce to the equation of motion of a freely precessing
+moment:
+6M _ giel
+“et ~ Ime
+HXM,
++ But then H,,:need not be zero at equilibrium,

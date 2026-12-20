@@ -1,0 +1,37 @@
+212 Superconductivity
+where ¢, = e(p+}k), 7. = 7(pt 3k); the function f(¢,, p) will not be needed
+below.
+Let us now calculate the current. To do so, we start from the expression for
+the current density operator in the second-quantization representation:*
+i= Zorn ¥.-PaoPoi- Lave.
+To change to the Matsubara representation of this operator, the Heisenberg
+operators ¥, ¥+ are to be replaced by the Matsubara operators ¥™, #™, Using
+the definition of the Green’s function (37.2), we find that the current density
+(the diagonal matrix element of the operator j, averaged over the Gibbs distribu-
+tion) may be written
+i) = 220-9) G87, Fenn carso—(ClmA@n, (S117)
+where n is the particle number density; the factor 2comes from G,, = 2G.
+When we substitute Z = GO +Q in (51.17), the term in G disappears:
+for a homogeneous isotropic system, Z(r—r’) is even, and its derivative is
+zero for r—r’ = 0. Taking a Fourier expansion with respect to t—t’, we ob-
+tain
+i= £7 ¥ (7-V) GCs Pee 40),
+m me
+same
+and on substituting A(r) and @™ from (51.13) and (51.14),
+i= "2 [ream Go.-2 ado.
+sam00
+When g(¢,, p) is substituted here from (51.16), it is convenient to use at the
+same time the fact that the vectors j(k) and A(k) are transverse and to average
+over directions of p, in a plane perpendicular to k, using the formula
+PuiP ix = ¥ p* sin? O(b—kikylk?),
+where 6 is the angle between k and p. We thus obtain the following expression
+for the function Q(k) which determines the relation between j(k) and A(k):
+_eT = in 9 betty) (ety)+ dp ne
+O00 = te 2 | sin OO are) E+ et) ay timc”
+1 1,\2
+&=nmhte, "is = 35, (PEZ*) He
+(51.18)
+t See QM, §115. The term giving the contribution to the current from the particle spin is
+here omitted. For a non-ferromagnetic system, in which the Green’s function Zag = Goup,
+this term gives zero on averaging.

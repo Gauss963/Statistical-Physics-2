@@ -1,0 +1,37 @@
+§ 50 The Josephson Effect 207
+Hence it is clear that the relation
+6D 2e
+4 V= 50.6
+at’ =? (50.6)
+is gauge-invariant; it becomes 0®/6t = 0 when V = 0.
+When the electric field is independent of time, integration of (50.6) gives
+G = GO _(2¢/h) V1,
+where © is independent of time. Hence, if a constant electric potential differ-
+ence V2 is applied to the contact, the phase difference there is
+Gy, = BY —(2e/h) Vout.
+Substituting this expression in (50.3), we find the superconductivity current
+through the contact:
+J = jm Sin (GW — (2e/h) Vit). (50.7)
+We thus arrive at a noteworthy result: the application of a constant potential
+difference to the tunnel contact causes the appearance of a superconductivity
+alternating current with frequency
+oj = 2!eVo4'/h. (50.8)
+The power consumed at the contact is jV21; its (time) average value is zero,
+ie. there is no systematic expenditure of energy by the external source; this
+is as it should be for a superconductivity current, which does not involve any
+dissipation of energy. We must emphasize, however, that when there is an ex-
+ternal e.m.f. there will also be a normal current (weak when V2, is small)
+through the contact, and this is accompanied by dissipation.
+The conclusion that the superconductivity current through the contact varies
+periodically with the frequency (50.8) follows, in fact, from the periodic
+dependence of j on P21 and the linear time dependence of ®21; it does not
+rest on any assumptions about the magnitude of the potential difference.
+The specific formula (50.7) is valid only if the frequency «, is small in compari-
+son with the frequency 4/f that characterizes the superconductivity :
+ho; = 2'V | < A(T). (50.9)
+PROBLEM
+Write down the equation for the current in a circuit consisting of a resistor R connected in
+series with a superconductor having a tunnel contact, with ane.m.f. Vp acting in the circuit.
+_ Soxution. The total voltage drop in the circuit is Vo = RJ+ V2, where J is the current
+in the circuit and V., the potential difference across the contact.t Substituting J = J,, sin ®o,
++ We neglect the normal current in the superconductor, which is small if Vo is small.

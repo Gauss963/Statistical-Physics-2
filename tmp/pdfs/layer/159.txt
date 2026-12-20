@@ -1,0 +1,38 @@
+§ 38 The Diagram Technique for Temperature Green’s Functions 149
+to determine the energy spectrum of the system), we must construct an analytic
+function equal to G(¢,, p) at the points » = if, and having no singularity in the
+upper half-plane of w. This procedure is unique if we add the requirement
+that G¥(w, p) - 0 as |w| + 2; see (36.11). Nevertheless, in specific cases such
+an analytical continuation may involve some difficulties. It is, however, unne-
+cessary in calculating the thermodynamic quantities.
+For example, to calculate the potential 2, we can start from the expression
+for the density matrix averaged over the Gibbs distribution,
+Nozp(¥i, ¥2) = + Gap(ta, 813 T1 +0, Fa), (37.14)
+which is evident from the definition (37.2); cf. (7.17). Putting re = ri and sum-
+ming over « = £, we find as the density of the system
+N = ap
+>= Bat : 37.15,
+7 =tT Y|| BGwe™ TS |, a (37.15)
+This expression determines N as a function of u, T and V, and Qu, T, V) is
+then calculated by integrating the equation N = —0Q/dp.
+§ 38. The diagram technique for temperature Green’s functions
+The diagram technique for calculating the temperature Green’s function @
+is established in a similar way to that in §§12 and 13 for the time function G.
+The fact that the definition of the Matsubara y operators (37.1) differs from
+that of the Heisenberg operators only in the formal replacement of it by t
+enables us to make considerable use of direct analogy.
+First of all, let us define the Matsubara operators in the interaction represen-
+tation; they differ from (37.1) in that the exact Hamiltonian A’ is replaced by
+the free-particle Hamiltonian Aj:
+YMC, x) = exp (tH) Pa(r) exp (— tH). (38.1)
+The relation between the operators ¥™ and ¥™ is given by the Matsubara
+S-matrix, constructed similarly to (12.8):
+6(t2, t1) = Ty exp { - ii Vo(r) ar| > (38.2)
+where
+P(t) = exp (tA) V exp (— AQ) (38.3)
+is the interaction operator in that representation. But, whereas in §12 the rela-
+tion between ¥ and # was established with the initial condition that the inter-
+action was “switched on” at t = —o, the “initial” condition must now be
+that ¥™ and ¥™ are the same at 7 = 0. Accordingly, we have instead of
+(12.11)
+YA (x) = 6-H(r, 0) PA(x) 4(x, 0). (38.4)

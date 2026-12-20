@@ -1,0 +1,46 @@
+§77 Electromagnetic Fluctuations in an Infinite Medium 325
+the differentiation with respect to r is replaced by one with respect to r’, using the fact that
+D&x depends only on the difference r—r’. The required change in the Green’s function is equal
+to the vector potential of the magnetic field created by this magnetic moment at the point rt
+A, = curly [Em en] 3
+see Fields, §72, Problem 1. Thus
+8DR(o31, 1’) = — (curl,
+ce) em Ctlnn DIC; 0,1)
+r
+Lastly, substituting D3, from (77.6), we find
+earls
+r
+e'}e
+) om curling, @
+ODE; r,t’) = A(corl,
+using the fact that cutlas, Vn = Can Vi Va = 0.
+PROBLEM 3. Determine the fluctuations of the electromagnetic field in the conditions of
+Problem 1, but assuming that the temperature of the medium is much less than that of the body.
+SoLution. The field calculated in Problem 1 separates naturally, according to the two terms.
+in the braces in (1), into zero-point fluctuations and thermal black-body radiation. The latter
+in turn consists of two parts; the thermal radiation of the body itself, and the field resulting.
+from scattering of black-body radiation by the body. If the temperature of the medium is low,
+the second part does not appear. In solving the problem, we calculate that part separately and
+then subtract it from (1). Let A(r) = A®+A, where A jis the fluctuational field in the
+absence of the body, and A” the field scattered by the body. At large distances, where A“ is
+small, we can neglect the terms quadratic in A when calculating 6(4n4y2)o- The scattering
+contribution is therefore
+8 (AnA rs) © (APA) 0+ (AMAR) a = (APA) m+ (ABAM)S.
+The scattered field is again given by the formula in Fields,§72, but the dipole moment is now
+to be taken simply as that induced by the black-body radiation, d, = @&,A(0). Again using
+the Green's function in the vacuum in the absence of the body, we have
+AP (ey) =— 2 DIO; 11) ein) ARO),
+so that
+(APA 9 = — 2 DH; 42) ein APO) AMG)
+The correlation function (4{94{9)» is again taken from (76.2). Since we are interested only
+in the thermal radiation, the zero-point oscillations in this formula are to be omitted, with the
+change
+er a rae ne
+2 Oop = ory ty eeirRT
+The result for the contribution of scattered black-body radiation to the correlation function is
+Badan = Geyer y WHO ty) om im DEO; £2) + DE; #2) im DEK; eI)
+@)
+Lastly, in order to find the fluctuational field in a cold medium, we must subtract (3) from (1).
+Asimple rearrangement using the symmetry of the tensors Dg and «, gives
+;
+BP Aa Ae = FeapaarF jy PHO} Flim aq(0)] DELO; #9), ®

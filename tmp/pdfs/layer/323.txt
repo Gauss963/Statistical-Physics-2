@@ -1,0 +1,38 @@
+§ 74 Magnons in an Antiferromagnet 313
+To take account of magnetic anisotropy, we must make more specific
+assumptions as to the symmetry of the crystal. Let this be uniaxial, and let
+the equilibrium direction of L be parallel to the axis of symmetry.’
+It is seen from (74.8) that the vector m in the spin wave is small compared
+with 1, containing an extra power of the small wave vector k. In the same way,
+the effective field H,, >> H,. For this reason, it is sufficient to consider the an-
+isotropy due to the vector 1. With the assumptions made, the density of this
+energy is
+Usn = 3 KP, (74.10)
+where K > 0. When it is taken into account, there is a further term —K1 in
+the effective field H,, which for a plane wave is then
+Hy, = ik,bm—[x(n)k?+K]1. (74.11)
+Hence we find that, with allowance for the anisotropy, the spin wave disper-
+sion relation is obtained from (74.9) by adding K to ak. The result is that,
+when k — 0, the magnon energy tends not to zero, but to the finite value
+20) = fty/(aK) (74.12)
+(C. Kittel 1951). The frequency w(0) = e(0)/f is called the antiferromagnetic
+resonance frequency. It should be noted that the gap in the spectrum is propor-
+tional to the square root of the anisotropy constant, not to this constant itself
+as in (70.12). Since the smallness of the relativistic effects is expressed by the
+relative smallness of the anisotropy constant, we see that these effects are in
+general more important in an antiferromagnet than in a ferromagnet.
+The magnon contribution to the internal energy of an antiferromagnet is
+calculated from (71.3). In the temperature range e(0)« J’ « Ty (Ty being the
+Néel point, the temperature at which the antiferromagnetism disappears),
+we can use the spectrum (74.9). In a uniaxial crystal,
+@ = yall?[a(k2+ke)+agk2]"2, 13 = w2—b?/a,
+The calculation of the integral (71.3) gives the following result for the magnon
+contribution to the specific heat:
+=y 40°T?
+15 BP (agad 2h *
+At temperatures J <« e(0), on the other hand, the magnon contribution to
+the thermodynamic quantities is exponentially small.
+Crna (74.13)
++ This type includes the antiferromagnet FeCOs, with a rhombohedral lattice (crystal
+class D3,) and two iron ions in the unit cell. The magnetic moments of these ions are in oppo-
+site directions along the third-order axis of symmetry (the 2-azis).

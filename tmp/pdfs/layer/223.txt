@@ -1,0 +1,41 @@
+§51 Current and Magnetic Field in a Superconductor 213
+The integrals and the sum as written here are formally divergent. Although
+these divergences are actually spurious, the calculation must be made with
+caution: until the divergence is removed, the result may depend on the order
+of integration and summation.
+This difficulty can be avoided by making use of the obvious fact that Q = 0
+when 4=0: in a normal metal there is no superconductivity current. We there-
+fore do not alter the result by subtracting from (51.18) the same expression
+with 4 = 0:
+-@T $ P s+.) Bs+0-)+ 4
+OW) =a, D | PP sin® of G+eyGre)
+1 Bp
+CHIE | op om (119)
+This expression is satisfactorily convergent, and the integration and summation
+can be performed in any order.
+First of all, let us note that the relevant values of k are small in the sense that
+k <p; this inequality simply expresses the fact that the characteristic dis-
+tances over which the field and current vary in a superconductor are large in
+comparison with the distances between the particles, i.e. with ~ 1/pp.
+In (51.19), we first integrate with respect to p. The integral comes mainly from
+a narrow range of momenta near the Fermi surface, | p—p,;|~k. In this range,
+ns © Ny ork cos 0 ~ oF (p—pr)+ = YFk cos 0;
+the factor p? in the integrand may be replaced by 3, and integration over @p
+by one over 2xmp, dn dcos 6. The integral over dn of the second term in the
+braces in (51.19) is then zero: the contour of integration can be closed by an
+infinite semicircle in the complex 7-plane, and the integral vanishes because
+both poles of the integrand are in the same half-plane (upper or lower, depend-
+ing on the sign of ¢,). The integration over dn in the first term in (51.19) is
+elementary, and this leaves only the integral with respect to x = cos 0. With
+the density n from the equation p} = 37°n, we have as the final result (in ordi-
+nary units)
+Sane’ A(1—2*) dx
+en | P+ A+ hokxy?] (C+ a3” ¢ (51.20)
+f= "(254 1)aT
+Qk) =
+(J. Bardeen, L. N. Cooper and J. R. Schrieffer 1957).t
+In the limit of small k (ko <« 1, where £0 ~ fiv;/4o ~ hv,/T, is the coherence
+length), it can be shown that (51.20) reduces to the London expression (51.8),
+which is independent of k, but we shall not pause to prove this.
+t The derivation given here, using the temperature Green's functions, is due to A. A.
+Abrikosov and L. P. Gor’kov (1958).

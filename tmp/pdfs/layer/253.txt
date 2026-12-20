@@ -1,0 +1,38 @@
+§ 59 The Electron Effective Mass Tensor in the Lattice 243
+area is given by (58.8), and we thus find for the required number of states
+oe ies ; (58.10)
+the same as in the case of free electrons.
+The intuitive reason for the degeneracy of levels in a magnetic field is that the
+energy is independent of the spatial position of the centre of the Larmor orbit
+of the electron. For a free electron, the degeneracy is exact, but for an electron
+in a lattice it may be only approximate: because of the presence of the non-
+uniform (periodic) electric field, the different positions of the centre of the
+orbit in the unit cell of the lattice are not equivalent. This must cause some
+splitting of the Landau levels.
+Taking account of the electron spin causes each level to be split into two
+components; if the spin-orbit coupling is neglected, these components are
+separated (like those for a free electron) by a constant interval 28H, where f is
+the Bohr magneton:
+end(ke) = en(k:) + 08H, o = +1. (58.11)
+The same situation exists when the spin-orbit interaction is not neglected,
+if the crystal has a centre of inversion. In this case, the states of the electron in
+the absence of the field are degenerate with respect to the spin, and the magnetic
+field removes this degeneracy. The result is the same formula (58.11) with 8
+replaced by f&,(k,), where &,(k,) represents the change in the electron magnetic
+moment.
+§ 59. The electron effective mass tensor in the lattice
+Let us consider a point k = ko in k-space where the electron energy «,(k)
+has an extremum; for example, the points corresponding to the top and bottom
+of a band. If there is no degeneracy at this point (apart from the possible Kra-
+mers degeneracy with regard to the spin; see the end of §55), the function
+e,(k) near it has a regular expansion in powers of the difference q = k—ko.
+The first terms in this expansion are quadratic:
+es(Kt) = €5(Ko) +3 fm? ngige. (59.1)
+The tensor m,,, the inverse of the tensor of the coefficients m=1,, in (59.1), is
+called the electron effective mass tensor in the lattice. We shall show how this
+tensor may be expressed in terms of the matrix elements with respect to the
+Bloch functions y,,, at the point ko.
+If the spin-orbit interaction is neglected, the electron Hamiltonian has the
+form (56.1). We substitute in Schrédinger’s equation with this Hamiltonian
+the wave function in the form
+Pate = MOD -F ye = el Hare. (59.2)

@@ -1,0 +1,43 @@
+§ 73 Interaction of Magnons 309
+When this expression, an odd function of k; and ks, is substituted in (73.12),
+the integral is zero as a result of the averaging over the directions of k; and ke.
+In the expansion of J(k), therefore, we have to take into account the fourth-
+order terms, and then in the integral (73.12) the function U(Kk:, ke; ki, ke) is a
+quartic form, in which the terms quadratic in k, and in kp make a non-zero
+contribution to the integral. Because of the rapid convergence, the integration
+may be extended over all k-space. We then see, by making the change of
+variables k = k4/T, that the dependence of Q,,, on T and § has the form
+Qint = VTFF(Q/T), (73.13)
+(0) and f’(0) being finite. Hence it follows that the correction term in the
+magnetization is
+Mim = a ales)
+The correction term in the specific heat has the same dependence.*
+We see that the interaction of magnons leads to corrections to the thermo-
+dynamic quantities only in a higher approximation with respect to T/T. The
+leading terms in the magnetization and in the magnetic part of the specific
+heat are proportional to T*?. Between these and the corrections arising from
+Qi there are others proportional to T*® and T’”, which come from the next
+terms in the expansion of the magnon energy e(k) in powers of k?.
+By means of the equations derived above, we can also consider the question
+of bound states of two magnons. These states appear as discrete (for a given K)
+eigenvalues of equation (73.8). As functions of the variable K, these eigenvalues
+&(K) form new branches of elementary excitations in the system. Analysis
+shows, however, that such states exist only for fairly large values of K, and
+they can therefore never affect the thermodynamic quantities in a ferromagnet
+at low temperatures.*
+1 [ Reel = constant X74. (73.14)
+H=0
+PROBLEM
+Assuming that S >> 1, find the correction terms due to the magnon interaction in the mag-
+netization and the specific heat for a cubic lattice in which the exchange integrals are zero
+except for pairs of atoms that are adjacent (along cubic axes).
+Soxution. Each atom has six nearest neighbours. From the definition (73.7) we find
+Jk) = 2J,(cos k,a+cos kya+cos k,a),
+where Jy is the exchange integral for a pair of adjacent atoms, and a the edge length of a cubic
+cell. For small k,
+IG) % Iol2—a°k? + Jya(kS+ ky + kd)].
+t These results (in the general case of arbitrary spin) were first obtained by F. J. Dyson
+(1956). In the derivation of (73.5) given here, we have mainly followed R. J. Boyd and J.
+Callaway (1965).
+% See M. Wortis, Physical Review 132, 85, 1963. The lattice concerned is three-dimensional.
+In one and two dimensions, bound states of magnons exist for all values of k.

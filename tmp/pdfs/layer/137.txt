@@ -1,0 +1,38 @@
+§ 33 Self-energy Functions 127
+The Green’s functions calculated by the diagram technique contain two
+parameters: the chemical potential and the condensate density o; these
+parameters have also to be related to the liquid density n = N/V. One relation
+between these three quantities is given by formula (31.6), which follows im-
+mediately from the definition of the Green’s function. As a second relation,
+we use the equation (33.11) derived below, which expresses p explicitly in
+terms of the concepts of the diagram technique.
+§ 33. Self-energy functions
+Let us examine more closely the structure of the diagrams for Green’s
+functions, using the concept of the self-energy function in the same way as was
+done in §14 for Fermi systems: by considering the set of all diagrams (with
+two continuous external lines) that cannot be cut into two parts by dividing
+just one continuous line. In contrast to §14, however, there are now various
+possibilities as regards the direction of the external lines in the diagrams: as
+well as diagrams with one ingoing and one outgoing line, there are those with
+two ingoing, or two outgoing, lines. Accordingly, there are self-energy parts of
+three kinds:
+72 E20 ~Zo2
+zp O-3 Poe FOF
+(in this notation, the two suffixes to X' denote respectively the numbers of
+ingoing and outgoing continuous external lines), As well as the continuous
+external lines, the self-energy diagrams in general also have wavy (condensate)
+free ends. These are included in the definition of the self-energy function, which
+is represented here by a circle. We shall see later that the functions Zo2(P) and
+oP) are in fact the same:
+(33.1)
+Zool P) = Eno P). (33.2)
+We may also note at this point that, since P and —P occur symmetrically in
+the definition of these functions, they are even functions:
+Zo P) = oa —P). (33.3)
+As an illustration, the following are all the non-zero diagrams of the functions
+1 and Log in the first two orders of perturbation theory:
+0: =a ere. “4.
+nn va an oa ae <T . (33.4)
++O “3 - ~T _ r (33.5)
+Let us now establish the equations giving the exact functions G and F in
+terms of the self-energy functions.

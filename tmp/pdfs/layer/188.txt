@@ -1,0 +1,40 @@
+178 Superconductivity
+§ 45. The Ginzburg-Landau equations
+The complete theory of the behaviour of a superconductor in a magnetic
+field is very complex. However, the position is considerably simpler in the
+temperature range near the transition point. Here it is possible to set up a sys-
+tem of relatively simple equations, valid in both weak and strong fields.*
+In the general Landau theory of phase transitions of the second kind, the
+difference between the “unsymmetrical” and the “symmetrical” phase is de-
+scribed by the order parameter, which is zero at the transition point (see Part 1,
+§142). For a superconducting phase, the natural order parameter is the conden-
+sate wave function &. To avoid complications that are in principle unnecessary,
+we shall assume that the metal crystal has cubic symmetry; as already men-
+tioned in §44, the superconducting state is then characterized by a scalar quan-
+tity n,, the superconducting electron density. A more convenient choice as the
+order parameter in this case is a quantity y that is proportional to © but is
+normalized by the condition y\? = }n,. The phase of » is the same as that
+of &:
+v=v(bn)e®. (45.1)
+The superconductivity current density (44.2), expressed in terms of y, is
+._ eh, __ teh .
+b= 5, ve v® =—s (y*ve— pry"). (45.2)
+The starting-point of the theory is the expression for the free energy of the
+superconductor as a functional of y(r). In accordance with the general ideas of
+the Landau theory, this is found by expanding the free energy density in powers
+of the small (near the transition point) order parameter p and its derivatives
+with respect to the coordinates. As a first step, let us consider a superconductor
+in the absence of a magnetic field.
+In accordance with its significance as a quantity proportional to the Green’s
+function F(X, X) = —i&(X), the order parameter y is not unique: since F(X, X)
+is constructed from two operators Y, an arbitrary change of phase of these
+operators, ¥ — Wel” causes a change of phase of the function F by «. Phys-
+ical quantities, of course, must not be affected by this arbitrariness, i.e. must
+be invariant under a transformation of the complex order parameter p — ye'*.
+This excludes odd powers of y in the expansion of the free energy.
+The specific form of this expansion is established by the same considerations
+as in the general theory of phase transitions of the second kind (see Part 1,
+§146). Without repeating the arguments, we can write down the following ex-
++ The theory given below is due to V. L. Ginzburg and L. D. Landau (1950). It is note-
+worthy that this theory was constructed phenomenologically, before the microscopic theory
+of superconductivity.

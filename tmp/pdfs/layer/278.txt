@@ -1,0 +1,38 @@
+268 Electrons in the Crystal Lattice
+If the electron-phonon interaction is regarded as a small perturbation, we
+can Set up a diagram technique based on the operator (64.2), as was done in
+‘§13 for a pair interaction of fermions. Without repeating all the arguments,
+we shall formulate the resulting rules for the construction of the diagrams (in
+the momentum representation).*
+The basic elements of the diagrams are electron (continuous) lines and
+phonon (broken) lines, each having assigned to it a certain “4-momentum”.
+Anelectron line with 4-momentum P corresponds to a factor iGY) = 16,,G(P),
+the Green’s function of free electrons. A phonon line with 4-momentum K
+corresponds to a factor iD(K), the Green’s function of free phonons. Two
+continuous lines and one broken line meet at each vertex of the diagram; such
+a point has an additional factor —iw/o.
+For example, the first correction to the electron Green’s function is repre-
+sented by the diagram*
+o> 45)
+P-K
+with the corresponding analytical expression
+HG(P) = —(w%/e2)[GO(P)P [ GO(P—K) D(K) d*Ki(2n)'. (64.6)
+The first correction to the phonon Green’s function is represented by the
+diagram
+4--X{--3 (64.7)
+or, in analytical form,
+ID(K) = 2(W*/9%)[DO(K)P f GO(P)GOP—K) d'P/(2x)'; (64.8)
+the coefficient 2 comes from the contraction of the spin factors (8,65, = 2),
+and we have also included the factor —1 due to the presence of one closed
+fermion loop (cf. §13).
+We shall show that the electron-phonon interaction in a metal leads to the
+occurrence of an “effective attraction” between electrons near the Fermi sur-
+t The structure of the expression (64.2) for the electron-phonon interaction operator is
+Similar to that of the electron-photon interaction operator in quantum electrodynamics. The
+rules of the diagram technique are therefore also analogous in the two cases.
++ There is no diagram with a closed electron line, similar to (13.13a), because D(0) = 0.
+Here it is assumed that the limit k + 0 is taken before @ + 0. This corresponds to the fact
+that in coordinate space the integration over d*x (which in the present case signifies the passage
+to k - 0) is present in the definition of the Hamiltonian (64.2), and is therefore carried out
+before the integration with respect to time which arises when perturbation theory is applied
+to this Hamiltonian.

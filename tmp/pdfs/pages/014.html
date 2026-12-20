@@ -1,0 +1,56 @@
+<div data-bbox="91 7 111 24" data-label="Page-Header">4</div>
+<div data-bbox="386 7 664 26" data-label="Page-Header"><i>The Normal Fermi Liquid</i></div>
+<div data-bbox="89 40 946 126" data-label="Text">
+<p>of the form <math>(\hat{s}, \mathbf{p})^2</math> would give a splitting of the <math>(2s+1)</math>-fold degenerate levels into <math>\frac{1}{2}(2s+1)</math> doubly degenerate levels. In other words, <math>\frac{1}{2}(2s+1)</math> different branches of the function <math>\varepsilon(\mathbf{p})</math> would appear, each corresponding to “quasi-particles with spin <math>\frac{1}{2}</math>”.</p>
+</div>
+<div data-bbox="89 125 947 272" data-label="Text">
+<p>As already mentioned, when the spin of the quasi-particles is taken into account the distribution function becomes a matrix or an operator <math>\hat{n}(\mathbf{p})</math> with respect to the spin variables. This operator may be explicitly written as an Hermitian statistical matrix <math>n_{\alpha\beta}(\mathbf{p})</math>, where <math>\alpha</math> and <math>\beta</math> are spin matrix indices taking the two values <math>\pm \frac{1}{2}</math>. The diagonal matrix elements determine the numbers of quasi-particles in particular spin states. The normalization condition for the quasi-particle distribution function must therefore now be written</p>
+</div>
+<div data-bbox="276 282 946 308" data-label="Equation-Block">
+<math display="block">\text{tr} \int \hat{n} d\tau \equiv \int n_{\alpha\alpha} d\tau = N/V, \quad d\tau = d^3p/(2\pi\hbar)^3, \quad (1.2)</math>
+</div>
+<div data-bbox="93 311 893 336" data-label="Text">
+<p>where <math>\text{tr}</math> denotes the trace of the matrix with respect to the spin indices.<sup>†</sup></p>
+</div>
+<div data-bbox="89 335 946 378" data-label="Text">
+<p>The quasi-particle energy <math>\hat{\varepsilon}</math> is in general also an operator (a matrix with respect to the spin variables). It must be defined by</p>
+</div>
+<div data-bbox="310 388 946 413" data-label="Equation-Block">
+<math display="block">\delta E/V = \text{tr} \int \hat{\varepsilon} \delta \hat{n} d\tau \equiv \int \varepsilon_{\alpha\beta} \delta n_{\beta\alpha} d\tau. \quad (1.3)</math>
+</div>
+<div data-bbox="89 421 944 464" data-label="Text">
+<p>If there is no spin dependence of the distribution function and the energy, so that <math>n_{\alpha\beta}</math> and <math>\varepsilon_{\alpha\beta}</math> reduce to unit matrices:</p>
+</div>
+<div data-bbox="379 476 946 495" data-label="Equation-Block">
+<math display="block">n_{\alpha\beta} = n\delta_{\alpha\beta}, \quad \varepsilon_{\alpha\beta} = \varepsilon\delta_{\alpha\beta}, \quad (1.4)</math>
+</div>
+<div data-bbox="88 505 944 547" data-label="Text">
+<p>then the taking of the trace in (1.2) and (1.3) amounts to simply multiplying by 2:</p>
+</div>
+<div data-bbox="293 551 944 575" data-label="Equation-Block">
+<math display="block">2 \int n d\tau = N/V, \quad \delta E/V = 2 \int \varepsilon \delta n d\tau. \quad (1.5)</math>
+</div>
+<div data-bbox="87 589 946 694" data-label="Text">
+<p>It is easy to see that in statistical equilibrium the quasi-particle distribution function is an ordinary Fermi distribution, the energy being represented by the quantity <math>\hat{\varepsilon}</math> defined in (1.3). For, because the energy levels of the liquid and of the ideal Fermi gas are classified in the same manner, the entropy <math>S</math> of the liquid is determined by a similar combinatorial expression</p>
+</div>
+<div data-bbox="270 706 944 730" data-label="Equation-Block">
+<math display="block">S/V = -\text{tr} \int \{ \hat{n} \log \hat{n} - (1-\hat{n}) \log (1-\hat{n}) \} d\tau \quad (1.6)</math>
+</div>
+<div data-bbox="86 738 942 779" data-label="Text">
+<p>to that for a gas (Part 1, §55). Varying this expression with the additional conditions of constant total number of particles and constant total energy,</p>
+</div>
+<div data-bbox="238 790 786 815" data-label="Equation-Block">
+<math display="block">\delta N/V = \text{tr} \int \delta \hat{n} d\tau = 0, \quad \delta E/V = \text{tr} \int \hat{\varepsilon} \delta \hat{n} d\tau = 0,</math>
+</div>
+<div data-bbox="84 823 479 844" data-label="Text">
+<p>we obtain the required distribution:</p>
+</div>
+<div data-bbox="399 855 942 877" data-label="Equation-Block">
+<math display="block">\hat{n} = [e^{(\hat{\varepsilon}-\mu)/T} + 1]^{-1}, \quad (1.7)</math>
+</div>
+<div data-bbox="84 887 593 907" data-label="Text">
+<p>where <math>\mu</math> is the chemical potential of the liquid.</p>
+</div>
+<div data-bbox="109 932 806 950" data-label="Footnote">
+<p><sup>†</sup> Here and throughout, summation is as usual implied over repeated indices.</p>
+</div>

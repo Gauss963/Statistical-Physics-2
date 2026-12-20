@@ -1,0 +1,35 @@
+230 Electrons in the Crystal Lattice
+of energy. An exception occurs, however, for the energy levels near k = 2n/a (n= +1,
++2,...), At these points, & differs only in sign from &’ = k—2zn/a,so that the energies €(k)
+and e(k’) are equal. Near these values, therefore, the matrix elements are non-zero for transi-
+tions between states with similar energies, and to find the correction we must use perturbation
+theory as applied to the case of close eigenvalues (see QM, §79). The answer is given by QM
+(79.4), according to which we have in the present case
+en(k) E(k) + 6 (k— Ky) +
+EELEMK)— Ky) + al,
+where K, = 2zn/a, and the additive constant Up is omitted; the choice of the sign of the square
+root is determined by the requirement that, far from the value k = +4K,, the function e(k)
+becomes e)(k): the signs +and — refer respectively to the ranges | k| > |}K,| and|k!< |4K,|.
+At the points k =+3K, themselves, the function ¢(k) has a discontinuity of 2! U,!. In Fig.
+12a the energy e(k) is shown as a function of the variable k, which runs from — ° to oo. If k,
+the quasi-momentum, is restricted to the range between -+2/a, we have Fig. 12b, which shows
+the first two energy bands.
+PL-------
+It should be noted that the bands in Fig. 12, as in Fig. 11, do not overlap. This is a general
+property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate
+(with respect to the sign of k),and no higher degree of degeneracy is possible in one-dimension-
+al motion. Moreover, in the one-dimensional case the limits of each band, the minimum and
+maximum values of e(k), correspond to k = 0 and k= x/a. This is because the wave functions
+corresponding to energies in the forbidden range are multiplied by some real factor upon dis-
+placement through the period a, and therefore increase without limit at infinity. The wave
+functions in the allowed energy ranges are multiplied by e** upon such a displacement. At the
+boundary between the allowed and forbidden ranges, this factor must consequently be a
+quantity both real and of unit modulus, whence it follows that ka = 0 or z.
+PROBLEM 3. Find the dispersion relation for a particle in a one-dimensional periodic field
+consisting of a sequence of symmetrical potential wells satisfying the condition of quasi-clas-
+sicality (so that the probability that the particle penetrates the barrier between the wells is
+small).
+SoLuTION. This is similar to the solution of the problem of level-splitting in a double well
+(QM §50, Problem 3). Let yo(x) be the normalized wave function describing the motion
+(with a certain energy eo, Fig. 13) in one of the wells, i.e. decaying exponentially beyond the
+Un

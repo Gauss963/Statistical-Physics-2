@@ -1,0 +1,33 @@
+§ 40 A Superfluid Fermi Gas. Thermodynamic Properties 159
+§ 40. A superfluid Fermi gas. Thermodynamic properties
+We shall begin the study of the thermodynamic properties of a superfluid
+Fermi gas by calculating the temperature dependence of the energy gap.
+Rewriting (39.15) as
+1 Bp ny dp
+tye | eae 8 | sea
+we note that the integral on the left differs from that for T = 0 only in that
+Ao is replaced by 4. Hence, using (39.17), we see that the left-hand side is
+(gp pm/2z°h®) log(Ao/4). On the right we substitute ny from (39.14) and change
+to integration over dp = dn/vp:
+log = { aay = 21(A/T), (40.1)
+where ”
+r dx .
+moe | Vertex vorrei) *
+on account of the rapid convergence of the integral, the limits of integration can
+be extended to + ~.
+At low temperatures (7 <« Ao) the integral is easily’ calculated to give
+A = Aft —V/(2nT/4o) e407}. (40.2)
+Near the transition point, A is small, and the leading terms in the expansion
+of the integral J(4/T) give*
+log (4p/A) = log (Ty) + 76(3) 42/8272. (40.3)
+Hence, first of all, we see that 4 is zero at a temperature
+t For large u, the first term in the expansion of J(u) in powers of 1 /uis
+= (/2u)"? e-*,
+? To expand the integral J(u) when u > 0, we add to and subtract from it the integral
+ee ee
+n=zf ( Tena x thy +) ae
+0
+Then J = 1,+J,, where
+awe 1 1 lo.
+h= zJ (= tanh 3 x-ray tanh > Vit) de.
+In fh, the first term in the integrand is integrated by elementary means, and the second is

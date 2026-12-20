@@ -1,0 +1,41 @@
+124 Superfluidity
+PROBLEM
+Find the Green’s function of a phonon field, defined as
+D(X, Xz) & D(X,— Xz) = — KT 8 (%) B'(%D)), a)
+where the angle brackets denote averaging with respect to the ground state of the field, and 0’ is
+the density operator from (24.10); the chronological product is expanded by the rule (31.2).
+SoLuTion. When substituting (24.10) in the definition (1) we note that, since in the ground
+state all the phonon state occupation numbers are zero, only the mean values (¢,¢+)=1 are
+other than zero. Then, changing from summation over k to integration, we obtain
+=f PE pit. r zu OK
+D(t, r) = f ta Fukt) Ga
+where the minus and plus signs in the exponent refer to t > 0 and ¢ < 0 respectively; in the
+integral for t < 0, we have renamed the variable of integration, k - —k. The integrand (with-
+out the factor e**) is the Fourier component of the function D(¢, r) with respect to the coordi-
+nates. Expanding with respect to time also, we find the Green’s function in the momentum rep-
+resentation.
+Dw, k) =
+a [f ervmraes fisorsnral .
+a]
+The integration is carried out by means of (31.21);
+_ aT 1 _ 1 | _ ok?
+Plo, k) = @-uk+i0 4 @+uk—10 | oF—wKELIO *
+2u
+§ 32. The diagram technique for a Bose liquid
+The diagram technique for the calculation of Green’s functions in a Bose
+system can be set up similarly to those for Fermi systems in §§12 and 13. We
+shall again formulate the rules of this technique for systems with a pair inter-
+action between particles, described by the operator
+P(t) =F JPr(e ry P(e, 1) Ur — te) M(t, 1) P(t, ma) d9xy d5xq, (32.1)
+The chief distinctive feature of Bose liquids with condensate is that all the
+Heisenberg y operators must be put in the form ¥ = ¥’ +, where ¥ is the
+above-condensate part and & the condensate wave function, which for a liquid
+at rest is simply the real number +/7o.* After this substitution, the operator
+(32.1) separates into a series of terms containing from four to no operators
+W’ (together with the corresponding additional number of factors +/no).
+The whole discussion in §12 concerning the change to the interaction rep-
+resentation remains valid, and the subsequent expansion of the expressions
+obtained is carried out by means of Wick’s theorem, except that the inter-
++ We must emphasize that, since this quantity arises from the separation into parts of the
+exact (Heisenberg) y operator, mp is the exact value of the condensate density in the liquid
+(at T = 0).

@@ -1,0 +1,33 @@
+§51 Current and Magnetic Field in a Superconductor 209
+Some important properties of the function Q,,(k) follow from the require-
+ments of gauge invariance. The current j must be unaltered by the gauge trans-
+formation A(r) + A(r)+ Vx(r) or, in Fourier components,
+A(k) + A(k) +iky(k).
+This means that the tensor Q,(k) must be orthogonal to the wave vector:
+Oink) ky = 0. (51.4)
+In particular, in a crystal with cubic symmetry, the tensor dependence of 0,
+reduces to terms of the forms 6,, and k,k,; it then follows from (51.4) that
+On = (o«—“te) Ok), (51.5)
+where Q(k) is a scalar function.
+We now choose a potential gauge such that div A(r) = 0. This implies
+that for the Fourier components k.A(k) = 0. Hence the relation (51.3) be-
+tween the current and the potential reduces to
+ik) = -O(k) Ad), (51.6)
+i.e. is determined only by the scalar function Q(k).
+The London case corresponds to the limit of O(k) as k + 0. This is easily
+found by taking the curl of both sides of equation (44.8),
+curl j = —(e%n,/mc) curl A,
+and using the fact that div A = 0. Since the equation of continuity gives div j =
+= 0, we find
+Aj = —(en,/mc) OA.
+In infinite space with the functions j(r) and A(r) everywhere finite, it then fol-
+lows that
+ir) = —(@n,/mc) A(r), (51.7)
+ie. the value of the current at every point is determined only by the value of
+the potential at that point. A similar equation is valid between the Fourier
+components j(k) and A(k), and comparison with (51.6) shows that Q(k) is
+independent of k:*
+O(k) = e°n,/me(= c/4n6}, as k + 0). (51.8)
+The rest of this section will deal with the calculation of Q(k) for the BCS
+model, which supposes, as already mentioned, an isotropic degenerate Fermi
+t In this and the following sections, the London penetration depth is denoted by 6;.

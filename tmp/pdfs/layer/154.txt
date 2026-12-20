@@ -1,0 +1,36 @@
+144 Green’s Functions at Non-zero Temperatures
+we obtain for the latter an expansion analogous to (36.5). Calculations exactly
+similar to those above give the result*
+Go, p) = — Sexy eA maB(P— Kn)
+x aay Otemeniytin8(o— cn l—em} (36.13)
+Comparison of (36.13) and (36.6) shows that
+GR(, p)
+G4(a, p).
+The same expression (36.13) also shows that
+|= re G(w, p) +i coth (w/2T) im G(a, p). (36.14)
+sgn im G(a, p) = —sgno. (36.15)
+It should be noted that G, unlike G¥ and G4, is not an analytic function of w.
+As T — 0, coth (w/2T) + sgn, it follows from (36.14) that on the real
+axis
+Gr, w>Q9,
+= , , 36.16
+G {oe o< of ( )
+Thus the function G(w) for T = 0 is equal, on the two halves of the real axis
+of @, to the limits (as 'im | + 0) of two different analytic functions: G*(w)
+on the right half and G4(c) on the left half.
+It is easy to write down expressions for G¥ and G4 in an ideal Fermi gas.
+We need only observe that they satisfy the same equation (9.6), the derivation
+of which used only the magnitude of the discontinuity of the function at t1 = f2.
+The method of passing round the pole is known from the fact that the pole
+must be below the real axis for G® and above it for G4. Hence
+GOR, A(o, p) = [oF tusio| 7 (36.17)
+which is valid at both zero and non-zero temperatures. For the function G,
+we find, according to (36.14),
+2
+GO(o, p) = P u —intanh 8(o- P +n). (36.18)
+@—p?/2m+ pu 2T ° 2m
+As T ~ 0, we return to formula (9.7), which differs from (36.17) in that +70 is
+replaced by i0. sgn w.
+t In changing to the momentum representation, the integral with respect to ¢ is divided
+into two parts, from — oo to 0 and from 0 to oo; in one of these, the summation suffixes m and
+nare interchanged.

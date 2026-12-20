@@ -1,0 +1,42 @@
+§ 56 Effect of an External Field on Electron Motion in a Lattice 235
+with the Hamiltonian gives the operator equations
+aK =—0fjor, # = OR/heK, (56.11)
+which have the form of the usual Hamilton’s equations; for the calculation
+see QM (16.4) and (16.5).
+We repeat that the Hamiltonian (56.7) is approximate in the sense that it
+omits all terms depending on the field H and not containing large factors of the
+order of the orbit size r,. In subsequent approximations, the result may again
+be expressed as an effective Hamiltonian 4,(K—eA/fic, H), diagonal with
+respect to band numbers but not expressible in terms of the functions «,(k)
+only.*
+If the spin-orbit interaction is neglected, the inclusion of the electron spin
+causes the Hamiltonian to contain the usual term describing the interaction
+of the magnetic moment with the field: —fo.H, where o are the Pauli matrices
+and 6 = |e;/2mc is the Bohr magneton. If the crystal has acentre of inversion,
+the spin-orbit interaction simply changes the magnetic moment of the electron,
+so that the interaction of the spin with the magnetic field becomes
+— BoE x(k). (56.12)
+For in this case the Hamiltonian must be invariant under the simultaneous
+operations of time reversal and inversion. The transformation must be accompa-
+nied by the changes H+—H and o+—o with k unchanged; (56.12) is the
+most general expression satisfying the given condition. The tensor £,(k) can-
+not, of course, be calculated in a general form.
+Lastly, let us consider the behaviour of the electron when a weak electric
+field E is applied to the lattice. The weakness condition is that the energy ac-
+quired by the electron in the field over a distance ~ a is small compared with
+the characteristic energy é0: | elEa<« ep.
+As with a magnetic field, the most important terms are those which contain
+an increasing function of the coordinates, the scalar potential $(r) of the electric
+field. The dependence of the Hamiltonian on @ can again be found in a general
+form by arguments similar to those used above. The application of a fictitious
+constant potential @ = ¢o is equivalent in Schrédinger’s equation to the inclu-
+sion in the energy of a constant term edo; such a term is also added to each of
+the eigenvalues ¢,(k). When the potential ¢(r) is not constant but varies slowly
+in space, a corresponding operator term is added to the effective Hamiltonian
+in the k representation:
+A, = 6(k) +ed(f). (56.13)
+t A simple example of the calculation of the correction term will be given in §59. An
+account of the regular method of deriving the Hamiltonian as a series in powers of H, and
+general expressions for the first few terms in this series, are given by E.I. Blount, Physical
+Review 126, 1636, 1962; Solid State Physics 13, 305, 1962. If the crystal has a centre of
+inversion, the series begins with terms of order H® (see £59).

@@ -1,0 +1,43 @@
+292 Magnetism
+the term Mb.h is here omitted, since on integration over the whole volume it
+becomes a surface integral (owing to the fact that h is a potential field) and
+vanishes. The part (70.8) of the anisotropy energy in a spin wave is sometimes
+called the magnetostatic part.
+Let the ferromagnet be uniaxial and of the “easy axis” type, so that Mo is
+parallel to the axis of symmetry of the crystal (the z-axis): Mo = vM. With
+a view to later applications, we shall allow the presence also of an external
+field % parallel to the same direction v; the sample is to be regarded as a cylinder
+with its axis along v. Then the field within the body is H = §+h. The linear-
+ized equation of motion, which is here written after multiplication by f, is
+—iem = 26{(ak?+K+/M) vXm—vxXh}. (70.9)
+For a uniaxial crystal « = a sin? 0+a2 cos? 4, where 0 is the angle between
+k and v.
+Substituting h from (70.7), we write out the equation in components; it is
+convenient to take the x-axis in the plane through the directions of v and n.
+From the condition for the resulting two equations for m, and m, to be com-
+patible, we find the dispersion relation
+e(k) = 2BM[(ak?+K+/M)(ak?-+K+9/M+4a sin? 6}, (70.10)
+Because of the term in sin? 0 = k2/k?, the expansion of e(k) in powers of the
+components of k is not a simple power series. This is due to the long range of
+the magnetic interactions.
+An expression of the form (70.10), which has been derived here for a uniaxial
+ferromagnet (of the “easy axis” type), is valid for cubic crystals. This follows
+because the change in the anisotropy energy for small deviations of the vector
+M from its equilibrium direction has the same form in either case. For example,
+in a cubic crystal with K’ > 0 the change 6U,, when M deviates from the
+direction of Mo along an edge of the cube depends only on the angle 9 between
+M and Mo, and is 6U,, = K’M?02, Comparing this with the corresponding
+expression 6U,, = 4KM*H2 for a uniaxial crystal, we see that, to change to the
+case of a cubic crystal with K’ > 0, we need only replace K by 2K’ in (70.10).
+Similarly, it is easy to see that, to change to the case of a cubic crystal with
+K’ < 0 (Mo along a spatial diagonal of the cube), we must replace K by 4| K’|/3.
+Moreover, in a cubic crystal a(n) reduces to a constant. For a uniaxial ferro-
+magnet of the“easy plane” type (K~<0), the situation is different: the change 6U,,
+when M deviates from Mo depends both on the polar angle and on the azimuth
+of the direction of M relative to Mo; this case therefore needs special consid-
+eration (see the Problem).
+The result (70.10) relates only to the initial part of the spectrum, in which
+the quasi-momenta k « 1/a and a macroscopic treatment is permissible. At
+large k that still satisfy this condition (ak? >» 42, K) the expression (70.10)
+becomes
+e(k) = 28Ma(n) k?-+289. (70.11)

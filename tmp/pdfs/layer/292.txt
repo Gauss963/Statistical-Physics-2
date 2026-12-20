@@ -1,0 +1,35 @@
+282 Electrons in the Crystal Lattice
+are now easily calculated from the well-known matrix elements of the angular
+momentum, given in QM, (29.7)-(29.10). The calculation gives
+Vir = Veg = (Br+ 382) (+5) + (81+ 982) kz, \
+Veo = Vag = (Bi + TB2)(KZ+K5)+(Bit+Ba) ke |
+Vig =—Vaq = $3 aki (ky tiks), | (68.4)
+Vis = Vo = 2V3B{KZ—KD)+ GV 3Baikixky, — |
+Vig = Vog = 0. }
+The construction of the secular equation can be simplified by noting that the
+splitting of the level certainly cannot be complete; there must remain a twofold
+(Kramers) degeneracy. This means that each root 2 = e(k)— (0) of the secular
+equation (each eigenvalue of the matrix V7) is double. Thus to each eigenvalue 4
+there will correspond two linearly independent sets of quantities ¢, (n = 1, 2,
+3, 4), solutions of the equations
+L Van dm = Ane (68.5)
+By combining these two sets, we can therefore impose one further condition on
+the ¢,, in particular make one of them vanish, say $, = 0. Then equation
+(68.5) with n = 4 gives
+Vibit Vibe +Viabs = 0.
+Substituting 3 from this in the equations with n = 1 and 2, we obtain two
+homogeneous equations in two unknowns ¢, and $2:
+the equation with n = 3 gives nothing new. Thus the problem of the eigenvalues
+of the 44 matrix is reduced to the problem for a 2x2 matrix. Forming and
+solving its secular equation, with the values of V,,,, from (68.4), we find
+2 = Vt Vo0)t [4(Vir—V 00)? + | Vial? +1 Vis 2142,
+or finally
+&1,(k)—e(0) = Ak?+[Bk4+ C(k2K2 + k2K2 + k2K2}H2, (68.6)
+where
+A= Bi+5Bo, B= 1663, C = 3463-1662)
+(G. Dresselhaus, A. F. Kip and C. Kittel 1955). The level is split on departing
+from the point k = 0 in any direction.t
++ The application of perturbation theory to the states of only one degenerate level presup-
+poses that the intervals e(k)— (0) in the resulting splitting are small in comparison with the
+distances of the adjacent bands, including those which are split off by the spin-orbit inter-
+action.

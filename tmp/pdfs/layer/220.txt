@@ -1,0 +1,39 @@
+210 Superconductivity
+gas with weak attraction between the particles (electrons). It is also assumed
+that these particles interact with the magnetic field through their charge e.
+In §42 we have given the equations (42.5) for the temperature Green’s
+functions of a Fermi gas in the absence of an external field. The introduction
+of the magnetic field is achieved by replacing the operator v by V—ieA/ec in
+the Hamiltonian A (7.7).t A similar change therefore occurs in equation
+(7.8) for ¥ and correspondingly the change 7 > 7 +ieA/c in the similar equa-
+tion for ¥*; it is evident that the same applies to the equations for ¥™ and @™.
+The spin term (~ o.H), corresponding to the direct interaction of the magnetic
+moment of the electron with the field, is small and may be neglected in the
+Hamiltonian and in the equations. When the operator 7 acts on the functions
+G(t,r; v',r’)and F(z,r; v’,r’), the operators Y™(z,r) and @"(z, r) respectively
+are differentiated. Hence, in equations (42.5), the magnetic field is introduced
+by the same substitutions 7 + VFieA/c.
+The presence of the external field makes the system no longer homogeneous
+in space, and the dependence of the Green’s functions on the arguments r
+and r’ is no longer simply a dependence on r—r’; but the functions still depend
+on t and 7’ only through the difference t— 1’. We shall write down immediately
+the equations for the Fourier components with respect to t—1':
+fis +5 [y ~ Pao] +a} G31) +8hF(Cs31,r') = 60),
+ws 1 ie 2 = , oe ,
+[+55 [v+Ea0] tal Fser) 38 (E534, 8’) = 0.
+(51.9)
+For a weak field, the only case we shall consider here, these equations can
+be linearized; we put
+Z= GG, F=FOLFO, (51.10)
+where the first terms are the values of the functions in the absence of the field,
+and the second terms are small corrections linear in the field, and we retain
+in the equations only the terms of the first order of smallness in A.
+Here it must be borne in mind that the presence of the field also changes the
+condensate wave function 5, which in this case does not reduce to a constant.
+This complication, however, does not occur with our choice of the vector po-
+tential gauge, in which
+div A = 0. (51.11)
+This is because the first-order correction (to the constant value =) in the
+scalar function £(r) could only be proportional to div A, and is zero with the
+condition (51.11). Hence, with the necessary accuracy, we can put g& =
++ We put # = 1 in the rest of this section (in equations (51.9)-(51.19)).

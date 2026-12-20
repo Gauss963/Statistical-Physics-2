@@ -1,0 +1,41 @@
+274 Electrons in the Crystal Lattice
+(we take w > 0). The pole at cos 6 = w/kvy is within the range of integration (since vy > u),
+and the imaginary part of the integral is
+im 6D~} = Z*w*p3w/2n0*v$k.
+The phonon dispersion relation is found from the equation [D]-1+6D~* = 0, whence
+(in ordinary units)
+@ = uk(1—ia), a = Z*w*p3/4ah our};
+the correction to the real part of is not of interest here. The product gu oc +/M; hence, asa
+rough estimate, a ~ +/(m/M), i.e. the decay is always small.
+§ 66. The electron spectrum of solid insulators
+A characteristic feature of the electron energy spectrum of a non-magnetic
+insulating crystal is that even the first excited level is at a finite distance from the
+ground level, i.e. there is an energy gap (which in ordinary insulators is of the
+order of a few electron-volts) between the ground level and the spectrum of
+excited levels.
+An elementary excitation in an insulating crystal may be visualized as an
+excited state of an atom but one that cannot be assigned to any particular
+atom; the translational symmetry of the lattice leads, as always, to a “collecti-
+vization” of the excitation propagated in the crystal as if it were hopping from
+one atom to another. As in other cases, these excitations may be regarded as
+quasi-particles (which are here called excitons) with definite energies and quasi-
+momenta. Like all quasi-particles that can occur singly, the excitons have in-
+tegral angular momentum and obey Bose statistics."
+For a given quasi-momentum k, the exciton energy can take a discrete series
+of values ¢,(k). When the quasi-momentum takes values in one cell of the recip-
+rocal lattice, each of the functions ,(k) covers a certain band of exciton energy
+values; different bands may partly overlap. The minimum value of each func-
+tion e,(k) is non-zero.
+The insulator may contain, as well as excitons, electron excitations of another
+kind. These may be regarded as resulting from the ionization of individual
+atoms. Each such ionization causes the occurrence in the insulator of two
+independently propagated quasi-particles, a conduction electron and a “hole”.
+The latter is an absence of an electron in an atom, and so behaves as a posi-
+tively charged particle. Here again, in speaking of the motion of an electron
+and a hole, we are really referring to certain collective excited states of electrons
+in the insulator, accompanied (unlike exciton states) by a transfer of a negative
+or positive unit charge.
+The electrons and holes have half-integral spin and obey Fermi statistics.
+We must emphasize, however, that the electron-hole spectrum of the insulator
+is not at all like the Fermi-type electron spectrum in metals. The latter is char-
+t The concept of excitons was first introduced by Ya. I. Frenkel’ (1931).

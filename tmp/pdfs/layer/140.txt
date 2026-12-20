@@ -1,0 +1,42 @@
+130 Superfluidity
+is clearly the velocity of sound in the liquid. Noting also that, from (33.11), the
+numerators in (33.9) for @ + 0 and p ~ 0 differ only in sign, we find
+constant
+C= -F = pti
+The contour rule is determined by comparing with (31.8).
+The value of the constant in the numerator can be determined by calculating
+from this Green’s function the particle momentum distribution N(p) (for small
+p) and comparing it with the known distribution (27.7). The integral
+a dw
+Ni =i Ij Go, iat
+(Pp) rl um (a, p) e oa
+(cf. (7.23)) is calculated by closing the contour of integration by an infinite
+semicircle in the upper half-plane (cf. the note at the end of §7), and accordingly
+is determined by the residue at the pole a = —up+i0. The result is N(p) =
+= constant/2up, and by comparison with (27.7) the constant is found to be
+nomu?/n. Thus we have finally the following expression for the Green’s functions
+with small w and p:
+G = —F = nomu2/n(w? — u2p? + i0). (33.12)
+This function coincides (apart from a normalization coefficient) with the
+Green’s function of the phonon field (see §31, Problem)—an entirely reasonable
+result, since for small and p the elementary excitations in a Bose liquid are
+phonons.
+Lastly, let us show the application of the above formulae to the model(§25)
+of an almost ideal Bose gas with pair interaction between particles. In first-
+order perturbation theory, 41, and Xo are determined by the first two diagrams
+(33.4) and the first diagram (33.5). Expanding these in analytical form, we find
+Ly = [Ut U(p)], Zon = %oU (Pp).
+With the same accuracy, the condensate density mo in these formulae may be
+replaced by the total gas density n. As mentioned in §25, the gas particle mo-
+menta in this model may be regarded as small, and accordingly the Fourier
+components U(p) may be replaced by their value Uo at p = 0. Then
+Zy = 2, 2 = np. (33.13)
+Substitution of these expressions in (33.11) gives 4 = nUo, in agreement with
+(25.6). Substitution in (33.9) and (33.10) leads to the following formulae for
+the Green’s functions:
+_ @+p?/2m+nUy
+Go, p) = “ot Xpyti0 ’
+—nUy
+w?—e%(p)+i0 ’”
+(33.14)
+F(@, p) =

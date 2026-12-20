@@ -1,0 +1,35 @@
+228 Electrons in the Crystal Lattice
+The spin-orbit interaction for an electron in a periodic field is described by
+the operator
+in?
+1 = Gaga @XVUV, (55.17)
+A,
+where o is the Pauli matrix vector (see ROT, §33). The wave functions on which
+this operator acts are spinors y,,, of rank one, where « is the spinor index.
+According to Kramers’ theorem (see QM, §60), which relates to any electric
+field (periodic or not), the complex conjugate spinors ya, and Yj always
+describe two different states with the same energy. Since also the function py.
+corresponds to the quasi-momentum —k, we again obtain (and now with
+inclusion of the spin-orbit interaction) a relation of the type (55.9):
+&o(—k) = &xe(K), (55.18)
+where o and o’ denote two different (time-reversed) spin states.t
+Equation (55.18) does not, of course, imply degeneracy in the sense consid-
+ered above, since the energies on the two sides of the equation refer to differ-
+ent values of k. If the lattice has a centre of inversion, however, the states k
+and —k have the same energy. We then get ¢,,(k) = ¢,,(k), which again sig-
+nifies double degeneracy of each level with a given quasi-momentum.
+As well as the degeneracy due to the symmetry under time reversal, for an
+electron in a periodic field there can also be degeneracy due to the spatial
+symmetry of the lattice. This is dealt with in §68.
+PROBLEMS
+Prostem 1, Find the dispersion relation for one-dimensional motion of an electron in the
+periodic field shown in Fig. 10(R. de L. Kronig and W. G. Penney 1930).
+Ux)
+Fic. 10,
+SoLuTion. The wave function in the well region I (0 < x < a) is of the form
+p= ce + cee", x, = o/(2me)/h, oy)
+and in the barrier region II (-b < x < 0)
+w= cae Hcg, Hg = V[2m(e— Up)/A- (eo)
+t When the spin-orbit interaction is taken into account, the spin projection operator does
+Not commute with the Hamiltonian; the spin projection is therefore not conserved, and the
+spin states cannot, strictly speaking, be characterized by this number.

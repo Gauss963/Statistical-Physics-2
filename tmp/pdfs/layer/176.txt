@@ -1,0 +1,36 @@
+166 Superconductivity
+in this equation we can take the factors W(t, r’) at the point r’ = r and bring
+them outside the integral. The equation then becomest
+i oe =- (om *#) WP OW, (41.8)
+By taking the Hermitian conjugate of each term in this equation, we get a
+corresponding equation for the operator yr:
+y+
+i a = (Sat +) We 4 gPr 0s, (41.9)
+Substituting (41.8) in the derivative 6G,,/0t (9.5), we obtain the equation
+oO a ”
+(srt a 4) GX —X’)
+—ig(N|T P(X) L,(X) F(X) Lt (X")|N) = bp 6©(X—X"); (41.10)
+ef. (15.12). The diagonal matrix element of the product of four y operators
+can be written out, by the matrix multiplication rule, as a sum of products of
+matrix elements of two pairs of operators. Of all such products, we keep only
+those containing matrix elements for transitions in which the change in the
+number of particles is N «+ N+2, and omit all other terms:
+(N| TES Pe) (IN| TY |N + 2(N 421 T Pt Oe |)
+= —F,(X, X) Bi(X, X") = —8,9F(0) F+(X-X); (41.11)
+the expressions (41.5) are used to derive the last formula. This term corresponds
+physically to the pairing of particles, and it has the same order of magnitude as
+the condensate density.
+We must emphasize, however, that there is a fundamental difference from
+the approximations used for a slightly non-ideal Bose gas. In the latter, almost
+all particles are in the condensate at J = 0, and the number of above-conden-
+sate particles, which occur only because of the weak interaction of the particles,
+is relatively small. In the present case, on the other hand, the condensate itself
+is due to the weak interaction, and therefore contains only a small fraction of
+the particles. In other words, the terms omitted in making the substitution
+(41.11) are large, not small, compared with those retained. The latter, however,
+give rise to a qualitatively new effect, a change in the nature of the spectrum,
+whereas the former would be needed only to calculate the corrections (which
+are of no interest here) to the ground state of the system; cf. the last footnote
+to §40.
+t As in §39, we use the notation g for the coupling constant,equal to —Uy = — f Ud'x.
+In §§41 and 42, we have put # = 1.

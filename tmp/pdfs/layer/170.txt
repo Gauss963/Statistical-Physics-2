@@ -1,0 +1,33 @@
+160 Superconductivity
+Te = yAo/ = 0.5749 (40.4)
+which is small in comparison with the degeneracy temperature Ty ~ . Then,
+in the first order in 7,—T, we obtain
+4=T. eer (! -F))" = 3.067; V( -%): (40.5)
+It remains to calculate the thermodynamic quantities for the gas. Let us
+first consider the region of low temperatures.
+To find the specific heat in this region, it is simplest to start from the formula
+OE = Delors +6n,_) = 2) edn,
+e .
+for the change in the total energy when the quasi-particle occupation numbers
+vary. Dividing by 67 and changing from summation to integration, we obtain
+the specific heat
+pr On
+C= Vie fe or a7
+When T « A, the quasi-particle distribution function n ~ e~"7, and the quasi-
+particle energy e ~ 4o+7?/24o; a simple integration gives
+V2mpr Aj?
+C= VT aS eW4IT, (40.6)
+integrated by parts, giving
+2 =-log butt logs 4
+2" J “cosh?tx
+°
+The integral is equal to 2 log (7/2y), where log y = C = 0.577 is Euler’s constant; thus 2/, =
+log (/yu).
+The integral /, is zero when 1 = 0. The first term of its expansion in powers of 1° is
+honge | & (Leann 5).
+Substituting the expansion
+tanh dx = 4x )) [atQnt1?+x7]-},
+derived as in the second footnote to §42, we obtain
+ye dx ws = BO
+2h = au i) Gativarey “a t,t Bat
+°

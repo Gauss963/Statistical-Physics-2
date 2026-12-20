@@ -3,7 +3,7 @@ import sys
 c=int(sys.argv[0].rsplit('/c',1)[-1].split('.')[0])
 raw=(root/texfile(c)).read_text()
 pages={int(i):'% Source PDF '+i+'\n'+t for i,t in re.findall(r'% Source PDF (\d+)\n(.*?)(?=% Source PDF |\Z)',raw,re.S)}
-assert list(pages)==list(range(starts[c],starts[c+1]))
+assert pages and list(pages)==list(range(starts[c],max(pages)+1))
 def page(i,f):
  pages[i]=f(pages[i])
 def edit(i,*pairs):

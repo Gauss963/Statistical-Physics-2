@@ -1,0 +1,40 @@
+216 Superconductivity
+In the opposite (Pippard) case, for which 5, «< §o, the important values in the
+integral are k >> 1/&. Here Q(k) is given by (51.21), and the integral (52.5)
+gives
+5 = bp = 4/39/2843, (52.6)
+Using (51.22), we thus find for the Pippard penetration depth
+bp ~ (82E0)19. (52.7)
+These calculations have related to the case of mirror reflection of electrons
+from the surface of the metal. In the London case, however, the penetration
+depth is independent of the law of reflection, as is clear from the derivation of
+the value of 8, in §44; when 6 > £0, the details of the surface structure are
+not significant.
+In the Pippard case also, however, the dependence of the penetration depth
+on the law of reflection is in fact very slight. For example, in the opposite case
+to mirror reflection, namely diffuse reflection, when the velocities of the
+reflected electrons have directions distributed isotropically for any direction
+of incidence, the value of 8, is only a factor of 9/8 larger than for mirror
+reflection.
+§ 53. Superconducting alloys
+The presence of impurities has a much more profound effect on the proper-
+ties of superconductors than on those of normal metals. The corrections to the
+thermodynamic quantities for a normal metal remain small so long as the
+impurity atom concentration x is small, and become considerable only when
+x ~ 1, i.e. when the mean distance between impurity atoms becomes compar-
+able with the lattice constant a. We should emphasize that we are speaking
+here, of course, only of the electronic contributions to the thermodynamic
+quantities, and only of those that are determined by the mean quantum state
+distribution density of conduction electrons in momentum space (for example,
+the specific heat and the magnetic susceptibility in weak fields).
+The situation in superconducting metals is different, because of the existence
+of a characteristic length parameter, which is large compared with a, namely
+the coherence length £o. Since the scattering of electrons by impurity atoms
+destroys the correlation between electrons, the properties of the superconductor
+may alter considerably when the electron mean free path / is comparable with
+&, the concentration x being still small. We shall here describe qualitatively
+the basic results needed for a general understanding of the properties of such
+low-concentration alloys.t
+t The full theory of superconducting alloys by A. A. Abrikosov and L. P. Gor’kov is quite
+complicated and lies outside the scope of this book. See the original papers in Soviet Physics
+JETP 8, 1090, 1959; 9, 220, 1959.

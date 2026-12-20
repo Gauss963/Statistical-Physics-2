@@ -1,0 +1,41 @@
+§ 55 An Electron in a Periodic Field 225
+conserved momentum, since in the external field there is no law of conserva-
+tion of momentum. It is noteworthy, however, that in a periodic field an elec-
+tron is still characterized by a certain constant vector.
+Ina stationary state with a given quasi-momentum #ik, the actual momentum
+can have, with various probabilities, an infinity of values, of the form #(k+b).
+This follows because the Fourier-series expansion of a function periodic in
+space contains terms e**:
+u(t) = Y asn+pe”*,
+ry
+and the expansion of the wave function (55.2) in plane waves is therefore
+PoE) = Fas, ery eters, (55.8)
+b
+The fact that the expansion coefficients depend only on the sums k +b expresses.
+the property of periodicity in the reciprocal lattice (55.6). We must emphasize
+that this fact, like the property (55.6), is not an extra condition imposed on the
+wave function, but follows necessarily from the periodicity of the field U(r).
+All physically different values of the vector k lie in one unit cell of the recip-
+rocal lattice. The “volume” of this cell is (27)?/v, where vis the volume of the
+unit cell of the crystal lattice itself. On the other hand, the volume in (k/2m)-
+space determines the number of corresponding states (per unit volume of the
+body). Thus the number of such states in each energy band is 1/2, i. e. the num-
+ber of unit cells per unit volume of the crystal.
+In addition to being periodic in k-space, the functions ¢,(k) are symmetrical
+under the rotations and reflections that correspond to the symmetry of direc-
+tions (the crystal class) of the lattice. Independently of the presence or absence
+of a centre of symmetry in the crystal class concerned, we always have
+e,(—k) = e,(k). (55.9)
+This property is a consequence of the symmetry under time reversal: because
+of the symmetry, if p,, is the wave function of a stationary state of the electron,
+the complex conjugate function y’, also describes a state with the same energy.
+But y}, is multiplied by e~* on translation, i.e. corresponds to a quasi-
+momentum —k.*
+Next, Jet us consider two electrons in a periodic field. Regarding them to-
+gether as one system with the wave function (r1,r2), we find that this function
+must be multiplied by a factor ¢** on translation, where k may be called the
+quasi-momentum of the system. On the other hand, for large distances between
+t In the presence of overlapping bands, it follows from these considerations, strictly speak-
+ing, only that ¢(—k) = ¢,(k), where s and s’ are the numbers of certain bands. Equation
+(55.9) can, however, always be satisfied by appropriately numbering the various branches of
+the function e(k).

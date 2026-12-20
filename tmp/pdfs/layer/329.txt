@@ -1,0 +1,36 @@
+§ 76 Electromagnetic Field Fluctuations 319
+Their solution is
+4nh kik,
+Di@,k) = weoye—e [6 - wey | > (75.20)
+According to (36.21), the Green’s function D,, for a homogeneous medium
+is expressed in terms of the retarded function Dj, by
+Duo, k) = re DR(o, k) +i coth (fio/2T)im DR(w,k). (75.21)
+AsT + 0, this becomes
+Dudw, k) = re DR(w, k)+i sgn w-im Di(o, k). (75.22)
+The function Dz is given by (75.20); since re e() is an even function of w, and
+im e(@) an odd function, we find at T = 0
+Duo, k) = Di(|o|, k). (75.23)
+In a vacuum, e(w) = 1. Since in any material medium im e(w) > 0 when
+@ > 0, the vacuum corresponds to the limit e + 1+i0. The resulting expres-
+sion is
+Anh Okike
+» =— _
+PRO.) = Saar (5 o ),
+in agreement with the known result in quantum electrodynamics (see ROT,
+§77).
+§ 76. Electromagnetic field fluctuations
+As already mentioned at the beginning of §75, in the treatment of electromag-
+netic field fluctuations we are concerned with the oscillations in time of quan-
+tities averaged only over physically infinitesimal volume elements (not over the
+motion of particles within them). The quantum-mechanical operators of these
+quantities are to be taken in the same sense.
+The basic formulae of the theory of electromagnetic fluctuations can be
+written down directly from the general formulae of the fluctuation-dissipation
+theorem (Part 1, §125). For a discrete set of fluctuating quantities x,, the spec-
+tral distribution of the fluctuations is expressed in terms of the generalized sus-
+ceptibilities «,,(w) by
+(%o%s)o = PHhi(Hba—aas) coth (fien/2T),
+where (x,x,),, is a component of the Fourier expansion with respect to time of
+the correlation function
+daslt) = % (Rall) 20(0) + £2(0) Za(2)),
+and £,(f) are the Heisenberg operators of the quantities x,. For distributed

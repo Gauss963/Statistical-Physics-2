@@ -1,0 +1,59 @@
+<div data-bbox="88 18 120 35" data-label="Page-Header">12</div>
+<div data-bbox="369 19 649 37" data-label="Page-Header">The Normal Fermi Liquid</div>
+<div data-bbox="90 63 573 82" data-label="Section-Header">
+<h3>§ 3. Magnetic susceptibility of a Fermi liquid</h3>
+</div>
+<div data-bbox="87 94 946 219" data-label="Text">
+<p>A quasi-particle with non-zero spin has in general a magnetic moment also. For spin <math>\frac{1}{2}</math>, the operator of this moment is <math>\beta\sigma</math> (the <math>z</math>-component of the magnetic moment is <math>\pm\beta</math>). The constant <math>2\beta/\hbar</math> which gives the ratio of the magnetic moment of the quasi-particle to its angular momentum <math>\frac{1}{2}\hbar</math> is equal to the corresponding constant for actual particles; clearly the value of this ratio is unchanged, whichever way the particle spins are added to the quasi-particle spin.</p>
+</div>
+<div data-bbox="87 220 946 282" data-label="Text">
+<p>The existence of the magnetic moment of a quasi-particle leads in turn to a paramagnetism of the liquid. The corresponding magnetic susceptibility may be calculated as follows.</p>
+</div>
+<div data-bbox="87 282 948 409" data-label="Text">
+<p>For a “free” quasi-particle, the operator of its additional energy in a magnetic field <math>\mathbf{H}</math> would be <math>-\beta\sigma.\mathbf{H}</math>. In a Fermi liquid, however, we must take it into account that the interaction of the quasi-particles causes the energy of each of them to change, because of the changed distribution function in the magnetic field. In calculating the magnetic susceptibility, we must therefore write the quasi-particle energy change operator as</p>
+</div>
+<div data-bbox="359 416 946 440" data-label="Equation-Block">
+<math display="block">\delta\hat{e} = -\beta\sigma.\mathbf{H} + \text{tr}' \int f \delta\hat{n}' d\tau'. \quad (3.1)</math>
+</div>
+<div data-bbox="88 448 946 489" data-label="Text">
+<p>The change in the distribution function is given in terms of <math>\delta\hat{e}</math> by <math>\delta\hat{n} = (\partial n/\partial \epsilon) \delta\hat{e}</math>,<sup>†</sup> we thus have</p>
+</div>
+<div data-bbox="245 494 946 519" data-label="Equation-Block">
+<math display="block">\delta\hat{e}(\mathbf{p}) = -\beta\sigma.\mathbf{H} + \text{tr}' \int f(\mathbf{p}, \mathbf{p}') (dn'/d\epsilon') \delta\hat{e}(\mathbf{p}') d\tau'. \quad (3.2)</math>
+</div>
+<div data-bbox="88 525 946 567" data-label="Text">
+<p>We shall need the solution of this equation only on the surface of the Fermi sphere, and seek it in the form</p>
+</div>
+<div data-bbox="416 572 946 594" data-label="Equation-Block">
+<math display="block">\delta\hat{e} = -\frac{1}{2}\beta\sigma.\mathbf{H}, \quad (3.3)</math>
+</div>
+<div data-bbox="88 603 777 624" data-label="Text">
+<p>where <math>g</math> is a constant. For a step function <math>n(\mathbf{p}') = \theta(p')</math>, we have</p>
+</div>
+<div data-bbox="390 630 633 649" data-label="Equation-Block">
+<math display="block">dn'/d\epsilon' = -\delta(\epsilon' - \epsilon_F),</math>
+</div>
+<div data-bbox="88 660 946 723" data-label="Text">
+<p>so that the integration over <math>dp' = d\epsilon'/v_F</math> reduces to taking the value of the integrand on the Fermi surface. Substituting <math>f</math> from (2.4) and noting that the Pauli matrices satisfy</p>
+</div>
+<div data-bbox="271 730 756 753" data-label="Equation-Block">
+<math display="block">\text{tr } \sigma = 0, \quad \text{tr}'(\sigma.\sigma')\sigma' = \frac{1}{3}\sigma \text{tr}' \sigma'.\sigma' = 2\sigma,</math>
+</div>
+<div data-bbox="88 754 173 771" data-label="Text">
+<p>we find</p>
+</div>
+<div data-bbox="427 772 592 794" data-label="Equation-Block">
+<math display="block">g = 2 - \overline{gG(\theta)},</math>
+</div>
+<div data-bbox="88 798 118 814" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="415 815 946 837" data-label="Equation-Block">
+<math display="block">g = 2/[1 + \overline{G(\theta)}], \quad (3.4)</math>
+</div>
+<div data-bbox="88 847 807 868" data-label="Text">
+<p>where the bar again denotes averaging over directions, as in (2.12).</p>
+</div>
+<div data-bbox="88 878 946 960" data-label="Footnote">
+<p><sup>†</sup> In calculating the field-dependent increment <math>\delta n</math>, we may neglect the change in the chemical potential. The change in the macroscopic quantity <math>\mu</math> in an isotropic liquid can only be quadratic in the field <math>\mathbf{H}</math> (which is assumed to be small in the calculation of the susceptibility), whereas <math>\delta\hat{e}</math> is of the first order in the field. Since the magnetic susceptibility of the liquid is small, we need not distinguish between the field and the induction in it.</p>
+</div>
