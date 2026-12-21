@@ -1,0 +1,8 @@
+\begin{tikzpicture}[graph]
+\draw[prop] (-.84,0)--(-2.28,0) node[below] {$P$};
+\draw[prop] (2.28,0) node[below] {$P$}--(.84,0);
+\draw[link,->] (.84,0) arc[start angle=0,end angle=180,x radius=.84,y radius=.47];
+\draw[prop] (.84,0) arc[start angle=0,end angle=-180,x radius=.84,y radius=.47];
+\node[above] at (0,.47) {$K$};
+\node[below] at (0,-.47) {$P-K$};
+\end{tikzpicture}%

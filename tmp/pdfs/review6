@@ -1,4 +1,3 @@
-numbering 64 [1, 2, 3, 4, 6, 8, 10, 11]
 233 myai ngas vadt etmux | 
 234 juhu ebryy thatkis | 
 235 eters quasimomentum | 
@@ -17,7 +16,7 @@ numbering 64 [1, 2, 3, 4, 6, 8, 10, 11]
 249 wesee hylhe | 
 250 ficak | 
 251 dkeg crosssection kadx | cross section
-252 hime agreement familiar landau formula fora electron | 
+252 hime fora | 
 253 nonuniform ngige pate hare | uniform
 254 piso pres pidse pies eayelkey zhxid gide | 
 255 acompanying peder pesli peas | accompanying
@@ -36,18 +35,14 @@ numbering 64 [1, 2, 3, 4, 6, 8, 10, 11]
 269 teaches enolke quasiclassical quasiparticles asin | reaches particles
 270 tsbb quasiclassicality sothat | classicality
 271 feeds dearer erin selelb thatis | 
-math 271 \frac{1}{2} F(0) + \sum_{n=1}^{\infty} F(n) = \int_0^{\infty} F(x) \dd x + 2 \operato
-math 271 I_{l\sigma} = \int_0^{\infty} \dd n \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \va
-math 271 I_{l\sigma} = \int_0^{\infty} \int \log \left\{ 1 + \exp \frac{\mu_\sigma - \varepsil
 272 dnex tert ilntex ilnex dexp ziin etinit zilnex lexp ziln sinh itni | 
-math 272 I_{l\sigma} = \sum_{\text{ex}} \frac{e^{\pm \ii  \pi/4}}{2\pi i T^{3/2}} \int_0^\inft
-math 272 I \equiv \int_{-\infty}^{\infty} \frac{\e^{i \alpha z}}{e^{\alpha} + 1} \dd z = - \fr
-math 272 I - e^{-2\pi i \alpha} I = -2\pi i e^{-\pi \alpha}
 273 iinex pono xsinh tnzx ibbeesnex crosssections essay ginny | aligned
 274 enbysex sinh wsex sadv syste | 
 275 fpmkpbli hoop | 
 276 sameas | same
 277 pace area | aligned
+math 277 U_{\mathrm{def}}(\mathbf{r}) = \frac{1}{\rho} \int W(\mathbf{r} - \mathbf{r}') \rho'(
+math 277 U_{\mathrm{def}} = w\rho'(\mathbf{r})/\rho
 278 anelectron surt | 
 279 tbuy hija hula | 
 280 dcos | 
@@ -60,18 +55,13 @@ math 272 I - e^{-2\pi i \alpha} I = -2\pi i e^{-\pi \alpha}
 math 286 U = -e^2/\varepsilon r
 math 286 \varepsilon_n^{\text{ex}}(\mathbf{k}) - \Delta = \frac{\hbar^2 k^2}{2(m_e + m_h)} - \
 287 semicont | semicon
-math 287 r_{ex} \sim \hbar^2 en^2 / me^2 \gg a
+math 287 r_{\mathrm{ex}} \sim \hbar^2\varepsilon n^2 / me^2 \gg a
 288 vane mymgms euelt | 
-math 288 2 \frac{\dd^3k}{(2\pi)^3} \rightarrow \frac{\sqrt{2m_e^{3/2}}}{\pi^2 \hbar^3} \sqrt{(
-math 288 n_e = \frac{\sqrt{2m_e^{3/2}}}{\pi^2 \hbar^3} e^{\mu_e/T} \int_{\Delta}^{\infty} \sqr
-math 288 n_e = 2 \left( \frac{m_e T}{2\pi \hbar^2} \right)^{3/2} e^{(\mu_e - \Delta)/T}.\tag{6
-math 288 n_h = 2 \left( \frac{m_h T}{2\pi \hbar^2} \right)^{3/2} e^{\mu_h/T}.\tag{67.4}
-math 288 n_e n_h = \frac{(m_e m_h)^{3/2}}{2\pi^3 \hbar^6} T^3 e^{-\Delta/T}.\tag{67.5}
+math 288 2 \frac{\dd^3k}{(2\pi)^3} \rightarrow \frac{\sqrt{2}\,m_e^{3/2}}{\pi^2 \hbar^3} \sqrt
+math 288 n_e = \frac{\sqrt{2}\,m_e^{3/2}}{\pi^2 \hbar^3} \e^{\mu_e/T} \int_{\Delta}^{\infty} \
 289 tite electronhole | 
-math 289 n_e = n_h = \frac{(m_e m_h)^{3/4}}{\sqrt{2\pi^{3/2}\hbar^3}} T^{3/2} e^{-\Delta/2T}.\
 290 fukike yxxl lyex | aligned
-math 290 \omega = e^{2\pi i/3}, \quad \omega^2 = \omega^*, \quad 1 + \omega + \omega^2 = 0,
 291 ljysjjl kxkyl hykesl heakel funetion | function aligned
 292 tiks baikixky vibit vibe viabs vial | array pmatrix
 293 tule | rule
-6 293 154 tags 14 sections 3 problems 5 solutions
+6 293 157 tags 14 sections 3 problems 5 solutions
