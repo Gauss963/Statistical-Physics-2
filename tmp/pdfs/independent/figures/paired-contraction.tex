@@ -1,0 +1,6 @@
+\begin{tikzpicture}[graph]
+\foreach \x/\op in {0/{01},.7/{02},1.4/{03},2.1/{04}}{
+ \ifdim\x pt>1pt \node at (\x,0) {$\Psi_{\op}^+$};\else \node at (\x,0) {$\Psi_{\op}$};\fi}
+\draw[BodyBlue,rounded corners=3pt] (0,-.24)--(0,-.46)--(2.1,-.46)--(2.1,-.24);
+\draw[ForceRed] (.7,.24) to[bend left=51] (1.4,.24);
+\end{tikzpicture}%

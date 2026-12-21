@@ -1,0 +1,6 @@
+\begin{tikzpicture}[graph]
+\foreach \x/\y/\i/\side [count=\n] in {0/0/4/left,.6/.57/1/above,1.8/.57/2/above,2.4/0/3/right,1.8/-.57/3/below,.6/-.57/4/below}{
+  \node[dotnode,label=\side:$t_\i$] (p\n) at (\x,\y) {};}
+\foreach \i/\j in {1/2,2/3,3/4,5/6}{\draw[prop] (p\i)--(p\j);}
+\draw[link] (p4)--(p5) (p6)--(p1);
+\end{tikzpicture}%

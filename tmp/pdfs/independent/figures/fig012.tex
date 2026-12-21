@@ -1,0 +1,23 @@
+% Extended and reduced zone schemes, with the same gap in both.
+\begin{tikzpicture}[mechanics,x=1.18cm,y=1.07cm]
+\foreach \s/\w/\p in {0/2.67/a,5.53/1.9/b}{
+ \begin{scope}[shift={(\s,0)}]
+ \draw[Guide] (-\w,0)--(\w,0) node[below] {$k$} (0,0)--(0,3.82) node[above] {$\varepsilon$};
+ \foreach \x/\t in {-1/-\pi,1/\pi}{
+  \draw[guide] (\x,0)--(\x,3.78);
+  \node[below] at (\x,0) {$\dfrac{\t}{a}$};}
+ \draw[track,domain=-1:1,samples=65] plot (\x,{.38*(1-cos(180*\x))});
+ \node at (\w-.18,1.78) {(\p)};
+ \end{scope}}
+\foreach \x/\t in {-2/-2\pi,2/2\pi}{
+ \draw[guide] (\x,0)--(\x,3.78);
+ \node[below] at (\x,0) {$\dfrac{\t}{a}$};}
+\draw[guide,domain=-2:2,samples=81] plot (\x,{.95*\x*\x});
+\foreach \s in {-1,1}{
+ \begin{scope}[xscale=\s]
+ \draw[FieldTeal,thick] (1,1.36) .. controls (1.5,1.36) and (1.55,3.04) .. (2,3.04);
+ \end{scope}
+ \begin{scope}[shift={(5.53,0)},xscale=\s]
+ \draw[FieldTeal,thick] (1,1.36) .. controls (.5,1.36) and (.45,3.04) .. (0,3.04);
+ \end{scope}}
+\end{tikzpicture}

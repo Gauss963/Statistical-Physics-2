@@ -1,0 +1,13 @@
+\begin{tikzpicture}[graph]
+\foreach \a/\lab in {0/a,120/b,240/c}{
+ \begin{scope}[rotate=\a]
+ \begin{scope}[yshift=1.05cm]
+ \ifnum\a=0 \plasmaloop{\lab}\else
+ \draw[prop] (.6,0) to[bend right=47] (-.6,0);
+ \draw[prop] (-.6,0) to[bend right=47] (.6,0);
+ \node at (0,.54) {$\lab$};\node at (0,-.54) {$\lab$};
+ \fi
+ \end{scope}
+ \draw[link] (-.6,1.05)--({.6*cos(120)-1.05*sin(120)},{.6*sin(120)+1.05*cos(120)});
+ \end{scope}}
+\end{tikzpicture}%

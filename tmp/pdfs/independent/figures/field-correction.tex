@@ -1,0 +1,13 @@
+\begin{tikzpicture}[graph]
+\node[left] at (-.61,0) {$\ii\delta G(P_2,P_1)=$};
+\draw[fullprop] (1,0)--(0,0) node[left] {$P_2$};
+\draw[fullprop] (2,0) node[right] {$P_1$}--(1,0);
+\draw[link] (1,0)--(1,.97);
+\node at (3.05,0) {$+$};
+\node[block] (v) at (5,0) {};
+\draw[fullprop] (4,.92) node[above] {$P_1$}--(v);
+\draw[fullprop] (v)--(4,-.92) node[below] {$P_2$};
+\draw[fullprop] (v) to[bend right=49] node[below=2pt] {$Q_1$} (7,0);
+\draw[fullprop] (7,0) to[bend right=49] node[above=2pt] {$Q_2$} (v);
+\draw[link] (7,0)--(8,0);
+\end{tikzpicture}%

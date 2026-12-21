@@ -1,0 +1,11 @@
+\begin{tikzpicture}[graph]
+\foreach \i/\k/\a/\b in {0/11/P/P,1/20/-P/P,2/02/P/-P}{
+ \begin{scope}[xshift=\i*3cm]
+  \node[block,label=above:{$-\ii\Sigma_{\k}$}] (s) at (0,0) {};
+  \coordinate (a) at (-1.03,0);
+  \coordinate (b) at (1.03,0);
+  \node[below] at (a) {$\a$};\node[below] at (b) {$\b$};
+  \ifnum\i=1 \draw[prop] (a)--(s);\else\draw[prop] (s)--(a);\fi
+  \ifnum\i=2 \draw[prop] (s)--(b);\else\draw[prop] (b)--(s);\fi
+ \end{scope}}
+\end{tikzpicture}%

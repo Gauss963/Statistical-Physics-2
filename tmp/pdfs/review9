@@ -1,16 +1,12 @@
 370 holt eetbra scatter | scattering
 371 pent emir kmnt | aligned
 372 kinet | aligned
-math 372 \sigma(-\omega, k) = \sigma(\omega, k) e^{-\hbar\omega/T}\tag{86.14}
-math 372 \bar{\sigma}(\omega, k) = \frac{1}{2} (1 + e^{-\hbar\omega/T}) \sigma(\omega, k).\tag
 373 nugn coth ellor | 
-math 373 \bar{n}\sigma(\omega, k) = \frac{2\hbar}{1 - e^{-\hbar\omega/T}} \operatorname{im} \a
 374 soxution ding afta srig snglt dact vand fato ntht rales | solution aligned
 375 instantis schridinger athy otlno onow | instant schr dinger
 376 fiuk atik | 
 377 andw inthe limitk | aligned
-378 problems prostem sotution htmit coth erly proslem solurion yayrav | problem solution aligned imur
-math 378 \sigma(\omega, k) = \frac{\pi \hbar k}{mu} [1 - e^{-\hbar k u/T}]^{-1} \{ \delta(\ome
+378 problems prostem sotution htmit coth erly proslem solurion yayrav | problem solution aligned
 379 vito anhte frcm easil | from easily
 380 obtaint prop gation | obtain propagation aligned
 381 fluctuat satan | 
@@ -23,7 +19,7 @@ math 378 \sigma(\omega, k) = \frac{\pi \hbar k}{mu} [1 - e^{-\hbar k u/T}]^{-1} 
 388 dries rous aeot coth tanh itis | 
 389 fiuxes tanh eltor coth elot | 
 390 eltor ellor imdx | aligned
-391 telation ebte drox | relation cases aligned
-392 tesulting cork slog tlrs | resulting cases
+391 telation ebte drox | relation array aligned
+392 tesulting cork slog tlrs | resulting array
 393 ahnk | 
 9 394 94 tags 6 sections 4 problems 5 solutions

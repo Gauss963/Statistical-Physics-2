@@ -1,0 +1,12 @@
+\begin{tikzpicture}[graph]
+\node at (-1,0) {(a)};
+\draw[link] (0,-.48)--(0,.48);
+\begin{scope}[shift={(0,.48)}]\plasmadrop{b}\end{scope}
+\begin{scope}[shift={(0,-.48)},yscale=-1]\plasmadrop{a}\end{scope}
+\node at (1.54,0) {(b)};
+\begin{scope}[shift={(2.76,0)}]
+\draw[link] (0,.72)--(0,-.72);
+\draw[prop] (0,.72) to[bend left=51] node[right] {$a$} (0,-.72);
+\draw[prop] (0,-.72) to[bend left=51] node[left] {$a$} (0,.72);
+\end{scope}
+\end{tikzpicture}%

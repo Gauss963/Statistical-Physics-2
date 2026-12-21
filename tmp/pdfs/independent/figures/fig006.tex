@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-3.55,0)--(3.7,0) (0,0)--(0,3.32);
+\draw[profile,domain=-3.25:.71,samples=95] plot (\x,{2.77/(1+exp(12*(\x+.067)))});
+\draw[ForceRed,thick] (-1.15,.05) .. controls (-.18,.12) and (.46,2.48) .. (3.3,2.59);
+\node[below,BodyBlue] at (-2.8,2.77) {$B=1$};
+\node[left,BodyBlue] at (-.33,1.69) {$B(x)$};
+\node[below right,ForceRed] at (.91,1.51) {$\psi(x)$};
+\node[below,ForceRed] at (2.97,2.55) {$\psi=1$};
+\draw[dim] (-.46,-.31)--(.28,-.31) node[right] {$\kappa^{-1/2}$};
+\draw[dim] (-.69,-.91)--(2.8,-.91) node[midway,below] {$1/\kappa$};
+\end{tikzpicture}

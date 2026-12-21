@@ -84,7 +84,7 @@ In a uniaxial crystal, the anisotropy energy has the form
 \[U_{\text{an}} = -\frac{1}{2}KM_z^2.\tag{69.12}\]
 If $K > 0$, the equilibrium magnetization is along the axis of symmetry (the $z$-axis; a ferromagnet of the ``easy axis'' type); if $K < 0$, the direction of the spontaneous magnetization lies in the $xy$-plane (a ferromagnet of the ``easy plane'' type). In a cubic crystal, the anisotropy energy may be written
 \[U_{\text{an}} = (K'/M^2)(M_x^2M_y^2 + M_x^2M_z^2 + M_y^2M_z^2),\tag{69.13}\]
-where the axes $x, y, z$ are along the three fourth-order axes of symmetry (the edges of the cubic cells). If $K' > 0$, the equilibrium vector $\mathbf{M}$ is along one edge of the cubic cells; if $K' < 0$, it is along one of the spatial diagonals of the cells.\fn{The dimensionless quantities $K$ and $K'$ for various ferromagnetic substances have values in a wide range from several tenths to several tens. The order of magnitude of the ratio of the relativistic and exchange interactions is given by $a^3U_{\text{an}}/T_e$, which is usually $10^{-4}$--$10^{-5}$.}
+where the axes $x, y, z$ are along the three fourth-order axes of symmetry (the edges of the cubic cells). If $K' > 0$, the equilibrium vector $\mathbf{M}$ is along one edge of the cubic cells; if $K' < 0$, it is along one of the spatial diagonals of the cells.\fn{The dimensionless quantities $K$ and $K'$ for various ferromagnetic substances have values in a wide range from several tenths to several tens. The order of magnitude of the ratio of the relativistic and exchange interactions is given by $a^3U_{\text{an}}/T_c$, which is usually $10^{-4}$--$10^{-5}$.}
 
 We shall consider the particular case of a uniaxial ferromagnet. Adding to the integrand in (69.5) the term $U_{\text{an}}$ (69.12), we obtain on variation an additional term $-KM_z\bm{\nu}\cdot\delta\mathbf{M}$, where $\bm{\nu}$ is a unit vector along the axis of symmetry of the crystal. Thus we find for the effective field
 \[\mathbf{H}_{\text{eff}} = \alpha_{ik} \frac{\partial^2\mathbf{M}}{\partial x_i \partial x_k} + KM_z\bm{\nu} + \mathbf{H}.\tag{69.14}\]
@@ -310,111 +310,111 @@ To derive the magnon dispersion relation for all values of the quasi-momentum, a
 Let us consider an insulator consisting of atoms with zero orbital angular momentum but non-zero spin $S$. If we are not concerned with highly excited states resulting from excitation of the electron shells of the atoms, we can average the Hamiltonian of the system over the orbital variables of the electrons of atoms in the ground state (with the atomic nuclei fixed at the lattice sites). This gives the spin Hamiltonian of the system, containing only the operators of the total spins of the atoms.\fn{The procedure is similar to the construction of the Hamiltonians of individual atoms describing the fine structure of the atomic levels; cf.~\emph{QM}, \S{}72.}
 
 If we take into account just the exchange interaction, which depends only on the relative orientations of the spins, the operators of the atomic spin vectors must appear in the Hamiltonian as scalar combinations. It is of considerable methodological interest to investigate a system described by the simple Hamiltonian
-\[\hat{H}_{\text{exch}} = -\frac{1}{2} \sum_{\mathbf{m} \neq \mathbf{n}} J_{\mathbf{nm}} \hat{S}_{\mathbf{n}} \hat{S}_{\mathbf{m}}, \quad J_{\mathbf{nm}} = J(\mathbf{r}_{\mathbf{n}} - \mathbf{r}_{\mathbf{m}}),\tag{72.1}\]
+\[\hat{H}_{\text{exch}} = -\frac{1}{2} \sum_{\mathbf{m} \neq \mathbf{n}} J_{\mathbf{nm}} \hat{\mathbf S}_{\mathbf{n}} \hat{\mathbf S}_{\mathbf{m}}, \quad J_{\mathbf{nm}} = J(\mathbf{r}_{\mathbf{n}} - \mathbf{r}_{\mathbf{m}}),\tag{72.1}\]
 where the summation is over all atoms; the ``vector'' suffixes $\mathbf{m}$ and $\mathbf{n}$ (with integral components) label the lattice sites, and $\mathbf{r}_{\mathbf{n}}$ are their position vectors. The numbers $J_{\mathbf{nm}}$ are called \emph{exchange integrals}; cf.~\emph{QM}, \S{}62, Problems.\fn{The description of the exchange interaction by means of the spin Hamiltonian is due to P. A. M. Dirac (1929). The Hamiltonian (72.1) was introduced by J. H. van Vleck (1931), and is usually called the \emph{Heisenberg Hamiltonian}, because it corresponds to a ferromagnet model first discussed by Heisenberg.} With independent summation over $\mathbf{m}$ and $\mathbf{n}$, each pair of atoms appears twice in the sum (72.1), and of course $J_{\mathbf{nm}} = J_{\mathbf{mn}}$.
 
 In (72.1), all the magnetic atoms in the lattice are assumed to be the same (one in each unit cell). The basic assumption underlying this Hamiltonian is, however, that the atoms in the lattice are sufficiently far apart. The exchange integral is determined by the ``overlap'' of the wave functions of two atoms, and decreases very rapidly (exponentially) as the distance between them increases. For a system of atoms far apart, we can therefore assume a pair interaction, and (72.1) then contains no terms with products of spin operators of more than two atoms. To the same accuracy, we may suppose that the exchange interaction between two atoms comes about through a single pair of electrons, one in each atom. Then the interaction operator is formed bilinearly from the electron spin operators, and after averaging over the states of the atoms, bilinearly with respect to the atomic spins (C. Herring 1966).\fn{In such conditions, the summation in (72.1) must of course be taken only over pairs of adjacent atoms. This, however, does not simplify the formulae, and it will therefore not be shown explicitly.}
 
 % Source PDF 311
 \origpage{301}%
-A system described by the Hamiltonian (72.1) is ferromagnetic if the exchange integrals $J_{mn} > 0$. Let us determine the ground-state energy of such a system, and suppose that an external magnetic field $\check{\phi}$ is also present, by adding to (72.1) the operator
-\[\mathcal{V} = -2\beta\check{\phi} \sum_m S_{mz},\tag{72.2}\]
-the $z$-axis being parallel to the field. The operator $\Sigma S_{mz}$ of the projection of the total spin of the system commutes both with $H_{exch}$ and with $\mathcal{V}$; the states of the system may therefore be classified by the eigenvalues of this quantity.
+A system described by the Hamiltonian (72.1) is ferromagnetic if the exchange integrals $J_{\mathbf{mn}} > 0$. Let us determine the ground-state energy of such a system, and suppose that an external magnetic field $\mathfrak H$ is also present, by adding to (72.1) the operator
+\[\hat V = -2\beta\mathfrak H \sum_{\mathbf m} \hat S_{\mathbf{m}z},\tag{72.2}\]
+the $z$-axis being parallel to the field. The operator $\sum \hat S_{\mathbf{m}z}$ of the projection of the total spin of the system commutes both with $\hat H_{\mathrm{exch}}$ and with $\hat V$; the states of the system may therefore be classified by the eigenvalues of this quantity.
 
 In the ferromagnetic case, the ground state corresponds to the greatest possible value $NS$ of the total-spin projection, where $N$ is the number of atoms in the system; this result is, of course, independent of the presence of an external field, which simply distinguishes the direction of the axis.
 
-Let $\chi_0$ be the normalized spin wave function of the ground state. The maximum value $NS$ of the total-spin projection can be reached only if the spin projection of every atom also has its maximum value $S$. Hence $\chi_0$ is an eigenfunction of each of the operators $S_{nz}$:
-\[S_{nz}\chi_0 = S\chi_0.\tag{72.3}\]
-In the following, we shall need the operators $S_{\pm} = S_x \pm iS_y$, which obey the commutation rules
-\[S_+ S_- - S_- S_+ = 2S_z, \quad S_z S_{\pm} - S_{\pm} S_z = \pm S_{\pm};\tag{72.4}\]
-see $QM$, (26.12). Their matrix elements are
+Let $\chi_0$ be the normalized spin wave function of the ground state. The maximum value $NS$ of the total-spin projection can be reached only if the spin projection of every atom also has its maximum value $S$. Hence $\chi_0$ is an eigenfunction of each of the operators $\hat S_{\mathbf{n}z}$:
+\[\hat S_{\mathbf{n}z}\chi_0 = S\chi_0.\tag{72.3}\]
+In the following, we shall need the operators $\hat S_{\pm} = \hat S_x \pm \ii \hat S_y$, which obey the commutation rules
+\[\hat S_+ \hat S_- - \hat S_- \hat S_+ = 2\hat S_z, \quad \hat S_z \hat S_{\pm} - \hat S_{\pm} \hat S_z = \pm \hat S_{\pm};\tag{72.4}\]
+see \emph{QM}, (26.12). Their matrix elements are
 \[\langle S_z | S_+ | S_z - 1 \rangle = \langle S_z - 1 | S_- | S_z \rangle = \sqrt{[(S+S_z)(S-S_z+1)]};\tag{72.5}\]
-see $QM$, (27.12). The operator $S_+$ increases by one the value of the component $S_z$, and $S_-$ decreases it by one. We also write
-\[S_m S_n = S_{mz} S_{nz} + \frac{1}{2}(S_{m+} S_{n-} + S_{m-} S_{n+})\]
+see \emph{QM}, (27.12). The operator $\hat S_+$ increases by one the value of the component $S_z$, and $\hat S_-$ decreases it by one. We also write
+\[\hat{\mathbf S}_{\mathbf m} \hat{\mathbf S}_{\mathbf n} = \hat S_{\mathbf{m}z} \hat S_{\mathbf{n}z} + \frac{1}{2}(\hat S_{\mathbf{m}+} \hat S_{\mathbf{n}-} + \hat S_{\mathbf{m}-} \hat S_{\mathbf{n}+})\]
 and
-\[\hat{H} = -\frac{1}{2} \sum_{m \neq n} J_{mn} (S_{mz} S_{nz} + S_{m-} S_{n+}) - 2\beta\check{\phi} \sum_m S_{mz},\tag{72.6}\]
-using the symmetry $J_{mn} = J_{nm}$ and the commutativity of operators pertaining to different atoms.
+\[\hat{H} = -\frac{1}{2} \sum_{\mathbf m \neq \mathbf n} J_{\mathbf{mn}} (\hat S_{\mathbf{m}z} \hat S_{\mathbf{n}z} + \hat S_{\mathbf{m}-} \hat S_{\mathbf{n}+}) - 2\beta\mathfrak H \sum_{\mathbf m} \hat S_{\mathbf{m}z},\tag{72.6}\]
+using the symmetry $J_{\mathbf{mn}} = J_{\mathbf{nm}}$ and the commutativity of operators pertaining to different atoms.
 
-Since the operators $S_{n+}$ have matrix elements only for transitions with increase of the numbers $S_z$, for the state with the maximum values of these numbers we have
-\[S_{n+}\chi_0 = 0,\tag{72.7}\]
+Since the operators $\hat S_{\mathbf{n}+}$ have matrix elements only for transitions with increase of the numbers $S_z$, for the state with the maximum values of these numbers we have
+\[\hat S_{\mathbf{n}+}\chi_0 = 0,\tag{72.7}\]
 as is seen also from the explicit expressions for the matrix elements (72.5). Hence, when the Hamiltonian (72.6) acts on the wave function $\chi_0$, the result is
-\[\hat{H}\chi_0 = \left\{ -\frac{1}{2} \sum_{m \neq n} J_{mn} S^2 - 2\beta\check{\phi} NS \right\} \chi_0.\]
+\[\hat{H}\chi_0 = \left\{ -\frac{1}{2} \sum_{\mathbf m \neq \mathbf n} J_{\mathbf{mn}} S^2 - 2\beta\mathfrak H NS \right\} \chi_0.\]
 
 % Source PDF 312
 \origpage{302}%
 The expression in the braces is the energy $E_0$ of the ground state. Replacing the summation over $\mathbf{m}$ and $\mathbf{n}$ by summation over $\mathbf{m}$ and $\mathbf{q} = \mathbf{n} - \mathbf{m}$, we can finally write
-\[E_0 = -\frac{1}{2} NS^2 \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} - 2\beta SN \S_0.\tag{72.8}\]
+\[E_0 = -\frac{1}{2} NS^2 \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} - 2\beta SN \mathfrak H.\tag{72.8}\]
 The total magnetic moment of the system in this state is $2\beta SN$.
 
 The next state of the system, in order of decreasing total-spin projection, corresponds to the value $NS - 1$ of the latter, and to the excitation of one magnon with magnetic moment $-2\beta$. This value of the total-spin projection occurs for a state with wave function
-\[(2S)^{-1/2} \hat{S}_{\mathbf{n}-\chi_0},\tag{72.9}\]
-in which the effect of the operator $\hat{S}_{\mathbf{n}-\chi_0}$ reduces by one the spin projection of one atom.\fn{The normalization of the function (72.9) is easily verified by noting that
-\[\begin{aligned} (\hat{S}_{\mathbf{n}-\chi_0})^* (\hat{S}_{\mathbf{n}-\chi_0}) &= \chi_0^* \hat{S}_{\mathbf{n}-\chi_0}^+ \hat{S}_{\mathbf{n}-\chi_0} \\ &\equiv \langle S | S_{\mathbf{n}+S_{\mathbf{n}-\chi_0}} | S \rangle \\ &= \langle S | S_{\mathbf{n}+\chi_0} | S-1 \rangle \langle S-1 | S_{\mathbf{n}-\chi_0} | S \rangle \\ &= 2S. \end{aligned}\]} This function is, however, not an eigenfunction of the Hamiltonian of the system; it does not yet take account of the translational symmetry of the lattice. The eigenfunction of the Hamiltonian must be constructed as a linear combination of the functions (72.9) with all $\mathbf{n}$. Similar arguments to those which in \S{}55 gave the Bloch functions for an electron in a periodic field show that, to take correct account of the translational symmetry, this linear combination must have the form
-\[\chi_{\mathbf{k}} = (2NS)^{-1/2} \sum_{\mathbf{n}} \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{n}}} \hat{S}_{\mathbf{n}-\chi_0};\tag{72.10}\]
+\[(2S)^{-1/2} \hat{S}_{\mathbf{n}-}\chi_0,\tag{72.9}\]
+in which the effect of the operator $\hat{S}_{\mathbf{n}-}$ reduces by one the spin projection of one atom.\fn{The normalization of the function (72.9) is easily verified by noting that
+\[\begin{aligned}(\hat S_{\mathbf n-}\chi_0)^*(\hat S_{\mathbf n-}\chi_0)&=\chi_0^*\hat S_{\mathbf n-}^+\hat S_{\mathbf n-}\chi_0\\ &\equiv\langle S|S_{\mathbf n+}S_{\mathbf n-}|S\rangle\\ &=\langle S|S_{\mathbf n+}|S-1\rangle\langle S-1|S_{\mathbf n-}|S\rangle\\ &=2S.\end{aligned}\]} This function is, however, not an eigenfunction of the Hamiltonian of the system; it does not yet take account of the translational symmetry of the lattice. The eigenfunction of the Hamiltonian must be constructed as a linear combination of the functions (72.9) with all $\mathbf{n}$. Similar arguments to those which in \S{}55 gave the Bloch functions for an electron in a periodic field show that, to take correct account of the translational symmetry, this linear combination must have the form
+\[\chi_{\mathbf{k}} = (2NS)^{-1/2} \sum_{\mathbf{n}} \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{n}}} \hat{S}_{\mathbf{n}-}\chi_0;\tag{72.10}\]
 the factor $N^{-1/2}$ is for normalization. The constant vector $\mathbf{k}$ is just the quasi-momentum of the magnon.
 
 The energy $\varepsilon(\mathbf{k})$ of the magnon is the difference $E_{\mathbf{k}} - E_0$ between the energies of the excited and ground states of the system. Hence
 \[(\hat{H} - E_0) \chi_{\mathbf{k}} = \varepsilon(\mathbf{k}) \chi_{\mathbf{k}}.\]
 Substituting on the left-hand side the expression (72.10) and replacing $E_0 \chi_0$ by $\hat{H} \chi_0$, we obtain
-\[\varepsilon(\mathbf{k}) \chi_{\mathbf{k}} = (2NS)^{-1/2} \sum_{\mathbf{n}} \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{n}}} (\hat{H} \hat{S}_{\mathbf{n}-\chi_0} - \hat{S}_{\mathbf{n}-\chi_0} \hat{H}) \chi_0.\tag{72.11}\]
+\[\varepsilon(\mathbf{k}) \chi_{\mathbf{k}} = (2NS)^{-1/2} \sum_{\mathbf{n}} \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{n}}} (\hat{H} \hat{S}_{\mathbf{n}-} - \hat{S}_{\mathbf{n}-} \hat{H}) \chi_0.\tag{72.11}\]
 The commutator here is easily calculated by writing $\hat{H}$ in the form (72.6) and using the commutation rules (72.4). Again taking into account the symmetry of the coefficients $J_{\mathbf{mn}}$, we find
-\[\hat{H} \hat{S}_{\mathbf{n}-\chi_0} - \hat{S}_{\mathbf{n}-\chi_0} \hat{H} = \sum_{\mathbf{m}}' J_{\mathbf{mn}} (\hat{S}_{\mathbf{m}r} \hat{S}_{\mathbf{n}-\chi_0} - \hat{S}_{\mathbf{n}r} \hat{S}_{\mathbf{m}-\chi_0}) + 2\beta \S_0 \hat{S}_{\mathbf{n}-\chi_0}.\tag{72.12}\]
+\[\hat{H} \hat{S}_{\mathbf{n}-} - \hat{S}_{\mathbf{n}-} \hat{H} = \sum_{\mathbf{m}}' J_{\mathbf{mn}} (\hat{S}_{\mathbf{m}z} \hat{S}_{\mathbf{n}-} - \hat{S}_{\mathbf{n}z} \hat{S}_{\mathbf{m}-}) + 2\beta \mathfrak H \hat{S}_{\mathbf{n}-}.\tag{72.12}\]
 % Source PDF 313
 \origpage{303}%
 Finally, substituting this expression in (72.11), using (72.3), and changing to summation over $\mathbf{q} = \mathbf{n} - \mathbf{m}$, we have
-\[\varepsilon(\mathbf{k}) \chi_{\mathbf{k}} = \left\{ S \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} (1 - \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{q}}}) + 2\beta \zeta \right\} \chi_{\mathbf{k}}.\]
+\[\varepsilon(\mathbf{k}) \chi_{\mathbf{k}} = \left\{ S \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} (1 - \e^{\ii \mathbf{k} \cdot \mathbf{r}_{\mathbf{q}}}) + 2\beta \mathfrak H \right\} \chi_{\mathbf{k}}.\]
 The expression in the braces is the required magnon energy. The imaginary part of the expression under the summation sign, being an odd function of $\mathbf{r}_{\mathbf{q}}$, gives zero on summation, and the result is
-\[\varepsilon(\mathbf{k}) = S \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} (1 - \cos \mathbf{k} \cdot \mathbf{r}_{\mathbf{q}}) + 2\beta \zeta\tag{72.13}\]
+\[\varepsilon(\mathbf{k}) = S \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} (1 - \cos \mathbf{k} \cdot \mathbf{r}_{\mathbf{q}}) + 2\beta \mathfrak H\tag{72.13}\]
 (F. Bloch 1930).
 
 This formula gives the exact dispersion relation for magnons in a system described by the Hamiltonian (72.1). In the limit of small $\mathbf{k}$, it becomes, of course, the quadratic relation
-\[\varepsilon(\mathbf{k}) = \frac{1}{2} S k_i k_k \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} x_{\mathbf{q}i} x_{\mathbf{q}k} + 2\beta \zeta.\tag{72.14}\]
+\[\varepsilon(\mathbf{k}) = \frac{1}{2} S k_i k_k \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}} x_{\mathbf{q}i} x_{\mathbf{q}k} + 2\beta \mathfrak H.\tag{72.14}\]
 The Curie point of the system in question is at a temperature $T_c \sim J$, and so at temperatures $T \gg J$ the system is certainly paramagnetic. At such temperatures we can, as a first approximation, altogether neglect the interaction between the atoms. In this approximation, the magnetic susceptibility of the system will be the same as that of an ideal gas of atoms with spin $S$, namely
 \[\chi = \frac{N}{V} \frac{4\beta^2 S(S+1)}{3T}\tag{72.15}\]
 (see Part 1, \S{}52); the susceptibility is per unit volume. This expression is the first term in the expansion of the function $\chi(T)$ in powers of $1/T$. The subsequent terms do depend on the interaction of the atoms; we shall determine the first such term.
 
-The susceptibility (in a zero field) is defined as the derivative $\chi = \partial M / \partial \zeta$ as $\zeta \rightarrow 0$, and the magnetization $M$ is calculated as the derivative of the free energy: $VM = -\partial F / \partial \zeta$. To solve the problem, we need to calculate $F$ as far as the terms in $1/T^2$.
+The susceptibility (in a zero field) is defined as the derivative $\chi = \partial M / \partial \mathfrak H$ as $\mathfrak H \rightarrow 0$, and the magnetization $M$ is calculated as the derivative of the free energy: $VM = -\partial F / \partial \mathfrak H$. To solve the problem, we need to calculate $F$ as far as the terms in $1/T^2$.
 
 We start from the formula $F = -T \log Z$, where $Z$ is the partition function
-\[Z = \sum_n e^{-E_n/T} \approx \sum_n \left( 1 - \frac{E_n}{T} + \frac{E_n^2}{2T^2} - \frac{E_n^3}{6T^3} \right);\]
+\[Z = \sum_n \e^{-E_n/T} \approx \sum_n \left( 1 - \frac{E_n}{T} + \frac{E_n^2}{2T^2} - \frac{E_n^3}{6T^3} \right);\]
 the summation is over all the energy levels of the system.\fn{The following calculation of the free energy corresponds to that in Part 1, \S{}73, continued to the next term in the expansion.} The total number of levels in the spectrum of the system is finite, and equal to the number of possible
 % Source PDF 314
 \origpage{304}%
 combinations of orientations of the atomic spins relative to the lattice. Each spin has $2S + 1$ different orientations; this number is therefore $(2S + 1)^N$. Denoting by a bar the arithmetic mean, we can write
-\[Z = (2S + 1)^N \left[ 1 - \frac{1}{T} E + \frac{1}{2T^2} \bar{E}^2 - \frac{1}{6T^3} \bar{E}^3 \right].\]
-The mean value $\bar{E}^m = \tr  \hat{H}^m / (2S + 1)^N$. According to a well-known property, the trace of the operator can be calculated with any complete set of wave functions; we take as these the functions corresponding to all possible combinations of orientations of the atomic spins. Then the averaging reduces to an independent averaging of each spin over its directions, and $E = 0$. Now taking the logarithm of $Z$ and again expanding in powers of $1/T$, we have to the same accuracy
-\[F = -TN \log (2S + 1) - \frac{1}{2T} \bar{E}^2 + \frac{1}{6T^2} \bar{E}^3.\tag{72.16}\]
-In this expression, only the terms containing $\xi^2$ contribute to the susceptibility. Omitting all other terms, and noting that the odd powers of the spin components give zero on averaging, we find
-\[F = -\frac{(2\beta\xi)^2}{2T} \sum_n \bar{S}_{nz}^2 - \frac{(2\beta\xi)^2}{2T^2} \cdot \frac{1}{2} \sum_n 2J_{mn} (\bar{S}_n \bar{S}_{nz}) (\bar{S}_m \bar{S}_{mz}).\]
+\[Z = (2S + 1)^N \left[ 1 - \frac{1}{T} \bar E + \frac{1}{2T^2} \overline{E^2} - \frac{1}{6T^3} \overline{E^3} \right].\]
+The mean value $\overline{E^m} = \tr  \hat{H}^m / (2S + 1)^N$. According to a well-known property, the trace of the operator can be calculated with any complete set of wave functions; we take as these the functions corresponding to all possible combinations of orientations of the atomic spins. Then the averaging reduces to an independent averaging of each spin over its directions, and $\bar E = 0$. Now taking the logarithm of $Z$ and again expanding in powers of $1/T$, we have to the same accuracy
+\[F = -TN \log (2S + 1) - \frac{1}{2T} \overline{E^2} + \frac{1}{6T^2} \overline{E^3}.\tag{72.16}\]
+In this expression, only the terms containing $\mathfrak H^2$ contribute to the susceptibility. Omitting all other terms, and noting that the odd powers of the spin components give zero on averaging, we find
+\[F=-\frac{(2\beta\mathfrak H)^2}{2T}\sum_{\mathbf n}\overline{S_{\mathbf{n}z}^2}-\frac{(2\beta\mathfrak H)^2}{2T^2}\cdot\frac12\sum_{n\ne \mathbf m}2J_{\mathbf{mn}}(\overline{\mathbf S_{\mathbf n} S_{\mathbf{n}z}})(\overline{\mathbf S_{\mathbf m} S_{\mathbf{m}z}}).\]
 The mean values are
-\[\bar{S}_{nz} \bar{S}_{nz} = \bar{S}_{nz} \bar{S}_{ny} = 0, \quad \bar{S}_{nz}^2 = \frac{1}{3} S(S+1).\]
+\[\overline{S_{\mathbf{n}z}S_{\mathbf{n}x}}=\overline{S_{\mathbf{n}z}S_{\mathbf{n}y}}=0,\qquad\overline{S_{\mathbf{n}z}^2}=\tfrac13 S(S+1).\]
 Thus
-\[F = -\frac{2}{3T} \beta^2 \xi^2 N S(S+1) - \frac{2}{9T^2} \beta^2 \xi^2 N S^2 (S+1)^2 \sum_{q \neq 0} J_q,\]
+\[F = -\frac{2}{3T} \beta^2 \mathfrak H^2 N S(S+1) - \frac{2}{9T^2} \beta^2 \mathfrak H^2 N S^2 (S+1)^2 \sum_{\mathbf q \neq 0} J_{\mathbf q},\]
 and hence we have finally for the susceptibility
-\[\chi = \frac{4\beta^2 S(S+1)N}{3TV} \left[ 1 + \frac{S(S+1)}{3T} \sum_{q \neq 0} J_q \right].\tag{72.17}\]
+\[\chi = \frac{4\beta^2 S(S+1)N}{3TV} \left[ 1 + \frac{S(S+1)}{3T} \sum_{\mathbf q \neq 0} J_{\mathbf q} \right].\tag{72.17}\]
 It should be noted that the sign of the correction term in the square brackets depends on the sign of the exchange integral.
 
 \problems
 
 \problem Find the magnetic part of the specific heat of a system described by the Hamiltonian (72.1) at temperatures $T \gg J$.
 
-\solution The first term in the expansion of the specific heat in powers of $1/T$ comes from the term $-E^2/2T$ in the free energy (72.16). Averaging by the same method the square of the
+\solution The first term in the expansion of the specific heat in powers of $1/T$ comes from the term $-\overline{E^2}/2T$ in the free energy (72.16). Averaging by the same method the square of the
 % Source PDF 315
 \origpage{305}%
 Hamiltonian (72.1), we get
-\[\begin{aligned}\bar{E}^2 &= \frac{1}{2} \cdot 2 \sum_{\mathbf{m} \neq \mathbf{n}} J_{\mathbf{m}\mathbf{n}}^2 \overline{S_{\mathbf{m}} S_{\mathbf{n}}} \overline{S_{\mathbf{n}} S_{\mathbf{m}}} \\ &= 3 \cdot \frac{S^2(S+1)^2}{9} \cdot \frac{1}{2} N \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}}^2,\end{aligned}\]
-since $\overline{S_r S_s} = \frac{1}{2} S(S+1) \delta_{\mathbf{n}}$. The specific heat is then
-\[C_{\mathbf{m}\mathbf{s}} = \frac{NS^2(S+1)^2}{6T^2} \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}}^2,\]
+\[\begin{aligned}\overline{E^2}&=\tfrac14\cdot 2\sum_{m\ne \mathbf n}J_{\mathbf{mn}}^2\overline{S_{\mathbf{m}i}S_{\mathbf{m}k}}\,\overline{S_{\mathbf{n}i}S_{\mathbf{n}k}}\\ &=3 \cdot \frac{S^2(S+1)^2}{9} \cdot \frac{1}{2} N \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}}^2,\end{aligned}\]
+since $\overline{S_i S_k} = \frac{1}{3} S(S+1) \delta_{ik}$. The specific heat is then
+\[C_{\mathrm{mag}} = \frac{NS^2(S+1)^2}{6T^2} \sum_{\mathbf{q} \neq \mathbf{0}} J_{\mathbf{q}}^2,\]
 in agreement with Part 1, (73.4).
 
-\problem Neglecting the interaction between spins, calculate the magnetization of a paramagnet with any relation between $\beta\phi$ and $T$.
+\problem Neglecting the interaction between spins, calculate the magnetization of a paramagnet with any relation between $\beta\mathfrak H$ and $T$.
 
 \solution The partition function (for one spin in the field) is
-\[\begin{aligned}Z &= \sum_{s_i=-s}^s \exp(-2\beta\phi S_i/T) \\ &= \frac{\sinh 2\beta\phi(S+\frac{1}{2})/T}{\sinh \beta\phi/T}.\end{aligned}\]
-A calculation of the free energy, followed by differentiation with respect to $\phi$, gives the magnetization
-\[\begin{aligned}M &= \frac{N}{V} T \frac{\partial}{\partial \phi} \log Z \\ &= \frac{2\beta N}{V} \left\{ \left( S + \frac{1}{2} \right) \coth \frac{2\beta\phi(S+\frac{1}{2})}{T} - \frac{1}{2} \coth \frac{\beta\phi}{T} \right\}\end{aligned}\]
-(L. Brillouin 1927). When $\beta\phi \ll T$, this expression becomes (72.15). In the opposite limit, when $\beta\phi \gg T$, the magnetization tends to its nominal value according to
-\[M = \frac{2\beta NS}{V} \left\{ 1 - \exp \left( -\frac{2\beta\phi}{T} \right) \right\}.\]
+\[\begin{aligned}Z &= \sum_{S_z=-S}^S \exp(-2\beta\mathfrak H S_z/T) \\ &= \frac{\sinh 2\beta\mathfrak H(S+\frac{1}{2})/T}{\sinh \beta\mathfrak H/T}.\end{aligned}\]
+A calculation of the free energy, followed by differentiation with respect to $\mathfrak H$, gives the magnetization
+\[\begin{aligned}M &= \frac{N}{V} T \frac{\partial}{\partial \mathfrak H} \log Z \\ &= \frac{2\beta N}{V} \left\{ \left( S + \frac{1}{2} \right) \coth \frac{2\beta\mathfrak H(S+\frac{1}{2})}{T} - \frac{1}{2} \coth \frac{\beta\mathfrak H}{T} \right\}\end{aligned}\]
+(L. Brillouin 1927). When $\beta\mathfrak H \ll T$, this expression becomes (72.15). In the opposite limit, when $\beta\mathfrak H \gg T$, the magnetization tends to its nominal value according to
+\[M = \frac{2\beta NS}{V} \left\{ 1 - \exp \left( -\frac{2\beta\mathfrak H}{T} \right) \right\}.\]
 \section{Interaction of magnons}
 
 There is considerable methodological interest in the problem of the contribution from magnon interaction to the magnetic part of the thermodynamic quantities in a ferromagnet. The calculations in \S{}71 were based on an ideal gas of non-interacting magnons. Let us consider this problem for a system described by the exchange spin Hamiltonian (72.1).
@@ -422,43 +422,43 @@ There is considerable methodological interest in the problem of the contribution
 Having in view the determination of only the contribution of the lowest order in the small ratio $T/T_c$, we need only consider the pair interaction of magnons. This means that we have to consider two-magnon states of the system in which the total-spin projection is $NS-2$.
 
 This corresponds to the wave functions
-\[\left. \begin{aligned}\chi_{\mathbf{m}\mathbf{n}} &= [4S(2S-1)]^{-1/2} S_{\mathbf{n}} - S_{\mathbf{n}} - \chi_0, \\ \chi_{\mathbf{m}\mathbf{n}} &= (2S)^{-1} S_{\mathbf{m}} - S_{\mathbf{n}} - \chi_0, \quad \mathbf{m} \neq \mathbf{n};\end{aligned} \right\}\tag{73.1}\]
+\[\left.\begin{aligned}\chi_{\mathbf{nn}}&=[4S(2S-1)]^{-1/2}\hat S_{\mathbf{n}-}\hat S_{\mathbf{n}-}\chi_0,\\ \chi_{\mathbf{mn}}&=(2S)^{-1}\hat S_{\mathbf{m}-}\hat S_{\mathbf{n}-}\chi_0,\qquad \mathbf m\ne \mathbf n;\end{aligned}\right\}\tag{73.1}\]
 % Source PDF 316
 \origpage{306}%
-since the spin operators of different atoms commute, $\chi_{mn} = \chi_{nm}^+$. The functions (73.1) are normalized by the condition $\chi_{mn}^* \chi_{mn} = 1$, as is easily seen by expanding the product in the same way as was done in verifying the normalization in (72.9). The same procedure can be used to show that different functions $\chi_{mn}$ are mutually orthogonal.
+since the spin operators of different atoms commute, $\chi_{\mathbf{mn}} = \chi_{\mathbf{nm}}$.\fn{If the spin $S = \frac{1}{2}$, a twice repeated application of the same operator $\hat{S}_{\mathbf{n}-}$ to the ground-state function $\chi_0$ gives zero. In this case, therefore, all the ``diagonal'' functions $\chi_{\mathbf{nn}} \equiv 0$.} The functions (73.1) are normalized by the condition $\chi_{\mathbf{mn}}^* \chi_{\mathbf{mn}} = 1$, as is easily seen by expanding the product in the same way as was done in verifying the normalization in (72.9). The same procedure can be used to show that different functions $\chi_{\mathbf{mn}}$ are mutually orthogonal.
 
-The functions (73.1) are not themselves eigenfunctions of the Hamiltonian. The wave functions of the two-magnon stationary states of the system must be certain linear combinations of the functions $\chi_{mn}$, which we write as
-\[\chi = \sum_{m \neq n} \frac{1}{\sqrt{2}} \psi_{mn} \chi_{mn} + \sum_n \psi_{nn} \chi_{nn}\tag{73.2}\]
-(since $\chi_{mn}$ and $\chi_{nm}$ are the same, we must also take $\psi_{mn} \equiv \psi_{nm}$). The set of coefficients $\psi_{mn}$ forms the wave function in the representation in which the independent variables are the numbers labelling the atoms in the lattice. The factor $1/\sqrt{2}$ in the first sum in (73.2) is included so that the squared modulus $|\chi|^2$ shall be equal to the sum $\sum |\psi_{mn}|^2$, in which each of the different $\psi_{mn}$ appears once only.
+The functions (73.1) are not themselves eigenfunctions of the Hamiltonian. The wave functions of the two-magnon stationary states of the system must be certain linear combinations of the functions $\chi_{\mathbf{mn}}$, which we write as
+\[\chi = \sum_{\mathbf m \neq \mathbf n} \frac{1}{\sqrt{2}} \psi_{\mathbf{mn}} \chi_{\mathbf{mn}} + \sum_{\mathbf n} \psi_{\mathbf{nn}} \chi_{\mathbf{nn}}\tag{73.2}\]
+(since $\chi_{\mathbf{mn}}$ and $\chi_{\mathbf{nm}}$ are the same, we must also take $\psi_{\mathbf{mn}} \equiv \psi_{\mathbf{nm}}$). The set of coefficients $\psi_{\mathbf{mn}}$ forms the wave function in the representation in which the independent variables are the numbers labelling the atoms in the lattice. The factor $1/\sqrt{2}$ in the first sum in (73.2) is included so that the squared modulus $|\chi|^2$ shall be equal to the sum $\sum |\psi_{\mathbf{mn}}|^2$, in which each of the different $\psi_{\mathbf{mn}}$ appears once only.
 
 The same method as was used to derive equation (72.11) for the wave functions of one-magnon stationary states shows that the functions (73.2) must satisfy a similar equation:
-\[\begin{aligned} \mathcal{E}\chi &= \sum_{m \neq n} \frac{\psi_{mn}}{2^{3/2} S} [\hat{H}, \hat{S}_{m-} \hat{S}_{n-}] \chi_0 \\ &+ \sum_n \frac{\psi_{nn}}{2[S(2S-1)]^{1/2}} [\hat{H}, \hat{S}_{n-} \hat{S}_{n-}] \chi_0, \end{aligned}\tag{73.3}\]
+\[\begin{aligned} \mathcal{E}\chi &= \sum_{\mathbf m \neq \mathbf n} \frac{\psi_{\mathbf{mn}}}{2^{3/2} S} [\hat{H}, \hat{S}_{\mathbf{m}-} \hat{S}_{\mathbf{n}-}] \chi_0 \\ &+ \sum_{\mathbf n} \frac{\psi_{\mathbf{nn}}}{2[S(2S-1)]^{1/2}} [\hat{H}, \hat{S}_{\mathbf{n}-} \hat{S}_{\mathbf{n}-}] \chi_0, \end{aligned}\tag{73.3}\]
 where now $\mathcal{E} = E - E_0$ is the energy of the two interacting magnons, and the brackets $[ ]$ denote the commutator.
 
 To expand the commutators on the right of (73.3), we note that
-\[[\hat{H}, \hat{S}_{m-} \hat{S}_{n-}] \equiv [\hat{H}, \hat{S}_{m-}] \hat{S}_{n-} + \hat{S}_{m-} [\hat{H}, \hat{S}_{n-}],\]
-and use the expressions (72.12) for the commutators $[\hat{H}, \hat{S}_{n-}]$. Then, taking account of the commutation rules (72.4), we transpose the operators $\hat{S}_z$ to the extreme right-hand position, where, acting on the function $\chi_0$, they multiply it by $S$. The result is
-\[\begin{aligned} [\hat{H}, \hat{S}_{m-} \hat{S}_{n-}] \chi_0 &= S \sum_i \langle J_{mi} (\hat{S}_{m-} - \hat{S}_{i-}) \hat{S}_{n-} + J_{ni} (\hat{S}_{n-} - \hat{S}_{i-}) \hat{S}_{m-} \rangle \chi_0 \\ &+ \delta_{mn} \sum_i J_{ni} \hat{S}_{n-} \hat{S}_{i-} \chi_0 - J_{mn} \hat{S}_{m-} \hat{S}_{n-} \chi_0 + 4\beta S \hat{S}_{m-} \hat{S}_{n-} \chi_0; \end{aligned}\tag{73.4}\]
-to simplify the formulae, the limitations imposed on the summation variables are not shown. The summations are over all values of $I$, it being implied that all the ``diagonal'' $J_{ii} = 0$.\fn{If the spin $S = \frac{1}{2}$, a twice repeated application of the same operator $\hat{S}_{n-}$ to the ground-state function $\chi_0$ gives zero. In this case, therefore, all the ``diagonal'' functions $\chi_{mn} \equiv 0$.}
+\[[\hat{H}, \hat{S}_{\mathbf{m}-} \hat{S}_{\mathbf{n}-}] \equiv [\hat{H}, \hat{S}_{\mathbf{m}-}] \hat{S}_{\mathbf{n}-} + \hat{S}_{\mathbf{m}-} [\hat{H}, \hat{S}_{\mathbf{n}-}],\]
+and use the expressions (72.12) for the commutators $[\hat{H}, \hat{S}_{\mathbf{n}-}]$. Then, taking account of the commutation rules (72.4), we transpose the operators $\hat{S}_z$ to the extreme right-hand position, where, acting on the function $\chi_0$, they multiply it by $S$. The result is
+\[\begin{aligned} [\hat{H}, \hat{S}_{\mathbf{m}-} \hat{S}_{\mathbf{n}-}] \chi_0 &= S \sum_{\mathbf l} \{ J_{\mathbf{ml}} (\hat{S}_{\mathbf{m}-} - \hat{S}_{\mathbf{l}-}) \hat{S}_{\mathbf{n}-} + J_{\mathbf{nl}} (\hat{S}_{\mathbf{n}-} - \hat{S}_{\mathbf{l}-}) \hat{S}_{\mathbf{m}-} \} \chi_0 \\ &+ \delta_{\mathbf{mn}} \sum_{\mathbf l} J_{\mathbf{nl}} \hat{S}_{\mathbf{n}-} \hat{S}_{\mathbf{l}-} \chi_0 - J_{\mathbf{mn}} \hat{S}_{\mathbf{m}-} \hat{S}_{\mathbf{n}-} \chi_0 + 4\beta\mathfrak H \hat{S}_{\mathbf{m}-} \hat{S}_{\mathbf{n}-} \chi_0; \end{aligned}\tag{73.4}\]
+to simplify the formulae, the limitations imposed on the summation variables are not shown. The summations are over all values of $\mathbf l$, it being implied that all the ``diagonal'' $J_{\mathbf{ll}} = 0$.
 
 % Source PDF 317
 \origpage{307}%
-The remaining steps are to substitute (73.4) in (73.3) and equate the coefficients of like functions $\chi_{mn}$ on both sides of the equation. The calculations are laborious but elementary. They lead to the following set of equations for the $\psi_{mn}$:
-\[(2JS - \mathcal{L}) \psi_{mn} = S \sum_i (J_{1m} \psi_{1n} + J_{1n} \psi_{1m}) + J_{mn} \psi_{mn} - A_S [J_{mn} (\psi_{mn} + \psi_{nn}) + 2\delta_{mn} \sum_i J_{1m} \psi_{1n}],\tag{73.5}\]
+The remaining steps are to substitute (73.4) in (73.3) and equate the coefficients of like functions $\chi_{\mathbf{mn}}$ on both sides of the equation. The calculations are laborious but elementary. They lead to the following set of equations for the $\psi_{\mathbf{mn}}$:
+\[\begin{gathered}(2JS - \mathcal{E}) \psi_{\mathbf{mn}} = S \sum_{\mathbf l} (J_{\mathbf{lm}} \psi_{\mathbf{ln}} + J_{\mathbf{ln}} \psi_{\mathbf{lm}}) + J_{\mathbf{mn}} \psi_{\mathbf{mn}} \\ \quad{}- A_S [J_{\mathbf{mn}} (\psi_{\mathbf{mm}} + \psi_{\mathbf{nn}}) + 2\delta_{\mathbf{mn}} \sum_{\mathbf l} J_{\mathbf{lm}} \psi_{\mathbf{ln}}],\end{gathered}\tag{73.5}\]
 where
 \[A_S = S \left[ 1 - \left( \frac{2S-1}{2S} \right)^{1/2} \right]\]
-and $J$ denotes the sum $\sum_i J_{nl}$, which is obviously independent of the suffix $n$.\fn{These equations are valid also for spin $S = \frac{1}{2}$, when all the $\psi_{mn}$ are arbitrary. It should be noted that for $S = \frac{1}{2}$ all the ``diagonal'' quantities $\psi_{mn}$ disappear from the equations with $m \neq n$. The equations with $m = n$ in this case are simply to be regarded as non-existent.}
+and $J$ denotes the sum $\sum_{\mathbf l} J_{\mathbf{nl}}$, which is obviously independent of the suffix $\mathbf n$.\fn{These equations are valid also for spin $S = \frac{1}{2}$, when all the $\psi_{\mathbf{nn}}$ are arbitrary. It should be noted that for $S = \frac{1}{2}$ all the ``diagonal'' quantities $\psi_{\mathbf{nn}}$ disappear from the equations with $\mathbf m \neq \mathbf n$. The equations with $\mathbf m = \mathbf n$ in this case are simply to be regarded as non-existent.}
 
-In this equation, let us change from the coordinate representation (in which the independent variables are the coordinates $r_n, r_m$ of the atoms) to the momentum representation, putting
-\[\psi_{mn} = \frac{1}{N} \e^{\ii k \cdot (r_m + r_n)/2} \sum_k \psi(\mathbf{K}, \mathbf{k}) \e^{\ii k \cdot (r_m - r_n)}.\tag{73.6}\]
-The vector $\mathbf{K}$ plays the role of the total quasi-momentum of the two magnons, and $\mathbf{k}$ that of the quasi-momentum of their relative motion; the summation is over $N$ discrete values of $\mathbf{k}$ admissible for a lattice with volume $Nv$ (where $N$ is the number of atoms in the lattice and $v$ the volume of the unit cell). As well as the $\psi_{mn}$, the exchange integrals also have to be represented in the form of Fourier series:
-\[\left. \begin{aligned} J_{mn} &= \frac{1}{N} \sum_k \e^{\ii k \cdot (r_m - r_n)} J(\mathbf{k}), \\ J(\mathbf{k}) &= \sum_n J_{0n} \e^{\ii k \cdot (r_0 - r_n)}; \end{aligned} \right\}\tag{73.7}\]
-since $J_{mn} = J_{nm}$, we have $J(\mathbf{k}) = J(-\mathbf{k})$.
+In this equation, let us change from the coordinate representation (in which the independent variables are the coordinates $\mathbf r_{\mathbf n}, \mathbf r_{\mathbf m}$ of the atoms) to the momentum representation, putting
+\[\psi_{\mathbf{mn}} = \frac{1}{N} \e^{\ii \mathbf K \cdot (\mathbf r_{\mathbf m} + \mathbf r_{\mathbf n})/2} \sum_{\mathbf k} \psi(\mathbf{K}, \mathbf{k}) \e^{\ii \mathbf k \cdot (\mathbf r_{\mathbf m} - \mathbf r_{\mathbf n})}.\tag{73.6}\]
+The vector $\mathbf{K}$ plays the role of the total quasi-momentum of the two magnons, and $\mathbf{k}$ that of the quasi-momentum of their relative motion; the summation is over $N$ discrete values of $\mathbf{k}$ admissible for a lattice with volume $Nv$ (where $N$ is the number of atoms in the lattice and $v$ the volume of the unit cell). As well as the $\psi_{\mathbf{mn}}$, the exchange integrals also have to be represented in the form of Fourier series:
+\[\left. \begin{aligned} J_{\mathbf{mn}} &= \frac{1}{N} \sum_{\mathbf k} \e^{\ii \mathbf k \cdot (\mathbf r_{\mathbf m} - \mathbf r_{\mathbf n})} J(\mathbf{k}), \\ J(\mathbf{k}) &= \sum_{\mathbf n} J_{\mathbf{0n}} \e^{\ii \mathbf k \cdot (\mathbf r_0 - \mathbf r_{\mathbf n})}; \end{aligned} \right\}\tag{73.7}\]
+since $J_{\mathbf{mn}} = J_{\mathbf{nm}}$, we have $J(\mathbf{k}) = J(-\mathbf{k})$.
 
 Omitting the straightforward intermediate steps, we shall pass immediately to the final result derived from (73.5):
-\[[\varepsilon(\frac{1}{2}\mathbf{K} + \mathbf{k}) + \varepsilon(\frac{1}{2}\mathbf{K} - \mathbf{k}) - \mathcal{L}] \psi(\mathbf{K}, \mathbf{k}) + \int U(\mathbf{K}, \mathbf{k}, \mathbf{k}') \psi(\mathbf{K}, \mathbf{k}') V \dd^3k' / (2\pi)^3 = 0,\tag{73.8}\]
+\[[\varepsilon(\frac{1}{2}\mathbf{K} + \mathbf{k}) + \varepsilon(\frac{1}{2}\mathbf{K} - \mathbf{k}) - \mathcal{E}] \psi(\mathbf{K}, \mathbf{k}) + \int U(\mathbf{K}, \mathbf{k}, \mathbf{k}') \psi(\mathbf{K}, \mathbf{k}') V \dd^3k' / (2\pi)^3 = 0,\tag{73.8}\]
 where
-\[NU(\mathbf{K}, \mathbf{k}, \mathbf{k}') = A_S [J(\frac{1}{2}\mathbf{K} + \mathbf{k}) + J(\frac{1}{2}\mathbf{K} - \mathbf{k}) + J(\frac{1}{2}\mathbf{K} + \mathbf{k}') + J(\frac{1}{2}\mathbf{K} - \mathbf{k}')] - \frac{1}{2}[J(\mathbf{k} - \mathbf{k}') + J(\mathbf{k} + \mathbf{k}')],\tag{73.9}\]
+\[\begin{gathered}NU(\mathbf{K}, \mathbf{k}, \mathbf{k}') = A_S [J(\frac{1}{2}\mathbf{K} + \mathbf{k}) + J(\frac{1}{2}\mathbf{K} - \mathbf{k}) + J(\frac{1}{2}\mathbf{K} + \mathbf{k}') + J(\frac{1}{2}\mathbf{K} - \mathbf{k}')] \\ \quad{}- \frac{1}{2}[J(\mathbf{k} - \mathbf{k}') + J(\mathbf{k} + \mathbf{k}')],\end{gathered}\tag{73.9}\]
 % Source PDF 318
 \origpage{308}%
 and $\varepsilon(\mathbf{k})$ is the energy of one magnon, determined by (72.13); the summation over $\mathbf{k}'$ is replaced by integration over one reciprocal lattice cell.
@@ -476,16 +476,16 @@ where $n(\mathbf{k}) = [\exp(\varepsilon(\mathbf{k})/T) - 1]^{-1}$ is the Bose d
 At low temperatures, the integral is governed by the range of small $\mathbf{k}_1$ and $\mathbf{k}_2$, and accordingly all the $\varepsilon(\mathbf{k})$ and $J(\mathbf{k})$ are to be expanded in powers of $\mathbf{k}$. Then $\varepsilon(\mathbf{k})$ is given by the quadratic expression (72.14). Since $J(\mathbf{k})$ is an even function of $\mathbf{k}$, the first terms in its expansion are also quadratic:
 \[J(\mathbf{k}) \approx J(0) + a_{ik} k_i k_k.\]
 Then
-\[U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = \frac{1}{N} a_{ik} k_i k_{2k}.\]
+\[U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = \frac{1}{N} a_{ik} k_{1i} k_{2k}.\]
 
 % Source PDF 319
 \origpage{309}%
 When this expression, an odd function of $\mathbf{k}_1$ and $\mathbf{k}_2$, is substituted in (73.12), the integral is zero as a result of the averaging over the directions of $\mathbf{k}_1$ and $\mathbf{k}_2$.
 
-In the expansion of $J(\mathbf{k})$, therefore, we have to take into account the fourth-order terms, and then in the integral (73.12) the function $U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2)$ is a quartic form, in which the terms quadratic in $\mathbf{k}_1$ and in $\mathbf{k}_2$ make a non-zero contribution to the integral. Because of the rapid convergence, the integration may be extended over all $\mathbf{k}$-space. We then see, by making the change of variables $\mathbf{k} = \bar{\mathbf{k}}\sqrt{T}$, that the dependence of $\Omega_{\text{int}}$ on $T$ and $\xi$ has the form
-\[\Omega_{\text{int}} = VT^5 f(\xi/T),\tag{73.13}\]
+In the expansion of $J(\mathbf{k})$, therefore, we have to take into account the fourth-order terms, and then in the integral (73.12) the function $U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2)$ is a quartic form, in which the terms quadratic in $\mathbf{k}_1$ and in $\mathbf{k}_2$ make a non-zero contribution to the integral. Because of the rapid convergence, the integration may be extended over all $\mathbf{k}$-space. We then see, by making the change of variables $\mathbf{k} = \bar{\mathbf{k}}\sqrt{T}$, that the dependence of $\Omega_{\text{int}}$ on $T$ and $\mathfrak H$ has the form
+\[\Omega_{\text{int}} = VT^5 f(\mathfrak H/T),\tag{73.13}\]
 $f(0)$ and $f'(0)$ being finite. Hence it follows that the correction term in the magnetization is
-\[M_{\text{int}} = -\frac{1}{V} \left[ \frac{\partial \Omega_{\text{int}}}{\partial \xi} \right]_{\xi=0} = \text{constant} \times T^4.\tag{73.14}\]
+\[M_{\text{int}} = -\frac{1}{V} \left[ \frac{\partial \Omega_{\text{int}}}{\partial \mathfrak H} \right]_{\mathfrak H=0} = \text{constant} \times T^4.\tag{73.14}\]
 The correction term in the specific heat has the same dependence.\fn{These results (in the general case of arbitrary spin) were first obtained by F. J. Dyson (1956). In the derivation of (73.5) given here, we have mainly followed R. J. Boyd and J. Callaway (1965).}
 
 We see that the interaction of magnons leads to corrections to the thermodynamic quantities only in a higher approximation with respect to $T/T_c$. The leading terms in the magnetization and in the magnetic part of the specific heat are proportional to $T^{3/2}$. Between these and the corrections arising from $\Omega_{\text{int}}$ there are others proportional to $T^{5/2}$ and $T^{7/2}$, which come from the next terms in the expansion of the magnon energy $\varepsilon(\mathbf{k})$ in powers of $\mathbf{k}^2$.
@@ -504,9 +504,9 @@ where $J_0$ is the exchange integral for a pair of adjacent atoms, and $a$ the e
 % Source PDF 320
 \origpage{310}%
 Hence
-\[U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = -\frac{a^2 J_0}{4V} (k_{1x}^2 k_{2x}^2 + k_{1y}^2 k_{2y}^2 + k_{1z}^2 k_{2z}^2);\]
+\[U(\mathbf{k}_1, \mathbf{k}_2; \mathbf{k}_1, \mathbf{k}_2) = -\frac{a^7 J_0}{4V} (k_{1x}^2 k_{2x}^2 + k_{1y}^2 k_{2y}^2 + k_{1z}^2 k_{2z}^2);\]
 the terms that are odd functions of $\mathbf{k}_1$ and $\mathbf{k}_2$ are omitted. The magnon energy is, according to (72.14),
-\[\varepsilon(\mathbf{k}) = S J_0 a^2 k^2 + 2\beta \zeta.\]
+\[\varepsilon(\mathbf{k}) = S J_0 a^2 k^2 + 2\beta \mathfrak H.\]
 The calculation of the integral (73.12) gives the results
 \[\frac{M_{\text{int}}}{M} = -\frac{3\pi\zeta(3/2)\zeta(5/2)}{2S^2} \left( \frac{T}{4\pi S J_0} \right)^4,\]
 \[C_{\text{int}} = \frac{15\pi\zeta^2(5/2)N}{S} \left( \frac{T}{4\pi S J_0} \right)^4,\]
@@ -523,46 +523,46 @@ In the ground state of the antiferromagnet $\mathbf{M} = 0$ and $\mathbf{L} \neq
 % Source PDF 321
 \origpage{311}%
 The form of the macroscopic ``equations of motion'' of the vectors $\mathbf{L}$ and $\mathbf{M}$ is established similarly to that for a ferromagnet (\S{}69). The condition for absence of dissipation leads to the requirement that, because of the equations of motion,
-\[-\frac{\dd \mathbf{F}}{\dd t} = \int \left\{ \mathbf{H}_L \cdot \frac{\partial \mathbf{L}}{\partial t} + \mathbf{H}_M \cdot \frac{\partial \mathbf{M}}{\partial t} \right\} \dd V = 0,\tag{74.2}\]
+\[-\frac{\dd \mathscr F}{\dd t} = \int \left\{ \mathbf{H}_L \cdot \frac{\partial \mathbf{L}}{\partial t} + \mathbf{H}_M \cdot \frac{\partial \mathbf{M}}{\partial t} \right\} \dd V = 0,\tag{74.2}\]
 where the ``effective fields'' $\mathbf{H}_L$ and $\mathbf{H}_M$ are determined by the expression
-\[\delta \mathbf{F} = - \int (\mathbf{H}_L \cdot \delta \mathbf{L} + \mathbf{H}_M \cdot \delta \mathbf{M}) \dd V\tag{74.3}\]
+\[\delta \mathscr F = - \int (\mathbf{H}_L \cdot \delta \mathbf{L} + \mathbf{H}_M \cdot \delta \mathbf{M}) \dd V\tag{74.3}\]
 for the change in the free energy when $\mathbf{L}$ and $\mathbf{M}$ are varied; in equilibrium $\mathbf{H}_L = \mathbf{H}_M = 0$.
 
 In the exchange approximation, the required equations must be invariant under simultaneous rotation of all the magnetic moments relative to the crystal lattice. This implies not only the crystallographic equivalence of the positions of the two magnetic atoms in the cell but also the invariance under exchange of $\mathbf{M}_1$ and $\mathbf{M}_2$, i.e.~under the transformation $\mathbf{L} \rightarrow -\mathbf{L}$, $\mathbf{M} \rightarrow \mathbf{M}$. Because the free energy is unaffected by this transformation, we have also $\mathbf{H}_L \rightarrow -\mathbf{H}_L$, $\mathbf{H}_M \rightarrow \mathbf{H}_M$.
 
 Considering small oscillations of the magnetic moments, we put $\mathbf{L} = \mathbf{L}_0 + \mathbf{l}$ and $\mathbf{M} \equiv \mathbf{m}$, where $\mathbf{l}$ and $\mathbf{m}$ are small quantities. In the linear approximation, the equations of motion satisfying the conditions stated are
-\[\frac{\partial \mathbf{l}}{\partial t} = \gamma \mathbf{H}_M \times \mathbf{v}, \quad \frac{\partial \mathbf{m}}{\partial t} = \gamma \mathbf{H}_L \times \mathbf{v},\tag{74.4}\]
-where $\mathbf{v}$ is a unit vector in the equilibrium direction of the vector $\mathbf{L}_0$; the transformation $\mathbf{L} \rightarrow -\mathbf{L}$ implies that $\mathbf{v} \rightarrow -\mathbf{v}$. Here we have used the fact that $\mathbf{H}_L$ and $\mathbf{H}_M$, which are zero in equilibrium, are themselves linear in $\mathbf{l}$ and $\mathbf{m}$, and that $\mathbf{v}$ is the only disposable constant vector. By analogy with \S{}69 the coefficient $\gamma$ could be written as $\gamma = (g|e|/2mc)L_0$, but unlike the ferromagnetic case we now have $g \neq 2$ even if relativistic effects are neglected. For monochromatic oscillations $\partial \mathbf{l} / \partial t = -\ii \omega \mathbf{l}$, etc., and the vectors $\mathbf{l}$ and $\mathbf{m}$ defined by (74.4) are then perpendicular to $\mathbf{v}$. In the approximation considered, this means that the vector $\mathbf{L}$ precesses about the direction of $\mathbf{v}$ with a constant magnitude $L \approx L_0$.
+\[\frac{\partial \mathbf{l}}{\partial t} = \gamma \mathbf{H}_M \times \bm{\nu}, \quad \frac{\partial \mathbf{m}}{\partial t} = \gamma \mathbf{H}_L \times \bm{\nu},\tag{74.4}\]
+where $\bm{\nu}$ is a unit vector in the equilibrium direction of the vector $\mathbf{L}_0$; the transformation $\mathbf{L} \rightarrow -\mathbf{L}$ implies that $\bm{\nu} \rightarrow -\bm{\nu}$. Here we have used the fact that $\mathbf{H}_L$ and $\mathbf{H}_M$, which are zero in equilibrium, are themselves linear in $\mathbf{l}$ and $\mathbf{m}$, and that $\bm{\nu}$ is the only disposable constant vector. By analogy with \S{}69 the coefficient $\gamma$ could be written as $\gamma = (g|e|/2mc)L_0$, but unlike the ferromagnetic case we now have $g \neq 2$ even if relativistic effects are neglected. For monochromatic oscillations $\partial \mathbf{l} / \partial t = -\ii \omega \mathbf{l}$, etc., and the vectors $\mathbf{l}$ and $\mathbf{m}$ defined by (74.4) are then perpendicular to $\bm{\nu}$. In the approximation considered, this means that the vector $\mathbf{L}$ precesses about the direction of $\bm{\nu}$ with a constant magnitude $L \approx L_0$.
 
 To determine the effective fields $\mathbf{H}_L$ and $\mathbf{H}_M$, we must establish the form of the free energy of the crystal. The terms needed are those of the second order in the small quantities $\mathbf{l}$ and $\mathbf{m}$, or in the case of terms containing derivatives of these quantities with respect to the coordinates, those not above the second order in the wave number of the oscillations, whose wavelength is assumed large compared with the lattice constant (as in \S{}70). In the exchange approximation, the free energy must be invariant under simultaneous rotation of all the
 % Source PDF 322
 \origpage{312}%
 magnetic moments, and also under a change in the sign of $\mathbf{L}$. An expression satisfying all the conditions stated is
-\[F_{\text{exch}} = \int \left\{ \frac{1}{2} a m^2 + \frac{1}{2} b \left( m \cdot \frac{\partial \mathbf{l}}{\partial z} - \mathbf{l} \cdot \frac{\partial \mathbf{m}}{\partial z} \right) + \frac{1}{2} \alpha_{ik} \frac{\partial \mathbf{l}}{\partial x_i} \cdot \frac{\partial \mathbf{l}}{\partial x_k} \right\} \dd V,\tag{74.5}\]
-where the $z$-axis can be taken parallel to $\mathbf{v}$, so that a change in the sign of $\mathbf{v}$ implies a change in the sign of $z$. The coefficient $a > 0$, in accordance with the fact that $\mathbf{m}$ must be zero in equilibrium. The term in $\mathbf{l}^2$ is absent here, since it would imply a dependence of the energy on the direction of the vector $\mathbf{L} = \mathbf{L}_0 + \mathbf{l}$ in the crystal which does not occur in the exchange approximation. The term containing the sum $m \cdot \partial \mathbf{l} / \partial z + \mathbf{l} \cdot \partial \mathbf{m} / \partial z$ reduces to a total derivative and would vanish on integration over the volume. Lastly, the terms quadratic in the derivatives $\partial \mathbf{m} / \partial x_i$ need not be considered, since they are certainly small in comparison with the term in $m^2$.
+\[F_{\text{exch}} = \int \left\{ \frac{1}{2} a m^2 + \frac{1}{2} b \left( \mathbf m \cdot \frac{\partial \mathbf{l}}{\partial z} - \mathbf{l} \cdot \frac{\partial \mathbf{m}}{\partial z} \right) + \frac{1}{2} \alpha_{ik} \frac{\partial \mathbf{l}}{\partial x_i} \cdot \frac{\partial \mathbf{l}}{\partial x_k} \right\} \dd V,\tag{74.5}\]
+where the $z$-axis can be taken parallel to $\bm{\nu}$, so that a change in the sign of $\bm{\nu}$ implies a change in the sign of $z$. The coefficient $a > 0$, in accordance with the fact that $\mathbf{m}$ must be zero in equilibrium. The term in $\mathbf{l}^2$ is absent here, since it would imply a dependence of the energy on the direction of the vector $\mathbf{L} = \mathbf{L}_0 + \mathbf{l}$ in the crystal which does not occur in the exchange approximation. The term containing the sum $\mathbf m \cdot \partial \mathbf{l} / \partial z + \mathbf{l} \cdot \partial \mathbf{m} / \partial z$ reduces to a total derivative and would vanish on integration over the volume. Lastly, the terms quadratic in the derivatives $\partial \mathbf{m} / \partial x_i$ need not be considered, since they are certainly small in comparison with the term in $m^2$.
 
 Varying the integral (74.5) (and integrating by parts), we obtain
 \[\mathbf{H}_L = b \frac{\partial \mathbf{m}}{\partial z} + \alpha_{ik} \frac{\partial^2 \mathbf{l}}{\partial x_i \partial x_k}, \quad \mathbf{H}_M = -a \mathbf{m} - b \frac{\partial \mathbf{l}}{\partial z}.\tag{74.6}\]
 For a plane monochromatic spin wave, the equations of motion (74.4) now give
-\[\left. \begin{aligned} -\ii \omega \mathbf{l} &= -\gamma a \mathbf{m} \times \mathbf{v} - \ii k_z \gamma \mathbf{b} \mathbf{l} \times \mathbf{v}, \\ -\ii \omega \mathbf{m} &= \ii k_z \gamma \mathbf{b} \mathbf{m} \times \mathbf{v} - \gamma \alpha(\mathbf{n}) k^2 \mathbf{l} \times \mathbf{v}, \end{aligned} \right\}\tag{74.7}\]
-where again (as in \S{}70) $\alpha(\mathbf{n}) = \alpha_{ik} n_i n_k$, and $\mathbf{n}$ is a unit vector in the direction of $\mathbf{k}$. Multiplying the first equation vectorially by $\mathbf{v}$ gives
-\[\gamma a \mathbf{m} = -\ii \omega \mathbf{l} \times \mathbf{v} - \ii k_z \gamma \mathbf{b} \mathbf{l},\tag{74.8}\]
+\[\left. \begin{aligned} -\ii \omega \mathbf{l} &= -\gamma a \mathbf{m} \times \bm{\nu} - \ii k_z \gamma b \mathbf{l} \times \bm{\nu}, \\ -\ii \omega \mathbf{m} &= \ii k_z \gamma b \mathbf{m} \times \bm{\nu} - \gamma \alpha(\mathbf{n}) k^2 \mathbf{l} \times \bm{\nu}, \end{aligned} \right\}\tag{74.7}\]
+where again (as in \S{}70) $\alpha(\mathbf{n}) = \alpha_{ik} n_i n_k$, and $\mathbf{n}$ is a unit vector in the direction of $\mathbf{k}$. Multiplying the first equation vectorially by $\bm{\nu}$ gives
+\[\gamma a \mathbf{m} = -\ii \omega \mathbf{l} \times \bm{\nu} - \ii k_z \gamma b \mathbf{l},\tag{74.8}\]
 and substitution of this in the second equation leads directly to the following dispersion relation for spin waves:
-\[\omega = \gamma k [a \alpha(\mathbf{n}) - b^2 (\mathbf{v} \cdot \mathbf{n})^2]^{1/2}.\tag{74.9}\]
+\[\omega = \gamma k [a \alpha(\mathbf{n}) - b^2 (\bm{\nu} \cdot \mathbf{n})^2]^{1/2}.\tag{74.9}\]
 Thus the frequency of the spin waves, and thus also the magnon energy $\varepsilon = \hbar\omega$, in an antiferromagnet in the exchange approximation are proportional to $k$, not to $k^2$ as in a ferromagnet.\fn{This dispersion relation for antiferromagnets was first derived by L. Hulthén (1936). The derivation using the macroscopic treatment of the magnetization of the sub-lattices was given by M. I. Kaganov and V. M. Tsukernik (1958).}
 
-Equations (74.7) establish a one-to-one relation between $\mathbf{l}$ and $\mathbf{m}$, but the two components of $\mathbf{l}$ in the plane perpendicular to $\mathbf{v}$ remain arbitrary. This means that the spin waves in the antiferromagnet considered have two independent directions of polarization.
+Equations (74.7) establish a one-to-one relation between $\mathbf{l}$ and $\mathbf{m}$, but the two components of $\mathbf{l}$ in the plane perpendicular to $\bm{\nu}$ remain arbitrary. This means that the spin waves in the antiferromagnet considered have two independent directions of polarization.
 
 % Source PDF 323
 \origpage{313}%
-To take account of magnetic anisotropy, we must make more specific assumptions as to the symmetry of the crystal. Let this be uniaxial, and let the equilibrium direction of $\mathbf{L}$ be parallel to the axis of symmetry.\fn{This type includes the antiferromagnet $\text{FeCO}_3$, with a rhombohedral lattice (crystal class $\mathbf{D}_{\mathbf{a}l}$) and two iron ions in the unit cell. The magnetic moments of these ions are in opposite directions along the third-order axis of symmetry (the $z$-axis).}
+To take account of magnetic anisotropy, we must make more specific assumptions as to the symmetry of the crystal. Let this be uniaxial, and let the equilibrium direction of $\mathbf{L}$ be parallel to the axis of symmetry.\fn{This type includes the antiferromagnet $\text{FeCO}_3$, with a rhombohedral lattice (crystal class $D_{3d}$) and two iron ions in the unit cell. The magnetic moments of these ions are in opposite directions along the third-order axis of symmetry (the $z$-axis).}
 
 It is seen from (74.8) that the vector $\mathbf{m}$ in the spin wave is small compared with $\mathbf{l}$, containing an extra power of the small wave vector $\mathbf{k}$. In the same way, the effective field $\mathbf{H}_M \gg \mathbf{H}_L$. For this reason, it is sufficient to consider the anisotropy due to the vector $\mathbf{l}$. With the assumptions made, the density of this energy is
 \[U_{\text{an}} = \frac{1}{2} K\mathbf{l}^2,\tag{74.10}\]
 where $K > 0$. When it is taken into account, there is a further term $-K\mathbf{l}$ in the effective field $\mathbf{H}_L$, which for a plane wave is then
 \[\mathbf{H}_L = \ii k_z b\mathbf{m} - [\alpha(\mathbf{n})k^2 + K]\mathbf{l}.\tag{74.11}\]
 Hence we find that, with allowance for the anisotropy, the spin wave dispersion relation is obtained from (74.9) by adding $K$ to $\alpha k^2$. The result is that, when $k \rightarrow 0$, the magnon energy tends not to zero, but to the finite value
-\[\varepsilon(0) = \hbar\gamma\sqrt{(aK)}\tag{74.12}\]
+\[\varepsilon(0) = \hbar\gamma\sqrt{aK}\tag{74.12}\]
 (C. Kittel 1951). The frequency $\omega(0) = \varepsilon(0)/\hbar$ is called the \emph{antiferromagnetic resonance frequency}. It should be noted that the gap in the spectrum is proportional to the square root of the anisotropy constant, not to this constant itself as in (70.12). Since the smallness of the relativistic effects is expressed by the relative smallness of the anisotropy constant, we see that these effects are in general more important in an antiferromagnet than in a ferromagnet.
 
 The magnon contribution to the internal energy of an antiferromagnet is calculated from (71.3). In the temperature range $\varepsilon(0) \ll T \ll T_N(T_N$ being the Néel point, the temperature at which the antiferromagnetism disappears), we can use the spectrum (74.9). In a uniaxial crystal,

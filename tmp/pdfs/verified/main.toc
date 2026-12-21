@@ -1,5 +1,5 @@
-\contentsline {chapter}{Preface}{vi}{chapter*.2}%
-\contentsline {chapter}{Notation}{viii}{chapter*.3}%
+\contentsline {chapter}{Preface}{viii}{chapter*.2}%
+\contentsline {chapter}{Notation}{x}{chapter*.3}%
 \contentsline {chapter}{\numberline {I}The Normal Fermi Liquid}{1}{chapter.1}%
 \contentsline {section}{\numberline {1}Elementary excitations in a quantum Fermi liquid}{1}{section.1.1}%
 \contentsline {section}{\numberline {2}Interaction of quasi-particles}{6}{section.1.2}%
@@ -9,4 +9,95 @@
 \contentsline {section}{\numberline {6}A degenerate almost ideal Fermi gas with repulsion between the particles}{16}{section.1.6}%
 \contentsline {chapter}{\numberline {II}Green's Functions in a Fermi System at $T=0$}{22}{chapter.2}%
 \contentsline {section}{\numberline {7}Green's functions in a macroscopic system}{22}{section.2.7}%
-\contentsline {chapter}{Index}{24}{chapter*.92}%
+\contentsline {section}{\numberline {8}Determination of the energy spectrum from the Green's function}{26}{section.2.8}%
+\contentsline {section}{\numberline {9}Green's function of an ideal Fermi gas}{30}{section.2.9}%
+\contentsline {section}{\numberline {10}Particle momentum distribution in a Fermi liquid}{32}{section.2.10}%
+\contentsline {section}{\numberline {11}Calculation of thermodynamic quantities from the Green's function}{33}{section.2.11}%
+\contentsline {section}{\numberline {12}$\Psi $ operators in the interaction representation}{34}{section.2.12}%
+\contentsline {section}{\numberline {13}The diagram technique for Fermi systems}{36}{section.2.13}%
+\contentsline {section}{\numberline {14}The self-energy function}{42}{section.2.14}%
+\contentsline {section}{\numberline {15}The two-particle Green's function}{44}{section.2.15}%
+\contentsline {section}{\numberline {16}The relation of the vertex function to the quasi-particle scattering amplitude}{48}{section.2.16}%
+\contentsline {section}{\numberline {17}The vertex function for small momentum transfers}{50}{section.2.17}%
+\contentsline {section}{\numberline {18}The relation of the vertex function to the quasi-particle interaction function}{54}{section.2.18}%
+\contentsline {section}{\numberline {19}Identities for derivatives of the Green's function}{56}{section.2.19}%
+\contentsline {section}{\numberline {20}Derivation of the relation between the limiting momentum and the density}{60}{section.2.20}%
+\contentsline {section}{\numberline {21}Green's function of an almost ideal Fermi gas}{61}{section.2.21}%
+\contentsline {chapter}{\numberline {III}Superfluidity}{67}{chapter.3}%
+\contentsline {section}{\numberline {22}Elementary excitations in a quantum Bose liquid}{67}{section.3.22}%
+\contentsline {section}{\numberline {23}Superfluidity}{69}{section.3.23}%
+\contentsline {section}{\numberline {24}Phonons in a liquid}{74}{section.3.24}%
+\contentsline {section}{\numberline {25}A degenerate almost ideal Bose gas}{77}{section.3.25}%
+\contentsline {section}{\numberline {26}The wave function of the condensate}{81}{section.3.26}%
+\contentsline {section}{\numberline {27}Temperature dependence of the condensate density}{84}{section.3.27}%
+\contentsline {section}{\numberline {28}Behaviour of the superfluid density near the $\lambda $-point}{86}{section.3.28}%
+\contentsline {section}{\numberline {29}Quantized vortex filaments}{87}{section.3.29}%
+\contentsline {section}{\numberline {30}A vortex filament in an almost ideal Bose gas}{92}{section.3.30}%
+\contentsline {section}{\numberline {31}Green's functions in a Bose liquid}{93}{section.3.31}%
+\contentsline {section}{\numberline {32}The diagram technique for a Bose liquid}{98}{section.3.32}%
+\contentsline {section}{\numberline {33}Self-energy functions}{99}{section.3.33}%
+\contentsline {section}{\numberline {34}Disintegration of quasi-particles}{103}{section.3.34}%
+\contentsline {section}{\numberline {35}Properties of the spectrum near its termination point}{106}{section.3.35}%
+\contentsline {chapter}{\numberline {IV}Green's Functions at Non-zero Temperatures}{111}{chapter.4}%
+\contentsline {section}{\numberline {36}Green's functions at non-zero temperatures}{111}{section.4.36}%
+\contentsline {section}{\numberline {37}Temperature Green's functions}{115}{section.4.37}%
+\contentsline {section}{\numberline {38}The diagram technique for temperature Green's functions}{117}{section.4.38}%
+\contentsline {chapter}{\numberline {V}Superconductivity}{120}{chapter.5}%
+\contentsline {section}{\numberline {39}A superfluid Fermi gas. The energy spectrum}{120}{section.5.39}%
+\contentsline {section}{\numberline {40}A superfluid Fermi gas. Thermodynamic properties}{124}{section.5.40}%
+\contentsline {section}{\numberline {41}Green's functions in a superfluid Fermi gas}{128}{section.5.41}%
+\contentsline {section}{\numberline {42}Temperature Green's functions in a superfluid Fermi gas}{133}{section.5.42}%
+\contentsline {section}{\numberline {43}Superconductivity in metals}{134}{section.5.43}%
+\contentsline {section}{\numberline {44}The superconductivity current}{135}{section.5.44}%
+\contentsline {section}{\numberline {45}The Ginzburg--Landau equations}{139}{section.5.45}%
+\contentsline {section}{\numberline {46}Surface tension at the boundary of superconducting and normal phases}{144}{section.5.46}%
+\contentsline {section}{\numberline {47}The two types of superconductor}{148}{section.5.47}%
+\contentsline {section}{\numberline {48}The structure of the mixed state}{151}{section.5.48}%
+\contentsline {section}{\numberline {49}Diamagnetic susceptibility above the transition point}{158}{section.5.49}%
+\contentsline {section}{\numberline {50}The Josephson effect}{160}{section.5.50}%
+\contentsline {section}{\numberline {51}Relation between current and magnetic field in a superconductor}{163}{section.5.51}%
+\contentsline {section}{\numberline {52}Depth of penetration of a magnetic field into a superconductor}{168}{section.5.52}%
+\contentsline {section}{\numberline {53}Superconducting alloys}{169}{section.5.53}%
+\contentsline {section}{\numberline {54}The Cooper effect for non-zero orbital angular momenta of the pair}{171}{section.5.54}%
+\contentsline {chapter}{\numberline {VI}Electrons in the Crystal Lattice}{175}{chapter.6}%
+\contentsline {section}{\numberline {55}An electron in a periodic field}{175}{section.6.55}%
+\contentsline {section}{\numberline {56}Effect of an external field on electron motion in a lattice}{183}{section.6.56}%
+\contentsline {section}{\numberline {57}Quasi-classical trajectories}{186}{section.6.57}%
+\contentsline {section}{\numberline {58}Quasi-classical energy levels}{189}{section.6.58}%
+\contentsline {section}{\numberline {59}The electron effective mass tensor in the lattice}{191}{section.6.59}%
+\contentsline {section}{\numberline {60}Symmetry of electron states in a lattice in a magnetic field}{195}{section.6.60}%
+\contentsline {section}{\numberline {61}Electron spectra of normal metals}{198}{section.6.61}%
+\contentsline {section}{\numberline {62}Green's function of electrons in a metal}{201}{section.6.62}%
+\contentsline {section}{\numberline {63}The de Haas--van Alphen effect}{204}{section.6.63}%
+\contentsline {section}{\numberline {64}Electron--phonon interaction}{209}{section.6.64}%
+\contentsline {section}{\numberline {65}Effect of electron--phonon interaction on the electron spectrum in a metal}{212}{section.6.65}%
+\contentsline {section}{\numberline {66}The electron spectrum of solid insulators}{215}{section.6.66}%
+\contentsline {section}{\numberline {67}Electrons and holes in semiconductors}{217}{section.6.67}%
+\contentsline {section}{\numberline {68}The electron spectrum near the degeneracy point}{219}{section.6.68}%
+\contentsline {chapter}{\numberline {VII}Magnetism}{223}{chapter.7}%
+\contentsline {section}{\numberline {69}Equation of motion of the magnetic moment in a ferromagnet}{223}{section.7.69}%
+\contentsline {section}{\numberline {70}Magnons in a ferromagnet. The spectrum}{227}{section.7.70}%
+\contentsline {section}{\numberline {71}Magnons in a ferromagnet. Thermodynamic quantities}{231}{section.7.71}%
+\contentsline {section}{\numberline {72}The spin Hamiltonian}{235}{section.7.72}%
+\contentsline {section}{\numberline {73}Interaction of magnons}{240}{section.7.73}%
+\contentsline {section}{\numberline {74}Magnons in an antiferromagnet}{243}{section.7.74}%
+\contentsline {chapter}{\numberline {VIII}Electromagnetic Fluctuations}{247}{chapter.8}%
+\contentsline {section}{\numberline {75}Green's function of a photon in a medium}{247}{section.8.75}%
+\contentsline {section}{\numberline {76}Electromagnetic field fluctuations}{251}{section.8.76}%
+\contentsline {section}{\numberline {77}Electromagnetic fluctuations in an infinite medium}{252}{section.8.77}%
+\contentsline {section}{\numberline {78}Current fluctuations in linear circuits}{256}{section.8.78}%
+\contentsline {section}{\numberline {79}Temperature Green's function of a photon in a medium}{257}{section.8.79}%
+\contentsline {section}{\numberline {80}The van der Waals stress tensor}{260}{section.8.80}%
+\contentsline {section}{\numberline {81}Forces of molecular interaction between solid bodies. The general formula}{265}{section.8.81}%
+\contentsline {section}{\numberline {82}Forces of molecular interaction between solid bodies. Limiting cases}{269}{section.8.82}%
+\contentsline {section}{\numberline {83}Asymptotic behaviour of the correlation function in a liquid}{272}{section.8.83}%
+\contentsline {section}{\numberline {84}Operator expression for the permittivity}{275}{section.8.84}%
+\contentsline {section}{\numberline {85}A degenerate plasma}{277}{section.8.85}%
+\contentsline {chapter}{\numberline {IX}Hydrodynamic Fluctuations}{283}{chapter.9}%
+\contentsline {section}{\numberline {86}Dynamic form factor of a liquid}{283}{section.9.86}%
+\contentsline {section}{\numberline {87}Summation rules for the form factor}{286}{section.9.87}%
+\contentsline {section}{\numberline {88}Hydrodynamic fluctuations}{290}{section.9.88}%
+\contentsline {section}{\numberline {89}Hydrodynamic fluctuations in an infinite medium}{293}{section.9.89}%
+\contentsline {section}{\numberline {90}Operator expressions for the transport coefficients}{298}{section.9.90}%
+\contentsline {section}{\numberline {91}Dynamic form factor of a Fermi liquid}{299}{section.9.91}%
+\contentsline {chapter}{Index}{302}{chapter*.1251}%

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[graph]
+\draw[link] (0,-.57)--(0,.57) (-.54,1.13)--(.54,1.13);
+\draw[prop] (0,.57)--node[below left] {$a$} (-.54,1.13);
+\draw[prop] (-.54,1.13) to[bend left=45] node[above] {$a$} (.54,1.13);
+\draw[prop] (.54,1.13)--node[below right] {$a$} (0,.57);
+\begin{scope}[shift={(0,-.57)},yscale=-1]\plasmadrop{b}\end{scope}
+\begin{scope}[xshift=1.94cm]
+\draw[link] (0,.96)--(0,.48) (0,-.48)--(0,-.96);
+\draw[prop] (0,.48) to[bend right=42] node[left] {$b$} (0,-.48);
+\draw[prop] (0,-.48) to[bend right=42] node[right] {$b$} (0,.48);
+\begin{scope}[shift={(0,.96)}]\plasmadrop{a}\end{scope}
+\begin{scope}[shift={(0,-.96)},yscale=-1]\plasmadrop{c}\end{scope}
+\end{scope}
+\begin{scope}[xshift=4.12cm]\plasmabox
+\draw[link] (-.44,.56)--(-.44,-.56) (.44,.56)--(.44,-.56);
+\end{scope}
+\begin{scope}[xshift=6.64cm]\plasmabox\swaplinks{.44}{.56}\end{scope}
+\begin{scope}[xshift=8.96cm]
+\draw[link] (-.6,.72)--(-.6,-.72) (.6,.72)--(.6,-.72);
+\begin{scope}[yshift=.72cm]\plasmaloop{b}\end{scope}
+\draw[prop] (-.6,-.72) to[bend left=47] node[above] {$a$} (.6,-.72);
+\draw[prop] (.6,-.72) to[bend left=47] node[below] {$a$} (-.6,-.72);
+\end{scope}
+\foreach \x/\n in {0/a,1.94/b,4.12/c,6.64/d,8.96/e} \node at (\x,-2.45) {(\n)};
+\end{tikzpicture}%

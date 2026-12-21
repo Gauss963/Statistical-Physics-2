@@ -94,4 +94,6 @@ edit(148,("q'_e",r"q'_\rho"))
 line(1142,lambda s:s.replace(r'\mathbf{p}',r'\bm{\rho}'))
 
 edit(149,(r'\bm{\rho}_c',r'\mathbf p_c'))
+for n in [96,97,98,102,103,118]:
+ pages[n]=re.sub(r'(?<![a-zA-Z\\])e\^\{',r'\\e^{',pages[n]).replace('{eV}',r'{\e V}')
 save()

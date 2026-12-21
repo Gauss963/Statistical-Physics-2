@@ -1,0 +1,17 @@
+\begin{tikzpicture}[graph]
+\node[block,minimum size=.92cm] (v) at (1.28,0) {$\ii\Gamma$};
+\foreach \y/\a/\b in {.24/3/1,-.24/4/2}{
+ \draw[prop] (.90,\y)--(-.39,\y) node[left] {$P_\a$};
+ \draw[prop] (2.95,\y) node[right,inner sep=1pt] {$P_\b$}--(1.67,\y);}
+\begin{scope}[shift={(0,-1.78)},xscale=.82]
+ \node at (-1.17,0) {$=$};
+ \ladderline{1}
+ \foreach \y/\a/\b in {.47/3/1,-.47/4/2}{
+  \node[left] at (0,\y) {$P_\a$};\node[right] at (2,\y) {$P_\b$};}
+ \node at (3.13,0) {$+$};
+ \begin{scope}[shift={(3.73,0)}]\ladderline{2}\end{scope}
+ \node at (7.21,0) {$+$};
+ \begin{scope}[shift={(7.73,0)}]\ladderline{3}\end{scope}
+ \node[right] at (11.9,0) {$+\cdots+(3\leftrightarrow4)$};
+\end{scope}
+\end{tikzpicture}%

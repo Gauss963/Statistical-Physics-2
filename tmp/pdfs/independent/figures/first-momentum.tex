@@ -1,0 +1,13 @@
+\begin{tikzpicture}[graph]
+\node[left] at (0,.4) {$\ii G^{(1)}_{\alpha\beta}(P)=$};
+\segments2\tadpole{1}{0}
+\node at (3,.4) {$+$};
+\begin{scope}[shift={(4,0)}]
+ \segments3\bentlink{1}{2}{60}
+ \node[above] at (1.5,.37) {$P-P_1$};
+ \node[below] at (1.5,0) {$P_1$};
+\end{scope}
+\foreach \x in {0,4}\node[left] at (\x,0) {$P$};
+\foreach \x in {2,7}\node[right] at (\x,0) {$P$};
+\node at (1,-.8) {(a)};\node at (5.5,-.8) {(b)};
+\end{tikzpicture}%

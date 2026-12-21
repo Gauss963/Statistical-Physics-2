@@ -1,0 +1,11 @@
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+mkdir -p $Q/independent
+cp *.tex $Q/independent
+cp -R figures tools $Q/independent/
+cd $Q/independent
+for i in {1..9}; do
+  $P tools/chapter.py $i >part$i.stdout 2>&1 || { tail -20 part$i.stdout;exit 1; }
+  grep warning part$i.stdout || echo "Chapter $i OK"
+done

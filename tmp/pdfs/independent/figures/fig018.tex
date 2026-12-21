@@ -1,0 +1,20 @@
+% Three limiting force functions, drawn from the original graph.
+\begin{tikzpicture}[mechanics,x=7.6cm,y=7.6cm]
+\draw[Guide] (0,0) rectangle (1,1);
+\node[above] at (0,1.015) {$\phi(\varepsilon_0)$};
+\node[below] at (1,0) {$1/\varepsilon_0$};
+\node[left] at (0,1) {$1.0$};
+\node[below left] at (0,0) {$0$};
+\foreach \x in {0.2,0.4,0.6,0.8}{
+ \draw[Guide] (.034,\x)--(0,\x) node[left,text=black] {$\x$};
+ \draw[Guide] (\x,.034)--(\x,0) node[below,text=black] {$\x$};}
+\draw[profile] (0,1) .. controls (.05,.84) and (.093,.787) .. (.244,.774)
+ .. controls (.48,.76) and (.75,.76) .. (1,.759);
+\draw[thick,ForceRed] (0,1) .. controls (.027,.69) and (.067,.568) .. (.227,.522)
+ .. controls (.385,.476) and (.79,.467) .. (1,.46);
+\draw[thick,FieldTeal] (0,1) .. controls (.018,.543) and (.062,.421) .. (.183,.379)
+ .. controls (.27,.347) and (.68,.35) .. (1,.35);
+\node[above,BodyBlue] at (.5,.772) {AI};
+\node[above,ForceRed] at (.66,.475) {IM};
+\node[above,FieldTeal] at (.56,.356) {II};
+\end{tikzpicture}

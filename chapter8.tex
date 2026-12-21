@@ -19,10 +19,10 @@ so that the field is determined by the vector potential only. This gauge is usua
 \origpage{315}%
 In this gauge, the Green's function is a three-dimensional tensor of rank two,
 \[D_{ik}(X_1, X_2) = \ii \langle T \hat{A}_i(X_1) \hat{A}_k(X_2) \rangle,\tag{75.2}\]
-where $i, k = x, y, z$ are three-dimensional vector suffixes and the angle brackets denote (as in (36.1)) averaging over the Gibbs distribution for a system consisting of the medium and the radiation present in it in equilibrium; since the photons are bosons, there is no change in the sign of the product when the operators $\hat{A}_i, \hat{A}_k$ are interchanged by the chronological operator. Moreover, the operators $\hat{A}_i$ are self-conjugate (since the photon is a strictly neutral particle); no distinction is therefore made between $\hat{A}_i$ and $\hat{A}_i^+$ in (75.2).\fn{In the general case of an arbitrary gauge of the potentials, the photon Green's function is a 4-tensor $D_{\mu\nu}$; in the gauge (75.1), $D_{00} = 0$, $D_{0i} = 0$. The general tensor and gauge properties of the photon Green's function in statistical physics are the same as in quantum electrodynamics of a field in the vacuum. The definition (75.2) differs in sign from that used in RQT. It is chosen here so as to correspond to the definition of the Green's functions of other bosons, including phonons.}
+where $i, k = x, y, z$ are three-dimensional vector suffixes and the angle brackets denote (as in (36.1)) averaging over the Gibbs distribution for a system consisting of the medium and the radiation present in it in equilibrium; since the photons are bosons, there is no change in the sign of the product when the operators $\hat{A}_i, \hat{A}_k$ are interchanged by the chronological operator. Moreover, the operators $\hat{A}_i$ are self-conjugate (since the photon is a strictly neutral particle); no distinction is therefore made between $\hat{A}_i$ and $\hat{A}_i^+$ in (75.2).\fn{In the general case of an arbitrary gauge of the potentials, the photon Green's function is a 4-tensor $D_{\mu\nu}$; in the gauge (75.1), $D_{00} = 0$, $D_{0i} = 0$. The general tensor and gauge properties of the photon Green's function in statistical physics are the same as in quantum electrodynamics of a field in the vacuum. The definition (75.2) differs in sign from that used in \emph{RQT}. It is chosen here so as to correspond to the definition of the Green's functions of other bosons, including phonons.}
 
 The basic concept in the construction of all photon Green's functions must, however, be not (75.2) but the retarded Green's function, defined by
-\[iD_{ik}^R(X_1, X_2) = \begin{cases} \langle \hat{A}_i(X_1) \hat{A}_k(X_2) - \hat{A}_k(X_2) \hat{A}_i(X_1) \rangle, & t_1 > t_2, \\ 0 & t_1 < t_2; \end{cases}\tag{75.3}\]
+\[\ii D_{ik}^R(X_1, X_2) = \begin{cases} \langle \hat{A}_i(X_1) \hat{A}_k(X_2) - \hat{A}_k(X_2) \hat{A}_i(X_1) \rangle, & t_1 > t_2, \\ 0 & t_1 < t_2; \end{cases}\tag{75.3}\]
 the minus sign between the two terms in the angle brackets corresponds to the definition (36.19) for Bose statistics.
 
 For a closed system, the Green's function depends on the times $t_1$ and $t_2$ only through their difference $t = t_1 - t_2$. The coordinates $\mathbf{r}_1$ and $\mathbf{r}_2$ in the general case of an inhomogeneous medium, appear in the Green's function independently: $D_{ik}^R(t; \mathbf{r}_1, \mathbf{r}_2)$. Accordingly, the Fourier expansion will be made only with respect to time, the component being
@@ -32,23 +32,23 @@ By considering quantities averaged over physically infinitesimal volumes, we res
 where $a$ denotes the interatomic distances in the medium. In this frequency range, the photon Green's function can be expressed in terms of other macroscopic characteristics of the medium, the permittivity $\varepsilon(\omega)$ and the permeability $\mu(\omega)$.
 
 To do so, we write the operator of the interaction of the electromagnetic field with the medium,
-\[\mathcal{V} = -\frac{1}{c} \int \mathbf{j} \cdot \hat{A} \dd^3x,\tag{75.6}\]
+\[\hat V = -\frac{1}{c} \int \hat{\mathbf j} \cdot \hat{\mathbf A} \dd^3x,\tag{75.6}\]
 % Source PDF 326
 \origpage{316}%
-where $\mathbf{j}$ is the electric current density operator due to the particles of the medium.\fn{See \emph{RQT}, \S{}53 (where the current is denoted by $\mathbf{e}$, i.e.~the unit charge $e$ is excluded from the definition of $\mathbf{j}$). The operator (75.6) assumes the use of the relativistic expression for the current operator. In non-relativistic problems, we can neglect in the $\psi$ operators (from which the current operator $\mathbf{j}$ is constructed) the parts due to negative frequencies, i.e.~to antiparticles. This means, in particular, neglecting the radiative corrections that alter the photon Green's function in the vacuum because of the virtual electron-positron pairs. These corrections are negligible at wavelengths $\lambda \gg \hbar/mc$, a condition that is certainly satisfied in the range (75.5).} If a classical ``external'' current $\mathbf{j}(t, \mathbf{r})$ is put into the medium, there is a corresponding interaction operator
-\[\mathcal{V} = -\frac{1}{c} \int \mathbf{j}(t, \mathbf{r}) \cdot \hat{\mathbf{A}} \dd^3x.\tag{75.7}\]
+where $\hat{\mathbf j}$ is the electric current density operator due to the particles of the medium.\fn{See \emph{RQT}, \S{}53 (where the current is denoted by $e\mathbf{j}$, i.e.~the unit charge $e$ is excluded from the definition of $\mathbf{j}$). The operator (75.6) assumes the use of the relativistic expression for the current operator. In non-relativistic problems, we can neglect in the $\psi$ operators (from which the current operator $\mathbf{j}$ is constructed) the parts due to negative frequencies, i.e.~to antiparticles. This means, in particular, neglecting the radiative corrections that alter the photon Green's function in the vacuum because of the virtual electron-positron pairs. These corrections are negligible at wavelengths $\lambda \gg \hbar/mc$, a condition that is certainly satisfied in the range (75.5).} If a classical ``external'' current $\mathbf{j}(t, \mathbf{r})$ is put into the medium, there is a corresponding interaction operator
+\[\hat V = -\frac{1}{c} \int \mathbf{j}(t, \mathbf{r}) \cdot \hat{\mathbf{A}} \dd^3x.\tag{75.7}\]
 This expression enables us to establish a connection with the general theory of the response of a macroscopic system to an external interaction.
 
 In this theory (see Part 1, \S{}125) there appears a discrete set of quantities $x_a$ ($a = 1, 2, \dots$) which describe the behaviour of the system under certain external interactions. These interactions are described by ``perturbing forces'' $f_a(t)$ such that the interaction energy operator has the form
-\[\mathcal{V} = - \sum_a f_a \hat{x}_a,\]
+\[\hat V = - \sum_a f_a \hat{x}_a,\]
 where $\hat{x}_a$ are the operators of the quantities $x_a$. The mean values $\overline{x_a}(t)$ brought about by the perturbation are linear functionals of the forces $f_a(t)$. For the Fourier components of the quantities, this relation is written
-\[\overline{x_{ab}} = \sum_b \alpha_{ab}(\omega) f_{b\omega}\]
+\[\overline{x_{a\omega}} = \sum_b \alpha_{ab}(\omega) f_{b\omega}\]
 (we assume that $\overline{x_a} = 0$ in the absence of the perturbation). The coefficients $\alpha_{ab}$ in these relations are called the \emph{generalized susceptibilities} of the system. If the two quantities $x_a$ and $x_b$ behave in the same way under time reversal, and the body is not \emph{magnetoactive} (has no magnetic structure and is not in a magnetic field), the $\alpha_{ab}$ are symmetrical with respect to their suffixes.
 
-Here we are concerned with quantities $f_a$ and $x_a$ that are functions of the coordinates $\mathbf{r}$ of a point in the body and thus have distributions. In this case, the expression for $\mathcal{V}$ is to be written
-\[\mathcal{V} = - \sum_a \int f_a(t, \mathbf{r}) \hat{x}_a(t, \mathbf{r}) \dd^3x,\tag{75.8}\]
+Here we are concerned with quantities $f_a$ and $x_a$ that are functions of the coordinates $\mathbf{r}$ of a point in the body and thus have distributions. In this case, the expression for $\hat V$ is to be written
+\[\hat V = - \sum_a \int f_a(t, \mathbf{r}) \hat{x}_a(t, \mathbf{r}) \dd^3x,\tag{75.8}\]
 and the relation between the mean values $\overline{x_a}$ and the forces $f_a$ is
-\[\overline{x_{ab}}(\mathbf{r}) = \sum_b \int \alpha_{ab}(\omega; \mathbf{r}, \mathbf{r}') f_{b\omega}(\mathbf{r}') \dd^3x'.\tag{75.9}\]
+\[\overline{x_{a\omega}}(\mathbf{r}) = \sum_b \int \alpha_{ab}(\omega; \mathbf{r}, \mathbf{r}') f_{b\omega}(\mathbf{r}') \dd^3x'.\tag{75.9}\]
 The generalized susceptibilities now become functions of the coordinates of two points in the body, and their symmetry is expressed by
 \[\alpha_{ab}(\omega; \mathbf{r}, \mathbf{r}') = \alpha_{ba}(\omega; \mathbf{r}', \mathbf{r}).\tag{75.10}\]
 % Source PDF 327
@@ -65,31 +65,31 @@ where $\mathbf{D}$ is the electric induction; in the general case of an anisotro
 
 In the gauge chosen for the potentials (75.1) we have
 \[\mathbf{B}_\omega = \nabla\times  \mathbf{A}_\omega, \quad \mathbf{E}_\omega = \ii \omega \mathbf{A}_\omega/c,\tag{75.14}\]
-where $\mathbf{B}$ is the magnetic induction, related to the field $\mathbf{H}$ by $B_{\ii \omega} = \mu_{ik} H_{k\omega}$.\fn{In macroscopic electrodynamics the mean value of the microscopic electric field is usually denoted by $\mathbf{E}$, and the mean value of the magnetic field by $\mathbf{B}$, called the magnetic induction.} The potential therefore satisfies the equation\fn{Here and henceforward we use the notation $\nabla\times _{it} = \varepsilon_{ikt} \partial / \partial x_k$, where $\varepsilon_{ikt}$ is the unit antisymmetrical pseudo-tensor; $(\nabla\times  \mathbf{A})_t = \nabla\times _{it} A_t$.}
-\[[\nabla\times _{im} (\mu^{-1}_{mn} \nabla\times _{nk}) - (\omega^2/c^2) \varepsilon_{ik}] A_{k\omega} = 4\pi j_{\ii \omega}/c.\]
+where $\mathbf{B}$ is the magnetic induction, related to the field $\mathbf{H}$ by $B_{\ii \omega} = \mu_{ik} H_{k\omega}$.\fn{In macroscopic electrodynamics the mean value of the microscopic electric field is usually denoted by $\mathbf{E}$, and the mean value of the magnetic field by $\mathbf{B}$, called the magnetic induction.} The potential therefore satisfies the equation\fn{Here and henceforward we use the notation $(\nabla\times)_{il} = e_{ikl} \partial / \partial x_k$, where $e_{ikl}$ is the unit antisymmetrical pseudo-tensor; $(\nabla\times  \mathbf{A})_i = (\nabla\times)_{il} A_l$.}
+\[[(\nabla\times)_{im} (\mu^{-1}_{mn} (\nabla\times)_{nk}) - (\omega^2/c^2) \varepsilon_{ik}] A_{k\omega} = 4\pi j_{\ii \omega}/c.\]
 
 % Source PDF 328
 \origpage{318}%
-Substituting $\mathbf{A}_w$ in the form (75.13), we find that the function $D_{ik}^R$ must satisfy the equation
-\[[\nabla\times _{im}(\mu^{-1}_{mn} \nabla\times _{nl}) - (\omega^2/c^2) \varepsilon_{il}] D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}').\tag{75.15}\]
+Substituting $\mathbf{A}_\omega$ in the form (75.13), we find that the function $D_{ik}^R$ must satisfy the equation
+\[[(\nabla\times)_{im}(\mu^{-1}_{mn} (\nabla\times)_{nl}) - (\omega^2/c^2) \varepsilon_{il}] D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}').\tag{75.15}\]
 This equation is considerably simpler for media that are isotropic (in each volume element), where the tensors $\varepsilon_{ik}$ and $\mu_{ik}$ reduce to scalars. The permeability is usually close to unity, and we shall take $\mu = 1$ in the rest of this section. Putting $\varepsilon_{ik} = \varepsilon\delta_{ik}$ and $\mu_{ik} = \delta_{ik}$, we get the equation
-\[\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta - \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega; \mathbf{r}) \right] D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}').\tag{75.16}\]
+\[\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta - \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega; \mathbf{r}) \right] D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r}-\mathbf{r}').\tag{75.16}\]
 Thus the calculation of the retarded Green's function for an inhomogenous medium amounts to the solution of a certain differential equation (I. E. Dzyaloshinskii and L. P. Pitaevskii 1959).\fn{The function $D_{ik}^R$ is the Green's function of Maxwell's equations in the sense familiar in mathematical physics, namely the solution of the field equations with a point source, satisfying the retardation condition. The advanced function $D_{ik}^A$ satisfies the same equation with $\varepsilon^*$ instead of $\varepsilon$.}
 
-At the interfaces between different media, the components of the tensor $D_{ik}^R$ must satisfy certain conditions. In equation (75.16), the second variable $\mathbf{r}'$ and the second suffix $k$ are not involved in the differential and algebraic operations on the tensor $D_{ik}^R$, i.e.~they act only as parameters. Hence the boundary conditions are to be imposed only with respect to the coordinates $\mathbf{r}$ for the function $D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$, regarded as a vector with the suffix $l$. These conditions correspond to the requirement that the tangential components of $\mathbf{E}$ and $\mathbf{H}$ be continuous, as given by macroscopic electrodynamics.\fn{The boundary conditions for the normal components of $\mathbf{B}$ and $\mathbf{D}$ give nothing new in this case, because in a field that varies with time as $\e^{-\ii \omega t}$ the equations $\nabla\cdot \mathbf{D} = 0$ and $\nabla\cdot \mathbf{B} = 0$ are implied by the equations $\nabla\times  \mathbf{E} = \ii \omega \mathbf{B}/c$ and $\nabla\times  \mathbf{H} = -\ii \omega \mathbf{D}/c$.} Since $\mathbf{E} = -\dot{\mathbf{A}}/c$, the role of the vector $\mathbf{E}$ is here played by the derivative $-(1/c) \partial D_{ik}^R(t; \mathbf{r}, \mathbf{r}')/\partial t$ or, in Fourier components,
-\[\ii (\omega/c) D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}').\tag{75.17}\]
+At the interfaces between different media, the components of the tensor $D_{lk}^R$ must satisfy certain conditions. In equation (75.16), the second variable $\mathbf{r}'$ and the second suffix $k$ are not involved in the differential and algebraic operations on the tensor $D_{lk}^R$, i.e.~they act only as parameters. Hence the boundary conditions are to be imposed only with respect to the coordinates $\mathbf{r}$ for the function $D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}')$, regarded as a vector with the suffix $l$. These conditions correspond to the requirement that the tangential components of $\mathbf{E}$ and $\mathbf{H}$ be continuous, as given by macroscopic electrodynamics.\fn{The boundary conditions for the normal components of $\mathbf{B}$ and $\mathbf{D}$ give nothing new in this case, because in a field that varies with time as $\e^{-\ii \omega t}$ the equations $\nabla\cdot \mathbf{D} = 0$ and $\nabla\cdot \mathbf{B} = 0$ are implied by the equations $\nabla\times  \mathbf{E} = \ii \omega \mathbf{B}/c$ and $\nabla\times  \mathbf{H} = -\ii \omega \mathbf{D}/c$.} Since $\mathbf{E} = -\dot{\mathbf{A}}/c$, the role of the vector $\mathbf{E}$ is here played by the derivative $-(1/c) \partial D_{lk}^R(t; \mathbf{r}, \mathbf{r}')/\partial t$ or, in Fourier components,
+\[\ii (\omega/c) D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}').\tag{75.17}\]
 Similarly, the role of the vector $\mathbf{H}$ (which is the same as $\mathbf{B}$ when $\mu=1$) is played by
-\[\nabla\times _{il} D_{ik}(\omega; \mathbf{r}, \mathbf{r}').\tag{75.18}\]
+\[(\nabla\times)_{li} D_{ik}(\omega; \mathbf{r}, \mathbf{r}').\tag{75.18}\]
 For a spatially homogenous infinite medium, the function $D_{ik}^R$ depends only on the difference $\mathbf{r}-\mathbf{r}'$. For the components of the Fourier expansion with respect to this difference, the differential equation (75.16) becomes a set of algebraic equations
-\[\frac{1}{4\pi\hbar} \left[ k_i k_l - \delta_{il} k^2 + \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega) \right] D_{ik}^R(\omega, \mathbf{k}) = \delta_{ik}.\tag{75.19}\]
+\[\frac{1}{4\pi\hbar} \left[ k_i k_l - \delta_{il} k^2 + \delta_{il} \frac{\omega^2}{c^2} \varepsilon(\omega) \right] D_{lk}^R(\omega, \mathbf{k}) = \delta_{ik}.\tag{75.19}\]
 % Source PDF 329
 \origpage{319}%
 Their solution is
 \[D_{ik}^R(\omega, \mathbf{k}) = \frac{4\pi\hbar}{\omega^2 \varepsilon(\omega)/c^2 - k^2} \left[ \delta_{ik} - \frac{c^2 k_i k_k}{\omega^2 \varepsilon(\omega)} \right],\tag{75.20}\]
 According to (36.21), the Green's function $D_{ik}$ for a homogeneous medium is expressed in terms of the retarded function $D_{ik}^R$ by
-\[D_{ik}(\omega, \mathbf{k}) = \text{re } D_{ik}^R(\omega, \mathbf{k}) + i \coth(\hbar\omega/2T) \text{ im } D_{ik}^R(\omega, \mathbf{k}).\tag{75.21}\]
+\[D_{ik}(\omega, \mathbf{k}) = \text{re } D_{ik}^R(\omega, \mathbf{k}) + \ii \coth(\hbar\omega/2T) \text{ im } D_{ik}^R(\omega, \mathbf{k}).\tag{75.21}\]
 As $T \rightarrow 0$, this becomes
-\[D_{ik}(\omega, \mathbf{k}) = \text{re } D_{ik}^R(\omega, \mathbf{k}) + i \text{sgn } \omega \cdot \text{im } D_{ik}^R(\omega, \mathbf{k}).\tag{75.22}\]
+\[D_{ik}(\omega, \mathbf{k}) = \text{re } D_{ik}^R(\omega, \mathbf{k}) + \ii \text{sgn } \omega \cdot \text{im } D_{ik}^R(\omega, \mathbf{k}).\tag{75.22}\]
 The function $D_{ik}^R$ is given by (75.20); since $\text{re } \varepsilon(\omega)$ is an even function of $\omega$, and $\text{im } \varepsilon(\omega)$ an odd function, we find at $T = 0$
 \[D_{ik}(\omega, \mathbf{k}) = D_{ik}^R(|\omega|, \mathbf{k}).\tag{75.23}\]
 In a vacuum, $\varepsilon(\omega) = 1$. Since in any material medium $\text{im } \varepsilon(\omega) > 0$ when $\omega > 0$, the vacuum corresponds to the limit $\varepsilon \rightarrow 1 + \ii 0$. The resulting expression is
@@ -112,14 +112,14 @@ quantities $x_a(\mathbf{r})$ (functions of the coordinates of the point in the b
 where the superscripts (1) and (2) denote that the values are taken at the points $\mathbf{r}_1$ and $\mathbf{r}_2$.
 
 In \S{}75 it has been shown that, if the quantities $x_a$ are the components of the vector potential $\mathbf{A}(\mathbf{r})/c$, the corresponding generalized susceptibilities are the components of the tensor $-D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2)/\hbar c^2$. We therefore find immediately
-\[(A_i^{(1)} A_k^{(2)})_\omega = \frac{1}{2} i \coth(\hbar\omega/2T) \{D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2) - [D_{ki}^R(\omega; \mathbf{r}_2, \mathbf{r}_1)]^*\}.\tag{76.2}\]
+\[(A_i^{(1)} A_k^{(2)})_\omega = \frac{1}{2} \ii \coth(\hbar\omega/2T) \{D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2) - [D_{ki}^R(\omega; \mathbf{r}_2, \mathbf{r}_1)]^*\}.\tag{76.2}\]
 The spectral functions of the field fluctuations are easily found from (76.2). Let $\phi_{ik}^A(t_1, \mathbf{r}_1; t_2, \mathbf{r}_2)$ be the correlation function of the fluctuations of the vector potential; the expression (76.2) is the component of the Fourier expansion of this function with respect to $t = t_1 - t_2$. Since the electric field $\mathbf{E} = -\dot{\mathbf{A}}/c$, the corresponding function for the components of $\mathbf{E}$ is
 \[\phi_{ik}^E = \frac{1}{c^2} \frac{\partial^2}{\partial t_1 \partial t_2} \phi_{ik}^A = -\frac{1}{c^2} \frac{\partial^2}{\partial t^2} \phi_{ik}^A,\]
 or, in Fourier components,
 \[(E_i^{(1)} E_k^{(2)})_\omega = (\omega^2/c^2) (A_i^{(1)} A_k^{(2)})_\omega.\tag{76.3}\]
 Similarly, since $\mathbf{B} = \nabla\times  \mathbf{A}$, we have
-\[(B_i^{(1)} B_k^{(2)})_\omega = \nabla\times _{ij}^{(1)} \nabla\times _{km}^{(2)} (A_i^{(1)} A_m^{(2)})_\omega,\tag{76.4}\]
-\[(E_i^{(1)} B_k^{(2)})_\omega = (\ii \omega/c) \nabla\times _{km}^{(2)} (A_i^{(1)} A_m^{(2)})_\omega.\tag{76.5}\]
+\[(B_i^{(1)} B_k^{(2)})_\omega = (\nabla\times)_{il}^{(1)} (\nabla\times)_{km}^{(2)} (A_l^{(1)} A_m^{(2)})_\omega,\tag{76.4}\]
+\[(E_i^{(1)} B_k^{(2)})_\omega = (\ii \omega/c) (\nabla\times)_{km}^{(2)} (A_i^{(1)} A_m^{(2)})_\omega.\tag{76.5}\]
 By expressing the correlation functions of the electromagnetic fluctuations in terms of the retarded Green's function, formulae (76.2)--(76.5) reduce their calculation to the solution of the differential equation (75.15) or (75.16) with the appropriate boundary conditions at the specified interfaces.\fn{The theory of electromagnetic fluctuations was developed in another form by S. M. Rytov (1953), and in a form equivalent to (76.2)--(76.5) by M. L. Levin and S. M. Rytov (1967).}
 
 We shall suppose henceforth that the medium is not magnetoactive. Then the function $D_{ik}^R$ has the symmetry property (75.12), and (76.2) becomes
@@ -132,33 +132,33 @@ time (as it should be for two quantities of which one is even and the other odd 
 \section{Electromagnetic fluctuations in an infinite medium}
 
 In a homogeneous infinite medium, the functions $D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2)$ depend only on the difference $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$ and are even functions of $\mathbf{r}$; equation (75.15) contains only second derivatives with respect to the coordinates, so that $D_{ik}^R(\omega; \mathbf{r})$ and $D_{ik}^R(\omega; -\mathbf{r})$ satisfy the same equation. Taking the Fourier components with respect to $\mathbf{r}$ of both sides of (76.2), we find
-\[(A_1^{(1)} A_k^{(2)})_{\omega \mathbf{k}} = \frac{1}{2} i \coth(\hbar\omega/2T) \{D_{ik}^R(\omega, \mathbf{k}) - [D_{ki}^R(\omega, \mathbf{k})]^*\}.\tag{77.1}\]
+\[(A_i^{(1)} A_k^{(2)})_{\omega \mathbf{k}} = \frac{1}{2} \ii \coth(\hbar\omega/2T) \{D_{ik}^R(\omega, \mathbf{k}) - [D_{ki}^R(\omega, \mathbf{k})]^*\}.\tag{77.1}\]
 For non-magnetoactive media, with (75.12), this becomes
-\[(A_1^{(1)} A_k^{(2)})_{\omega \mathbf{k}} = -\coth(\hbar\omega/2T) \operatorname{im} D_{ik}^R(\omega, \mathbf{k}).\tag{77.2}\]
+\[(A_i^{(1)} A_k^{(2)})_{\omega \mathbf{k}} = -\coth(\hbar\omega/2T) \operatorname{im} D_{ik}^R(\omega, \mathbf{k}).\tag{77.2}\]
 In an isotropic non-magnetic ($\mu = 1$) medium, the function $D_{ik}^R(\omega, \mathbf{k})$ is given by (75.20). The problem of finding the spatial correlation function of the fluctuations reduces to the calculation of the integral
 \[D_{ik}^R(\omega; \mathbf{r}) = \int D_{ik}^R(\omega, \mathbf{k}) \e^{\ii \mathbf{k} \cdot \mathbf{r}} \dd^3k / (2\pi)^3.\tag{77.3}\]
 The integration is effected by means of the formulae
-\[\begin{aligned} \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r}}}{k^2 + x^2} \frac{\dd^3k}{(2\pi)^3} &= \frac{e^{-\kappa \mathbf{r}}}{4\pi \mathbf{r}}, \\ \int \frac{k_i k_k \e^{\ii \mathbf{k} \cdot \mathbf{r}}}{k^2 + x^2} \frac{\dd^3k}{(2\pi)^3} &= -\frac{\partial^2}{\partial x_i \partial x_k} \frac{e^{-\kappa \mathbf{r}}}{4\pi \mathbf{r}}, \end{aligned}\tag{77.4}\]
+\[\begin{aligned} \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r}}}{k^2 + \kappa^2} \frac{\dd^3k}{(2\pi)^3} &= \frac{\e^{-\kappa r}}{4\pi r}, \\ \int \frac{k_i k_k \e^{\ii \mathbf{k} \cdot \mathbf{r}}}{k^2 + \kappa^2} \frac{\dd^3k}{(2\pi)^3} &= -\frac{\partial^2}{\partial x_i \partial x_k} \frac{\e^{-\kappa r}}{4\pi r}, \end{aligned}\tag{77.4}\]
 the first of which is obtained by taking Fourier components of the known equation
-\[(\Delta - x^2) \frac{e^{-\kappa \mathbf{r}}}{\mathbf{r}} = -4\pi \delta(\mathbf{r}),\tag{77.5}\]
+\[(\Delta - \kappa^2) \frac{\e^{-\kappa r}}{r} = -4\pi \delta(\mathbf{r}),\tag{77.5}\]
 and the second by differentiating the first. The result is
-\[D_{ik}^R(\omega; \mathbf{r}) = -\hbar \left\{ \delta_{ik} \frac{c^2}{\omega^2 \varepsilon} \frac{\partial^2}{\partial x_i \partial x_k} \right\} \frac{1}{\mathbf{r}} \exp\left(-\frac{\omega \mathbf{r}}{c} \sqrt{-\varepsilon}\right),\tag{77.6}\]
-where $\mathbf{r} = |\mathbf{r}_2 - \mathbf{r}_1|$ and $\sqrt{-\varepsilon}$ is to be taken with the sign that makes $\operatorname{re} \sqrt{-\varepsilon} > 0$; for a vacuum we must put $\varepsilon = 1$, $\sqrt{-\varepsilon} = -i$ (see below).
+\[D_{ik}^R(\omega; \mathbf{r}) = -\hbar \left\{ \delta_{ik} \frac{c^2}{\omega^2 \varepsilon} \frac{\partial^2}{\partial x_i \partial x_k} \right\} \frac{1}{r} \exp\left(-\frac{\omega r}{c} \sqrt{-\varepsilon}\right),\tag{77.6}\]
+where $r = |\mathbf{r}_2 - \mathbf{r}_1|$ and $\sqrt{-\varepsilon}$ is to be taken with the sign that makes $\operatorname{re} \sqrt{-\varepsilon} > 0$; for a vacuum we must put $\varepsilon = 1$, $\sqrt{-\varepsilon} = -\ii$ (see below).
 
 % Source PDF 332
 \origpage{322}%
 Hence, using (76.6) and (76.3), we have immediately
 \[(E_i^{(1)}E_k^{(2)})_\omega = \hbar \coth \frac{\hbar\omega}{2T} \operatorname{im} \left\{ \frac{1}{\varepsilon} \left[ \frac{\varepsilon\omega^2}{c^2} \delta_{ik} + \frac{\partial^2}{\partial x_i \partial x_k} \right] \frac{1}{r} \exp \left( -\frac{\omega r}{c} \sqrt{-\varepsilon} \right) \right\}\tag{77.7}\]
 (S. M. Rytov 1953). Contracting this expression with respect to the suffixes $i$ and $k$, and using formula (77.5), we obtain
-\[(E^{(1)} \cdot E^{(2)})_\omega = 2\hbar \coth \frac{\hbar\omega}{2T} \operatorname{im} \left\{ \frac{1}{\varepsilon} \left[ \frac{\varepsilon\omega^2}{c^2 r} \exp \left( -\frac{\omega r}{c} \sqrt{-\varepsilon} \right) + 2\pi\delta(r) \right] \right\}.\tag{77.8}\]
+\[(\mathbf{E}^{(1)} \cdot \mathbf{E}^{(2)})_\omega = 2\hbar \coth \frac{\hbar\omega}{2T} \operatorname{im} \left\{ \frac{1}{\varepsilon} \left[ \frac{\varepsilon\omega^2}{c^2 r} \exp \left( -\frac{\omega r}{c} \sqrt{-\varepsilon} \right) + 2\pi\delta(\mathbf r) \right] \right\}.\tag{77.8}\]
 Similarly, a calculation from (76.4) gives expressions for the correlation functions of the magnetic field which differ from (77.7) and (77.8) by the absence of the factor $1/\varepsilon$ in front of the square bracket; the delta-function term in (77.8) then has no imaginary part and does not appear in the result.
 
 The occurrence of the imaginary part of $\varepsilon$ in the expressions (77.7) and (77.8) shows clearly the relation between the electromagnetic fluctuations and the absorption in the medium. But if we take the limit $\operatorname{im} \varepsilon \rightarrow 0$ in these expressions, we obtain non-zero results. This is connected with the order in which two limits are taken, those of an infinite medium and zero $\operatorname{im} \varepsilon$. Since in an infinite medium an arbitrarily small $\operatorname{im} \varepsilon$ eventually gives rise to absorption, with our order of taking the limits the result pertains to a physically transparent medium in which, as in any actual medium, there is still some absorption.
 
 For example, let us take these limits in (77.8). To do so, we note that for a small positive $\operatorname{im} \varepsilon$ (with $\omega > 0$)
-\[\sqrt{-\varepsilon} \approx -\ii \sqrt{\operatorname{re} \varepsilon}. \left( 1 + \ii  \frac{\operatorname{im} \varepsilon}{2 \operatorname{re} \varepsilon} \right)\]
+\[\sqrt{-\varepsilon} \approx -\ii \sqrt{\operatorname{re} \varepsilon}\cdot \left( 1 + \ii  \frac{\operatorname{im} \varepsilon}{2 \operatorname{re} \varepsilon} \right)\]
 (using the condition that $\operatorname{re} \sqrt{-\varepsilon} > 0$). Hence, in the limit as $\operatorname{im} \varepsilon \rightarrow 0$, we obtain
-\[(E^{(1)} \cdot E^{(2)})_\omega = \frac{1}{n^2} (H^{(1)} \cdot H^{(2)})_\omega = \frac{2\omega^2 \hbar}{c^2 r} \sin \frac{\omega n r}{c} \coth \frac{\hbar\omega}{2T},\tag{77.9}\]
+\[(\mathbf{E}^{(1)} \cdot \mathbf{E}^{(2)})_\omega = \frac{1}{n^2} (\mathbf{H}^{(1)} \cdot \mathbf{H}^{(2)})_\omega = \frac{2\omega^2 \hbar}{c^2 r} \sin \frac{\omega n r}{c} \coth \frac{\hbar\omega}{2T},\tag{77.9}\]
 where $n = \sqrt{\varepsilon}$ is the real refractive index. Because the delta-function term is not present, this expression remains finite even when the points $r_1$ and $r_2$ coincide:
 \[(E^2)_\omega = \frac{1}{n^2} (H^2)_\omega = \frac{2\omega^3 \hbar n}{c^3} \coth \frac{\hbar\omega}{2T}.\tag{77.10}\]
 The passage to the limit of a transparent medium could also be made at an earlier point in the calculation, namely in the Green's function. Since the sign of $\operatorname{im} \varepsilon(\omega)$ is the same as that of $\omega$, we find that in this limit the function (75.20) becomes
@@ -166,15 +166,15 @@ The passage to the limit of a transparent medium could also be made at an earlie
 % Source PDF 333
 \origpage{323}%
 The imaginary part of this function depends only on the way in which the poles $\omega = \pm ck/n$ are avoided; separating it by means of (8.11) and substituting in (77.2), we obtain
-\[(E_i^{(1)}E_k^{(2)})_{\omega k} = \frac{2\pi^2\hbar}{k} \left( \frac{\omega^2}{c^2} \delta_{ik} - \frac{k_i k_k}{n^2} \right) \left\{ \delta \left( \frac{n\omega}{c} - k \right) - \delta \left( \frac{n\omega}{c} + k \right) \right\} \coth \frac{\hbar\omega}{2T}.\tag{77.12}\]
+\[(E_i^{(1)}E_k^{(2)})_{\omega \mathbf k} = \frac{2\pi^2\hbar}{k} \left( \frac{\omega^2}{c^2} \delta_{ik} - \frac{k_i k_k}{n^2} \right) \left\{ \delta \left( \frac{n\omega}{c} - k \right) - \delta \left( \frac{n\omega}{c} + k \right) \right\} \coth \frac{\hbar\omega}{2T}.\tag{77.12}\]
 The arguments of the delta functions in this expression have a simple physical significance: they show that the field fluctuations with a given value of $k$ are propagated in space with velocity $c/n$, equal to that of propagation of electromagnetic waves in the same medium. The inverse Fourier transformation of (77.12) leads us back to (77.7), of course.
 
 The energy of the fluctuation electromagnetic field in a transparent medium (with $\mu = 1$) in the spectrum range $\dd \omega$ is, per unit volume of space,
 \[\frac{1}{8\pi} \left[ 2(E^2)_\omega \frac{\dd (\omega\varepsilon)}{\dd \omega} + 2(H^2)_\omega \right] \frac{\dd \omega}{2\pi};\]
 see \emph{ECM}, \S{}61.\fn{The total energy is found by integrating with respect to $\omega$ from 0 to $\infty$; the factors of 2 in the square brackets arise because, by our definition of the spectral functions of the fluctuations, the mean value $\langle x^2 \rangle$ is obtained by integrating $(x^2)_\omega$ with respect to $\omega/2\pi$ from $-\infty$ to $\infty$ (see Part 1, (122.6)).} Substitution of (77.10) readily gives
-\[\left[ \frac{1}{2} \hbar\omega + \frac{\hbar\omega}{e^{\hbar\omega/T} - 1} \right] \frac{\omega^2 n^2}{\pi^2 c^3} \frac{\dd (n\omega)}{\dd \omega} \dd \omega.\tag{77.13}\]
+\[\left[ \frac{1}{2} \hbar\omega + \frac{\hbar\omega}{\e^{\hbar\omega/T} - 1} \right] \frac{\omega^2 n^2}{\pi^2 c^3} \frac{\dd (n\omega)}{\dd \omega} \dd \omega.\tag{77.13}\]
 The first term in the square brackets is due to the zero-point oscillations of the field; the second term gives the energy of electromagnetic radiation in thermodynamic equilibrium in a transparent medium, i.e.~the energy of \emph{black-body radiation}. This part of the formula could also have been obtained without considering fluctuations, by means of a generalization of Planck's formula for black-body radiation in a vacuum. According to this formula, the energy of black-body radiation per unit volume in the wave vector range $\dd^3k$ is
-\[\frac{\hbar\omega}{e^{\hbar\omega/T} - 1} \cdot \frac{2\dd^3k}{(2\pi)^3};\]
+\[\frac{\hbar\omega}{\e^{\hbar\omega/T} - 1} \cdot \frac{2\dd^3k}{(2\pi)^3};\]
 the factor 2 takes account of the two directions of polarization. Correspondingly to obtain the spectral energy density we must replace $\dd^3k$ by $4\pi k^2 \dd k$ and substitute $k = \omega/c$. To change from a vacuum to a transparent medium, it is sufficient to write $k = n\omega/c$, i.e.
 \[k^2 \dd k = k^2(\dd k/\dd \omega) \dd \omega = \frac{\omega^2 n^2}{c^3} \frac{\dd (n\omega)}{\dd \omega} \dd \omega\]
 which gives the required result.
@@ -183,48 +183,48 @@ which gives the required result.
 \origpage{324}%
 \problems
 
-\problem Find the electromagnetic field fluctuations at a large distance from a body embedded in a transparent rarefied medium with which it is thermal equilibrium; the wavelength of the radiation and the distance from the body to the point considered are large compared with the size of the body. The body has an anisotropic electric polarizability $\alpha_{ik}(\omega)$.
+\problem Find the electromagnetic field fluctuations at a large distance from a body embedded in a transparent rarefied medium with which it is in thermal equilibrium; the wavelength of the radiation and the distance from the body to the point considered are large compared with the size of the body. The body has an anisotropic electric polarizability $\alpha_{ik}(\omega)$.
 
 \solution The rarefied transparent medium is regarded as a vacuum. The required fluctuations are determined by the change in the vacuum Green's function due to the presence of the body; this change is small (at large distances). To calculate the change, we start from an analogy in which the vacuum function $D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$ (for a given suffix $k$) may be formally regarded as the electric field $E_i(\mathbf{r}, \mathbf{r}')$ at the point $\mathbf{r}$ due to a source at the point $\mathbf{r}'$. This analogy is based on the fact that the field $E_i(\mathbf{r}, \mathbf{r}')$, like its potential $A_i(\mathbf{r}, \mathbf{r}')$, satisfies for $\mathbf{r} \neq \mathbf{r}'$ a similar equation to $D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$, namely (75.16) with $\varepsilon = 1$. Let the body be at the point $\mathbf{r} = 0$. The field
 \[E_i(0, \mathbf{r}') = D_{ik}^R(\omega; 0, \mathbf{r}') \equiv D_{ik}^R(\omega; \mathbf{r}'),\]
-where $D_{ik}^R(\omega; \mathbf{r})$ is the Green's function in the vacuum in the absence of the body (given by (77.6) with $\varepsilon = 1$), polarizes the body and thus creates at the point $\mathbf{r} = 0$ a dipole moment $d_i = \alpha_{ik} D_{ik}^R(\omega; 0, \mathbf{r}')$. The field created in turn by this dipole moment at the point $\mathbf{r}$ gives the required change $\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$. According to a formula in electrodynamics (see \emph{Fields}, \S{}72), the field created at the point $\mathbf{r}$ by a dipole moment $\mathbf{d}$ (varying with time as $\e^{-\ii \omega t}$) is
-\[E_i = d_i \left[ \frac{\omega^2}{c^2} \delta_{ii} + \frac{\partial^2}{\partial x_i \partial x_i} \right] \frac{\e^{\ii \omega r/\varepsilon}}{r},\]
+where $D_{ik}^R(\omega; \mathbf{r})$ is the Green's function in the vacuum in the absence of the body (given by (77.6) with $\varepsilon = 1$), polarizes the body and thus creates at the point $\mathbf{r} = 0$ a dipole moment $d_i = \alpha_{il} D_{lk}^R(\omega; 0, \mathbf{r}')$. The field created in turn by this dipole moment at the point $\mathbf{r}$ gives the required change $\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$. According to a formula in electrodynamics (see \emph{Fields}, \S{}72), the field created at the point $\mathbf{r}$ by a dipole moment $\mathbf{d}$ (varying with time as $\e^{-\ii \omega t}$) is
+\[E_i=d_l\left[\frac{\omega^2}{c^2}\delta_{il}+\frac{\partial^2}{\partial x_i\partial x_l}\right]\frac{\e^{\ii\omega r/c}}{r},\]
 where the distance $r$ has to be large only in comparison with the size of the body, not with the wavelength. This expression may be written
-\[E_i = -\frac{\omega^2}{\hbar c^2} D_{ii}^R(\omega; \mathbf{r}) d_i\]
-(the function $D_{ik}^R(\omega; \mathbf{r})$ is even in $\mathbf{r}$). With the dipole moment as given above, we therefore have
-\[\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -(\omega^2/\hbar c^2) D_{ii}^R(\omega; \mathbf{r}) \alpha_{im} D_{mk}^R(\omega; \mathbf{r}').\]
+\[E_i = -\frac{\omega^2}{\hbar c^2} D_{il}^R(\omega; \mathbf{r}) d_l\]
+(the function $D_{il}^R(\omega; \mathbf{r})$ is even in $\mathbf{r}$). With the dipole moment as given above, we therefore have
+\[\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = -(\omega^2/\hbar c^2) D_{il}^R(\omega; \mathbf{r}) \alpha_{lm} D_{mk}^R(\omega; \mathbf{r}').\]
 The required correlation functions of the fluctuations are now found from the general formulae (76.3)--(76.6) with $\delta D_{ik}^R$ instead of $D_{ik}^R$. The final result is
-\[\delta(A_i^{(1)} A_k^{(2)})_\omega = \frac{2\omega^2}{\hbar c^2} \left\{ \frac{1}{2} + \frac{1}{e^{\hbar\omega/T} - 1} \right\} \text{im} [D_{ii}^R(\omega; \mathbf{r}_1) \alpha_{im} D_{mk}^R(\omega; \mathbf{r}_2)].\tag{1}\]
+\[\delta(A_i^{(1)} A_k^{(2)})_\omega = \frac{2\omega^2}{\hbar c^2} \left\{ \frac{1}{2} + \frac{1}{\e^{\hbar\omega/T} - 1} \right\} \text{im} [D_{il}^R(\omega; \mathbf{r}_1) \alpha_{lm} D_{mk}^R(\omega; \mathbf{r}_2)].\tag{1}\]
 The body is at $\mathbf{r} = 0$; $\mathbf{r}_1$ and $\mathbf{r}_2$ are two points remote from it. There is a contribution to the fluctuations not only from the imaginary part of the polarizability but also from its real part; the latter contribution may be regarded as the result of scattering by the body of black-body radiation occupying the transparent medium.
 
 \problem The same as Problem 1, but for a body with magnetic polarizability $\alpha_{ik}(\omega)$.\fn{The presence of a magnetic polarizability does not necessarily mean that the body consists of a magnetic material; for example, we may be considering the displacement of the magnetic field from the body because of the skin effect.}
 
-\solution In this case we regard $\nabla\times _{ik} D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')$ as the magnetic field $H_i(\mathbf{r}, \mathbf{r}')$ created at the point $\mathbf{r}$ by a source at the point $\mathbf{r}'$; an equation of the same form as for the function $D_{ik}^R$ is satisfied not by the field $H_i$ but by its potential $A_1$. This field magnetizes the body, creating at $\mathbf{r} = 0$ a magnetic moment
-\[m_i = -\alpha_{ik} \nabla\times _{im} D_{mk}^R(\omega; 0, \mathbf{r}');\]
+\solution In this case we regard $(\nabla\times)_{il} D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}')$ as the magnetic field $H_i(\mathbf{r}, \mathbf{r}')$ created at the point $\mathbf{r}$ by a source at the point $\mathbf{r}'$; an equation of the same form as for the function $D_{ik}^R$ is satisfied not by the field $H_i$ but by its potential $A_i$. This field magnetizes the body, creating at $\mathbf{r} = 0$ a magnetic moment
+\[m_i=-\alpha_{il}(\nabla'\times)_{lm}D_{mk}^R(\omega;0,\mathbf r');\]
 % Source PDF 335
 \origpage{325}%
-the differentiation with respect to $\mathbf{r}$ is replaced by one with respect to $\mathbf{r}'$, using the fact that $D_{mk}^R$ depends only on the difference $\mathbf{r} - \mathbf{r}'$. The required change in the Green's function is equal to the vector potential of the magnetic field created by this magnetic moment at the point $\mathbf{r}$
-\[A_t = \nabla\times _{tt} \left[ \frac{1}{r} m_t \e^{\ii \omega r/s} \right];\]
+the differentiation with respect to $\mathbf{r}$ is replaced by one with respect to $\mathbf{r}'$, using the fact that $D_{nk}^R$ depends only on the difference $\mathbf{r} - \mathbf{r}'$. The required change in the Green's function is equal to the vector potential of the magnetic field created by this magnetic moment at the point $\mathbf{r}$
+\[A_i = (\nabla\times)_{il} \left[ \frac{1}{r} m_l \e^{\ii \omega r/c} \right];\]
 see \emph{Fields}, \S{}72, Problem 1. Thus
-\[\delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = - \left( \nabla\times _{tt} \frac{\e^{\ii \omega r/s}}{r} \right) \alpha_{tm} \nabla\times '_{mm} D_{mk}^R(\omega; 0, \mathbf{r}').\]
-Lastly, substituting $D_{mk}^R$ from (77.6), we find
-\[\delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = \hbar \left( \nabla\times _{tt} \frac{\e^{\ii \omega r/s}}{r} \right) \alpha_{tm} \nabla\times '_{mk} \frac{\e^{\ii \omega r'/s}}{r'},\tag{2}\]
-using the fact that $\nabla\times _{mm} \nabla_n = e_{mkn} \nabla_k \nabla_n \equiv 0$.
+\[\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = - \left( (\nabla\times)_{il} \frac{\e^{\ii \omega r/c}}{r} \right) \alpha_{lm} (\nabla'\times)_{mn} D_{nk}^R(\omega; 0, \mathbf{r}').\]
+Lastly, substituting $D_{nk}^R$ from (77.6), we find
+\[\delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = \hbar \left( (\nabla\times)_{il} \frac{\e^{\ii \omega r/c}}{r} \right) \alpha_{lm} (\nabla'\times)_{mk} \frac{\e^{\ii \omega r'/c}}{r'},\tag{2}\]
+using the fact that $(\nabla\times)_{mn} \nabla_n = e_{mkn} \nabla_k \nabla_n \equiv 0$.
 
 \problem Determine the fluctuations of the electromagnetic field in the conditions of Problem 1, but assuming that the temperature of the medium is much less than that of the body.
 
-\solution The field calculated in Problem 1 separates naturally, according to the two terms in the braces in (1), into zero-point fluctuations and thermal black-body radiation. The latter in turn consists of two parts; the thermal radiation of the body itself, and the field resulting from scattering of black-body radiation by the body. If the temperature of the medium is low, the second part does not appear. In solving the problem, we calculate that part separately and then subtract it from (1). Let $\mathbf{A}(\mathbf{r}) = \mathbf{A}^{(0)} + \mathbf{A}^{(0)}$, where $\mathbf{A}^{(0)}$ is the fluctuational field in the absence of the body, and $\mathbf{A}^{(0)}$ the field scattered by the body. At large distances, where $\mathbf{A}^{(0)}$ is small, we can neglect the terms quadratic in $\mathbf{A}^{(0)}$ when calculating $\delta(A_{tt}A_{kk})_\omega$. The scattering contribution is therefore
-\[\delta^{(0)}(A_{tt}A_{kk})_\omega \approx (A_{tt}^{(0)}A_{kk}^{(0)})_\omega + (A_{tt}^{(0)}A_{kk}^{(0)})_\omega = (A_{tt}^{(0)}A_{kk}^{(0)})_\omega + (A_{kk}^{(0)}A_{tt}^{(0)})_\omega^*.\]
-The scattered field is again given by the formula in \emph{Fields}, \S{}72, but the dipole moment is now to be taken simply as that induced by the black-body radiation, $d_t = \alpha_{tk} A_t^{(0)}(0)$. Again using the Green's function in the vacuum in the absence of the body, we have
-\[A_t^{(0)}(\mathbf{r}_1) = - \frac{\omega^2}{\hbar c^2} D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm}(\omega) A_m^{(0)}(0),\]
+\solution The field calculated in Problem 1 separates naturally, according to the two terms in the braces in (1), into zero-point fluctuations and thermal black-body radiation. The latter in turn consists of two parts; the thermal radiation of the body itself, and the field resulting from scattering of black-body radiation by the body. If the temperature of the medium is low, the second part does not appear. In solving the problem, we calculate that part separately and then subtract it from (1). Let $\mathbf A(\mathbf r)=\mathbf A^{(0)}+\mathbf A^{(s)}$, where $\mathbf A^{(0)}$ is the fluctuational field in the absence of the body, and $\mathbf A^{(s)}$ the field scattered by the body. At large distances, where $\mathbf A^{(s)}$ is small, we can neglect the terms quadratic in $\mathbf A^{(s)}$ when calculating $\delta(A_{i1}A_{k2})_\omega$. The scattering contribution is therefore
+\[\delta^{(s)}(A_{i1}A_{k2})_\omega\approx(A_{i1}^{(s)}A_{k2}^{(0)})_\omega+(A_{i1}^{(0)}A_{k2}^{(s)})_\omega=(A_{i1}^{(s)}A_{k2}^{(0)})_\omega+(A_{k2}^{(s)}A_{i1}^{(0)})_\omega^*.\]
+The scattered field is again given by the formula in \emph{Fields}, \S{}72, but the dipole moment is now to be taken simply as that induced by the black-body radiation, $d_i = \alpha_{ik} A_k^{(0)}(0)$. Again using the Green's function in the vacuum in the absence of the body, we have
+\[A_i^{(s)}(\mathbf{r}_1) = - \frac{\omega^2}{\hbar c^2} D_{il}^R(\omega; \mathbf{r}_1) \alpha_{lm}(\omega) A_m^{(0)}(0),\]
 so that
-\[(A_{tt}^{(0)}A_{kk}^{(0)})_\omega = - \frac{\omega^2}{\hbar c^2} D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm}(A_m^{(0)}(0)) A_k^{(0)}(\mathbf{r}_2)_\omega.\]
-The correlation function $(A_{mt}^{(0)}A_{kk}^{(0)})_\omega$ is again taken from (76.2). Since we are interested only in the thermal radiation, the zero-point oscillations in this formula are to be omitted, with the change
-\[\frac{1}{2} \coth \frac{\hbar\omega}{2T} = \frac{1}{e^{\hbar\omega/T} - 1} + \frac{1}{2} \rightarrow \frac{1}{e^{\hbar\omega/T} - 1}.\]
+\[(A_{i1}^{(s)}A_{k2}^{(0)})_\omega=-\frac{\omega^2}{\hbar c^2}D_{il}^R(\omega;\mathbf r_1)\alpha_{lm}(A_m^{(0)}(0)A_k^{(0)}(\mathbf r_2))_\omega.\]
+The correlation function $(A_{m1}^{(0)}A_{k2}^{(0)})_\omega$ is again taken from (76.2). Since we are interested only in the thermal radiation, the zero-point oscillations in this formula are to be omitted, with the change
+\[\frac{1}{2} \coth \frac{\hbar\omega}{2T} = \frac{1}{\e^{\hbar\omega/T} - 1} + \frac{1}{2} \rightarrow \frac{1}{\e^{\hbar\omega/T} - 1}.\]
 The result for the contribution of scattered black-body radiation to the correlation function is
-\[\delta^{(0)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)} [D_{tt}^R(\omega; \mathbf{r}_1) \alpha_{tm} \text{im} D_{mk}^R(\omega; \mathbf{r}_2) + D_{kk}^R(\omega; \mathbf{r}_2) \alpha_{tm}^* \text{im} D_{mk}^R(\omega; \mathbf{r}_1)].\tag{3}\]
-Lastly, in order to find the fluctuational field in a cold medium, we must subtract (3) from (1). A simple rearrangement using the symmetry of the tensors $D_{tk}$ and $\alpha_{tk}$ gives
-\[\delta^{(T)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)} D_{tt}^R(\omega; \mathbf{r}_1) [\text{im} \alpha_{tm}(\omega)] D_{mk}^R(\omega; \mathbf{r}_2),\tag{4}\]
+\[\delta^{(s)}(A_{i1}A_{k2})_\omega = \frac{2\omega^2}{\hbar c^2(\e^{\hbar\omega/T} - 1)} [D_{il}^R(\omega; \mathbf{r}_1) \alpha_{lm} \text{im} D_{mk}^R(\omega; \mathbf{r}_2) + D_{kl}^{R*}(\omega; \mathbf{r}_2) \alpha_{lm}^* \text{im} D_{mi}^R(\omega; \mathbf{r}_1)].\tag{3}\]
+Lastly, in order to find the fluctuational field in a cold medium, we must subtract (3) from (1). A simple rearrangement using the symmetry of the tensors $D_{ik}$ and $\alpha_{ik}$ gives
+\[\delta^{(T)}(A_{i1}A_{k2})_\omega = \frac{2\omega^2}{\hbar c^2(\e^{\hbar\omega/T} - 1)} D_{il}^R(\omega; \mathbf{r}_1) [\text{im} \alpha_{lm}(\omega)] D_{mk}^{R*}(\omega; \mathbf{r}_2),\tag{4}\]
 % Source PDF 336
 \origpage{326}%
 where $T$ is the temperature of the body. Only the thermal term has been written here: the zero-point oscillation term in (1) remains unchanged. It should be noted that the expression (4) for the thermal radiation of the body depends only on the imaginary part of the polarizability. The energy flux calculated from (4) is not zero; it gives the intensity of thermal radiation from the heated body into the surrounding cold medium.
@@ -235,7 +235,7 @@ Another interesting application of the fluctuation-dissipation theorem is the pr
 
 The current fluctuations are free electrical oscillations in the conductor (i.e.~they occur in the absence of any externally applied e.m.f.). In a closed linear circuit the oscillations of greatest interest are, of course, those in which a non-zero total current $J$ flows in the conductor. In what follows we shall assume that the condition for a quasi-steady state holds: the dimensions of the circuit are small compared with the wavelength $\lambda \sim c/\omega$. Then the total current $J$ is the same at every point in the circuit, and is a function of time only.
 
-This current $J$ may be taken as the quantity $x(t)$ which appears in the general formulation of the fluctuation-dissipation theorem (Part 1, \S{}124). In order to ascertain the meaning of the corresponding generalized susceptibility $\alpha$, let us suppose that an external e.m.f. $\mathcal{E}$ acts in the circuit. Then the rate of dissipation of energy in the circuit is $Q = J\mathcal{E}$. A comparison with the expression $Q = -\bar{x}f$, which serves to define the ``force'' $f$ (see Part 1, (123.10)), shows that $f = -\mathcal{E}$, or in Fourier components $\mathcal{E}_\omega = \ii \omega f_\omega$. On the other hand, the current and the e.m.f. in a linear circuit are related by $\mathcal{E}_\omega = Z(\omega) J_\omega$, where $Z(\omega)$ is the impedance of the circuit. We therefore have
+This current $J$ may be taken as the quantity $x(t)$ which appears in the general formulation of the fluctuation-dissipation theorem (Part 1, \S{}124). In order to ascertain the meaning of the corresponding generalized susceptibility $\alpha$, let us suppose that an external e.m.f. $\mathcal{E}$ acts in the circuit. Then the rate of dissipation of energy in the circuit is $Q = J\mathcal{E}$. A comparison with the expression $Q = -\bar{x}\dot f$, which serves to define the ``force'' $f$ (see Part 1, (123.10)), shows that $\dot f = -\mathcal{E}$, or in Fourier components $\mathcal{E}_\omega = \ii \omega f_\omega$. On the other hand, the current and the e.m.f. in a linear circuit are related by $\mathcal{E}_\omega = Z(\omega) J_\omega$, where $Z(\omega)$ is the impedance of the circuit. We therefore have
 \[J_\omega = \mathcal{E}_\omega/Z = \ii \omega f_\omega/Z,\]
 and comparison with the definition of the generalized susceptibility in the relation $(\bar{x})_\omega = \alpha(\omega)f$ gives $\alpha(\omega) = \ii \omega/Z(\omega)$. The imaginary part of $\alpha$ is
 \[\text{im } \alpha = \text{im } (\ii \omega/Z) = (\omega/|Z|^2) R(\omega),\]
@@ -250,17 +250,17 @@ This formula can be put in another form by regarding the current fluctuations as
 % Source PDF 337
 \origpage{327}%
 In the classical case ($\hbar\omega \ll T$).
-\[(\mathcal{L}^2)_\omega = 2TR(\omega).\tag{78.3}\]
+\[(\mathcal{E}^2)_\omega = 2TR(\omega).\tag{78.3}\]
 We must again emphasize that these formulae are entirely independent of the nature of the phenomena responsible for the dispersion of the circuit resistance.
 
 \section{Temperature Green's function of a photon in a medium}
 
 The temperature Green's function of a photon in a medium is constructed from the Matsubara operators of the electromagnetic field potentials in the same way as the time Green's function (75.2) is constructed from the Heisenberg operators:
 \[\mathcal{D}_{ik} = -\langle T_\tau \hat{A}_i^M(\tau_1, \mathbf{r}_1) \hat{A}_k^M(\tau_2, \mathbf{r}_2) \rangle.\tag{79.1}\]
-Here we have used the fact that, since the Schrödinger operators of the field are Hermitian, the Matsubara operators $\hat{A}^M$ and $\hat{A}^M$ (defined as in (37.1)) are the same. These operators, however, unlike the Heisenberg ones, are not themselves Hermitian: since the parameter $\tau$ is real, we have
-\[[\hat{A}^M(\tau, \mathbf{r})]^+ = [e^{\tau \hat{H}'/\hbar} \hat{A}(\mathbf{r}) e^{-\tau \hat{H}'/\hbar}]^+ = e^{-\tau \hat{H}'/\hbar} \hat{A}(\mathbf{r}) e^{\tau \hat{H}'/\hbar},\]
+Here we have used the fact that, since the Schrödinger operators of the field are Hermitian, the Matsubara operators $\hat{\mathbf A}^M$ and $\hat{\bar{\mathbf A}}^M$ (defined as in (37.1)) are the same. These operators, however, unlike the Heisenberg ones, are not themselves Hermitian: since the parameter $\tau$ is real, we have
+\[[\hat{\mathbf A}^M(\tau, \mathbf{r})]^+ = [\e^{\tau \hat{H}'/\hbar} \hat{\mathbf A}(\mathbf{r}) \e^{-\tau \hat{H}'/\hbar}]^+ = \e^{-\tau \hat{H}'/\hbar} \hat{\mathbf A}(\mathbf{r}) \e^{\tau \hat{H}'/\hbar},\]
 or
-\[[\hat{A}^M(\tau, \mathbf{r})]^+ = \hat{A}^M(-\tau, \mathbf{r}).\]
+\[[\hat{\mathbf A}^M(\tau, \mathbf{r})]^+ = \hat{\mathbf A}^M(-\tau, \mathbf{r}).\]
 Since the function (79.1) depends only on the difference $\tau = \tau_1 - \tau_2$ (cf.~\S{}37), we can write (taking, for example, $\tau > 0$)
 \[\begin{aligned} \mathcal{D}_{ik}(\tau; \mathbf{r}_1, \mathbf{r}_2) &= -\langle \hat{A}_i^M(\tau, \mathbf{r}_1) \hat{A}_k^M(0, \mathbf{r}_2) \rangle, \\ \mathcal{D}_{ik}(-\tau; \mathbf{r}_1, \mathbf{r}_2) &= -\langle \hat{A}_k^M(\tau, \mathbf{r}_2) \hat{A}_i^M(0, \mathbf{r}_1) \rangle. \end{aligned}\]
 A comparison of these two expressions shows that
@@ -270,60 +270,60 @@ The function $\mathcal{D}_{ik}$ can be expanded in a Fourier series in the varia
 the ``frequencies'' $\zeta_s$ taking values such that $\hbar\zeta_s = 2\pi sT$ (because the photons obey Bose statistics; see (37.8)). For the components of this expansion, (79.2) gives the corresponding relation
 \[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ki}(-\zeta_s; \mathbf{r}_2, \mathbf{r}_1).\tag{79.4}\]
 According to the general relation (37.12), these components are related to the retarded Green's function by
-\[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = D_{ik}^R(i\zeta_s; \mathbf{r}_2, \mathbf{r}_1)\]
+\[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = D_{ik}^R(\ii \zeta_s; \mathbf{r}_2, \mathbf{r}_1)\]
 % Source PDF 338
 \origpage{328}%
 for positive $\zeta_s$. It has been shown in \S{}75 that the functions $D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2)$ may in a sense be regarded as generalized susceptibilities occurring in the general theory of the response of a macroscopic system to an external interaction. Hence there followed the symmetry property of these functions expressed (for non-magnetoactive media) by equation (75.12); because of the relation between $D_{ik}^R$ and $\mathcal{D}_{ik}$, the latter have a similar property,
 \[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ki}(\zeta_s; \mathbf{r}_2, \mathbf{r}_1).\tag{79.5}\]
 From this equation together with (79.4), it now follows that the functions $\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2)$ are even functions of the discrete variable $\zeta_s$, so that for all its values (positive and negative) we have
-\[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = D_{ik}^R(i | \zeta_s |; \mathbf{r}_1, \mathbf{r}_2).\tag{79.6}\]
+\[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = D_{ik}^R(\ii  | \zeta_s |; \mathbf{r}_1, \mathbf{r}_2).\tag{79.6}\]
 Furthermore, the function $D_{ik}^R(\omega; \mathbf{r}_1, \mathbf{r}_2)$, like any generalized susceptibility, is real on the positive imaginary $\omega$-axis (see Part 1, \S{}123); it therefore follows from (79.6) that the function $\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2)$ is real for all values of $\zeta_s$. Lastly, it follows from these properties that the original function $\mathcal{D}_{ik}(\tau; \mathbf{r}_1, \mathbf{r}_2)$ is real and an even function of $\tau$:
 \[\mathcal{D}_{ik}(\tau; \mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ik}(-\tau; \mathbf{r}_1, \mathbf{r}_2).\tag{79.7}\]
-The relation (79.6) between the temperature Green's function and the retarded Green's function enables us to write down immediately the differential equation that must be satisfied by the function $\mathcal{D}_{ik}$ in an inhomogeneous medium; to do so, it is sufficient to replace $\omega$ by $i | \zeta_s |$ in equation (75.15) or (75.16). For example, with an isotropic non-magnetoactive medium having $\mu = 1$, we find the equation
-\[\left[ \frac{\partial^2}{\partial x_i \partial x_j} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(i | \zeta_s |, \mathbf{r}) \delta_{il} \right] \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r} - \mathbf{r}').\tag{79.8}\]
+The relation (79.6) between the temperature Green's function and the retarded Green's function enables us to write down immediately the differential equation that must be satisfied by the function $\mathcal{D}_{ik}$ in an inhomogeneous medium; to do so, it is sufficient to replace $\omega$ by $\ii  | \zeta_s |$ in equation (75.15) or (75.16). For example, with an isotropic non-magnetoactive medium having $\mu = 1$, we find the equation
+\[\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(\ii  | \zeta_s |, \mathbf{r}) \delta_{il} \right] \mathcal{D}_{lk}(\zeta_s; \mathbf{r}, \mathbf{r}') = -4\pi\hbar\delta_{ik}\delta(\mathbf{r} - \mathbf{r}').\tag{79.8}\]
 For a homogeneous infinite medium, the function $\mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}')$ is expanded as a Fourier integral with respect to the difference $\mathbf{r} - \mathbf{r}'$. The components of this expansion satisfy the algebraic equations
-\[\frac{1}{4\pi\hbar} \left[ k_i k_l - \delta_{il} k^2 - \delta_{il} \frac{\zeta_s^2}{c^2} \varepsilon(i | \zeta_s |) \right] \mathcal{D}_{ik}(\zeta_s, \mathbf{k}) = \delta_{ik},\tag{79.9}\]
+\[\frac{1}{4\pi\hbar} \left[ k_i k_l - \delta_{il} k^2 - \delta_{il} \frac{\zeta_s^2}{c^2} \varepsilon(\ii  | \zeta_s |) \right] \mathcal{D}_{lk}(\zeta_s, \mathbf{k}) = \delta_{ik},\tag{79.9}\]
 and are given by\fn{In practical applications (cf.~\S{}80), the function $\mathcal{D}_{ik}$ always occurs as a product with $\zeta_s^2$, and this removes the divergence at $\zeta_s = 0$.}
-\[\mathcal{D}_{ik}(\zeta, \mathbf{k}) = -\frac{4\pi\hbar}{\zeta_s^2 \varepsilon(i | \zeta_s |)/c^2 + k^2} \left[ \delta_{ik} + \frac{c^2 k_i k_k}{\zeta_s^2 \varepsilon(i | \zeta_s |)} \right].\tag{79.10}\]
+\[\mathcal{D}_{ik}(\zeta, \mathbf{k}) = -\frac{4\pi\hbar}{\zeta_s^2 \varepsilon(\ii  | \zeta_s |)/c^2 + k^2} \left[ \delta_{ik} + \frac{c^2 k_i k_k}{\zeta_s^2 \varepsilon(\ii  | \zeta_s |)} \right].\tag{79.10}\]
 Since the function $D_{ik}(\zeta_s, \mathbf{k})$ is expressed (in the long-wavelength range $ka \ll 1$) in terms of $\varepsilon(\omega)$, the diagram technique for calculating it becomes a
 % Source PDF 339
 \origpage{329}%
 technique for calculating the permittivity of the medium. The latter quantity also has a definite diagram significance, which will now be elucidated.
 
 We shall represent the exact $\mathcal{D}$ function by a thick broken line, and the vacuum function $\mathcal{D}^{(0)}$ by a thin one:\fn{The use of broken lines to denote the $\mathcal{D}$ functions cannot cause any misunderstanding here, since this and the following section do not explicitly involve the energy of pair interaction of the particles in the medium (for which that notation was previously used).}
-\[----- \mathcal{D}_{ik} \quad ----- \mathcal{D}_{ik}^{(0)}\tag{79.11}\]
+\[\qedgraph{photon-lines}\tag{79.11}\]
 The whole set of diagrams representing the $\mathcal{D}$ function can be expressed as a series exactly analogous to the series (14.3) for the function $G$:
-\[----- = ----- + ----- \circ ----- + ----- \circ ----- + \dots\tag{79.12}\]
-where a circle stands for the set of diagram blocks that do not fall into two parts joined only by one broken line; this set will be denoted by $-\mathcal{D}_{ik}/4\pi$. The function $\mathcal{D}_{ik}$ (analogous to the self-energy part of the Green's function of the particles) is called the \emph{polarization operator}.
+\[\qedgraph{photon-series}\tag{79.12}\]
+where a circle stands for the set of diagram blocks that do not fall into two parts joined only by one broken line; this set will be denoted by $-\mathcal{P}_{ik}/4\pi$. The function $\mathcal{P}_{ik}$ (analogous to the self-energy part of the Green's function of the particles) is called the \emph{polarization operator}.
 
 The diagram equation (79.12) is equivalent to
-\[----- = ----- + ----- \circ -----;\tag{79.13}\]
+\[\qedgraph{photon-recursion}\tag{79.13}\]
 cf.~the derivation of (14.4) from (14.3). In analytical form, this is
-\[\mathcal{D}_{ik} = \mathcal{D}_{ik}^{(0)} + \mathcal{D}_{ik}^{(0)}(\mathcal{D}_{lm}/4\pi) \mathcal{D}_{mk},\tag{79.14}\]
+\[\mathcal{D}_{ik} = \mathcal{D}_{ik}^{(0)} + \mathcal{D}_{il}^{(0)}(\mathcal{P}_{lm}/4\pi) \mathcal{D}_{mk},\tag{79.14}\]
 where all the factors are functions of the same arguments $\zeta_s$ and $\mathbf{k}$. Multiplying this equation on the right by the inverse tensor $\mathcal{D}^{-1}$ and on the left by $[\mathcal{D}^{(0)}]^{-1}$, we can rewrite it as
-\[\mathcal{D}^{-1}_{ik} = [\mathcal{D}^{(0)}]^{-1}_{ik} - \mathcal{D}_{ik}/4\pi.\tag{79.15}\]
+\[\mathcal{D}^{-1}_{ik} = [\mathcal{D}^{(0)}]^{-1}_{ik} - \mathcal{P}_{ik}/4\pi.\tag{79.15}\]
 Finally, taking $\mathcal{D}^{-1}_{ik}$ from the left-hand side of equation (79.9), and a similar expression with $\varepsilon = 1$ for $[\mathcal{D}^{(0)}]^{-1}_{ik}$, we find
-\[\mathcal{D}_{ik}(\zeta_s, \mathbf{k}) = (\zeta_s^2/\hbar c^2)[\varepsilon(i|\zeta_s|) - 1] \delta_{ik},\tag{79.16}\]
-which determines the diagram significance of the function $\varepsilon(\omega) - 1$ at a discrete set of points on the positive imaginary $\omega$-axis. The analytical continuation of $\varepsilon(i|\zeta_s|)$ to the whole of the upper half-plane must, in principle, take account of the facts that $\varepsilon(\omega)$ cannot have a singularity in this half-plane and that $\varepsilon(\omega) \rightarrow 1$ as $|\omega| \rightarrow \infty$.\fn{In an anisotropic medium, we must write
-\[\mathcal{D}_{ik}(\zeta_s, \mathbf{k}) = (\zeta_s^2/\hbar c^2)[\varepsilon_{ik}(i|\zeta_s|) - \delta_{ik}].\]
+\[\mathcal{P}_{ik}(\zeta_s, \mathbf{k}) = (\zeta_s^2/\hbar c^2)[\varepsilon(\ii |\zeta_s|) - 1] \delta_{ik},\tag{79.16}\]
+which determines the diagram significance of the function $\varepsilon(\omega) - 1$ at a discrete set of points on the positive imaginary $\omega$-axis. The analytical continuation of $\varepsilon(\ii |\zeta_s|)$ to the whole of the upper half-plane must, in principle, take account of the facts that $\varepsilon(\omega)$ cannot have a singularity in this half-plane and that $\varepsilon(\omega) \rightarrow 1$ as $|\omega| \rightarrow \infty$.\fn{In an anisotropic medium, we must write
+\[\mathcal{P}_{ik}(\zeta_s, \mathbf{k}) = (\zeta_s^2/\hbar c^2)[\varepsilon_{ik}(\ii |\zeta_s|) - \delta_{ik}].\]
 In this form, the expression remains valid when there is spatial dispersion and $\varepsilon_{ik}$ depends on the wave vector as well as on the frequency.}
 
 % Source PDF 340
 \origpage{330}%
 In an inhomogeneous medium, the polarization operator is, like $\mathcal{D}_{ik}$, a function of the coordinates of two points. Repeating the derivation in the coordinate representation, we obtain instead of (79.14)
-\[\mathcal{D}_{ik}(\mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ik}^{\mathcal{D}}(\mathbf{r}_1, \mathbf{r}_2) + \frac{1}{4\pi} \int \mathcal{D}_{il}^{\mathcal{D}}(\mathbf{r}_1, \mathbf{r}_3) \mathcal{D}_{lm}(\mathbf{r}_3, \mathbf{r}_4) \mathcal{D}_{mk}(\mathbf{r}_4, \mathbf{r}_2) \dd^3x_3 \dd^3x_4;\]
+\[\mathcal{D}_{ik}(\mathbf{r}_1, \mathbf{r}_2) = \mathcal{D}_{ik}^{(0)}(\mathbf{r}_1, \mathbf{r}_2) + \frac{1}{4\pi} \int \mathcal{P}_{il}^{(0)}(\mathbf{r}_1, \mathbf{r}_3) \mathcal{P}_{lm}(\mathbf{r}_3, \mathbf{r}_4) \mathcal{D}_{mk}(\mathbf{r}_4, \mathbf{r}_2) \dd^3x_3 \dd^3x_4;\]
 the arguments $\zeta_s$ are omitted, for brevity. Applying the operator
 \[\frac{\partial^2}{\partial x_{1n} \partial x_{1l}} - \delta_{nl} \Delta_1 + (\zeta_s^2/c^2) \delta_{nl}.\]
 to the left of this equation, and noting that $D^{(0)}$ satisfies equation (79.8) with $\varepsilon = 1$, we obtain
-\[\int \mathcal{D}_{il}(\mathbf{r}_1, \mathbf{r}') \mathcal{D}_{ik}(\mathbf{r}', \mathbf{r}_2) \dd^3x' = [\varepsilon(\mathbf{r}_1) - 1] (\zeta_s^2/\hbar c^2) \mathcal{D}_{ik}(\mathbf{r}_1, \mathbf{r}_2),\]
+\[\int \mathcal{P}_{il}(\mathbf{r}_1, \mathbf{r}') \mathcal{D}_{lk}(\mathbf{r}', \mathbf{r}_2) \dd^3x' = [\varepsilon(\mathbf{r}_1) - 1] (\zeta_s^2/\hbar c^2) \mathcal{D}_{ik}(\mathbf{r}_1, \mathbf{r}_2),\]
 whence
-\[\mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = (\zeta_s^2/\hbar c^2) \delta_{ik} \delta(\mathbf{r}_1 - \mathbf{r}_2) [\varepsilon(i | \zeta_s |, \mathbf{r}_1) - 1].\tag{79.17}\]
+\[\mathcal{P}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = (\zeta_s^2/\hbar c^2) \delta_{ik} \delta(\mathbf{r}_1 - \mathbf{r}_2) [\varepsilon(\ii  | \zeta_s |, \mathbf{r}_1) - 1].\tag{79.17}\]
 The structure of a condensed medium, and hence its dielectric properties, are determined by the forces acting between its particles at distances of the order of the atomic dimensions $a$. At these distances (if the particle velocities are non-relativistic) we can neglect the retardation of the interactions, which becomes important only for the long-wave components ($ka \ll 1$) of the field. That is, in calculating the polarization operator we can neglect the long-wave part of the field. In the diagrams for the Green's function $\mathcal{D}_{ik}$ itself, however, the long-wave field occurs only through the thin broken lines on the right of (79.12).
 
-The three-dimensional tensor $\mathcal{D}_{ik}$ considered in this section is, of course, only the spatial part of the polarization 4-tensor $\mathcal{D}_{\mu\nu}$. We emphasize, to avoid misunderstanding, that its time component $\mathcal{D}_{00}$ and mixed components $\mathcal{D}_{0i}$ are not zero. Moreover, as in quantum electrodynamics, this 4-tensor is independent of the gauge of the potentials. In non-relativistic theory the gauge invariance is obvious from the possibility just mentioned of calculating the polarization operator with only the non-retarded forces, which are independent of the gauge of the long-wave field.
+The three-dimensional tensor $\mathcal{P}_{ik}$ considered in this section is, of course, only the spatial part of the polarization 4-tensor $\mathcal{P}_{\mu\nu}$. We emphasize, to avoid misunderstanding, that its time component $\mathcal{P}_{00}$ and mixed components $\mathcal{P}_{0i}$ are not zero. Moreover, as in quantum electrodynamics, this 4-tensor is independent of the gauge of the potentials. In non-relativistic theory the gauge invariance is obvious from the possibility just mentioned of calculating the polarization operator with only the non-retarded forces, which are independent of the gauge of the long-wave field.
 
-The components $\mathcal{D}_{00}$ and $\mathcal{D}_{0i}$ can be found from the condition for the 4-tensor to be transverse: $\mathcal{D}_{\mu\nu} k^\mu = 0$, where $k^\mu = (i\zeta_s, \mathbf{k})$ is the wave 4-vector:
-\[\left. \begin{aligned} \mathcal{D}_{00} &= -(\mathbf{k}^2/\hbar c^2) [\varepsilon(i | \zeta_s |) - 1], \\ \mathcal{D}_{0i} &= (i\zeta_s k_i/\hbar c^2) [\varepsilon(i | \zeta_s |) - 1]. \end{aligned} \right\}\tag{79.18}\]
+The components $\mathcal{P}_{00}$ and $\mathcal{P}_{0i}$ can be found from the condition for the 4-tensor to be transverse: $\mathcal{P}_{\mu\nu} k^\mu = 0$, where $k^\mu = (\ii \zeta_s, \mathbf{k})$ is the wave 4-vector:
+\[\left. \begin{aligned} \mathcal{P}_{00} &= -(\mathbf{k}^2/\hbar c^2) [\varepsilon(\ii  | \zeta_s |) - 1], \\ \mathcal{P}_{0i} &= (\ii \zeta_s k_i/\hbar c^2) [\varepsilon(\ii  | \zeta_s |) - 1]. \end{aligned} \right\}\tag{79.18}\]
 % Source PDF 341
 \origpage{331}%
 \section{The van der Waals stress tensor}
@@ -340,48 +340,50 @@ Our object will be to calculate the macroscopic forces acting in an inhomogeneou
 in the free energy of the medium due to a small change in its permittivity; the magnetic properties of the material will be neglected (the permeability $\mu = 1$). We shall suppose that the change in $\varepsilon$ is caused by a small change $\delta \hat{H}$ in the Hamiltonian of the system. Then the change in the free energy is
 \[\delta F = \langle \delta \hat{H} \rangle,\tag{80.1}\]
 where the averaging is taken (with given temperature and volume of the system) over the Gibbs distribution with the unperturbed Hamiltonian $\hat{H}$. We substitute the latter in the form\fn{In this section we take $\hbar = 1, c = 1$.}
-\[\hat{H} = \hat{H}_0 + \mathcal{V}_{lw}, \quad \mathcal{V}_{lw} = - \int \mathbf{j} \cdot \hat{\mathbf{A}} \dd^3x,\tag{80.2}\]
-where $\mathcal{V}_{lw}$ describes the interaction of the particles with the long-wave electromagnetic field, and $\hat{H}_0$ includes all other interactions together with terms corresponding to free particles and photons. Strictly speaking, the integral in (80.2) should be regarded as cut off at a wave number $k_0 \ll 1/a$, but the cut-off parameter does not appear in the final result. The operator $\hat{\mathbf{A}}$ is the long-wave field vector potential operator; it is important that the operator $\delta \hat{H}$ responsible for the change in the permittivity does not contain $\hat{\mathbf{A}}$, since the permittivity is determined solely by the interaction of particles at atomic distances.
+\[\hat{H} = \hat{H}_0 + \hat V_{\mathrm{lw}}, \quad \hat V_{\mathrm{lw}} = - \int \hat{\mathbf j} \cdot \hat{\mathbf{A}} \dd^3x,\tag{80.2}\]
+where $\hat V_{\mathrm{lw}}$ describes the interaction of the particles with the long-wave electromagnetic field, and $\hat{H}_0$ includes all other interactions together with terms corresponding to free particles and photons. Strictly speaking, the integral in (80.2) should be regarded as cut off at a wave number $k_0 \ll 1/a$, but the cut-off parameter does not appear in the final result. The operator $\hat{\mathbf{A}}$ is the long-wave field vector potential operator; it is important that the operator $\delta \hat{H}$ responsible for the change in the permittivity does not contain $\hat{\mathbf{A}}$, since the permittivity is determined solely by the interaction of particles at atomic distances.
 
-Let us now change in (80.1) to Matsubara operators in what may be called the long-wave representation of the interaction: in this representation, the dependence of the operators on $\tau$ is determined by all the terms in the Hamiltonian except $\mathcal{V}_{lw}$. By the same method as in the derivation of (38.7), we obtain
-\[\left. \begin{aligned} \delta F &= \frac{1}{\langle \hat{\sigma} \rangle_0} \langle \mathbf{T}_\tau \delta \hat{H}^M \hat{\sigma} \rangle_0, \\ \hat{\sigma} &= \mathbf{T}_\tau \exp \int_0^{1/T} \int \mathbf{j}^M \cdot \hat{\mathbf{A}}^M \dd^3x \dd \tau, \end{aligned} \right\}\tag{80.3}\]
+Let us now change in (80.1) to Matsubara operators in what may be called the long-wave representation of the interaction: in this representation, the dependence of the operators on $\tau$ is determined by all the terms in the Hamiltonian except $\hat V_{\mathrm{lw}}$. By the same method as in the derivation of (38.7), we obtain
+\[\left. \begin{aligned} \delta F &= \frac{1}{\langle \hat{\sigma} \rangle_0} \langle \mathbf{T}_\tau \delta \hat{H}^M \hat{\sigma} \rangle_0, \\ \hat{\sigma} &= \mathbf{T}_\tau \exp \int_0^{1/T} \int \hat{\mathbf j}^M \cdot \hat{\mathbf{A}}^M \dd^3x \dd \tau, \end{aligned} \right\}\tag{80.3}\]
 where $\langle \dots \rangle_0$ denotes averaging over the Gibbs distribution with the Hamiltonian $\hat{H}_0$. According to the meaning of the chosen representation, the Matsubara operators are defined as
 \[\hat{\mathbf{A}}^M(\tau, \mathbf{r}) = \exp(\tau \hat{H}_0) \hat{\mathbf{A}}(\mathbf{r}) \exp(-\tau \hat{H}_0),\tag{80.4}\]
-and similarly for $\delta \hat{H}^M$ and for the $\psi$ operators from which the particle current operator $\mathbf{j}^M$ is constructed.\fn{The suffix 0 which should also be attached to the operators in this representation is omitted to simplify the notation.} Since $\hat{H}_0$ does not contain the interaction of the long-wavelength photons with anything else, $\hat{\mathbf{A}}^M$ is the same as the (Matsubara) operator of the free photon field; for the $\psi$ operators of the particles this is, of course, not so, since $\hat{H}_0$ includes the interaction between particles.
+and similarly for $\delta \hat{H}^M$ and for the $\psi$ operators from which the particle current operator $\hat{\mathbf j}^M$ is constructed.\fn{The suffix 0 which should also be attached to the operators in this representation is omitted to simplify the notation.} Since $\hat{H}_0$ does not contain the interaction of the long-wavelength photons with anything else, $\hat{\mathbf{A}}^M$ is the same as the (Matsubara) operator of the free photon field; for the $\psi$ operators of the particles this is, of course, not so, since $\hat{H}_0$ includes the interaction between particles.
 
 % Source PDF 343
 \origpage{333}%
-Following the general construction principles of the diagram technique, we expand the exponential in (80.3) in powers of $\mathcal{V}_{lw}$.\fn{It is sufficient to show the expansion of the numerator in the expression for $\delta F$. As usual, the role of the factor $\langle \hat{\sigma} \rangle_0$ in the denominator is just to exclude diagrams that separate into two or more disconnected parts.} In each term of the expansion, the product of the free-field operators $\hat{A}^M$ is averaged in the usual way as pair contractions, using Wick's theorem. The zero-order term in the expansion, which does not contain $\hat{A}^M$, gives $\delta F_0$, the change in the free energy without allowance for the long-wave fluctuations. The next term, linear in $\hat{A}^M$, gives zero on averaging. In the term quadratic with respect to the field, the contraction of two operators $\langle \hat{A}_i^M \hat{A}_k^M \rangle$ gives $\mathcal{D}_{ik}^{(0)}$, the free-photon Green's function; this term may be represented by the diagram
+Following the general construction principles of the diagram technique, we expand the exponential in (80.3) in powers of $\hat V_{\mathrm{lw}}$.\fn{It is sufficient to show the expansion of the numerator in the expression for $\delta F$. As usual, the role of the factor $\langle \hat{\sigma} \rangle_0$ in the denominator is just to exclude diagrams that separate into two or more disconnected parts.} In each term of the expansion, the product of the free-field operators $\hat{\mathbf A}^M$ is averaged in the usual way as pair contractions, using Wick's theorem. The zero-order term in the expansion, which does not contain $\hat{\mathbf A}^M$, gives $\delta F_0$, the change in the free energy without allowance for the long-wave fluctuations. The next term, linear in $\hat{\mathbf A}^M$, gives zero on averaging. In the term quadratic with respect to the field, the contraction of two operators $\langle \hat{A}_i^M \hat{A}_k^M \rangle$ gives $\mathcal{D}_{ik}^{(0)}$, the free-photon Green's function; this term may be represented by the diagram
+\[\qedgraph{photon-loop}\tag{80.5}\]
 
-with the numerical factor $1/2!$, which occurs in the expansion of the exponential, shown separately. The thin broken line denotes the function $\mathcal{D}^{(0)}$, and the shaded circle denotes the result of averaging all other factors. The explicit form of the latter quantity will not be given here; the only important point is that it is just $\delta\mathcal{D}_{ik}/4\pi$, where $\delta\mathcal{D}_{ik}$ is the change in the polarization operator when the Hamiltonian of the system changes by $\delta\hat{H}$. This is easily seen by considering similarly the change in the function $\mathcal{D}$. In the same representation of the operators, this function is
+with the numerical factor $1/2!$, which occurs in the expansion of the exponential, shown separately. The thin broken line denotes the function $\mathcal{D}^{(0)}$, and the shaded circle denotes the result of averaging all other factors. The explicit form of the latter quantity will not be given here; the only important point is that it is just $\delta\mathcal{P}_{ik}/4\pi$, where $\delta\mathcal{P}_{ik}$ is the change in the polarization operator when the Hamiltonian of the system changes by $\delta\hat{H}$. This is easily seen by considering similarly the change in the function $\mathcal{D}$. In the same representation of the operators, this function is
 \[\mathcal{D}_{ik}(\tau_1, \mathbf{r}_1; \tau_2, \mathbf{r}_2) = -\frac{1}{\langle \hat{\sigma} \rangle_0} \langle \mathbf{T}_\tau \hat{A}_i^M(\tau_1, \mathbf{r}_1) \hat{A}_k^M(\tau_2, \mathbf{r}_2) \hat{\sigma} \rangle_0,\]
 where now
-\[\hat{\sigma} = \mathbf{T}_\tau \exp \int_0^{1/T} (-\mathcal{V}_{lw}^M - \delta\hat{H}^M) \dd \tau;\]
-the ``interaction'' includes $\delta\hat{H}$ as well as $\mathcal{V}_{lw}$. The required change $\delta\mathcal{D}_{ik}$ is given by the linear term in the expansion of this expression in powers of $\delta\hat{H}^M$;
-\[\delta\mathcal{D}_{ik} = \frac{1}{\langle \hat{\sigma} \rangle_0} \left\langle \mathbf{T}_\tau \int \delta\hat{H} \dd \tau \cdot \hat{A}_i^M(\tau_1, \mathbf{r}_1) \hat{A}_k^M(\tau_2, \mathbf{r}_2) \exp \int \hat{\mathbf{j}}^M \cdot \hat{A}^M \dd^3x \dd \tau \right\rangle_0.\tag{80.6}\]
-In the expansion of the remaining exponential in powers of $\mathcal{V}_{lw}$, the zero-order term is to be omitted, as corresponding to a detached diagram (the contraction $\langle \hat{A}_i^M \hat{A}_k^M \rangle$ is separated from the other factors, which do not contain the variables $\mathbf{r}_1$ and $\mathbf{r}_2$). The first-order term contains an odd number of $A$ operators and gives zero on averaging. Lastly, the second-order term gives in $\delta\mathcal{D}_{ik}$ an expression represented by the diagram
+\[\hat{\sigma} = \mathbf{T}_\tau \exp \int_0^{1/T} (-\hat V_{\mathrm{lw}}^M - \delta\hat{H}^M) \dd \tau;\]
+the ``interaction'' includes $\delta\hat{H}$ as well as $\hat V_{\mathrm{lw}}$. The required change $\delta\mathcal{D}_{ik}$ is given by the linear term in the expansion of this expression in powers of $\delta\hat{H}^M$;
+\[\delta\mathcal{D}_{ik} = \frac{1}{\langle \hat{\sigma} \rangle_0} \left\langle \mathbf{T}_\tau \int \delta\hat{H} \dd \tau \cdot \hat{A}_i^M(\tau_1, \mathbf{r}_1) \hat{A}_k^M(\tau_2, \mathbf{r}_2) \exp \int \hat{\mathbf{j}}^M \cdot \hat{\mathbf A}^M \dd^3x \dd \tau \right\rangle_0.\tag{80.6}\]
+In the expansion of the remaining exponential in powers of $\hat V_{\mathrm{lw}}$, the zero-order term is to be omitted, as corresponding to a detached diagram (the contraction $\langle \hat{A}_i^M \hat{A}_k^M \rangle$ is separated from the other factors, which do not contain the variables $\mathbf{r}_1$ and $\mathbf{r}_2$). The first-order term contains an odd number of $A$ operators and gives zero on averaging. Lastly, the second-order term gives in $\delta\mathcal{D}_{ik}$ an expression represented by the diagram
+\[\qedgraph{photon-variation}\tag{80.7}\]
 % Source PDF 344
 \origpage{334}%
-with the same circle as in (80.5); the factor $\frac{1}{2}$ does not appear here, because there are two ways of contracting the ``internal'' $A$ operators from the operators $\mathcal{V}_{lw}$ with the ``external'' $A_l^M$ and $A_k^M$. On the other hand, from the definition of the polarization operator, the Green's function in the approximation considered is given by the sum
-\[\mathcal{D}_{lk} = - \dots + \dots - \text{O} - \dots,\]
-where the white circle is the polarization operator $\mathcal{D}_{lk}/4\pi$. The variation of this function therefore gives the diagram (80.7) with $\delta\mathcal{D}_{lk}/4\pi$ as the shaded circle.
+with the same circle as in (80.5); the factor $\frac{1}{2}$ does not appear here, because there are two ways of contracting the ``internal'' $A$ operators from the operators $\hat V_{\mathrm{lw}}$ with the ``external'' $\hat A_i^M$ and $\hat A_k^M$. On the other hand, from the definition of the polarization operator, the Green's function in the approximation considered is given by the sum
+\[\qedgraph{photon-first-order}\]
+where the white circle is the polarization operator $\mathcal{P}_{ik}/4\pi$. The variation of this function therefore gives the diagram (80.7) with $\delta\mathcal{P}_{ik}/4\pi$ as the shaded circle.
 
-All subsequent terms of the expansion in (80.3) are corrections of various orders to the broken line and the circle in the diagram (80.5). These corrections convert the broken line into the exact function $\mathcal{D}_{lk}$. The long-wave corrections to $\delta\mathcal{D}_{lk}$ are small, as already discussed, so that we can immediately take $\delta\mathcal{D}_{lk}$ to be the variation of the exact polarization operator.
+All subsequent terms of the expansion in (80.3) are corrections of various orders to the broken line and the circle in the diagram (80.5). These corrections convert the broken line into the exact function $\mathcal{D}_{ik}$. The long-wave corrections to $\delta\mathcal{P}_{ik}$ are small, as already discussed, so that we can immediately take $\delta\mathcal{P}_{ik}$ to be the variation of the exact polarization operator.
 
-In analytical form, this result is written (after changing to the Fourier expansion with respect to the variable $\tau$)\fn{We shall not give the general rule for determining the sign of diagrams of the type (80.5) (without free external lines). In the present case, the sign is easily found by writing explicitly the corresponding terms in the expansions in (80.3) and (80.6). It is indeed sufficient to note that this term in (80.3) contains one contraction of a pair of $A$ operators, and in (80.6) two pairs; since the contraction of one pair gives $-\mathcal{D}_{lk}$, the diagrams (80.5) and (80.7) have opposite signs, and this leads to the minus sign in (80.8).}
-\[\delta F = \delta F_0 - \frac{1}{2} \sum_{s=-\infty}^{\infty} T \int \mathcal{D}_{lk}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) \frac{1}{4\pi} \delta\mathcal{D}_{ki}(\zeta_s; \mathbf{r}_2, \mathbf{r}_1) \dd^3x_1 \dd^3x_2.\tag{80.8}\]
+In analytical form, this result is written (after changing to the Fourier expansion with respect to the variable $\tau$)\fn{We shall not give the general rule for determining the sign of diagrams of the type (80.5) (without free external lines). In the present case, the sign is easily found by writing explicitly the corresponding terms in the expansions in (80.3) and (80.6). It is indeed sufficient to note that this term in (80.3) contains one contraction of a pair of $A$ operators, and in (80.6) two pairs; since the contraction of one pair gives $-\mathcal{D}_{ik}$, the diagrams (80.5) and (80.7) have opposite signs, and this leads to the minus sign in (80.8).}
+\[\delta F = \delta F_0 - \frac{1}{2} \sum_{s=-\infty}^{\infty} T \int \mathcal{D}_{ik}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) \frac{1}{4\pi} \delta\mathcal{P}_{ki}(\zeta_s; \mathbf{r}_2, \mathbf{r}_1) \dd^3x_1 \dd^3x_2.\tag{80.8}\]
 According to (79.17), the change in the polarization operator is expressed (for an isotropic medium) in terms of the change in the permittivity:
-\[\delta\mathcal{D}_{ki}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = \zeta_s^2 \delta_{ki} \delta(\mathbf{r}_1 - \mathbf{r}_2) \delta \varepsilon(i | \zeta_s |, \mathbf{r}_1);\]
-the delta function here eliminates one of the integrations in (80.8). Taking account also of the fact that $\mathcal{D}_{lk}$ is an even function of $\zeta_s$, we can rewrite (80.8) as
-\[\delta F = \delta F_0 - \frac{T}{4\pi} \sum_{s=0}^{\infty} \int \zeta_s^2 \mathcal{D}_{ll}(\zeta_s; \mathbf{r}, \mathbf{r}) \delta \varepsilon(i | \zeta_s |, \mathbf{r}) \dd^3x,\tag{80.9}\]
+\[\delta\mathcal{P}_{ki}(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) = \zeta_s^2 \delta_{ki} \delta(\mathbf{r}_1 - \mathbf{r}_2) \delta \varepsilon(\ii  | \zeta_s |, \mathbf{r}_1);\]
+the delta function here eliminates one of the integrations in (80.8). Taking account also of the fact that $\mathcal{D}_{ik}$ is an even function of $\zeta_s$, we can rewrite (80.8) as
+\[\delta F = \delta F_0 - \frac{T}{4\pi} \sideset{}{^\prime}\sum_{s=0}^{\infty} \int \zeta_s^2 \mathcal{D}_{ll}(\zeta_s; \mathbf{r}, \mathbf{r}) \delta \varepsilon(\ii  | \zeta_s |, \mathbf{r}) \dd^3x,\tag{80.9}\]
 where the summation is taken only over positive $s$; the prime denotes that the term with $s = 0$ has an extra factor $\frac{1}{2}$. This term is finite, since the factor $\zeta_s^2$ cancels the divergence of $\mathcal{D}_{ll}$ at $\zeta_s = 0$.
 
 For the writing of further formulae, it will be convenient to introduce two further functions:
-\[\left. \begin{aligned} \mathcal{D}_{lk}^E(\zeta_s; \mathbf{r}, \mathbf{r}') &= -\zeta_s^2 \mathcal{D}_{lk}(\zeta_s; \mathbf{r}, \mathbf{r}'), \\ \mathcal{D}_{lk}^H(\zeta_s; \mathbf{r}, \mathbf{r}') &= \nabla\times _{ll} \nabla\times _{km} \mathcal{D}_{lm}(\zeta_s; \mathbf{r}, \mathbf{r}'), \end{aligned} \right\}\tag{80.10}\]
+\[\left. \begin{aligned} \mathcal{D}_{ik}^E(\zeta_s; \mathbf{r}, \mathbf{r}') &= -\zeta_s^2 \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}'), \\ \mathcal{D}_{ik}^H(\zeta_s; \mathbf{r}, \mathbf{r}') &= (\nabla\times)_{il}(\nabla'\times)_{km} \mathcal{D}_{lm}(\zeta_s; \mathbf{r}, \mathbf{r}'), \end{aligned} \right\}\tag{80.10}\]
 % Source PDF 345
 \origpage{335}%
 constructed analogously to (76.3) and (76.4). Then $\delta F$ can be written
-\[\delta F = \delta F_0 + \frac{T}{4\pi} \sum'_{s=0} \int \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \delta \varepsilon(i | \zeta_s |, \mathbf{r}) \dd^3x.\tag{80.11}\]
+\[\delta F = \delta F_0 + \frac{T}{4\pi} \sideset{}{^\prime}\sum_{s=0}^{\infty} \int \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \delta \varepsilon(\ii  | \zeta_s |, \mathbf{r}) \dd^3x.\tag{80.11}\]
 We now use (80.11) to determine the forces acting in an inhomogeneous medium. The isotropy of the medium has already been assumed; we shall now suppose that it is a liquid, so that the change of state at each point (at a given temperature) can only be due to a change in the density $\rho$.
 
 Let us imagine that the medium is subjected to an isothermal small deformation with displacement $\mathbf{u}(\mathbf{r})$. The corresponding change in its free energy is
@@ -391,11 +393,11 @@ where $\mathbf{f}$ is the volume density of the forces acting on the medium. On 
 Next, the change in the density is related to the displacement vector by the equation of continuity $\delta \rho = -\nabla\cdot (\rho \mathbf{u})$. The change in the permittivity is therefore
 \[\delta \varepsilon = (\partial \varepsilon / \partial \rho) \delta \rho = -(\partial \varepsilon / \partial \rho) \nabla\cdot (\rho \mathbf{u}).\]
 Substituting this in (80.11), integrating by parts over the whole volume of the body, and then comparing the resulting expression for $\delta F$ with (80.12), we find
-\[\mathbf{f} = -\nabla P_0 - \frac{T}{4\pi} \sum'_{s=0} \rho \nabla  \left[ \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \rho} \right].\tag{80.13}\]
+\[\mathbf{f} = -\nabla P_0 - \frac{T}{4\pi} \sideset{}{^\prime}\sum_{s=0}^{\infty} \rho \nabla  \left[ \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \rho} \right].\tag{80.13}\]
 This formula enables us, in particular, to determine at once the correction to the chemical potential of the body. To do so, we write the condition of mechanical equilibrium $\mathbf{f} = 0$, and use the fact that at constant temperature
 \[\dd P_0(\rho, T) = (\rho/m) \dd \mu_0(\rho, T),\]
 where $\mu_0(\rho, T)$ is the unperturbed chemical potential of the body ($m$ being the mass of a particle). Then the condition becomes $\rho \nabla \mu = 0$, where
-\[\mu = \mu_0(\rho, T) + \frac{mT}{4\pi} \sum'_{s=0} \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \rho}.\tag{80.14}\]
+\[\mu = \mu_0(\rho, T) + \frac{mT}{4\pi} \sideset{}{^\prime}\sum_{s=0}^{\infty} \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon}{\partial \rho}.\tag{80.14}\]
 On the other hand, the condition for the mechanical equilibrium of any inhomogeneous body is that the chemical potential should be constant throughout the body; it is therefore clear that (80.14) gives this potential.
 
 % Source PDF 346
@@ -403,17 +405,17 @@ On the other hand, the condition for the mechanical equilibrium of any inhomogen
 The most complete description of the forces acting in a medium is given by the stress tensor $\sigma_{ik}$, which is related to the components of the vector $\mathbf{f}$ by
 \[f_i = \partial \sigma_{ik} / \partial x_k.\tag{80.15}\]
 To bring the expression (80.13) to this form, we first rewrite it as
-\[f_i = -\frac{\partial P_0}{\partial x_i} + \frac{T}{4\pi} \sum' \frac{\partial}{\partial x_i} \left\{ \left( \varepsilon(\mathbf{r}) - \rho \frac{\partial \varepsilon}{\partial \rho} \right) \mathcal{D}_H^E(\mathbf{r}, \mathbf{r}) \right\} - \frac{T}{4\pi} \sum' \varepsilon(\mathbf{r}) \frac{\partial}{\partial x_i} \mathcal{D}_H^E(\mathbf{r}, \mathbf{r});\]
+\[f_i = -\frac{\partial P_0}{\partial x_i} + \frac{T}{4\pi} \sum' \frac{\partial}{\partial x_i} \left\{ \left( \varepsilon(\mathbf{r}) - \rho \frac{\partial \varepsilon}{\partial \rho} \right) \mathcal{D}_{ll}^E(\mathbf{r}, \mathbf{r}) \right\} - \frac{T}{4\pi} \sum' \varepsilon(\mathbf{r}) \frac{\partial}{\partial x_i} \mathcal{D}_{ll}^E(\mathbf{r}, \mathbf{r});\]
 for brevity, the arguments $\zeta_s$ will not be written in the intermediate formulae. The first two terms already have the required form. The third term may be written as
-\[-\frac{T}{4\pi} \sum' \left\{ \varepsilon(\mathbf{r}') \frac{\partial}{\partial x_i} + \varepsilon(\mathbf{r}) \frac{\partial}{\partial x_i'} \right\} \mathcal{D}_H^E(\mathbf{r}, \mathbf{r}'),\]
-separating the differentiations with respect to the two arguments of the function $\mathcal{D}_H(\mathbf{r}, \mathbf{r})$, and putting $\mathbf{r} = \mathbf{r}'$ at the end of the calculation. The calculation makes use of the equations (see (79.8))
-\[\begin{aligned} \hat{A}_{il} \mathcal{D}_{ik}(\mathbf{r}, \mathbf{r}') &= -4\pi \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'), \\ \hat{A}_{il} \mathcal{D}_{kl}(\mathbf{r}, \mathbf{r}') &= -4\pi \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'), \end{aligned}\]
+\[-\frac{T}{4\pi} \sum' \left\{ \varepsilon(\mathbf{r}') \frac{\partial}{\partial x_i} + \varepsilon(\mathbf{r}) \frac{\partial}{\partial x_i'} \right\} \mathcal{D}_{ll}^E(\mathbf{r}, \mathbf{r}'),\]
+separating the differentiations with respect to the two arguments of the function $\mathcal{D}_{ll}(\mathbf{r}, \mathbf{r})$, and putting $\mathbf{r} = \mathbf{r}'$ at the end of the calculation. The calculation makes use of the equations (see (79.8))
+\[\begin{aligned} \hat{\Lambda}_{il} \mathcal{D}_{lk}(\mathbf{r}, \mathbf{r}') &= -4\pi \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'), \\ \hat{\Lambda}'_{il} \mathcal{D}_{kl}(\mathbf{r}, \mathbf{r}') &= -4\pi \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'), \end{aligned}\]
 where
-\[\hat{A}_{il} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + \nabla\times _{im} \nabla\times _{ml} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta\]
+\[\hat{\Lambda}_{il} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + (\nabla\times)_{im} (\nabla\times)_{ml} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta\]
 The resulting equation is (with $\mathbf{r} = \mathbf{r}'$)
-\[\varepsilon \frac{\partial}{\partial x_i} \mathcal{D}_H^E = 2 \frac{\partial}{\partial x_k} [\varepsilon \mathcal{D}_{ik}^E + \mathcal{D}_{ik}^H] - \frac{\partial}{\partial x_i} \mathcal{D}_H^H\]
+\[\varepsilon \frac{\partial}{\partial x_i} \mathcal{D}_{ll}^E = 2 \frac{\partial}{\partial x_k} [\varepsilon \mathcal{D}_{ik}^E + \mathcal{D}_{ik}^H] - \frac{\partial}{\partial x_i} \mathcal{D}_{ll}^H\]
 and the final expression for the stress tensor is
-\[\begin{aligned} \sigma_{ik} &= -P_0 \delta_{ik} - \frac{T}{2\pi} \sum'_{s=0} \left\{ -\frac{1}{2} \delta_{ik} \left[ \varepsilon(i\zeta_s, \mathbf{r}) - \rho \frac{\partial \varepsilon(i\zeta_s, \mathbf{r})}{\partial \rho} \right] \times \right. \\ &\quad \times \mathcal{D}_H^E(\zeta_s; \mathbf{r}, \mathbf{r}) + \varepsilon(i\zeta_s, \mathbf{r}) \mathcal{D}_{ik}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \\ &\quad \left. - \frac{1}{2} \delta_{ik} \mathcal{D}_H^H(\zeta_s; \mathbf{r}, \mathbf{r}) + \mathcal{D}_{ik}^H(\zeta_s; \mathbf{r}, \mathbf{r}) \right\}. \end{aligned}\tag{80.16}\]
+\[\begin{aligned} \sigma_{ik} &= -P_0 \delta_{ik} - \frac{T}{2\pi} \sideset{}{^\prime}\sum_{s=0}^{\infty} \left\{ -\frac{1}{2} \delta_{ik} \left[ \varepsilon(\ii \zeta_s, \mathbf{r}) - \rho \frac{\partial \varepsilon(\ii \zeta_s, \mathbf{r})}{\partial \rho} \right] \right. \\ &\quad \times \mathcal{D}_{ll}^E(\zeta_s; \mathbf{r}, \mathbf{r}) + \varepsilon(\ii \zeta_s, \mathbf{r}) \mathcal{D}_{ik}^E(\zeta_s; \mathbf{r}, \mathbf{r}) \\ &\quad \left. - \frac{1}{2} \delta_{ik} \mathcal{D}_{ll}^H(\zeta_s; \mathbf{r}, \mathbf{r}) + \mathcal{D}_{ik}^H(\zeta_s; \mathbf{r}, \mathbf{r}) \right\}. \end{aligned}\tag{80.16}\]
 The formulae obtained, however, do not yet have a direct physical significance. The reason is that the function $\mathcal{D}_{ik}(\mathbf{r}, \mathbf{r}')$ tends to infinity as $1/|\mathbf{r} - \mathbf{r}'|$ when $\mathbf{r}' \rightarrow \mathbf{r}$, as is easily seen by means of equation (79.8). This divergence arises from the contribution of large wave numbers ($k \sim 1/|\mathbf{r} - \mathbf{r}'|$), and is due only
 % Source PDF 347
 \origpage{337}%
@@ -421,8 +423,8 @@ to the invalidity of equation (79.8) for $k \gtrsim a$. This difficulty can be a
 \[\lim_{\mathbf{r}' \rightarrow \mathbf{r}} \{\mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') - \overline{\mathcal{D}}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}')\},\tag{80.17}\]
 where $\overline{\mathcal{D}}_{ik}$ is the Green's function of an auxiliary homogeneous infinite medium whose permittivity is the same as that of the actual medium at the given point $\mathbf{r}$; this limit is not divergent. To avoid further complication of the formulae, we leave them in the previous form and treat $\mathcal{D}_{ik}$ as denoting the difference (80.17). Here $P_0(\rho, T)$ is the pressure in an infinite homogeneous medium for given values of $\rho$ and $T$.
 
-Both in formula (80.16) and in the equation (79.8) that determines the Green's function $\mathcal{D}_{ik}$, the properties of the medium occur only through $\varepsilon(i\zeta)$, the permittivity as a function of the imaginary frequency. In this connection it may be recalled that the function has a simple relation to the imaginary part of the permittivity for real frequencies:
-\[\varepsilon(i\zeta) = 1 + \frac{2}{\pi} \int_0^\infty \frac{\omega \operatorname{im} \varepsilon(\omega)}{\omega^2 + \zeta^2} \dd \omega\tag{80.18}\]
+Both in formula (80.16) and in the equation (79.8) that determines the Green's function $\mathcal{D}_{ik}$, the properties of the medium occur only through $\varepsilon(\ii \zeta)$, the permittivity as a function of the imaginary frequency. In this connection it may be recalled that the function has a simple relation to the imaginary part of the permittivity for real frequencies:
+\[\varepsilon(\ii \zeta) = 1 + \frac{2}{\pi} \int_0^\infty \frac{\omega \operatorname{im} \varepsilon(\omega)}{\omega^2 + \zeta^2} \dd \omega\tag{80.18}\]
 (see \emph{ECM}, \S{}62). We may therefore say that the only macroscopic characteristic that determines the van der Waals forces in a material medium is ultimately the imaginary part of its permittivity.
 
 Formula (80.16) has exactly the same form as the expression known in macroscopic electrodynamics for the Maxwell stress tensor in a constant electromagnetic field, the quadratic combinations of the components $\mathbf{E}$ and $\mathbf{H}$ being replaced by the corresponding functions $-\mathcal{D}_{ik}^E$ and $-\mathcal{D}_{ik}^H$. This analogy is not a very profound one, however: it does not signify that for a variable electromagnetic field as such there is a general expression for the stress tensor in an absorbing medium, containing only the permittivity as a characteristic of the medium. In the present case we have not an arbitrary electromagnetic field but the thermodynamic-equilibrium intrinsic fluctuational field in the medium.
@@ -431,17 +433,15 @@ Formula (80.16) has exactly the same form as the expression known in macroscopic
 \origpage{338}%
 \section{Forces of molecular interaction between solid bodies. The general formula}
 
-The general formula
-
 Let us apply the general formulae derived in \S{}80 to calculate the forces of interaction between solids whose surfaces are a very short distance apart, this distance satisfying only the one condition that it is large compared with interatomic distances in the bodies. This enables us to treat the problem macroscopically, regarding the bodies as continuous media and their interaction as being brought about by the fluctuational electromagnetic field. The important fluctuations are those whose wavelengths are of the order of the characteristic dimensions of the problem, namely the width of the gap between the bodies.\fn{The results in this section and \S{}82 are due to E. M. Lifshitz (1954).}
 
-The suffixes 1 and 2 will denote quantities pertaining to the two solids, and 3 will denote those pertaining to the gap between them (Fig.~17). The gap will
+The suffixes 1 and 2 will denote quantities pertaining to the two solids, and 3 will denote those pertaining to the gap between them (Fig.~17). 
 \begin{figure}[htbp]
   \centering\input{figures/fig017}
   \caption{}\label{fig:17}
 \end{figure}
-be assumed plane-parallel, with the \emph{x}-axis perpendicular to its plane, so that the surfaces of bodies 1 and 2 are the planes $x = 0$ and $x = l$, where $l$ is the gap width. The force $F$ acting on unit area of the surface of body 2, say, is calculated as the momentum flux into the body through this surface. The flux is given by the component $\sigma_{xx}$ of the electromagnetic stress tensor in the gap, taken at $x = l$. In a vacuum, $\varepsilon = 1$, and the expression for $\sigma_{xx}$ from (80.16) becomes\fn{In the intermediate calculations we put $\hbar = 1$, $c = 1$.}
-\[F = \sigma_{xx}(l) = \frac{T}{4\pi} \sum_{n=0}^{\infty} \{ \mathcal{D}_{yy}^E(\zeta_n; l, l) + \mathcal{D}_{zz}^E(\zeta_n; l, l) - \mathcal{D}_{xx}^E(\zeta_n; l, l) + \mathcal{D}_{yy}^H(\zeta_n; l, l) + \mathcal{D}_{zz}^H(\zeta_n; l, l) - \mathcal{D}_{xx}^H(\zeta_n; l, l) \};\tag{81.1}\]
+The gap will be assumed plane-parallel, with the $x$-axis perpendicular to its plane, so that the surfaces of bodies 1 and 2 are the planes $x = 0$ and $x = l$, where $l$ is the gap width. The force $F$ acting on unit area of the surface of body 2, say, is calculated as the momentum flux into the body through this surface. The flux is given by the component $\sigma_{xx}$ of the electromagnetic stress tensor in the gap, taken at $x = l$. In a vacuum, $\varepsilon = 1$, and the expression for $\sigma_{xx}$ from (80.16) becomes\fn{In the intermediate calculations we put $\hbar = 1$, $c = 1$.}
+\[\begin{gathered}F = \sigma_{xx}(l) = \frac{T}{4\pi} \sideset{}{^\prime}\sum_{n=0}^{\infty} \{ \mathcal{D}_{yy}^E(\zeta_n; l, l) + \mathcal{D}_{zz}^E(\zeta_n; l, l) - \mathcal{D}_{xx}^E(\zeta_n; l, l) \\ \quad{}+ \mathcal{D}_{yy}^H(\zeta_n; l, l) + \mathcal{D}_{zz}^H(\zeta_n; l, l) - \mathcal{D}_{xx}^H(\zeta_n; l, l) \};\end{gathered}\tag{81.1}\]
 in this section the summation suffix will be denoted by $n$.
 
 Because the problem is homogeneous in the $y$ and $z$ directions, the functions $\mathcal{D}_{ik}(\zeta_n; \mathbf{r}, \mathbf{r}')$ depend only on the differences $y-y'$ and $z-z'$ (the arguments $y-y'$ and $z-z'$ are not written out in (81.1)); $\mathcal{D}_{ik}(\zeta_n, \mathbf{q}; x, x')$ are the Fourier components with respect to these variables. Then
@@ -449,16 +449,16 @@ Because the problem is homogeneous in the $y$ and $z$ directions, the functions 
 % Source PDF 349
 \origpage{339}%
 For the functions $\mathcal{D}_{ik}(\zeta_n, \mathbf{q}; x, x')$, equations (79.8) become (with the $y$-axis parallel to the vector $\mathbf{q}$)
-\[\begin{aligned} \left( w^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{zz}(x, x') &= -4\pi\delta(x-x'), \\ \left( w^2 - q^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{yy}(x, x') + iq \frac{\dd }{\dd x} \mathcal{D}_{xy}(x, x') &= -4\pi\delta(x-x'), \\ w^2 \mathcal{D}_{xy}(x, x') + iq d \mathcal{D}_{yy}(x, x') / \dd x &= 0, \\ w^2 \mathcal{D}_{xx}(x, x') + iq d \mathcal{D}_{yx}(x, x') / \dd x &= -4\pi\delta(x-x'), \end{aligned}\]
-where $w = (\varepsilon_{\zeta_n}^{*2} + q^2)^{1/2}$, $\varepsilon = \varepsilon(i\zeta_n)$, and $x'$ acts as a parameter; the components $\mathcal{D}_{xz} = \mathcal{D}_{yz} = 0$, since the equations for them prove to be homogeneous. The solution of this system reduces to that of the two equations
+\[\begin{aligned} \left( w^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{zz}(x, x') &= -4\pi\delta(x-x'), \\ \left( w^2 - q^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{yy}(x, x') + \ii q \frac{\dd }{\dd x} \mathcal{D}_{xy}(x, x') &= -4\pi\delta(x-x'), \\ w^2 \mathcal{D}_{xy}(x, x') + \ii q \dd \mathcal{D}_{yy}(x, x') / \dd x &= 0, \\ w^2 \mathcal{D}_{xx}(x, x') + \ii q \dd \mathcal{D}_{yx}(x, x') / \dd x &= -4\pi\delta(x-x'), \end{aligned}\]
+where $w = (\varepsilon\zeta_n^2 + q^2)^{1/2}$, $\varepsilon = \varepsilon(\ii \zeta_n)$, and $x'$ acts as a parameter; the components $\mathcal{D}_{xz} = \mathcal{D}_{yz} = 0$, since the equations for them prove to be homogeneous. The solution of this system reduces to that of the two equations
 \[\left( w^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{zz}(x, x') = -4\pi\delta(x-x'),\tag{81.3}\]
-\[\left( w^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{yy}(x, x') = -\frac{4\pi w^2}{\varepsilon_{\zeta_n}^{*2}} \delta(x-x'),\tag{81.4}\]
+\[\left( w^2 - \frac{\dd^2}{\dd x^2} \right) \mathcal{D}_{yy}(x, x') = -\frac{4\pi w^2}{\varepsilon\zeta_n^2} \delta(x-x'),\tag{81.4}\]
 and $\mathcal{D}_{xy}$ and $\mathcal{D}_{xx}$ are then determined as
-\[\left. \begin{aligned} \mathcal{D}_{xy}(x, x') &= -\frac{iq}{w^2} \frac{\dd }{\dd x} \mathcal{D}_{yy}(x, x'), \\ \mathcal{D}_{xx}(x, x') &= -\frac{iq}{w^2} \frac{\dd }{\dd x} \mathcal{D}_{yx}(x, x') - \frac{4\pi}{w^2} \delta(x-x'). \end{aligned} \right\}\tag{81.5}\]
+\[\left. \begin{aligned} \mathcal{D}_{xy}(x, x') &= -\frac{\ii q}{w^2} \frac{\dd }{\dd x} \mathcal{D}_{yy}(x, x'), \\ \mathcal{D}_{xx}(x, x') &= -\frac{\ii q}{w^2} \frac{\dd }{\dd x} \mathcal{D}_{yx}(x, x') - \frac{4\pi}{w^2} \delta(x-x'). \end{aligned} \right\}\tag{81.5}\]
 Here it must be taken into account that, from (79.5),
 \[\mathcal{D}_{yx}(\mathbf{r}, \mathbf{r}') = \mathcal{D}_{xy}(\mathbf{r}', \mathbf{r}), \quad \text{and therefore} \quad \mathcal{D}_{yx}(\mathbf{q}; x, x') = \mathcal{D}_{xy}(-\mathbf{q}; x', x).\]
 The boundary conditions, corresponding to continuity of the tangential components of the electric and magnetic fields, amount to requiring the continuity of the quantities $\mathcal{D}_{yk}^E$, $\mathcal{D}_{zk}^E$, $\mathcal{D}_{yk}^H$, $\mathcal{D}_{zk}^H$, or, equivalently, of the quantities
-\[\mathcal{D}_{yk}, \quad \mathcal{D}_{zk}, \quad \nabla\times _{yl} \mathcal{D}_{lk}, \quad \nabla\times _{zl} \mathcal{D}_{lk}.\]
+\[\mathcal{D}_{yk}, \quad \mathcal{D}_{zk}, \quad (\nabla\times)_{yl} \mathcal{D}_{lk}, \quad (\nabla\times)_{zl} \mathcal{D}_{lk}.\]
 Using the first equation (81.5), we find that the following quantities must be continuous at the boundary:
 \[\mathcal{D}_{zz}, \quad \frac{\dd }{\dd x} \mathcal{D}_{zz}, \quad \mathcal{D}_{yy}, \quad \frac{\varepsilon}{w^2} \frac{\dd }{\dd x} \mathcal{D}_{yy}.\tag{81.6}\]
 Since we have in mind to calculate the stress tensor only in the region of the gap, we can immediately take $0 < x' < l$. In the range $0 < x < l$ the functions
@@ -467,106 +467,104 @@ Since we have in mind to calculate the stress tensor only in the region of the g
 $\mathcal{D}_{yy}$ and $\mathcal{D}_{zz}$ are determined by equations (81.3), (81.4) with $\varepsilon = 1$, $w = w_3 = (\zeta_n^2 + q^2)^{1/2}$. In regions 1 ($x < 0$) and 2 ($x > l$), they satisfy the same equations with zero on the right (since here $x \neq x'$) and with respectively $\varepsilon_1$, $w_1$ and $\varepsilon_2$, $w_2$ as $\varepsilon$, $w$.
 
 The subtraction needed according to (80.17) amounts to subtracting from all functions $\mathcal{D}_{ik}$ in the gap region their values for $\varepsilon_1 = \varepsilon_2 = 1$. In particular, therefore, we can immediately omit the second term on the right of the second equation (81.5), so that in the gap region
-\[\mathcal{D}_{xy} = -\frac{iq}{w_3^2} \frac{\dd }{\dd x} \mathcal{D}_{yy}, \quad \mathcal{D}_{xx} = -\frac{iq}{w_3^2} \frac{\dd }{\dd x} \mathcal{D}_{yx}.\tag{81.7}\]
+\[\mathcal{D}_{xy} = -\frac{\ii q}{w_3^2} \frac{\dd }{\dd x} \mathcal{D}_{yy}, \quad \mathcal{D}_{xx} = -\frac{\ii q}{w_3^2} \frac{\dd }{\dd x} \mathcal{D}_{yx}.\tag{81.7}\]
 Before going on to solve the equations, we should make one further comment. The general solution of equations (81.3) and (81.4) is $f^-(x-x') + f^+(x+x')$. Using these equations with (81.7) and the definition of the functions $\mathcal{D}_{ik}^E$ and $\mathcal{D}_{ik}^H$, we can show that the parts of the Green's functions which depend on $x+x'$ make no contribution to the expression (81.1) for the force. We shall not discuss this point further here, as it is already obvious from physical considerations: putting $x = x'$ in a solution of the form $f^+(x+x')$, we should obtain a momentum flux in the gap that varied with the coordinate, which would contradict the law of conservation of momentum. Henceforward we shall therefore include only the expressions for the parts $\mathcal{D}_{ik}$ of the Green's functions that do not depend on $x+x'$.
 
 Let us now determine the function $\mathcal{D}_{zz}$. It satisfies the equations
 \[\left. \begin{aligned} (w_1^2 - \dd^2/\dd x^2) \mathcal{D}_{zz}(x, x') &= 0, & x < 0, \\ (w_2^2 - \dd^2/\dd x^2) \mathcal{D}_{zz}(x, x') &= 0, & x > l, \\ (w_3^2 - \dd^2/\dd x^2) \mathcal{D}_{zz}(x, x') &= -4\pi\delta(x-x'), & 0 < x < l. \end{aligned} \right\}\tag{81.8}\]
 Hence we find
-\[\begin{aligned} \mathcal{D}_{zz} &= Ae^{w_1 x}, \quad x < 0; & \mathcal{D}_{zz} &= Be^{-w_2 x}, \quad x > l; \\ \mathcal{D}_{zz} &= C_1 e^{w_3 x} + C_2 e^{-w_3 x} - (2\pi/w_3) e^{-w_3 |x-x'|}, \quad 0 < x < l. \end{aligned}\]
+\[\begin{aligned} \mathcal{D}_{zz} &= A\e^{w_1 x}, \quad x < 0; \qquad \mathcal{D}_{zz} = B\e^{-w_2 x}, \quad x > l; \\ \mathcal{D}_{zz} &= C_1 \e^{w_3 x} + C_2 \e^{-w_3 x} - (2\pi/w_3) \e^{-w_3 |x-x'|}, \quad 0 < x < l. \end{aligned}\]
 In the last expression we have used the fact that, according to the third equation (81.8), the derivative $\dd \mathcal{D}_{zz}/\dd x$ has a discontinuity of $4\pi$ at $x = x'$. Determining $A$, $B$, $C_1$ and $C_2$ (which are functions of $x'$) from the boundary conditions that $\mathcal{D}_{zz}$ and $\dd \mathcal{D}_{zz}/\dd x$ are continuous, we obtain
-\[\mathcal{D}_{zz} = \frac{4\pi}{w_3 \Delta} \cosh w_3(x-x') - \frac{2\pi}{w_3} e^{-w_3 |x-x'|}, \quad 0 < x < l,\]
+\[\mathcal{D}_{zz} = \frac{4\pi}{w_3 \Delta} \cosh w_3(x-x') - \frac{2\pi}{w_3} \e^{-w_3 |x-x'|}, \quad 0 < x < l,\]
 where
-\[\Delta = 1 - e^{2w_3 l} \frac{(w_1 + w_3)(w_2 + w_3)}{(w_1 - w_3)(w_2 - w_3)}.\]
+\[\Delta = 1 - \e^{2w_3 l} \frac{(w_1 + w_3)(w_2 + w_3)}{(w_1 - w_3)(w_2 - w_3)}.\]
 
 % Source PDF 351
 \origpage{341}%
 Subtracting the value of $\mathcal{D}_{zz}$ for $w_1 = w_2 = w_3$ (and $1/\Delta = 0$), we have finally
 \[\mathcal{D}_{zz} = \frac{4\pi}{w_3\Delta} \cosh w_3(x-x').\]
 Similarly, solving the equation for $\mathcal{D}_{yy}$, we obtain (after the subtraction)
-\[\begin{aligned}\mathcal{D}_{yy} &= \frac{4\pi w_3}{\zeta_n^2 \Delta_1} \cosh w_3(x-x'), \\ \Delta_1 &= 1 - e^{2w_3l} \frac{(\varepsilon_1 w_3 + w_1)(\varepsilon_2 w_3 + w_2)}{(\varepsilon_1 w_3 - w_1)(\varepsilon_2 w_3 - w_2)}\end{aligned}\]
+\[\begin{aligned}\mathcal{D}_{yy} &= \frac{4\pi w_3}{\zeta_n^2 \Delta_1} \cosh w_3(x-x'), \\ \Delta_1 &= 1 - \e^{2w_3l} \frac{(\varepsilon_1 w_3 + w_1)(\varepsilon_2 w_3 + w_2)}{(\varepsilon_1 w_3 - w_1)(\varepsilon_2 w_3 - w_2)}\end{aligned}\]
 and, using (81.7),
-\[\begin{aligned}\mathcal{D}_{xy} &= \mathcal{D}_{yx} = -(4\pi i q / \zeta_n^2 \Delta_1) \sinh w_3(x-x'), \\ \mathcal{D}_{xx} &= -(4\pi q^2 / \zeta_n^2 w_3 \Delta_1) \cosh w_3(x-x').\end{aligned}\]
+\[\begin{aligned}\mathcal{D}_{xy} &= \mathcal{D}_{yx} = -(4\pi \ii  q / \zeta_n^2 \Delta_1) \sinh w_3(x-x'), \\ \mathcal{D}_{xx} &= -(4\pi q^2 / \zeta_n^2 w_3 \Delta_1) \cosh w_3(x-x').\end{aligned}\]
 Now, calculating the functions $\mathcal{D}_{ik}^E$ and $\mathcal{D}_{ik}^H$, and then transforming them in accordance with (81.2), and substituting in (81.1), we obtain
-\[F(l) = -\frac{T}{2\pi} \sum_{n=0}^{\infty} \int_0^\infty w_3 \left( \frac{1}{\Delta} + \frac{1}{\Delta_1} \right) q \dd q.\]
+\[F(l) = -\frac{T}{2\pi} \sideset{}{^\prime}\sum_{n=0}^{\infty} \int_0^\infty w_3 \left( \frac{1}{\Delta} + \frac{1}{\Delta_1} \right) q \dd q.\]
 Finally, changing to a new variable of integration $p$ with $q = \zeta_n \sqrt{(p^2-1)}$, and returning to ordinary units, we have as the expression for the force $F$ on unit area of each of the two bodies separated by a gap of width $l$
-\[\begin{aligned}F(l) &= \frac{T}{\pi c^3} \sum_{n=0}^{\infty} \zeta_n^3 \int_1^\infty p^2 \left\{ \left[ \frac{(s_1+p)(s_2+p)}{(s_1-p)(s_2-p)} \exp \left( \frac{2p\zeta_n l}{c} \right) - 1 \right]^{-1} \right. \\ &\quad \left. + \left[ \frac{(s_1+p\varepsilon_1)(s_2+p\varepsilon_2)}{(s_1-p\varepsilon_1)(s_2-p\varepsilon_2)} \exp \left( \frac{2p\zeta_n l}{c} \right) - 1 \right]^{-1} \right\} \dd p, \quad (81.9)\end{aligned}\]
-where $s_1 = \sqrt{(\varepsilon_1-1+p^2)}$, $s_2 = \sqrt{(\varepsilon_2-1+p^2)}$, $\zeta_n = 2\pi nT/\hbar$, $\varepsilon_1$ and $\varepsilon_2$ being functions of the imaginary frequency $\omega = i\zeta_n$; in this connection it should be remembered that $\varepsilon(i\zeta)$ is a positive real quantity that decreases monotonically from its electrostatic value $\varepsilon_0$ at $\zeta = 0$ to 1 at $\zeta = \infty$.\fn{Formula (81.9) has been derived on the assumption that both bodies are isotropic. Its application to crystals therefore depends on neglecting the anisotropy of their permittivity. Although this is entirely legitimate in most cases, the anisotropy of bodies causes in general a specific effect, namely a torque tending to rotate the bodies relative to one another.} The positive values of $F$ correspond to attraction between the bodies. The integrand in each term of the sum (81.9) is positive, and for any given $p$ and $\zeta_n$ decreases monotonically
+\[\begin{aligned}F(l) &= \frac{T}{\pi c^3} \sideset{}{^\prime}\sum_{n=0}^{\infty} \zeta_n^3 \int_1^\infty p^2 \left\{ \left[ \frac{(s_1+p)(s_2+p)}{(s_1-p)(s_2-p)} \exp \left( \frac{2p\zeta_n l}{c} \right) - 1 \right]^{-1} \right. \\ &\quad \left. + \left[ \frac{(s_1+p\varepsilon_1)(s_2+p\varepsilon_2)}{(s_1-p\varepsilon_1)(s_2-p\varepsilon_2)} \exp \left( \frac{2p\zeta_n l}{c} \right) - 1 \right]^{-1} \right\} \dd p, \end{aligned}\tag{81.9}\]
+where $s_1 = \sqrt{(\varepsilon_1-1+p^2)}$, $s_2 = \sqrt{(\varepsilon_2-1+p^2)}$, $\zeta_n = 2\pi nT/\hbar$, $\varepsilon_1$ and $\varepsilon_2$ being functions of the imaginary frequency $\omega = \ii \zeta_n$; in this connection it should be remembered that $\varepsilon(\ii \zeta)$ is a positive real quantity that decreases monotonically from its electrostatic value $\varepsilon_0$ at $\zeta = 0$ to 1 at $\zeta = \infty$.\fn{Formula (81.9) has been derived on the assumption that both bodies are isotropic. Its application to crystals therefore depends on neglecting the anisotropy of their permittivity. Although this is entirely legitimate in most cases, the anisotropy of bodies causes in general a specific effect, namely a torque tending to rotate the bodies relative to one another.} The positive values of $F$ correspond to attraction between the bodies. The integrand in each term of the sum (81.9) is positive, and for any given $p$ and $\zeta_n$ decreases monotonically
 % Source PDF 352
 \origpage{342}%
-as $l$ increases.\fn{This is easily seen by noting that for $s = \sqrt{(\varepsilon - 1 + p^2)}$ (and $p \gg 1$) we have the inequalities $\varepsilon p > s > p$ when $\varepsilon > 1$.} Hence $F > 0$ and $\dd F/\dd l < 0$, i.e.~the bodies (separated by a vacuum gap) attract each other with a force that decreases monotonically with increasing distance.
+as $l$ increases.\fn{This is easily seen by noting that for $s = \sqrt{(\varepsilon - 1 + p^2)}$ (and $p \ge 1$) we have the inequalities $\varepsilon p > s > p$ when $\varepsilon > 1$.} Hence $F > 0$ and $\dd F/\dd l < 0$, i.e.~the bodies (separated by a vacuum gap) attract each other with a force that decreases monotonically with increasing distance.
 
 The general formula (81.9) is very complicated. It can be considerably simplified, however, because the influence of the temperature on the interaction force is usually quite unimportant.\fn{In speaking of the influence of the temperature, we are not referring to that due simply to the temperature dependence of the permittivity itself.} The reason is that, because of the exponentials in the integrands in (81.9), only those terms are important in the sum which have $\zeta_n \sim c/l$ or $n \sim c\hbar/lT$. In the case $lT/c\hbar \ll 1$ the important values of $n$ are therefore large, and in (81.9) we can change from summation to integration over $\dd n = \hbar \dd \zeta/2\pi T$. The temperature then disappears from the formula, and the result is
-\[F(l) = \frac{\hbar}{2\pi^2 c^3} \int_0^\infty \int_1^\infty p^2 \zeta^3 \left\{ \left[ \frac{(s_1+p)(s_2+p)}{(s_1-p)(s_2-p)} \exp\left(\frac{2p\zeta l}{c}\right) - 1 \right]^{-1} + \left[ \frac{(s_1+p\varepsilon_1)(s_2+p\varepsilon_2)}{(s_1-p\varepsilon_1)(s_2-p\varepsilon_2)} \exp\left(\frac{2p\zeta l}{c}\right) - 1 \right]^{-1} \right\} \dd p \dd \zeta.\tag{81.10}\]
+\[\begin{gathered} F(l) = \frac{\hbar}{2\pi^2 c^3} \int_0^\infty \int_1^\infty p^2 \zeta^3 \Biggl\{ \left[ \frac{(s_1+p)(s_2+p)}{(s_1-p)(s_2-p)} \exp\left(\frac{2p\zeta l}{c}\right) - 1 \right]^{-1} \\ \qquad{}+ \left[ \frac{(s_1+p\varepsilon_1)(s_2+p\varepsilon_2)}{(s_1-p\varepsilon_1)(s_2-p\varepsilon_2)} \exp\left(\frac{2p\zeta l}{c}\right) - 1 \right]^{-1} \Biggr\} \dd p \dd \zeta.\end{gathered}\tag{81.10}\]
 According to the above discussion, this is valid for distances $l \ll c\hbar/T$, and even at room temperatures the distances concerned are up to about $10^{-4}$ cm.
 
 Formula (81.10) can be considerably further simplified in two limiting cases.
 
 \section{Forces of molecular interaction between solid bodies. Limiting cases}
 
-Limiting cases
-
 Let us first consider the limiting case of ``small'' distances, by which we mean distances small in comparison with the characteristic wavelengths $\lambda_0$ of the absorption spectra of the bodies concerned. The temperatures that may be in question for condensed bodies are always small compared with the $\hbar\omega_0$ important here (for example, in the visible spectrum), and the inequality $lT/c\hbar \ll 1$ is therefore always satisfied.
 
 Because of the exponential factor in the denominators of the integrand, the important range in the integration with respect to $p$ is that where $p\zeta l/c \sim 1$. Here $p \gg 1$, and therefore we can put $s_1 \approx s_2 \approx p$ in determining the principal term in the integral. In this approximation, the first term in the braces in (81.10) is zero. The second term, with a new variable of integration $x = 2p\zeta l/c$, gives
-\[F(l) = \frac{\hbar}{16\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 \left[ \frac{(\varepsilon_1+1)(\varepsilon_2+1)}{(\varepsilon_1-1)(\varepsilon_2-1)} e^x - 1 \right]^{-1} \dd x \dd \zeta;\tag{82.1}\]
+\[F(l) = \frac{\hbar}{16\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 \left[ \frac{(\varepsilon_1+1)(\varepsilon_2+1)}{(\varepsilon_1-1)(\varepsilon_2-1)} \e^x - 1 \right]^{-1} \dd x \dd \zeta;\tag{82.1}\]
 % Source PDF 353
 \origpage{343}%
 in this approximation, the lower limit of integration with respect to $x$ is replaced by zero.\fn{An integral of the form
-\[\frac{1}{2} a \int_0^\infty \frac{x^2 \dd x}{ae^x - 1}\]
+\[\frac{1}{2} a \int_0^\infty \frac{x^2 \dd x}{a\e^x - 1}\]
 varies only slightly, from 1 to 1.2, when $a$ varies from $\infty$ to 1. We can therefore write (82.1) with sufficient accuracy in practice, as
-\[F = \frac{\hbar \bar{\omega}}{8\pi^2 F}, \quad \bar{\omega} = \int_0^\infty \frac{[\varepsilon_1(i\zeta) - 1][\varepsilon_2(i\zeta) - 1]}{[\varepsilon_1(i\zeta) + 1][\varepsilon_2(i\zeta) + 1]} \dd \zeta.\]
+\[F = \frac{\hbar \bar{\omega}}{8\pi^2 l^3}, \quad \bar{\omega} = \int_0^\infty \frac{[\varepsilon_1(\ii \zeta) - 1][\varepsilon_2(\ii \zeta) - 1]}{[\varepsilon_1(\ii \zeta) + 1][\varepsilon_2(\ii \zeta) + 1]} \dd \zeta.\]
 The quantity $\bar{\omega}$ acts as a frequency characterizing the absorption spectra of the two bodies.}
 
-In this case, the force is inversely proportional to the cube of the distance, as we should expect in accordance with the usual behaviour of the van der Waals forces between two atoms; see the next footnote. The functions $\varepsilon(i\zeta) - 1$ decrease monotonically with increasing $\zeta$ and tend to zero. Hence the values of $\zeta$ beyond some $\zeta_0$ no longer contribute significantly to the integral; the condition for $l$ to be small means that we must have $l \ll c/\zeta_0$.
+In this case, the force is inversely proportional to the cube of the distance, as we should expect in accordance with the usual behaviour of the van der Waals forces between two atoms; see the next footnote. The functions $\varepsilon(\ii \zeta) - 1$ decrease monotonically with increasing $\zeta$ and tend to zero. Hence the values of $\zeta$ beyond some $\zeta_0$ no longer contribute significantly to the integral; the condition for $l$ to be small means that we must have $l \ll c/\zeta_0$.
 
 We shall show how the change can be made from the macroscopic formula (82.1) to the interaction of individual atoms in vacuum. To do so, we formally assume that both bodies are sufficiently rarefied. Macroscopically, this means that their permittivities are almost unity, i.e.~that $\varepsilon_1 - 1$ and $\varepsilon_2 - 1$ are small. From (82.1) we then have with the necessary accuracy
-\[\begin{aligned} F &= \frac{\hbar}{64\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 e^{-x} (\varepsilon_1 - 1) (\varepsilon_2 - 1) \dd x \dd \zeta \\ &= \frac{\hbar}{32\pi^2 l^3} \int_0^\infty [\varepsilon_1(i\zeta) - 1] [\varepsilon_2(i\zeta) - 1] \dd \zeta. \end{aligned}\]
-Expressing $\varepsilon(i\zeta)$ in terms of im $\varepsilon(\omega)$ on the real $\omega$-axis, by (80.18), we obtain
-\[\begin{aligned} F &= \frac{\hbar}{8\pi^4 l^3} \int_0^\infty \int_0^\infty \frac{\omega_1 \omega_2 \operatorname{im} \varepsilon_1(\omega_1) \operatorname{im} \varepsilon_2(\omega_2)}{(\omega_1^2 + \zeta^2)(\omega_2^2 + \zeta^2)} \dd \zeta \dd \omega_1 \dd \omega_2 \\ &= \frac{\hbar}{16\pi^3 l^3} \int_0^\infty \int_0^\infty \frac{\operatorname{im} \varepsilon_1(\omega_1) \operatorname{im} \varepsilon_2(\omega_2)}{\omega_1 + \omega_2} \dd \omega_1 \dd \omega_2. \end{aligned}\tag{82.2}\]
+\[\begin{aligned} F &= \frac{\hbar}{64\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 \e^{-x} (\varepsilon_1 - 1) (\varepsilon_2 - 1) \dd x \dd \zeta \\ &= \frac{\hbar}{32\pi^2 l^3} \int_0^\infty [\varepsilon_1(\ii \zeta) - 1] [\varepsilon_2(\ii \zeta) - 1] \dd \zeta. \end{aligned}\]
+Expressing $\varepsilon(\ii \zeta)$ in terms of im $\varepsilon(\omega)$ on the real $\omega$-axis, by (80.18), we obtain
+\[\begin{aligned} F &= \frac{\hbar}{8\pi^4 l^3} \iiint\limits_0^\infty \frac{\omega_1 \omega_2 \operatorname{im} \varepsilon_1(\omega_1) \operatorname{im} \varepsilon_2(\omega_2)}{(\omega_1^2 + \zeta^2)(\omega_2^2 + \zeta^2)} \dd \zeta \dd \omega_1 \dd \omega_2 \\ &= \frac{\hbar}{16\pi^3 l^3} \int_0^\infty \int_0^\infty \frac{\operatorname{im} \varepsilon_1(\omega_1) \operatorname{im} \varepsilon_2(\omega_2)}{\omega_1 + \omega_2} \dd \omega_1 \dd \omega_2. \end{aligned}\tag{82.2}\]
 This force corresponds to an interaction of atoms with energy
 \[U(r) = -\frac{3\hbar}{8\pi^4 n_1 n_2 r^6} \iint \frac{\operatorname{im} \varepsilon_1(\omega_1) \operatorname{im} \varepsilon_2(\omega_2)}{\omega_1 + \omega_2} \dd \omega_1 \dd \omega_2,\tag{82.3}\]
 % Source PDF 354
 \origpage{344}%
-where $r$ is the distance between the atoms; $n_1, n_2$ are the number densities of atoms in the two bodies.\fn{If the potential energy of the interaction of atoms 1 and 2 is $U(r) = -ar^{-6}$, the total energy of pair interactions of all the atoms in two half-spaces separated by a gap of width $l$ is $U_{\text{tot}} = -a \pi n_1 n_2 / 12l^4$. The force is $F = \dd U_{\text{tot}}/\dd l = a \pi n_1 n_2 / 6l^3$. This is the correspondence between (82.2) and (82.3).} This formula agrees with London's formula in quantum mechanics, which is derived by applying ordinary perturbation theory to the dipole interaction of two atoms (see \emph{QM}, \S{}89, Problem). In making the comparison, it must be borne in mind that the imaginary part of $\varepsilon(\omega)$ is related to the spectral density of ``oscillator strengths'' $f(\omega)$ by
+where $r$ is the distance between the atoms; $n_1, n_2$ are the number densities of atoms in the two bodies.\fn{If the potential energy of the interaction of atoms 1 and 2 is $U(r) = -ar^{-6}$, the total energy of pair interactions of all the atoms in two half-spaces separated by a gap of width $l$ is $U_{\text{tot}} = -a \pi n_1 n_2 / 12l^2$. The force is $F = \dd U_{\text{tot}}/\dd l = a \pi n_1 n_2 / 6l^3$. This is the correspondence between (82.2) and (82.3).} This formula agrees with London's formula in quantum mechanics, which is derived by applying ordinary perturbation theory to the dipole interaction of two atoms (see \emph{QM}, \S{}89, Problem). In making the comparison, it must be borne in mind that the imaginary part of $\varepsilon(\omega)$ is related to the spectral density of ``oscillator strengths'' $f(\omega)$ by
 \[\omega \operatorname{im} \varepsilon(\omega) = (2\pi^2 e^2/m) nf(\omega),\]
 where $e$ and $m$ are the electron charge and mass; see \emph{ECM}, \S{}62. The oscillator strengths are expressed, in the usual manner, in terms of the squared matrix elements of the dipole moments of the atoms; see \emph{QM}, (149.10).
 
 Let us now turn to the opposite case of ``large'' distances, $l \gg \lambda_0$. We shall, however, suppose that the distances are still not so large as to violate the inequality $lT/\hbar c \ll 1$.
 
-In (81.10) we again use a new variable of integration $x = 2pl\zeta/c$, but leave $p$ and not $\zeta$ as the second variable. Then $\varepsilon_1$ and $\varepsilon_2$ are functions of $i\zeta = ixc/2pl$. On account of the factor $e^x$ in the denominators of the integrand, the important values of $x$ in the integral with respect to $x$ are $\sim 1$, and since $p \gg 1$ the argument of $\varepsilon$ for large $l$ is almost zero throughout the important range of values of the variables. Accordingly, we can replace $\varepsilon_1$ and $\varepsilon_2$ simply by their values for $\zeta = 0$, i.e.~the electrostatic permittivities $\varepsilon_{10}$ and $\varepsilon_{20}$. Thus we have finally
-\[F = \frac{\hbar c}{32\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3}{p^2} \left\{ \left[ \frac{(s_{10}+p)(s_{20}+p)}{(s_{10}-p)(s_{20}-p)} e^{x-1} \right]^{-1} + \left[ \frac{(s_{10}+p\varepsilon_{10})(s_{20}+p\varepsilon_{20})}{(s_{10}-p\varepsilon_{10})(s_{20}-p\varepsilon_{20})} e^{x-1} \right]^{-1} \right\} \dd p \dd x,\tag{82.4}\]
+In (81.10) we again use a new variable of integration $x = 2pl\zeta/c$, but leave $p$ and not $\zeta$ as the second variable. Then $\varepsilon_1$ and $\varepsilon_2$ are functions of $\ii \zeta = \ii xc/2pl$. On account of the factor $\e^x$ in the denominators of the integrand, the important values of $x$ in the integral with respect to $x$ are $\sim 1$, and since $p \ge 1$ the argument of $\varepsilon$ for large $l$ is almost zero throughout the important range of values of the variables. Accordingly, we can replace $\varepsilon_1$ and $\varepsilon_2$ simply by their values for $\zeta = 0$, i.e.~the electrostatic permittivities $\varepsilon_{10}$ and $\varepsilon_{20}$. Thus we have finally
+\[\begin{gathered} F = \frac{\hbar c}{32\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3}{p^2} \Biggl\{ \left[ \frac{(s_{10}+p)(s_{20}+p)}{(s_{10}-p)(s_{20}-p)} e^x-1 \right]^{-1} \\ \qquad{}+ \left[ \frac{(s_{10}+p\varepsilon_{10})(s_{20}+p\varepsilon_{20})}{(s_{10}-p\varepsilon_{10})(s_{20}-p\varepsilon_{20})} e^x-1 \right]^{-1} \Biggr\} \dd p \dd x,\end{gathered}\tag{82.4}\]
 \[s_{10} = \sqrt{(\varepsilon_{10}-1+p^2)}, \quad s_{20} = \sqrt{(\varepsilon_{20}-1+p^2)}.\]
 The law of decrease with distance as $l^{-4}$ here corresponds to the decrease of the van der Waals forces between two atoms with allowance for retardation (see below).
 
-Formula (82.4) reduces to a very simple expression when both bodies are metals. For metals, $\varepsilon(i\zeta) \rightarrow \infty$ as $\zeta \rightarrow 0$, and we can therefore take $\varepsilon_0 = \infty$. Putting $\varepsilon_{10} = \varepsilon_{20} = \infty$, we obtain
-\[F = \frac{\hbar c}{16\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3 \dd p \dd z}{p^2(e^x-1)} = \frac{\pi^2}{240} \frac{\hbar c}{l^4}\tag{82.5}\]
+Formula (82.4) reduces to a very simple expression when both bodies are metals. For metals, $\varepsilon(\ii \zeta) \rightarrow \infty$ as $\zeta \rightarrow 0$, and we can therefore take $\varepsilon_0 = \infty$. Putting $\varepsilon_{10} = \varepsilon_{20} = \infty$, we obtain
+\[F = \frac{\hbar c}{16\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3 \dd p \dd z}{p^2(\e^x-1)} = \frac{\pi^2}{240} \frac{\hbar c}{l^4}\tag{82.5}\]
 % Source PDF 355
 \origpage{345}%
-(H. B. G. Casimir 1948). This force is independent of the nature of the metals, a property which does not hold at small distances, where the interaction force depends on the behaviour of the function $\varepsilon(i\zeta)$ for all values of $\zeta$ and not only at $\zeta = 0$.
+(H. B. G. Casimir 1948). This force is independent of the nature of the metals, a property which does not hold at small distances, where the interaction force depends on the behaviour of the function $\varepsilon(\ii \zeta)$ for all values of $\zeta$ and not only at $\zeta = 0$.
 
-Figure 18 shows a graph of the function $\phi_H(\varepsilon_0)$, which gives the attractive force between two identical insulators ($\varepsilon_{10} = \varepsilon_{20} \equiv \varepsilon_0$); formula (82.4) is written as
+Figure 18 shows a graph of the function $\phi_{ii}(\varepsilon_0)$, which gives the attractive force between two identical insulators ($\varepsilon_{10} = \varepsilon_{20} \equiv \varepsilon_0$); formula (82.4) is written as
 \[F = \frac{\pi^2}{240} \frac{\hbar c}{l^4} \left( \frac{\varepsilon_0 - 1}{\varepsilon_0 + 1} \right)^2 \phi_{ii}(\varepsilon_0).\tag{82.6}\]
 \begin{figure}[htbp]
   \centering\input{figures/fig018}
   \caption{}\label{fig:18}
 \end{figure}
-The same diagram shows the function $\phi_{im}(\varepsilon_0)$, which gives the attractive force for an insulator and a metal ($\varepsilon_{10} = \varepsilon_0$, $\varepsilon_{20} = \infty$), from the formula\fn{As $\varepsilon_0 \rightarrow 1$, the functions $\phi_H$ and $\phi_{im}$ tend to 0.35 and 0.46 respectively, corresponding to the limiting forms (82.8) and (1) in the Problem. As $\varepsilon_0 \rightarrow \infty$, both functions tend to unity, corresponding to (82.5).}
+The same diagram shows the function $\phi_{im}(\varepsilon_0)$, which gives the attractive force for an insulator and a metal ($\varepsilon_{10} = \varepsilon_0$, $\varepsilon_{20} = \infty$), from the formula\fn{As $\varepsilon_0 \rightarrow 1$, the functions $\phi_{ii}$ and $\phi_{im}$ tend to 0.35 and 0.46 respectively, corresponding to the limiting forms (82.8) and (1) in the Problem. As $\varepsilon_0 \rightarrow \infty$, both functions tend to unity, corresponding to (82.5).}
 \[F = \frac{\pi^2}{240} \frac{\hbar c}{l^4} \frac{\varepsilon_0 - 1}{\varepsilon_0 + 1} \phi_{im}(\varepsilon_0).\tag{82.7}\]
 In (82.4) we make the transition to the interaction of individual atoms, as was done above for formula (82.1). For small $\varepsilon_0 - 1$, we have
 \[s_0 - p \approx (\varepsilon_0 - 1)/2p, \quad s_0 - p\varepsilon_0 \approx (\varepsilon_0 - 1)(-p + \frac{1}{2}p^{-1}),\]
 and the integral (82.4) becomes
-\[F = \frac{\hbar c}{32\pi^2 l^4} (\varepsilon_{10} - 1)(\varepsilon_{20} - 1) \int_0^\infty x^3 e^{-x} \dd x \int_1^\infty \frac{1 - 2p^2 + 2p^4}{8p^6} \dd p,\]
+\[F = \frac{\hbar c}{32\pi^2 l^4} (\varepsilon_{10} - 1)(\varepsilon_{20} - 1) \int_0^\infty x^3 \e^{-x} \dd x \int_1^\infty \frac{1 - 2p^2 + 2p^4}{8p^6} \dd p,\]
 whence
 \[F = \frac{\hbar c}{l^4} \frac{23}{640\pi^2} (\varepsilon_{10} - 1)(\varepsilon_{20} - 1).\tag{82.8}\]
 % Source PDF 356
 \origpage{346}%
 This force corresponds to the interaction of two atoms with energy
-\[U(r) = -\frac{23\hbar c}{4\pi r^2} \alpha_1 \alpha_2,\tag{82.9}\]
+\[U(r) = -\frac{23\hbar c}{4\pi r^7} \alpha_1 \alpha_2,\tag{82.9}\]
 where $\alpha_1$ and $\alpha_2$ are the static polarizabilities of the atoms ($\varepsilon_0 = 1 + 4\pi n\alpha$). Formula (82.9) agrees with the result of the calculation in quantum electrodynamics for the attraction of two atoms at sufficiently large distances, when retardation effects become important (see \emph{RQT}, \S{}85).
 
 Lastly, let us consider distances so great that $lT/\hbar c \gg 1$, the opposite inequality to that required for the effect of the temperature to be negligible. In this case only the first term in the sum (81.9) need be retained, but we cannot immediately put $n = 0$ in this term, since there is an indeterminacy: the factor $\zeta_n^3$ is zero, but the integral with respect to $p$ diverges. This difficulty can be avoided by at first using instead of $p$ a new variable of integration $x = 2p\zeta_n l/c$ (so that the factor $\zeta_n^3$ disappears). Then putting $\zeta_n = 0$, we obtain
-\[F = \frac{T}{16\pi l^3} \int_0^\infty x^2 \left[ \frac{(\varepsilon_{10}+1)(\varepsilon_{20}+1)}{(\varepsilon_{10}-1)(\varepsilon_{20}-1)} e^x - 1 \right]^{-1} \dd x.\tag{82.10}\]
+\[F = \frac{T}{16\pi l^3} \int_0^\infty x^2 \left[ \frac{(\varepsilon_{10}+1)(\varepsilon_{20}+1)}{(\varepsilon_{10}-1)(\varepsilon_{20}-1)} \e^x - 1 \right]^{-1} \dd x.\tag{82.10}\]
 Thus, at sufficiently large distances the decrease of the attractive force becomes slower, and returns to the $l^{-3}$ law, but with a coefficient that depends on the temperature; all subsequent terms in the sum in (81.9) decrease exponentially with increasing $l$. The condition $lT/\hbar c \gg 1$ is essentially the classicality condition ($\hbar\omega \ll T$, where $\omega \sim c/l$). It is therefore natural that the expression (82.10) does not involve $\hbar$.\fn{The formulae obtained in \S{}\S{}81 and 82 can be generalized to include the case where the gap between the solids is filled with a liquid and the case of a thin liquid film on a solid surface; see I. E. Dzyaloshinskii, E. M. Lifshitz and L. P. Pitaevskii, \emph{Soviet Physics Uspekhi} 4, 153, 1961 (= \emph{Advances in Physics} 10, 165, 1961).}
 
 \par\Needspace{7\baselineskip}\medskip\centerline{\scshape Problem}\par\nobreak\smallskip
@@ -574,7 +572,7 @@ Thus, at sufficiently large distances the decrease of the attractive force becom
 Find the law of interaction of an atom with a metal wall at ``large'' distances.
 
 \solution The interaction of an individual atom with a condensed body can be found by considering only one of the bodies (labelled 2, say) as a rarefied medium. Regarding $\varepsilon_{20}-1$ as small and putting $\varepsilon_{10} = \infty$, we obtain from (82.4)
-\[F = \frac{\hbar c(\varepsilon_{20}-1)}{32\pi^2 l^4} \int_0^\infty x^3 e^{-x^2} \dd x \int_1^\infty \frac{\dd p}{2p^2} = \frac{3\hbar c(\varepsilon_{20}-1)}{32\pi^2 l^4}.\tag{1}\]
+\[F = \frac{\hbar c(\varepsilon_{20}-1)}{32\pi^2 l^4} \int_0^\infty x^3 \e^{-x} \dd x \int_1^\infty \frac{\dd p}{2p^2} = \frac{3\hbar c(\varepsilon_{20}-1)}{32\pi^2 l^4}.\tag{1}\]
 If the atom-wall interaction energy is $U = -aL^{-4}$ (where $L$ is the distance from the atom to the wall), the energy of interaction of atoms in a half-space separated from the wall by a gap $l$ is $U_{\text{tot}} = -an/3l^3$, and the force $F = \dd U_{\text{tot}}/\dd l = an/l^4$. Thus the value found for $F$ corresponds to the attraction of an individual atom to the wall with the energy
 \[U(L) = -3\alpha_2 \hbar c / 8\pi L^4\tag{2}\]
 (H. B. G. Casimir and D. Polder 1948).
@@ -582,8 +580,8 @@ If the atom-wall interaction energy is $U = -aL^{-4}$ (where $L$ is the distance
 % Source PDF 357
 \origpage{347}%
 For the interaction of an atom with an insulating wall, the same method gives
-\[U(L) = -\frac{3\hbar\alpha_2}{8\pi L^4} \frac{e_{10}-1}{e_{10}+1} \phi_{el}(e_{10})\]
-with the function $\phi_{el}$ shown graphically in Fig.~18. As $e_{10} \rightarrow 1$ this function tends to the value $23/30 = 0.77$, corresponding to (82.8).
+\[U(L) = -\frac{3\hbar c\alpha_2}{8\pi L^4} \frac{\varepsilon_{10}-1}{\varepsilon_{10}+1} \phi_{ai}(\varepsilon_{10})\]
+with the function $\phi_{ai}$ shown graphically in Fig.~18. As $\varepsilon_{10} \rightarrow 1$ this function tends to the value $23/30 = 0.77$, corresponding to (82.8).
 
 \section{Asymptotic behaviour of the correlation function in a liquid}
 
@@ -600,59 +598,59 @@ To calculate the correlation function, we use its relation to the second variati
 for the change in the free energy due to density fluctuations (at a given
 % Source PDF 358
 \origpage{348}%
-temperature). The Fourier component $\phi(\mathbf{k}) \equiv \phi(k)$ of this function is related to the required function $v(k)$ by
-\[v(k) = \frac{T}{\hbar \phi(k)} - 1;\tag{83.3}\]
+temperature). The Fourier component $\phi(\mathbf{k}) \equiv \phi(k)$ of this function is related to the required function $\nu(k)$ by
+\[\nu(k) = \frac{T}{\bar n \phi(k)} - 1;\tag{83.3}\]
 see Part 1, (116.14). We must emphasize that this formula assumes the fluctuations to be classical, for which it is necessary that $\hbar\omega \ll T$, where $\omega$ is the frequency of oscillations with wave number $k$. With $\omega \sim ku$ (where $u$ is the velocity of sound in the liquid) we get the condition
 \[\hbar ku \ll T,\tag{83.4}\]
 corresponding to distances $r \gg \hbar u/T$.
 
 The ``regular'' part of the function $\phi(k)$, due to the short-range forces, can be expanded in powers of $k$; taking (when $ka \ll 1$) only the first term of the expansion and denoting it by $b$, we can write
 \[\phi(k) \approx b + \phi_1(k),\tag{83.5}\]
-where $\phi_1(k)$ is the ``singular'' part that is now of interest.\fn{The constant $b$ is expressed in terms of the thermodynamic quantities for the liquid by $b = (1/\hbar)(\partial P/\partial \bar{n})_T$; see Part 1, \S{}152.} Because the van der Waals forces are relatively weak, $\phi_1(k) \ll b$, and so the result of substituting (83.5) in (83.3) can be put in the form
-\[v(k) = \frac{T}{\hbar b} - 1 - \frac{T}{\hbar b^2} \phi_1(k).\tag{83.6}\]
-Since $v(k)$ and $\phi_1(k)$ are linearly related, the function $v(r)$ at large distances is simply
-\[v(r) = -(T/\hbar b^2) \phi_1(r).\tag{83.7}\]
+where $\phi_1(k)$ is the ``singular'' part that is now of interest.\fn{The constant $b$ is expressed in terms of the thermodynamic quantities for the liquid by $b = (1/\bar n)(\partial P/\partial \bar{n})_T$; see Part 1, \S{}152.} Because the van der Waals forces are relatively weak, $\phi_1(k) \ll b$, and so the result of substituting (83.5) in (83.3) can be put in the form
+\[\nu(k) = \frac{T}{\bar n b} - 1 - \frac{T}{\bar n b^2} \phi_1(k).\tag{83.6}\]
+Since $\nu(k)$ and $\phi_1(k)$ are linearly related, the function $\nu(r)$ at large distances is simply
+\[\nu(r) = -(T/\bar n b^2) \phi_1(r).\tag{83.7}\]
 The first ($k$-independent) term in (83.6) corresponds to a coordinate function constant $\times \delta(\mathbf{r})$ due to the short-range forces (if their range of action is regarded as negligible).
 
 To determine $\phi_1(r)$, we start from formula (80.11) for the variation of the free energy. Putting there
-\[\delta \varepsilon(i_s^*, \mathbf{r}) = \frac{\partial \varepsilon(i_s^*, \mathbf{r})}{\partial \bar{n}} \delta n(\mathbf{r}),\tag{83.8}\]
+\[\delta \varepsilon(\ii\zeta_s, \mathbf{r}) = \frac{\partial \varepsilon(\ii\zeta_s)}{\partial \bar{n}} \delta n(\mathbf{r}),\tag{83.8}\]
 we see that the expression
-\[- \frac{T}{4\pi\hbar c^2} \sum_{s=0}^{\infty} \zeta_s^2 \mathcal{D}_{II}(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon(i_s^*, \mathbf{r})}{\partial \bar{n}}\]
+\[- \frac{T}{4\pi\hbar c^2} \sideset{}{^\prime}\sum_{s=0}^{\infty} \zeta_s^2 \mathcal{D}_{ll}(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon(\ii\zeta_s)}{\partial \bar{n}}\]
 % Source PDF 359
 \origpage{349}%
-is the first variational derivative of the free energy with respect to the density. For the second differentiation we must vary this expression in turn, obtaining\fn{Only the function $\mathcal{D}_{il}$ is varied. Varying $\varepsilon$ would lead to a term of the form constant $\times \delta(\mathbf{r})$ in $\phi(r)$, which does not relate to the long-range forces.}
-\[-\frac{T}{4\pi\hbar c^2} \sum_{s=0}^{\infty} \zeta_s^2 \delta \mathcal{D}_{il}(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}}.\tag{83.9}\]
+is the first variational derivative of the free energy with respect to the density. For the second differentiation we must vary this expression in turn, obtaining\fn{Only the function $\mathcal{D}_{ll}$ is varied. Varying $\varepsilon$ would lead to a term of the form constant $\times \delta(\mathbf{r})$ in $\phi(r)$, which does not relate to the long-range forces.}
+\[-\frac{T}{4\pi\hbar c^2} \sideset{}{^\prime}\sum_{s=0}^{\infty} \zeta_s^2 \delta \mathcal{D}_{ll}(\zeta_s; \mathbf{r}, \mathbf{r}) \frac{\partial \varepsilon(\ii \zeta_s)}{\partial \bar{n}}.\tag{83.9}\]
 The function $\mathcal{D}$ itself satisfies equation (79.8):
-\[\left[ \frac{\partial^2}{\partial x_i \partial x_i} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(i\zeta_s, \mathbf{r}) \delta_{il} \right] \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -4\pi\hbar \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'),\tag{83.10}\]
+\[\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(\ii \zeta_s, \mathbf{r}) \delta_{il} \right] \mathcal{D}_{lk}(\zeta_s; \mathbf{r}, \mathbf{r}') = -4\pi\hbar \delta_{ik} \delta(\mathbf{r} - \mathbf{r}'),\tag{83.10}\]
 and its variation gives the equation for the variation of $\mathcal{D}$:
-\[\left[ \frac{\partial^2}{\partial x_i \partial x_i} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(i\zeta_s, \delta_{il}) \right] \delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -\frac{\zeta_s^2}{c^2} \delta \varepsilon(i\zeta_s, \mathbf{r}) \mathcal{D}(\zeta_s; \mathbf{r}, \mathbf{r}').\tag{83.11}\]
+\[\left[ \frac{\partial^2}{\partial x_i \partial x_l} - \delta_{il} \Delta + \frac{\zeta_s^2}{c^2} \varepsilon(\ii \zeta_s)\delta_{il} \right] \delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = -\frac{\zeta_s^2}{c^2} \delta \varepsilon(\ii \zeta_s, \mathbf{r}) \mathcal{D}(\zeta_s; \mathbf{r}, \mathbf{r}').\tag{83.11}\]
 The solution of (83.11) may be written down at once by noticing that, from (83.10), the ``unperturbed'' function $\mathcal{D}_{ik}$ is the Green's function of this equation; hence
-\[\delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = \frac{\zeta_s^2}{4\pi\hbar c^2} \int \delta \varepsilon(i\zeta_s, \mathbf{r}'') \mathcal{D}_{ik}(\zeta_s; \mathbf{r}'', \mathbf{r}') \mathcal{D}_{il}(\zeta_s; \mathbf{r}'', \mathbf{r}) \dd^3x'';\]
-here we have also used the fact that $D_{il}(\mathbf{r}, \mathbf{r}'') = D_{il}(\mathbf{r}'', \mathbf{r})$. Finally, substituting (83.8) here and the result in (83.9), we obtain the second variational derivative
-\[\phi_1(r) = -\frac{T}{(4\pi\hbar c^2)^2} \sum_{s=0}^{\infty} \zeta_s^2 \left[ \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}} \right]^2 \mathcal{D}_{lm}^2(\zeta_s; \mathbf{r}_1, \mathbf{r}_2),\tag{83.12}\]
-with $r = |\mathbf{r}_1 - \mathbf{r}_2|$. This formula together with (83.7) gives the required general expression for the correlation function $v(r)$ when $r \gg \hbar u/T$ (M. P. Kemoklidze and L. P. Pitaevskii 1970).
+\[\delta \mathcal{D}_{ik}(\zeta_s; \mathbf{r}, \mathbf{r}') = \frac{\zeta_s^2}{4\pi\hbar c^2} \int \delta \varepsilon(\ii \zeta_s, \mathbf{r}'') \mathcal{D}_{lk}(\zeta_s; \mathbf{r}'', \mathbf{r}') \mathcal{D}_{il}(\zeta_s; \mathbf{r}'', \mathbf{r}) \dd^3x'';\]
+here we have also used the fact that $D_{il}(\mathbf{r}, \mathbf{r}'') = D_{li}(\mathbf{r}'', \mathbf{r})$. Finally, substituting (83.8) here and the result in (83.9), we obtain the second variational derivative
+\[\phi_1(r) = -\frac{T}{(4\pi\hbar c^2)^2} \sideset{}{^\prime}\sum_{s=0}^{\infty} \zeta_s^4 \left[ \frac{\partial \varepsilon(\ii \zeta_s)}{\partial \bar{n}} \right]^2 \mathcal{D}_{lm}^2(\zeta_s; \mathbf{r}_1, \mathbf{r}_2),\tag{83.12}\]
+with $r = |\mathbf{r}_1 - \mathbf{r}_2|$. This formula together with (83.7) gives the required general expression for the correlation function $\nu(r)$ when $r \gg \hbar u/T$ (M. P. Kemoklidze and L. P. Pitaevskii 1970).
 
 The condition (83.4) already assumed previously for the wave numbers is equivalent to $r \gg \hbar u/T$ for the distances. If, simultaneously with this condition, we restrict the range of values of $r$ by an upper limit also:
 \[\hbar c/T \gg r \gg \hbar u/T,\tag{83.13}\]
 then large values of $s$ are important in the sum, and the summation over discrete ``frequencies'' $\zeta_s = 2\pi T s/\hbar$ can be replaced by integration over $\dd s = \hbar \dd \zeta/2\pi T$:
-\[v(r) = \frac{T}{\bar{n} b^2 \hbar c^4} \int_0^{\infty} \left[ \frac{1}{4\pi} \frac{\partial \varepsilon(i\zeta_s)}{\partial \bar{n}} \right]^2 \zeta_s^4 \mathcal{D}_{lm}^2(\zeta_s; \mathbf{r}_1, \mathbf{r}_2) \frac{\dd \zeta_s}{2\pi}.\tag{83.14}\]
+\[\nu(r) = \frac{T}{\bar{n} b^2 \hbar c^4} \int_0^{\infty} \left[ \frac{1}{4\pi} \frac{\partial \varepsilon(\ii \zeta)}{\partial \bar{n}} \right]^2 \zeta^4 \mathcal{D}_{lm}^2(\zeta; \mathbf{r}_1, \mathbf{r}_2) \frac{\dd \zeta}{2\pi}.\tag{83.14}\]
 % Source PDF 360
 \origpage{350}%
-The function $\mathcal{D}_{lm}$ is obtained from (77.6) by the substitution $\omega \rightarrow i\zeta$. Carrying out the differentiation and squaring, we have
-\[\mathcal{D}_{lm}^2 = \frac{2\hbar^2}{r^2} e^{-2w} \left( 1 + \frac{2}{w} + \frac{5}{w^2} + \frac{6}{w^3} + \frac{3}{w^4} \right),\tag{83.15}\]
-\[w = r\zeta \sqrt{\varepsilon(i\zeta)}/c.\]
+The function $\mathcal{D}_{lm}$ is obtained from (77.6) by the substitution $\omega \rightarrow \ii \zeta$. Carrying out the differentiation and squaring, we have
+\[\mathcal{D}_{lm}^2 = \frac{2\hbar^2}{r^2} \e^{-2w} \left( 1 + \frac{2}{w} + \frac{5}{w^2} + \frac{6}{w^3} + \frac{3}{w^4} \right),\tag{83.15}\]
+\[w = r\zeta \sqrt{\varepsilon(\ii \zeta)}/c.\]
 Substitution of (83.15) in (83.14) gives a fairly complicated expression, but this becomes simpler in two limiting cases.
 
 For ``small'' distances ($r \ll \lambda_0$; cf.~\S{}81) the important range in the integral is $\zeta \sim c/\lambda_0$; then $r\zeta/c \ll 1$, so that we can replace the exponential factor in (83.15) by unity, and keep only the last term in the brackets. We then find
-\[v(r) = \frac{A}{r^6}, \quad A = \frac{3\hbar T}{16\pi^3 \bar{n} b^2} \int_0^\infty \left[ \frac{\partial \varepsilon(i\zeta)}{\partial \bar{n}} \right]^2 \frac{\dd \zeta}{\varepsilon^2(i\zeta)}, \quad r \ll \lambda_0.\tag{83.16}\]
+\[\nu(r) = \frac{A}{r^6}, \quad A = \frac{3\hbar T}{16\pi^3 \bar{n} b^2} \int_0^\infty \left[ \frac{\partial \varepsilon(\ii \zeta)}{\partial \bar{n}} \right]^2 \frac{\dd \zeta}{\varepsilon^2(\ii \zeta)}, \quad r \ll \lambda_0.\tag{83.16}\]
 The Fourier transform of this function is\fn{By direct integration in spherical polar coordinates in $\mathbf{k}$-space, we obtain
-\[I_v \equiv \lim_{\lambda \rightarrow +0} \int \e^{\ii \mathbf{k} \cdot \mathbf{r} - \lambda k \cdot \mathbf{v}} \frac{\dd^3 k}{(2\pi)^3} = - \frac{\Gamma(\nu+2) \sin \frac{1}{2} \pi \nu}{2\pi^2 r^{\nu+3}}.\]
-The integral needed to verify (83.17) is $I_3$. The integral needed to verify (83.19) is $\dd I_v/\dd v$ with $\nu = 4$.}
-\[v(k) = \pi^2 A k^3 / 12, \quad k\lambda_0 \gg 1.\tag{83.17}\]
-In the opposite case of ``large'' distances ($r \gg \lambda_0$) the important range in the integral is $\zeta \sim c/r \ll c/\lambda_0 \sim \omega_0$. We can therefore replace $\varepsilon(i\zeta)$ by its electrostatic value $\varepsilon_0$ and take $(\partial \varepsilon_0 / \partial n)^2$ outside the integral in (83.14). The integration is then elementary (and all the terms in (83.15) make contributions of the same order of magnitude). The result is
-\[v(r) = B/r^7, \quad B = \frac{23\hbar c T}{64\pi^3 \varepsilon_0^{3/2} \bar{n} b^2} \left( \frac{\partial \varepsilon_0}{\partial \bar{n}} \right)^2, \quad r \gg \lambda_0.\tag{83.18}\]
+\[I_\nu \equiv \lim_{\lambda \rightarrow +0} \int \e^{\ii \mathbf{k} \cdot \mathbf{r} - \lambda k} k^\nu \frac{\dd^3 k}{(2\pi)^3} = - \frac{\Gamma(\nu+2) \sin \frac{1}{2} \pi \nu}{2\pi^2 r^{\nu+3}}.\]
+The integral needed to verify (83.17) is $I_3$. The integral needed to verify (83.19) is $\dd I_\nu/\dd \nu$ with $\nu = 4$.}
+\[\nu(k) = \pi^2 A k^3 / 12, \quad k\lambda_0 \gg 1.\tag{83.17}\]
+In the opposite case of ``large'' distances ($r \gg \lambda_0$) the important range in the integral is $\zeta \sim c/r \ll c/\lambda_0 \sim \omega_0$. We can therefore replace $\varepsilon(\ii \zeta)$ by its electrostatic value $\varepsilon_0$ and take $(\partial \varepsilon_0 / \partial n)^2$ outside the integral in (83.14). The integration is then elementary (and all the terms in (83.15) make contributions of the same order of magnitude). The result is
+\[\nu(r) = B/r^7, \quad B = \frac{23\hbar c T}{64\pi^3 \varepsilon_0^{3/2} \bar{n} b^2} \left( \frac{\partial \varepsilon_0}{\partial \bar{n}} \right)^2, \quad r \gg \lambda_0.\tag{83.18}\]
 The Fourier transform of this function is
-\[v(k) = -(\pi/30) B k^4 \log k \lambda_0, \quad k\lambda_0 \ll 1.\tag{83.19}\]
+\[\nu(k) = -(\pi/30) B k^4 \log k \lambda_0, \quad k\lambda_0 \ll 1.\tag{83.19}\]
 \section{Operator expression for the permittivity}
 
 In this section we shall derive a useful expression for the permittivity of a medium in terms of the commutator of the charge density operator (P. Nozières and D. Pines 1958). This formula is analogous to Kubo's formula, taking account of the specific nature of the electromagnetic field.
@@ -661,24 +659,24 @@ In this section we shall derive a useful expression for the permittivity of a me
 \origpage{351}%
 We shall consider a homogeneous medium having both time and space dispersion of the permittivity. This means that the induction $\mathbf{D}(t, \mathbf{r})$ depends on the values of the field $\mathbf{E}(t, \mathbf{r})$ not only at previous times but at other points in space. Such a dependence can be generally represented as
 \[D_i(t, \mathbf{r}) = E_i(t, \mathbf{r}) + \int_0^\infty \int f_{ik}(\tau, \mathbf{r}') E_k(t-\tau, \mathbf{r}-\mathbf{r}') \dd^3x' \dd \tau.\tag{84.1}\]
-For a monochromatic field in which $\mathbf{E}$ and $\mathbf{D} \propto \exp[i(\mathbf{k} \cdot \mathbf{r} - \omega t)]$, this relation becomes
+For a monochromatic field in which $\mathbf{E}$ and $\mathbf{D} \propto \exp[\ii(\mathbf{k} \cdot \mathbf{r} - \omega t)]$, this relation becomes
 \[D_i = \varepsilon_{ik}(\omega, \mathbf{k}) E_k,\tag{84.2}\]
 where
 \[\varepsilon_{ik}(\omega, \mathbf{k}) = \delta_{ik} + \int_0^\infty \int f_{ik}(\tau, \mathbf{r}') \e^{\ii (\omega\tau - \mathbf{k} \cdot \mathbf{r}')} \dd^3x' \dd \tau.\tag{84.3}\]
 We shall take only the case where the medium is not only homogeneous but also isotropic and without natural optical activity. Then the permittivity remains a tensor, but one that contains only the vector $\mathbf{k}$. The general form of such a tensor is
-\[\varepsilon_{ik} = \varepsilon_i(\omega, \mathbf{k}) \frac{k_i k_k}{k^2} + \varepsilon_i(\omega, \mathbf{k}) \left( \delta_{ik} - \frac{k_i k_k}{k^2} \right).\tag{84.4}\]
-The scalar functions $\varepsilon_i$ and $\varepsilon_i$ are called respectively the \emph{longitudinal permittivity} and the \emph{transverse permittivity}. If $\mathbf{E}$ is a potential field, $\mathbf{E} = -\nabla\phi$, then for a plane wave it is parallel to the wave vector ($\mathbf{E} = -\ii \mathbf{k}\phi$) and then $\mathbf{D} = \varepsilon_i \mathbf{E}$. If the field is solenoidal ($\nabla\cdot \mathbf{E} = \ii \mathbf{k} \cdot \mathbf{E} = 0$), $\mathbf{E}$ is perpendicular to the wave vector, and then $\mathbf{D} = \varepsilon_i \mathbf{E}$.
+\[\varepsilon_{ik} = \varepsilon_l (\omega, \mathbf{k}) \frac{k_i k_k}{k^2} + \varepsilon_t (\omega, \mathbf{k}) \left( \delta_{ik} - \frac{k_i k_k}{k^2} \right).\tag{84.4}\]
+The scalar functions $\varepsilon_l$ and $\varepsilon_t$ are called respectively the \emph{longitudinal permittivity} and the \emph{transverse permittivity}. If $\mathbf{E}$ is a potential field, $\mathbf{E} = -\nabla\phi$, then for a plane wave it is parallel to the wave vector ($\mathbf{E} = -\ii \mathbf{k}\phi$) and then $\mathbf{D} = \varepsilon_l \mathbf{E}$. If the field is solenoidal ($\nabla\cdot \mathbf{E} = \ii \mathbf{k} \cdot \mathbf{E} = 0$), $\mathbf{E}$ is perpendicular to the wave vector, and then $\mathbf{D} = \varepsilon_t \mathbf{E}$.
 
-With this description of the properties of the medium, there is (cf.~\emph{ECM}, \S{}83) no significance in dividing the mean microscopic current density $\bar{\rho}\mathbf{v}$ ($\rho$ being the charge density) into two parts $\partial\mathbf{P}/\partial t$ and $c$ curl $\mathbf{M}$, where $\mathbf{P}$ is the electric polarization and $\mathbf{M}$ the magnetization of the medium. Thus Maxwell's equations are
+With this description of the properties of the medium, there is (cf.~\emph{ECM}, \S{}83) no significance in dividing the mean microscopic current density $\overline{\rho\mathbf v}$ ($\rho$ being the charge density) into two parts $\partial\mathbf{P}/\partial t$ and $c\nabla\times\mathbf{M}$, where $\mathbf{P}$ is the electric polarization and $\mathbf{M}$ the magnetization of the medium. Thus Maxwell's equations are
 \[\nabla\times  \mathbf{E} = -\frac{1}{c} \frac{\partial \mathbf{B}}{\partial t}, \quad \nabla\times  \mathbf{B} = \frac{1}{c} \frac{\partial \mathbf{D}}{\partial t},\]
-without the introduction of the vector $\mathbf{H}$ as well as the magnetic induction $\mathbf{B}$ which is the mean microscopic magnetic field. All terms resulting from the averaging of microscopic currents are assumed to be included in the definition $\mathbf{D} = \mathbf{E} + 4\pi\mathbf{P}$, $\bar{\rho}\mathbf{v} = \partial\mathbf{P}/\partial t$.
+without the introduction of the vector $\mathbf{H}$ as well as the magnetic induction $\mathbf{B}$ which is the mean microscopic magnetic field. All terms resulting from the averaging of microscopic currents are assumed to be included in the definition $\mathbf{D} = \mathbf{E} + 4\pi\mathbf{P}$, $\overline{\rho\mathbf v} = \partial\mathbf{P}/\partial t$.
 
 The longitudinal permittivity is important in applications, and we shall derive an operator expression for it. This is found by considering the response of the system to an external (i.e.~generated by sources outside the system) potential electric field $\mathbf{E}_{ex} = -\nabla\phi_{ex}$.
 
 % Source PDF 362
 \origpage{352}%
 The operator of the interaction of the system with this field is
-\[\mathcal{V} = \int \hat{\rho}(t, \mathbf{r}) \phi_{\text{ex}}(t, \mathbf{r}) \dd^3x,\tag{84.5}\]
+\[\hat V = \int \hat{\rho}(t, \mathbf{r}) \phi_{\text{ex}}(t, \mathbf{r}) \dd^3x,\tag{84.5}\]
 where $\hat{\rho}(t, \mathbf{r})$ is the charge density operator in the system. Comparing this expression with the general formula (75.8) and regarding $\phi_{\text{ex}}$ as a ``generalized force'' $f$, we immediately find from formulae (75.9)--(75.11) that the Fourier components with respect to time of the mean charge density are
 \[\bar{\rho}_{\omega}(\mathbf{r}) = -\frac{\ii}{\hbar} \int_0^{\infty} \int \e^{\ii \omega t} \langle \hat{\rho}(t, \mathbf{r}) \hat{\rho}(0, \mathbf{r}') - \hat{\rho}(0, \mathbf{r}') \hat{\rho}(t, \mathbf{r}) \rangle \phi_{\omega}^{\text{ex}}(\mathbf{r}') \dd^3x' \dd t.\]
 Changing also to spatial Fourier components and using the fact that, since the system is homogeneous, the mean value of the commutator depends only on $\mathbf{r} - \mathbf{r}'$, we obtain
@@ -686,11 +684,11 @@ Changing also to spatial Fourier components and using the fact that, since the s
 where
 \[\alpha(\omega, \mathbf{k}) = -\frac{\ii}{\hbar} \int_0^{\infty} \int \e^{\ii (\omega t - \mathbf{k} \cdot \mathbf{r})} \langle \hat{\rho}(t, \mathbf{r}) \hat{\rho}(0, 0) - \hat{\rho}(0, 0) \hat{\rho}(t, \mathbf{r}) \rangle \dd^3x \dd t.\tag{84.7}\]
 The mean charge density is related to the polarization vector of the medium by $\bar{\rho} = -\nabla\cdot \mathbf{P}$ (see \emph{ECM}, \S{}6). Hence, for the Fourier components,
-\[\bar{\rho}_{\omega \mathbf{k}} = -\ii \mathbf{k} \cdot \mathbf{P}_{\omega \mathbf{k}} = -i(\varepsilon_I - 1) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}/4\pi.\]
+\[\bar{\rho}_{\omega \mathbf{k}} = -\ii \mathbf{k} \cdot \mathbf{P}_{\omega \mathbf{k}} = -\ii(\varepsilon_l - 1) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}/4\pi.\]
 On the other hand, $\Delta\phi_{\text{ex}} = -4\pi\rho_{\text{ex}}$, where $\rho_{\text{ex}}$ is the density of the charges that create the external field; the induction $\mathbf{D}$ is related to this charge density by $\nabla\cdot \mathbf{D} = 4\pi\rho_{\text{ex}}$. From these two equations we find
-\[\phi_{\omega \mathbf{k}}^{\text{ex}} = (4\pi/k^2) \rho_{\omega \mathbf{k}}^{\text{ex}} = (i\varepsilon_I/k^2) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}.\]
+\[\phi_{\omega \mathbf{k}}^{\text{ex}} = (4\pi/k^2) \rho_{\omega \mathbf{k}}^{\text{ex}} = (\ii \varepsilon_l/k^2) \mathbf{k} \cdot \mathbf{E}_{\omega \mathbf{k}}.\]
 Finally, substituting these expressions in (84.6), we obtain the required expression for the longitudinal permittivity:
-\[\frac{1}{\varepsilon_I(\omega, \mathbf{k})} = 1 + \frac{4\pi}{k^2} \alpha(\omega, \mathbf{k}).\tag{84.8}\]
+\[\frac{1}{\varepsilon_l(\omega, \mathbf{k})} = 1 + \frac{4\pi}{k^2} \alpha(\omega, \mathbf{k}).\tag{84.8}\]
 In (84.7) $\hat{\rho}(t, \mathbf{r})$ should be taken, strictly speaking, as the charge density operator of all particles in the system, both electrons and nuclei. Usually, however, the electrons make the principal contribution to the permittivity throughout the important range of values of $\omega$ and $\mathbf{k}$; we can therefore take $\hat{\rho}$ as $e(\hbar - \bar{n})$, where $\hbar$ is the electron density operator and $\bar{n}$ its mean value.
 
 % Source PDF 363
@@ -708,70 +706,78 @@ where the suffix 0 refers to the given state for which the permittivity is sough
 Let us consider a fully ionized plasma, in which the ions form a classical (Boltzmann) gas and the electron component is degenerate. For this, the temperature must satisfy the conditions $\mu_i \ll T \lesssim \mu_e$, i.e.
 \[\hbar^2 n^{2/3} / m_i \ll T \lesssim \hbar^2 n^{2/3} / m_e,\tag{85.1}\]
 where $\mu_e$ and $\mu_i$ are the chemical potentials of the electrons and ions in the plasma, $m_e$ and $m_i$ the electron and ion masses, $n$ the particle number density; in making estimates, we do not distinguish between $n_e$ and $n_i$. We shall also suppose that the plasma is almost ideal. For this to be so, the energy of the Coulomb interaction between two particles at a distance $l \sim n^{-1/3}$ apart must be small in comparison with their mean kinetic energy $\varepsilon$. For ions $\varepsilon \sim T$, and for electrons $\varepsilon \sim \mu_e \sim n^{2/3} \hbar^2 / m_e$. Hence we have the conditions
-\[m_e \varepsilon^2 / \hbar^2 \ll n^{1/3} \ll T / \varepsilon^2.\tag{85.2}\]
-It has been shown in Part 1, \S{}80, that under these conditions the chief source of corrections in the thermodynamic quantities of the plasma (as compared with their values for an ideal gas) is the exchange interaction of the electrons; the energy of this interaction (per unit volume of plasma) is $\sim \varepsilon^2 / n^{4/3}$. The correlation correction (the main one in a classical plasma) is small in a degenerate plasma, in the ratio $\eta^{1/2}$ relative to the exchange correction, where $\eta = m_e \varepsilon^2 / \hbar^2 n^{1/3} \ll 1$. Nevertheless, its calculation for a degenerate plasma is of methodological interest, and affords an instructive illustration of the use of the diagram technique.
+\[m_e e^2 / \hbar^2 \ll n^{1/3} \ll T / e^2.\tag{85.2}\]
+It has been shown in Part 1, \S{}80, that under these conditions the chief source of corrections in the thermodynamic quantities of the plasma (as compared with their values for an ideal gas) is the exchange interaction of the electrons; the energy of this interaction (per unit volume of plasma) is $\sim e^2 / n^{4/3}$. The correlation correction (the main one in a classical plasma) is small in a degenerate plasma, in the ratio $\eta^{1/2}$ relative to the exchange correction, where $\eta = m_e e^2 / \hbar^2 n^{1/3} \ll 1$. Nevertheless, its calculation for a degenerate plasma is of methodological interest, and affords an instructive illustration of the use of the diagram technique.
 
 % Source PDF 364
 \origpage{354}%
 The Coulomb interaction operator of the plasma particles is
-\[\mathcal{V} = \frac{1}{2} e^2 \sum_{a,b} \int \Psi'_{aa} \Psi'_{bb} + \frac{z_a z_b}{|\mathbf{r} - \mathbf{r}'|} \Psi'_{bb} \Psi'_{aa} \dd^3x \dd^3x',\tag{85.3}\]
-where the suffixes $a$ and $b$ label the different kinds of particle (electrons and various ions); $z_a e$ is the charge on a particle (for electrons, $z_e = -1$). Taking the $\psi$ operators in the Matsubara representation, we obtain the interaction operator in that representation. The diagram technique for calculating the mean value $\langle \mathcal{V} \rangle$ (over the Gibbs distribution) is then carried through in the usual manner by changing to the interaction representation for Matsubara operators; the resulting perturbation-theory series is an expansion of $\langle \mathcal{V} \rangle$ in powers of $e^2$.
+\[\hat V=\frac12 e^2\sum_{a,b}\int \Psi_{a\alpha}^{+}\Psi_{b\beta}^{\prime+}\frac{z_a z_b}{|\mathbf r-\mathbf r'|}\Psi'_{b\beta}\Psi_{a\alpha}\dd^3x\,\dd^3x',\tag{85.3}\]
+where the suffixes $a$ and $b$ label the different kinds of particle (electrons and various ions); $z_a e$ is the charge on a particle (for electrons, $z_e = -1$). Taking the $\psi$ operators in the Matsubara representation, we obtain the interaction operator in that representation. The diagram technique for calculating the mean value $\langle \hat V \rangle$ (over the Gibbs distribution) is then carried through in the usual manner by changing to the interaction representation for Matsubara operators; the resulting perturbation-theory series is an expansion of $\langle \hat V \rangle$ in powers of $e^2$.
 
-The expression (85.3) contains no ``free'' variables (i.e.~variables over which there is no integration). In the diagram technique, this is expressed by the fact that the terms in the perturbation-theory series for $\langle \mathcal{V} \rangle$ are represented by diagrams having no free external lines. The broken lines in these diagrams, with 4-momenta $Q = (\zeta, \mathbf{q})$, will be arbitrarily associated with factors\fn{In the rest of this section we put $\hbar = 1$, $c = 1$, and $e$ ($> 0$) denotes the unit charge.}
+The expression (85.3) contains no ``free'' variables (i.e.~variables over which there is no integration). In the diagram technique, this is expressed by the fact that the terms in the perturbation-theory series for $\langle \hat V \rangle$ are represented by diagrams having no free external lines. The broken lines in these diagrams, with 4-momenta $Q = (\zeta_s, \mathbf{q})$, will be arbitrarily associated with factors\fn{In the rest of this section we put $\hbar = 1$, $c = 1$, and $e$ ($> 0$) denotes the unit charge.}
 \[-\phi(\mathbf{q}) = -4\pi/q^2\tag{85.4}\]
-(which are independent of $\zeta$), i.e.~minus the Fourier components of the potential $\phi(\mathbf{r})$ of the field of a unit charge. The continuous lines must now be assigned, together with the 4-momentum $P = (\zeta, \mathbf{p})$, an additional suffix $a$ which indicates the type of particle, and each such line is associated with a factor $-Q_{aa\beta}^{(0)}(P)$, which is minus the Green's function of the free particles $a$. The continuous lines in the diagram form closed loops, each containing sections with the same $a$. Each vertex of the diagram (a point of intersection of a broken line with continuous lines of type $a$) is associated with an additional factor $z_a e$. Each fermion loop contributes an extra factor of $-1$. The diagrams constructed according to these rules give terms in the expansion of
-\[-(2/V) \langle \mathcal{V} \rangle.\tag{85.5}\]
+(which are independent of $\zeta$), i.e.~minus the Fourier components of the potential $\phi(\mathbf{r})$ of the field of a unit charge. The continuous lines must now be assigned, together with the 4-momentum $P = (\zeta_s, \mathbf{p})$, an additional suffix $a$ which indicates the type of particle, and each such line is associated with a factor $-\mathscr G_{a\alpha\beta}^{(0)}(P)$, which is minus the Green's function of the free particles $a$. The continuous lines in the diagram form closed loops, each containing sections with the same $a$. Each vertex of the diagram (a point of intersection of a broken line with continuous lines of type $a$) is associated with an additional factor $z_a e$. Each fermion loop contributes an extra factor of $-1$. The diagrams constructed according to these rules give terms in the expansion of
+\[-(2/V) \langle \hat V \rangle.\tag{85.5}\]
 The factor $V$ in the denominator is the volume of the system. This factor arises because the integrand in each term of the series depends only on the differences of the coordinates, and therefore one of the integrations over $\dd^3x$ gives simply the volume $V$. The minus sign in (85.5) results from the determination of the broken lines by the rule (85.4), i.e.~with the minus sign before $\phi(\mathbf{q})$. The factor 2 results from taking the factor $\frac{1}{2}$ in (85.3) to the left-hand side.
 
 In the first order of perturbation theory, there are diagrams of two kinds:
+\[\qedgraph{plasma-first}\tag{85.6}\]
 % Source PDF 365
 \origpage{355}%
 with all possible $a$ and $b$. Those of the form (85.6a) arise from contractions of $\psi$ operators taken at the same point in space. These diagrams correspond to the direct Coulomb interaction of particles $a$ and $b$ distributed uniformly in space; their contributions cancel out on summation over all pairs $a, b$, because the plasma is electrically neutral. Diagrams of the form (85.6b) arise from contractions of $\psi$ operators with different arguments, and correspond to the exchange interaction of particles of one type $a$. The calculation of this diagram leads to the results already obtained in Part 1, \S{}80.
 
 In the next order, diagrams of the following kinds occur:
+\[\qedgraph{plasma-second}\tag{85.7}\]
 
 Diagrams (85.7a, b) are corrections to (85.6a) and for the same reason cancel on summation over all $a, b, c$. Diagrams (85.7c, d) are small corrections to the exchange interaction energy and are of no interest here.
 
 Diagram (85.7e) is ``anomalously large'' because the corresponding integral diverges. This divergence occurs because the momenta $\mathbf{q}$ of the two broken lines in the diagram are the same (as is obvious from the conservation of momentum at the vertices). Hence the diagram contains the integral $\int \dd^3q/q^4$, which diverges as $1/q$ when $\mathbf{q}$ is small.
 
 In subsequent approximations there occur (as well as correction diagrams) new ``ring'' diagrams with even stronger divergence. For example, the third-order diagram
+\[\qedgraph{plasma-ring}\]
 
 with three broken lines having the same momentum $\mathbf{q}$ contains the integral $\int q^{-6} \dd^3q$, which diverges as $q^{-3}$. In general, the ring diagram of order $n$, formed by $n$ continuous loops joined by $n$ broken lines, diverges as $q^{-(2n-3)}$.
 
-The summation of the infinite sequence of ring diagrams leads, as we shall see, to an effective cut-off of the divergences at values of $q$ of the order of smallness of $e$; hence all these diagrams together give a contribution to $\langle \mathcal{V} \rangle$ that is of
+The summation of the infinite sequence of ring diagrams leads, as we shall see, to an effective cut-off of the divergences at values of $q$ of the order of smallness of $e$; hence all these diagrams together give a contribution to $\langle \hat V \rangle$ that is of
 % Source PDF 366
 \origpage{356}%
 the order of smallness of $(e^2)^n/e^{2n-3} = e^3$. This contribution is represented graphically by the sum (over kinds of particle) of the skeleton diagrams
+\[\qedgraph{plasma-skeleton}\tag{85.8}\]
 
 where the thick broken line represents the sum of the infinite set of linear diagrams
+\[\qedgraph{plasma-chain}\tag{85.9}\]
 
 with various numbers of continuous loops.
 
 Whereas the thin broken line represents the potential $\phi$ of the Coulomb field of an isolated charge, the thick one represents the potential (which we denote by $\Phi$) of the field perturbed by the polarization of the surrounding plasma. The total contribution (85.8) therefore gives the required correlation part of the mean interaction energy in the plasma.
 
-We use the notation $-\mathcal{D}(\zeta, \mathbf{q})/4\pi$ for the sum of simple continuous loops of all types of particles, and denote this quantity graphically by a white circle:
+We use the notation $-\mathcal{P}(\zeta_s, \mathbf{q})/4\pi$ for the sum of simple continuous loops of all types of particles, and denote this quantity graphically by a white circle:
+\[\qedgraph{plasma-bubble}\tag{85.10}\]
 
 The argument $\zeta_s$ of this function takes ``even'' values $\zeta_s = 2s\pi T$, whatever the statistics obeyed by the particles $a$: by the law of conservation of frequencies at the vertex, this argument is equal to the difference of the frequencies of the two continuous lines, which is ``even'' for both ``even'' and ``odd'' terms.
 
 With the notation (85.10), the sum (85.8) is represented by one skeleton diagram
+\[\qedgraph{plasma-correlation}\tag{85.11}\]
 
 The thick broken line itself satisfies the diagram equation
+\[\qedgraph{plasma-recursion}\tag{85.12}\]
 
 which is exactly analogous to (14.4) and (79.13). In analytical form, this equation is
-\[-\Phi(\zeta_s, \mathbf{q}) = -\phi(\mathbf{q}) - \phi(\mathbf{q}) \frac{\mathcal{D}(\zeta_s, \mathbf{q})}{4\pi} \Phi(\zeta_s, \mathbf{q}),\]
+\[-\Phi(\zeta_s, \mathbf{q}) = -\phi(\mathbf{q}) - \phi(\mathbf{q}) \frac{\mathcal{P}(\zeta_s, \mathbf{q})}{4\pi} \Phi(\zeta_s, \mathbf{q}),\]
 % Source PDF 367
 \origpage{357}%
 whence
-\[\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 - \mathcal{D}(\zeta_s, \mathbf{q})}.\tag{85.13}\]
-It is useful to regard these formulae from a somewhat different viewpoint, in order to establish the connection with the diagrams in \S{}79. The Coulomb interaction between charges may be treated as resulting from the exchange of virtual photons. Here, however, it is more convenient to use not the gauge (75.1) but the Coulomb gauge (see \emph{RQT}, \S{}77), in which $-D_{00}$ is the Fourier component of the Coulomb potential. The spatial part $D_{ik}$ in this gauge describes the retardation and the magnetic interaction, and can be neglected in a non-relativistic plasma. We may therefore suppose that the broken lines in (85.11) correspond to the Matsubara $\mathcal{D}_{00}$, and that the function $\mathcal{D}$ is just the component $\mathcal{D}_{00}$ of the polarization operator. According to (79.18) we can therefore write
-\[\mathcal{D}(\zeta_s, \mathbf{q}) = -q^2[\varepsilon_i(i|\zeta_s|, \mathbf{q}) - 1];\]
-it is easy to see that the longitudinal permittivity $\varepsilon_i$ occurs in (79.18) when there is spatial dispersion. Substituting this expression in (85.13), we find
-\[\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 \varepsilon_i(i|\zeta_s|, \mathbf{q})},\tag{85.14}\]
+\[\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 - \mathcal{P}(\zeta_s, \mathbf{q})}.\tag{85.13}\]
+It is useful to regard these formulae from a somewhat different viewpoint, in order to establish the connection with the diagrams in \S{}79. The Coulomb interaction between charges may be treated as resulting from the exchange of virtual photons. Here, however, it is more convenient to use not the gauge (75.1) but the Coulomb gauge (see \emph{RQT}, \S{}77), in which $-D_{00}$ is the Fourier component of the Coulomb potential. The spatial part $D_{ik}$ in this gauge describes the retardation and the magnetic interaction, and can be neglected in a non-relativistic plasma. We may therefore suppose that the broken lines in (85.11) correspond to the Matsubara $\mathcal{D}_{00}$, and that the function $\mathcal{P}$ is just the component $\mathcal{P}_{00}$ of the polarization operator. According to (79.18) we can therefore write
+\[\mathcal{P}(\zeta_s, \mathbf{q}) = -q^2[\varepsilon_l(\ii|\zeta_s|, \mathbf{q}) - 1];\]
+it is easy to see that the longitudinal permittivity $\varepsilon_l$ occurs in (79.18) when there is spatial dispersion. Substituting this expression in (85.13), we find
+\[\Phi(\zeta_s, \mathbf{q}) = \frac{4\pi}{q^2 \varepsilon_l(\ii|\zeta_s|, \mathbf{q})},\tag{85.14}\]
 i.e.~the Fourier component of the potential of a unit charge in the medium, as it should be.
 
 Expanding the diagram (85.11) by the general rules of the Matsubara technique, we find
-\[\begin{aligned} \langle \mathcal{V} \rangle_{\text{cor}} &= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{D}^2(\zeta_s, \mathbf{q})}{(4\pi)^2} \phi(\mathbf{q}) \Phi(\zeta_s, \mathbf{q}) \frac{\dd^3q}{(2\pi)^3} \\ &= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{D}^2(\zeta_s, \mathbf{q})}{q^2[q^2 - \mathcal{D}(\zeta_s, \mathbf{q})]} \frac{\dd^3q}{(2\pi)^3}. \end{aligned}\tag{85.15}\]
-We shall see later that the term with $s = 0$ is the most important in the sum, and the corresponding integral is governed by the region of small $\mathbf{q}$. Hence, in calculating (85.15), it is in practice sufficient to know the limiting value of $\mathcal{D}(0, \mathbf{q})$ as $\mathbf{q} \rightarrow 0$. This quantity is easily determined from simple physical considerations without any direct calculation from the diagrams (85.10).
+\[\begin{aligned} \langle \hat V \rangle_{\text{cor}} &= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{P}^2(\zeta_s, \mathbf{q})}{(4\pi)^2} \phi(\mathbf{q}) \Phi(\zeta_s, \mathbf{q}) \frac{\dd^3q}{(2\pi)^3} \\ &= -\frac{1}{2} VT \sum_s \int \frac{\mathcal{P}^2(\zeta_s, \mathbf{q})}{q^2[q^2 - \mathcal{P}(\zeta_s, \mathbf{q})]} \frac{\dd^3q}{(2\pi)^3}. \end{aligned}\tag{85.15}\]
+We shall see later that the term with $s = 0$ is the most important in the sum, and the corresponding integral is governed by the region of small $\mathbf{q}$. Hence, in calculating (85.15), it is in practice sufficient to know the limiting value of $\mathcal{P}(0, \mathbf{q})$ as $\mathbf{q} \rightarrow 0$. This quantity is easily determined from simple physical considerations without any direct calculation from the diagrams (85.10).
 
 When $\zeta_s = 0$, the function $\Phi(0, \mathbf{q})$ is the Fourier transform of the potential $\Phi(r)$ of the electrostatic field of a unit charge in the plasma. The unperturbed potential $\phi(r)$ satisfies Poisson's equation with a delta function on the right-hand side: $\Delta\phi = -4\pi\delta(\mathbf{r})$. The equation for the potential $\Phi$ perturbed by the polarization of the plasma is found by adding on the right-hand side the change $\delta\rho$ in the charge density in the plasma caused by the field itself:
 \[\Delta\Phi = -4\pi[\delta(\mathbf{r}) + \delta\rho].\tag{85.16}\]
@@ -790,17 +796,17 @@ with
 It is seen from (85.18) that $1/\kappa$ is the Debye radius of the field screening in the plasma (cf.~Part 1, \S{}78). Finally, taking the Fourier component of each side of (85.18), we find
 \[\Phi(\mathbf{q}) = 4\pi/(q^2 + \kappa^2),\]
 and a comparison of this with (85.13) gives
-\[[\mathcal{D}(0, \mathbf{q})]_{\mathbf{q} \rightarrow 0} = -\kappa^2.\tag{85.20}\]
-Now integrating in (85.15) with this value of $\mathcal{D}$, we have
-\[\langle \mathcal{V} \rangle_{\text{cor}} = -\frac{VT\kappa^4}{2(2\pi)^3} \int \frac{4\pi q^2 \dd q}{q^2(q^2 + \kappa^2)} = -\frac{VT\kappa^3}{8\pi}.\tag{85.21}\]
-First of all, we note that the integral converges at the lower limit and that the most important range is $q \sim \kappa$. For the non-degenerate ion component of the plasma, $\partial n_i/\partial \mu_i = n_i/T$; for the electrons, $\partial n_e/\partial \mu_e \sim n_e/\mu_e$. It is easily seen that, from the conditions (85.2), $\kappa \leq n^{1/3}$, and so $q \ll n^{1/3}$, i.e.~$1/q$ is large compared with the distances between particles. This justifies the use of the equilibrium condition (85.17). To justify the neglect of all terms in the sum in (85.15) except that with $s = 0$, we note that by (85.14) the polarization of the plasma at non-zero frequencies is described by the permittivity $\varepsilon_i(\omega, \mathbf{q})$. According to the known asymptotic formula for high frequencies, $\varepsilon_i(\omega) \approx 1 - 4\pi n_e e^2 / m_e \omega^2$, and therefore
-\[\varepsilon_i(i | \zeta_s |) = 1 + 4\pi n_e e^2 / m_e \zeta_s^2;\]
+\[[\mathcal{P}(0, \mathbf{q})]_{\mathbf{q} \rightarrow 0} = -\kappa^2.\tag{85.20}\]
+Now integrating in (85.15) with this value of $\mathcal{P}$, we have
+\[\langle \hat V \rangle_{\text{cor}} = -\frac{VT\kappa^4}{2(2\pi)^3} \int \frac{4\pi q^2 \dd q}{q^2(q^2 + \kappa^2)} = -\frac{VT\kappa^3}{8\pi}.\tag{85.21}\]
+First of all, we note that the integral converges at the lower limit and that the most important range is $q \sim \kappa$. For the non-degenerate ion component of the plasma, $\partial n_i/\partial \mu_i = n_i/T$; for the electrons, $\partial n_e/\partial \mu_e \sim n_e/\mu_e$. It is easily seen that, from the conditions (85.2), $\kappa \ll n^{1/3}$, and so $q \ll n^{1/3}$, i.e.~$1/q$ is large compared with the distances between particles. This justifies the use of the equilibrium condition (85.17). To justify the neglect of all terms in the sum in (85.15) except that with $s = 0$, we note that by (85.14) the polarization of the plasma at non-zero frequencies is described by the permittivity $\varepsilon_l(\omega, \mathbf{q})$. According to the known asymptotic formula for high frequencies, $\varepsilon_l(\omega) \approx 1 - 4\pi n_e e^2 / m_e \omega^2$, and therefore
+\[\varepsilon_l(\ii | \zeta_s |) = 1 + 4\pi n_e e^2 / m_e \zeta_s^2;\]
 % Source PDF 369
 \origpage{359}%
-see \emph{ECM}, \S{}59. From the conditions (85.1), (85.2), all the non-zero frequencies $\zeta_s = 2\pi T \gg (n_e e^2 / m_e)^{1/2}$, and for them we can therefore take $\varepsilon(i|\zeta_s|) = 1$, i.e.~the plasma is not polarized and $\mathcal{D}$ is small.
+see \emph{ECM}, \S{}59. From the conditions (85.1), (85.2), all the non-zero frequencies $\zeta_s = 2s\pi T \gg (n_e e^2 / m_e)^{1/2}$, and for them we can therefore take $\varepsilon(\ii|\zeta_s|) = 1$, i.e.~the plasma is not polarized and $\mathcal{P}$ is small.
 
 Formula (85.21) is expressed in terms of the thermodynamic variables $T$, $V$, $\mu_a$. Hence the thermodynamic potential $\Omega$ of the plasma can be found by direct integration of the equation
-\[(\partial\Omega/\partial e^2)_{T, V, \mu_a} = \langle \mathcal{V} \rangle / e^2;\tag{85.22}\]
+\[(\partial\Omega/\partial e^2)_{T, V, \mu_a} = \langle \hat V \rangle / e^2;\tag{85.22}\]
 see Part 1, (80.4). The result for the correlation part of $\Omega$ is (in ordinary units)
 \[\Omega_{\text{cor}} = -\frac{VT\kappa^3}{12\pi} = -\frac{2\sqrt{\pi}VTe^3}{3} \left[ \sum_a z_a^2 \left( \frac{\partial n_a}{\partial \mu_a} \right)_{V, T} \right]^{3/2}\tag{85.23}\]
 (A. A. Vedenov 1959). According to the general theorem of small increments, the same formula expressed in terms of other thermodynamic variables gives the correction to other thermodynamic potentials.

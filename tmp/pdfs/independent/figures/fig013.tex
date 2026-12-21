@@ -1,0 +1,8 @@
+\begin{tikzpicture}[mechanics,x=1.3cm]
+\draw[Guide] (-3,0)--(3,0) node[below] {$x$} (0,0)--(0,3.45) node[right] {$U(x)$};
+\foreach \x/\t in {-1/-a,1/a}{
+ \draw[guide] (\x,2.06)--(\x,0) node[below,text=black] {$\dfrac{\t}{2}$};}
+\draw[profile,domain=-2.88:2.88,samples=145] plot (\x,{1.42-.64*tanh(1.6*cos(180*\x))/tanh(1.6)});
+\draw[ForceRed,dashed] (-.5,1.42)-|(.5,0) node[below] {$x_0$};
+\node[below,ForceRed] at (.73,1.48) {$\varepsilon_0$};
+\end{tikzpicture}

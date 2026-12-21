@@ -17,7 +17,7 @@ The number of elementary excitations in a Bose liquid tends to zero as $T \right
 % Source PDF 96
 \origpage{86}%
 quasi-particles may be regarded as not interacting with one another, i.e.~as forming an ideal Bose gas. Hence the statistical-equilibrium distribution of elementary excitations in a Bose liquid is given by the Bose distribution formula (with zero chemical potential; cf.~the last footnote to \S{}1)
-\[n(\mathbf{p}) = [e^{\varepsilon(p)/T} - 1]^{-1}.\tag{22.2}\]
+\[n(\mathbf{p}) = [\e^{\varepsilon(p)/T} - 1]^{-1}.\tag{22.2}\]
 With this distribution, and knowing the function $\varepsilon(p)$ for small $p$, we can calculate the thermodynamic quantities for the liquid at temperatures so close to absolute zero that practically all the elementary excitations present in the liquid have low energies, i.e.~are phonons. The corresponding formulae can be written down immediately by using the expressions for the thermodynamic quantities in a solid at low temperatures (see Part 1, \S{}64). The only difference is that, instead of the three possible directions of polarization of sound waves in a solid (one longitudinal and two transverse), in a liquid there is only one (longitudinal), and so all the expressions for the thermodynamic quantities are to be divided by 3. For example, the free energy of the liquid is
 \[F = F_0 - V \cdot \pi^2 T^4 / 90(\hbar u)^3,\tag{22.3}\]
 where $F_0$ is the free energy at absolute zero. The energy of the liquid is
@@ -42,15 +42,15 @@ where $\Delta = \varepsilon(p_0)$ and $m^*$ are constants. Quasi-particles of th
 The empirical values of the energy spectrum parameters for liquid helium (extrapolated to zero pressure and density $\rho = 0.145 \text{ g/cm}^3$) are\fn{The chemical potential of liquid helium at $T = 0$ is $\mu = -7.16^\circ\text{K}$.}
 \[\left. \begin{aligned} u &= 2.4 \times 10^4 \text{ cm/sec}, & \Delta &= 8.7^\circ\text{K}, \\ p_0/\hbar &= 1.9 \times 10^8 \text{ cm}^{-1}, & m^* &= 0.16m \text{ (He}^4\text{)}. \end{aligned} \right\}\tag{22.7}\]
 Since the roton energy always includes the quantity $\Delta$, which is large compared with $T$ at temperatures sufficiently low for a ``roton gas'' to be considered, this gas may be described by the Boltzmann distribution instead of the Bose distribution. Accordingly, to calculate the roton part of the thermodynamic quantities for liquid helium we start from the formula for the free energy of a Boltzmann gas:
-\[F = -NT \log \frac{eV}{N} \int e^{-\varepsilon/T} \dd \tau, \quad \dd \tau = \dd^3p/(2\pi\hbar)^3;\]
+\[F = -NT \log \frac{\e V}{N} \int \e^{-\varepsilon/T} \dd \tau, \quad \dd \tau = \dd^3p/(2\pi\hbar)^3;\]
 see Part 1, \S{}41. In this formula, $N$ is to be taken as the number of rotons in the liquid, which is itself determined by the condition of thermodynamic equilibrium, i.e.~by the condition of minimum free energy. Equating $\partial F / \partial N$ to zero, we find for the number of rotons
-\[N_r = V \int e^{-\varepsilon/T} \dd \tau,\tag{22.8}\]
+\[N_r = V \int \e^{-\varepsilon/T} \dd \tau,\tag{22.8}\]
 % Source PDF 98
 \origpage{88}%
 which of course corresponds to the Boltzmann distribution with zero chemical potential. The corresponding value of the free energy is
-\[F_r = -VT \int e^{-\varepsilon/T} \dd \tau.\]
+\[F_r = -VT \int \e^{-\varepsilon/T} \dd \tau.\]
 The expression (22.6) is to be substituted in these formulae. Since $p_0^2 \gg m^*T$, in integrating with respect to $p$ we can take the factor $p^2$ outside the integral and replace it with sufficient accuracy by $p_0^2$. In integrating the exponential we can extend the range of integration from $-\infty$ to $\infty$. The result is
-\[N_r = \frac{2(m^*T)^{1/2} p_0^2 V}{(2\pi)^{3/2} \hbar^3} e^{-\Delta/T}, \quad F_r = -TN_r.\tag{22.9}\]
+\[N_r = \frac{2(m^*T)^{1/2} p_0^2 V}{(2\pi)^{3/2} \hbar^3} \e^{-\Delta/T}, \quad F_r = -TN_r.\tag{22.9}\]
 Hence the roton contributions to the entropy and the specific heat are
 \[S_r = N_r \left( \frac{3}{2} + \frac{\Delta}{T} \right), \quad C_r = N_r \left( \frac{3}{4} + \frac{\Delta}{T} + \frac{\Delta^2}{T^2} \right).\tag{22.10}\]
 We see that the temperature dependence of the roton part of the thermodynamic quantities is essentially exponential. At sufficiently low temperatures (below about 0.8\textdegree{}K for liquid helium), the roton part is therefore less than the phonon part, while at high temperatures the position is reversed and the roton contribution is greater than that of the phonons.
@@ -121,7 +121,7 @@ The remaining integral here is just the energy of the phonon gas per unit volume
 To calculate the roton contribution to $\rho_n$ we note that, since rotons can be described by a Boltzmann distribution, for them $\dd n/\dd \varepsilon = -n/T$, and from (23.6)
 \[(\rho_n)_r = \frac{1}{3T} \int p^2 n \dd \tau = \frac{\overline{p^2}}{3T} \frac{N_r}{V}.\]
 Since $\overline{p^2} = p_0^2$ with sufficient accuracy, we find, taking $N_r$ from (22.9),
-\[(\rho_n)_r = \frac{p_0^2 N_r}{3TV} = \frac{2(m^*)^{1/2} p_0^4}{3(2\pi)^{3/2} T^{1/2} \hbar^3} e^{-\Delta/T}.\tag{23.8}\]
+\[(\rho_n)_r = \frac{p_0^2 N_r}{3TV} = \frac{2(m^*)^{1/2} p_0^4}{3(2\pi)^{3/2} T^{1/2} \hbar^3} \e^{-\Delta/T}.\tag{23.8}\]
 At very low temperatures, the phonon contribution to $\rho_n$ is large compared with the roton contribution. They become comparable at about 0.6\textdegree{}K, and at higher temperatures the roton contribution predominates.
 
 As the temperature increases, an increasing fraction of the mass of the liquid becomes normal. At the point where $\rho_n = \rho$, the property of superfluidity disappears entirely. This is called the \emph{$\lambda$-point} of the liquid, and is a phase transition point of the second kind.\fn{Liquid helium is called \emph{helium II} at temperatures below this point. The $\lambda$-points form a curve in the phase diagram in the \emph{PT}-plane. This curve intersects the liquid-vapour equilibrium curve at 2.19\textdegree{}K.} The quantitative formulae (23.7) and (23.8) are, of course, inapplicable near the $\lambda$-point, where the quasi-particle concentration becomes large, so that even the concept of quasi-particles is largely meaningless.
@@ -144,9 +144,9 @@ where $N_{\text{imp}}/V$ is the number of impurity atoms per unit volume.
 \problem Find the limiting temperature dependence of the surface tension coefficient $\alpha$ of liquid helium near absolute zero (K. R. Atkins 1953).
 
 \solution The coefficient $\alpha$ is the free energy per unit area of the liquid surface; see Part 1, (154.6). It is calculated from Part 1, (64.1), in which the frequencies $\omega_\alpha$ now relate to surface vibrations. In the two-dimensional case, the change from summation to integration (over the wave vectors of the vibrations) is effected by including a factor $\dd^2k/(2\pi)^2$ or $2\pi k \dd k/(2\pi)^2$. Integration by parts gives
-\[\begin{aligned} \alpha &= \alpha_0 + T \int \log(1 - e^{-\hbar\omega/T}) k \dd k/2\pi \\ &= \alpha_0 - \frac{\hbar}{4\pi} \int \frac{k^2 \dd \omega}{e^{\hbar\omega/T} - 1}, \end{aligned}\]
+\[\begin{aligned} \alpha &= \alpha_0 + T \int \log(1 - \e^{-\hbar\omega/T}) k \dd k/2\pi \\ &= \alpha_0 - \frac{\hbar}{4\pi} \int \frac{k^2 \dd \omega}{\e^{\hbar\omega/T} - 1}, \end{aligned}\]
 where $\alpha_0$ is the surface tension at $T = 0$. At sufficiently low temperatures, only vibrations with low frequencies (i.e.~long wavelengths) are important. Such vibrations are hydrodynamic capillary waves, for which $\omega^2 = \alpha k^3/\rho \approx \alpha_0 k^3/\rho$ (where $\rho$ is the density of the liquid). Hence
-\[\alpha = \alpha_0 - \frac{\hbar}{4\pi} \left( \frac{\rho}{\alpha_0} \right)^{2/3} \int_0^\infty \frac{\omega^{4/3} \dd \omega}{e^{\hbar\omega/T} - 1};\]
+\[\alpha = \alpha_0 - \frac{\hbar}{4\pi} \left( \frac{\rho}{\alpha_0} \right)^{2/3} \int_0^\infty \frac{\omega^{4/3} \dd \omega}{\e^{\hbar\omega/T} - 1};\]
 since the integral converges rapidly, the upper limit may be replaced by infinity. The calculation of the integral (see the note in Part 1, \S{}58) gives
 \[\begin{aligned} \alpha &= \alpha_0 - \frac{T^{7/3} \rho^{2/3}}{4\pi \hbar^{4/3} \alpha_0^{2/3}} \Gamma(7/3) \zeta(7/3) \\ &= \alpha_0 - 0.13 T^{7/3} \rho^{2/3} / \hbar^{4/3} \alpha_0^{2/3}. \end{aligned}\]
 This applies to liquid $\text{He}^4$ at temperatures so low that the whole mass of the liquid may be regarded as superfluid.\fn{In a Fermi liquid (liquid $\text{He}^3$) capillary waves of the type considered (like volume waves of ordinary sound) do not exist, since the viscosity increases without limit as $T \rightarrow 0$.}
@@ -410,7 +410,7 @@ The third term tends to zero as $|\mathbf{r}_2 - \mathbf{r}_1| \rightarrow \inft
 be calculated below by a somewhat different method. Using (27.1), we can write the above-condensate part as
 \[\begin{aligned} N\rho'(\mathbf{r}_1, \mathbf{r}_2) &= \frac{n_0 mu}{2Vn} \sum_{\mathbf p} \frac{1}{p} \{ \langle \hat{c}_{\mathbf p}^+ \hat{c}_{\mathbf p} \rangle \e^{-\ii\mathbf p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} + \langle \hat{c}_{\mathbf p} \hat{c}_{\mathbf p}^+ \rangle \e^{\ii\mathbf p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar} \} \\ &= \frac{n_0 mu}{Vn} \sum_{\mathbf p} \frac{1}{p} \left( n_{\mathbf p} + \frac{1}{2} \right) \e^{\ii\mathbf p \cdot (\mathbf{r}_1 - \mathbf{r}_2)/\hbar}, \end{aligned}\]
 where
-\[n_{\mathbf p} = [e^{pu/T} - 1]^{-1}.\]
+\[n_{\mathbf p} = [\e^{pu/T} - 1]^{-1}.\]
 Changing from summation to integration, we have
 \[N\rho'(\mathbf{r}_1, \mathbf{r}_2) = \frac{n_0 mu}{n} \int \frac{n_{\mathbf p} + \frac{1}{2}}{p} \e^{\ii\mathbf p \cdot (\mathbf{r}_1 - \mathbf{r}_2)} \frac{\dd^3 p}{(2\pi\hbar)^3}.\tag{27.5}\]
 This expression applies, of course, only to the contribution from small $p$ ($\hbar/p$ large compared with interatomic distances). The integrand in (27.5) immediately gives the particle momentum distribution

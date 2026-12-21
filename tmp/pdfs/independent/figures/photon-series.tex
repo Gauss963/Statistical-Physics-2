@@ -1,0 +1,12 @@
+\begin{tikzpicture}[graph]
+\draw[link,line width=1.65pt] (0,0)--(1.32,0);
+\node at (1.68,0) {$=$};
+\draw[link] (2.04,0)--(3.02,0);
+\node at (3.34,0) {$+$};
+\draw[link] (3.66,0)--(5.68,0);
+\node[block] at (4.67,0) {};
+\node at (6,0) {$+$};
+\draw[link] (6.32,0)--(9.32,0);
+\foreach \x in {7.32,8.32} \node[block] at (\x,0) {};
+\node[right] at (9.4,0) {$+\cdots,$};
+\end{tikzpicture}%

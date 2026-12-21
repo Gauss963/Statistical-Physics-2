@@ -1,0 +1,11 @@
+\begin{tikzpicture}[mechanics,x=1.28cm,y=2.6cm]
+\draw[Guide] (0,0) rectangle (6,1);
+\foreach \x in {1,...,5} \draw[Guide] (\x,.11)--(\x,0) node[below,text=black] {$\x$};
+\draw[Guide] (.22,.5)--(0,.5) node[left,text=black] {$0.5$};
+\node[left] at (0,1) {$1$};
+\node[above] at (0,1.07) {$f(\xi)$};
+\node[below left] at (0,0) {$0$};
+\node[below right] at (6,0) {$\xi$};
+\draw[profile] (0,0) .. controls (.71,.54) and (1.96,.85) .. (2.87,.92)
+ .. controls (3.71,.983) and (4.96,.987) .. (6,.99);
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[graph]
+\draw[fullprop] (1.6,0)--node[above=2pt] {$P$} (0,0);
+\draw[outpair] (0,-1.15)--node[pos=.1,below=2pt] {$-P$} node[pos=.9,below=2pt] {$P$} (1.6,-1.15);
+\foreach \y in {0,-1.15}{
+ \node at (1.94,\y) {$=$};
+ \node[block] at (5.2,\y) {};
+ \node at (7.1,\y) {$+$};
+ \node[block] at (9,\y) {};
+}
+\draw[prop] (3.25,0)--node[above=2pt] {$P$} (2.25,0);
+\node at (3.62,0) {$+$};
+\draw[fullprop] (4.97,0)--node[above=2pt] {$P$} (3.93,0);
+\draw[prop] (6.63,0)--node[above=2pt] {$P$} (5.43,0);
+\draw[outpair] (7.48,0)--node[pos=.11,above=2pt] {$P$} node[pos=.82,above=2pt] {$-P$} (8.77,0);
+\draw[prop] (10.4,0)--node[above=2pt] {$P$} (9.23,0);
+\draw[prop] (4.97,-1.15)--node[pos=.8,below=2pt] {$-P$} (3.93,-1.15);
+\draw[outpair] (5.43,-1.15)--node[pos=.13,below=2pt] {$-P$} node[pos=.9,below=2pt] {$P$} (6.73,-1.15);
+\draw[prop] (8.77,-1.15)--node[pos=.8,below=2pt] {$-P$} (7.48,-1.15);
+\draw[fullprop] (9.23,-1.15)--node[below=2pt] {$P$} (10.4,-1.15);
+\end{tikzpicture}%

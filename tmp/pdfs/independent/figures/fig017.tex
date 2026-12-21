@@ -1,0 +1,13 @@
+\begin{tikzpicture}[mechanics]
+\fill[BodyBlue!7] (-1.67,-1.79) rectangle (0,1.79);
+\fill[FieldTeal!8] (1.41,-1.79) rectangle (3.08,1.79);
+\foreach \y in {-1.77,-1.55,...,1.6}{
+ \draw[BodyBlue,thin] (0,\y)--++(-.21,.2);
+ \draw[FieldTeal,thin] (1.41,\y+.2)--++(.21,-.2);}
+\draw[track] (0,-1.79)--(0,1.79);
+\draw[thick,FieldTeal] (1.41,-1.79)--(1.41,1.79);
+\foreach \x/\t in {-.88/1,.705/3,2.29/2} \node at (\x,1.3) {$\t$};
+\draw[ForceRed,dashed,->] (0,0)--(2.86,0) node[below] {$x$};
+\node[left] at (-.23,0) {$0$};
+\node[below left] at (1.41,0) {$l$};
+\end{tikzpicture}

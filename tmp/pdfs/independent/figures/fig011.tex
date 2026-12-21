@@ -1,0 +1,19 @@
+% Section 55, problem 1, eq. (6), x in units of pi.
+% Dimensionless barrier strength 3.65 matches the central peak.
+\begin{tikzpicture}[mechanics,x=1.47cm,y=.79cm]
+\draw[Guide,dashed] (-4.28,0)--(4.28,0) node[right] {$\kappa_1 a$};
+\draw[Guide] (0,-2.28)--(0,5);
+\foreach \y/\t in {1/+1,-1/-1}{
+ \draw[Guide] (-4.18,\y)--(4.18,\y);
+ \node[above right] at (0,\y) {$\t$};}
+\node[above right] at (0,0) {$0$};
+\foreach \s in {-1,1} {
+ \begin{scope}[xscale=\s]
+ \foreach \l/\r/\v in {.667867/1/1,1.433585/2/-1,2.298004/3/1,3.220421/4/-1}{
+  \draw[FieldTeal,thin] (\l,\v)--(\l,0) (\r,0)--(\r,-\v);
+  \draw[FieldTeal,line width=2pt] (\l,0)--(\r,0);}
+ \draw[profile,samples=241,domain=0:4.06] plot(\x,{cos(180*\x)+3.65*(\x==0 ? 1 : sin(180*\x)/max(.0001,pi*\x))});
+ \end{scope}}
+\foreach \x/\t/\pos in {-4/-4/below,-3/-3/above,-2/-2/below,-1/-/above,1//above,2/2/below,3/3/above,4/4/below}
+ \node[\pos,inner sep=2.5pt,font=\footnotesize] at (\x,0) {$\t\pi$};
+\end{tikzpicture}

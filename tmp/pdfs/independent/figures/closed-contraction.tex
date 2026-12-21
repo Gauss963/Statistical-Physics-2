@@ -1,0 +1,7 @@
+\begin{tikzpicture}[graph]
+\foreach \x/\op in {0/1^+,.6/1,1.2/2^+,1.8/2,2.48/{\cdots},3.16/k^+,3.76/k}{
+ \ifdim\x pt=2.48pt \node at (\x,0) {$\cdots$};\else\node at (\x,0) {$\Psi_\op$};\fi}
+\draw[BodyBlue,rounded corners=3pt] (0,-.24)--(0,-.47)--(3.76,-.47)--(3.76,-.24);
+\draw[FieldTeal] (.6,.24) to[bend left=52] (1.2,.24)
+ (1.8,.24) to[bend left=28] (2.21,.36) (2.75,.36) to[bend left=28] (3.16,.24);
+\end{tikzpicture}%

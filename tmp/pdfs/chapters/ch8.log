@@ -924,31 +924,31 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 (ch8.aux)
 \openout1 = `ch8.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 181.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 182.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 1
-81.
+82.
  (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 181.
-LaTeX Font Info:    ... okay on input line 181.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 182.
+LaTeX Font Info:    ... okay on input line 182.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -984,11 +984,11 @@ LaTeX Font Info:    ... okay on input line 181.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 181.
-Package microtype Info: Applying patch `item' on input line 181.
-Package microtype Info: Applying patch `toc' on input line 181.
-Package microtype Info: Applying patch `eqnum' on input line 181.
-Package microtype Info: Applying patch `footnote' on input line 181.
+LaTeX Info: Redefining \microtypecontext on input line 182.
+Package microtype Info: Applying patch `item' on input line 182.
+Package microtype Info: Applying patch `toc' on input line 182.
+Package microtype Info: Applying patch `eqnum' on input line 182.
+Package microtype Info: Applying patch `footnote' on input line 182.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1009,7 +1009,7 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 181.
+Package hyperref Info: Link coloring OFF on input line 182.
  (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -1019,9 +1019,9 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count366
 )
-LaTeX Info: Redefining \ref on input line 181.
-LaTeX Info: Redefining \pageref on input line 181.
-LaTeX Info: Redefining \nameref on input line 181.
+LaTeX Info: Redefining \ref on input line 182.
+LaTeX Info: Redefining \pageref on input line 182.
+LaTeX Info: Redefining \nameref on input line 182.
  (ch8.out)
 (ch8.out)
 \@outlinefile=\write4
@@ -1088,43 +1088,20 @@ LaTeX Font Info:    External font `lmex10' loaded for size
 
 
 ] [2] [3] [4] [5] [6] [7] [8] [9] [10]
-[11] [12] [13] [14] [15] [16] [17] [18] (figures/fig017
+[11] [12] (figures/photon-lines
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 9.
+(Font)              <10> on input line 2.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 9.
-)
-Overfull \hbox (21.696pt too wide) detected at line 444
-\OML/lmm/m/it/10.95 F \OT1/lmr/m/n/10.95 = \OML/lmm/m/it/10.95 ^^[[]\OT1/lmr/m/
-n/10.95 (\OML/lmm/m/it/10.95 l\OT1/lmr/m/n/10.95 ) = [] []\OMS/lmsy/m/n/10.95 f
-D[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^P[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m
-/it/10.95 l; l\OT1/lmr/m/n/10.95 ) + \OMS/lmsy/m/n/10.95 D[]\OT1/lmr/m/n/10.95 
-(\OML/lmm/m/it/10.95 ^^P[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 l; l\OT1/lmr
-/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^@ D[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95
- ^^P[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 l; l\OT1/lmr/m/n/10.95 ) + \OMS/
-lmsy/m/n/10.95 D[]\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^P[]\OT1/lmr/m/n/10.
-95 ; \OML/lmm/m/it/10.95 l; l\OT1/lmr/m/n/10.95 ) + \OMS/lmsy/m/n/10.95 D[]\OT1
-/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 ^^P[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.
-95 l; l\OT1/lmr/m/n/10.95 ) \OMS/lmsy/m/n/10.95 ^^@ D[]\OT1/lmr/m/n/10.95 (\OML
-/lmm/m/it/10.95 ^^P[]\OT1/lmr/m/n/10.95 ; \OML/lmm/m/it/10.95 l; l\OT1/lmr/m/n/
-10.95 )\OMS/lmsy/m/n/10.95 g\OT1/lmr/m/n/10.95 ;
- []
-
-[19] [20] [21]
-Overfull \hbox (102.58583pt too wide) detected at line 500
-\OML/lmm/m/it/10.95 F\OT1/lmr/m/n/10.95 (\OML/lmm/m/it/10.95 l\OT1/lmr/m/n/10.9
-5 ) = [] [][] [][] \OML/lmm/m/it/10.95 p[]^^P[] [] []p[]^^P:
- []
-
-[22] [23]
-Overfull \hbox (3.40381pt too wide) detected at line 538
-\OML/lmm/m/it/10.95 F \OT1/lmr/m/n/10.95 = [] [][] [][] [] [] []\OML/lmm/m/it/1
-0.95 p[]x;
- []
-
-(figures/fig018) [24] [25] [26] [27] [28] [29] [30] [31] [32] [33]) [34]
-(ch8.aux)
+(Font)              <7> on input line 2.
+) (figures/photon-series)
+(figures/photon-recursion) [13] [14] [15] (figures/photon-loop)
+(figures/photon-variation) (figures/photon-first-order) [16] [17] [18] [19]
+(figures/fig017) [20] [21] [22] [23] [24] (figures/fig018) [25] [26] [27]
+[28] [29] [30] [31] (figures/plasma-first) (figures/plasma-second) [32]
+(figures/plasma-ring) (figures/plasma-skeleton) (figures/plasma-chain)
+(figures/plasma-bubble) (figures/plasma-correlation) [33]
+(figures/plasma-recursion) [34] [35]) [36] (ch8.aux)
 Package rerunfilecheck Info: File `ch8.out' has not changed.
 (rerunfilecheck)             Checksum: CC5BFA1D23DE37C608531B84954DE6A3;3510.
  )
-Output written on ch8.xdv (34 pages, 951836 bytes).
+Output written on ch8.xdv (36 pages, 1020988 bytes).

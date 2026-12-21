@@ -1,0 +1,7 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-3.28,0)--(3.31,0) node[below] {$x$} (0,0)--(0,3.53) node[right] {$U(x)$};
+\draw[track,domain=-3:3,samples=121] plot (\x,{.53*(abs(\x)-1.16)^2});
+\draw[ForceRed,dashed,domain=-.85:0] plot (\x,{.53*(\x-1.16)^2});
+\node[below] at (-1.16,0) {$-x_0$};
+\node[below] at (1.16,0) {$x_0$};
+\end{tikzpicture}

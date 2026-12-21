@@ -1,0 +1,10 @@
+\begin{tikzpicture}[mechanics]
+\draw[Guide] (-2,0)--(4.9,0) (0,0)--(0,3.35) node[right] {$U(x)$};
+\foreach \x in {-1.35,2.55} {
+ \fill[BodyBlue!7] (\x,0) rectangle ++(1.35,2.25);
+ \draw[profile] (\x,0)--++(0,2.25)--++(1.35,0)--++(0,-2.25);}
+\foreach \x/\t in {-1.35/-b,0/0,2.55/a,3.9/a+b}
+ \node[below] at (\x,0) {$\t$};
+\foreach \x/\t in {-.675/II,1.275/I,3.225/III}
+ \node at (\x,1.05) {\textit{\t}};
+\end{tikzpicture}

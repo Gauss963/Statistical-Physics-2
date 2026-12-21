@@ -254,13 +254,13 @@ is small compared with $\hat{a}_0$ and $\hat{a}_0^+$ themselves, which may there
 The application of perturbation theory now signifies formally the expansion of the fourfold sum in (25.2) in powers of the small quantities $\hat{a}_{\mathbf p}$, $\hat{a}_{\mathbf p}^+$ ($p \neq 0$). The zero-order term in the expansion is
 \[\hat{a}_0^+ \hat{a}_0^+ \hat{a}_0 \hat{a}_0 = a_0^4.\tag{25.3}\]
 The first-order terms are zero (since they cannot satisfy the law of conservation of momentum). The second-order terms are
-\[a_0^2 \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ 4\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}).\tag{25.4}\]
+\[a_0^2 \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ + 4\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}).\tag{25.4}\]
 Taking only the second-order terms, we can replace $a_0^2 = N_0$ in (25.4) by the total number of particles $N$. In (25.3), the more accurate relation
 \[a_0^2 + \sum_{\mathbf p \neq 0} \hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p} = N\]
 must be used. The sum of (25.3) and (25.4) is then
-\[N^2 + N \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ 2\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}),\]
+\[N^2 + N \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ + 2\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}),\]
 and on substitution in (25.2) we get the following expression for the Hamiltonian:
-\[\hat{H} = \frac{N^2}{2V} U_0 + \sum_{\mathbf p} \frac{p^2}{2m} \hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p} + \frac{N}{2V} U_0 \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ 2\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}).\tag{25.5}\]
+\[\hat{H} = \frac{N^2}{2V} U_0 + \sum_{\mathbf p} \frac{p^2}{2m} \hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p} + \frac{N}{2V} U_0 \sum_{\mathbf p \neq 0} (\hat{a}_{\mathbf p} \hat{a}_{-\mathbf p} + \hat{a}_{\mathbf p}^+ \hat{a}_{-\mathbf p}^+ + 2\hat{a}_{\mathbf p}^+ \hat{a}_{\mathbf p}).\tag{25.5}\]
 The first term in this expression gives, in the first approximation, the energy $E_0$ of the ground state of the gas, and its derivative with respect to $N$ the chemical potential $\mu$ at $T = 0$:
 \[E_0 = N^2 U_0 / 2V, \quad \mu = N U_0 / V.\tag{25.6}\]
 The remaining terms in (25.5) give the correction to $E_0$ and the spectrum of weakly excited states of the gas.
@@ -270,13 +270,13 @@ The remaining terms in (25.5) give the correction to $E_0$ and the spectrum of w
 The integral $U_0$ in (25.5) has still to be expressed in terms of a real physical quantity, the scattering length $a$. In the second-order terms, this can be done directly from the formula (6.2): $U_0 = 4\pi\hbar^2 a/m$. In the first term, however, the more exact formula (6.5) is needed, which takes account of the second Born approximation in the scattering amplitude. Here we are considering the collision of two particles in the condensate, and accordingly in the sum in (6.5) we must put $\mathbf{p}_1 = \mathbf{p}_2 = 0$, $\mathbf{p}'_1 = -\mathbf{p}'_2 \equiv \mathbf{p}$, so that
 \[U_0 = \frac{4\pi\hbar^2 a}{m} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right).\]
 Substitution in (25.5) gives for the Hamiltonian
-\[\begin{aligned} \hat{H} = & \frac{2\pi\hbar^2 a}{m} \frac{N^2}{V} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right) \\ & + \frac{2\pi\hbar^2 a}{m} \frac{N}{V} \sum_{\mathbf{p} \neq 0} (\hat{a}_{\mathbf{p}} \hat{a}_{-\mathbf{p}} + \hat{a}_{\mathbf{p}}^+ \hat{a}_{-\mathbf{p}}^+ 2\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}) + \sum_{\mathbf{p}} \frac{p^2}{2m} \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}. \end{aligned}\tag{25.7}\]
+\[\begin{aligned} \hat{H} = & \frac{2\pi\hbar^2 a}{m} \frac{N^2}{V} \left( 1 + \frac{4\pi\hbar^2 a}{V} \sum_{\mathbf{p} \neq 0} \frac{1}{p^2} \right) \\ & + \frac{2\pi\hbar^2 a}{m} \frac{N}{V} \sum_{\mathbf{p} \neq 0} (\hat{a}_{\mathbf{p}} \hat{a}_{-\mathbf{p}} + \hat{a}_{\mathbf{p}}^+ \hat{a}_{-\mathbf{p}}^+ + 2\hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}) + \sum_{\mathbf{p}} \frac{p^2}{2m} \hat{a}_{\mathbf{p}}^+ \hat{a}_{\mathbf{p}}. \end{aligned}\tag{25.7}\]
 To determine the energy levels, we must bring the Hamiltonian to diagonal form; this is done by a suitable linear transformation of the operators $\hat{a}_{\mathbf{p}}$, $\hat{a}_{\mathbf{p}}^+$. With new operators $\hat{b}_{\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+$ defined by
-\[\hat{a}_{\mathbf{p}} = u_{\mathbf{p}} \hat{b}_{\mathbf{p}} + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+, \quad \hat{a}_{\mathbf{p}}^+ = u_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+ v_{\mathbf{p}} \hat{b}_{-\mathbf{p}},\]
+\[\hat{a}_{\mathbf{p}} = u_{\mathbf{p}} \hat{b}_{\mathbf{p}} + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+, \quad \hat{a}_{\mathbf{p}}^+ = u_{\mathbf{p}} \hat{b}_{\mathbf{p}}^+ + v_{\mathbf{p}} \hat{b}_{-\mathbf{p}},\]
 and the requirement that they satisfy the same commutation relations
 \[\hat b_{\mathbf p}\hat b_{\mathbf p'}-\hat b_{\mathbf p'}\hat b_{\mathbf p}=0,\qquad \hat b_{\mathbf p}\hat b_{\mathbf p'}^+-\hat b_{\mathbf p'}^+\hat b_{\mathbf p}=\delta_{\mathbf p\mathbf p'}.\]
 as the $\hat{a}_{\mathbf{p}}$ and $\hat{a}_{\mathbf{p}}^+$ (it is easily seen that for this, we must have $u_{\mathbf{p}}^2 - v_{\mathbf{p}}^2 = 1$), we can write the linear transformation as
-\[\hat{a}_{\mathbf{p}} = \frac{\hat{b}_{\mathbf{p}} + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+}{\sqrt{(1 - L_{\mathbf{p}}^2)}}, \quad \hat{a}_{\mathbf{p}}^+ = \frac{\hat{b}_{\mathbf{p}}^+ L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}}{\sqrt{(1 - L_{\mathbf{p}}^2)}}.\tag{25.8}\]
+\[\hat{a}_{\mathbf{p}} = \frac{\hat{b}_{\mathbf{p}} + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}^+}{\sqrt{(1 - L_{\mathbf{p}}^2)}}, \quad \hat{a}_{\mathbf{p}}^+ = \frac{\hat{b}_{\mathbf{p}}^+ + L_{\mathbf{p}} \hat{b}_{-\mathbf{p}}}{\sqrt{(1 - L_{\mathbf{p}}^2)}}.\tag{25.8}\]
 The quantity $L_{\mathbf{p}}$ is to be defined so as to eliminate from the Hamiltonian the non-diagonal terms $\hat{b}_{\mathbf{p}} \hat{b}_{-\mathbf{p}}$ and $\hat{b}_{\mathbf{p}}^+ \hat{b}_{-\mathbf{p}}^+$. A simple calculation gives
 \[L_{\mathbf{p}} = \frac{1}{mu^2} \left\{ \varepsilon(p) - \frac{p^2}{2m} - mu^2 \right\},\tag{25.9}\]
 with the notation
@@ -338,7 +338,7 @@ definition of $\Xi$ is to be written
 the limit is taken for a given finite value of the liquid density $N/V$.
 
 If the $\psi$ operators are written as
-\[\hat{\Psi} = \hat{\Xi} + \hat{\Psi}', \quad \hat{\Psi}^+ = \hat{\Xi}^+ \hat{\Psi}'^+,\tag{26.4}\]
+\[\hat{\Psi} = \hat{\Xi} + \hat{\Psi}', \quad \hat{\Psi}^+ = \hat{\Xi}^+ + \hat{\Psi}'^+,\tag{26.4}\]
 their remaining part (``above the condensate'') converts the state $|m, N\rangle$ into states orthogonal to it, i.e.~the matrix elements\fn{To avoid misunderstanding, it may be mentioned again that these equations refer only to transitions between ``like'' states.}
 \[\left. \begin{aligned} \lim_{N \rightarrow \infty} \langle m, N | \hat{\Psi}' | m, N+1 \rangle &= 0, \\ \lim_{N \rightarrow \infty} \langle m, N+1 | \hat{\Psi}'^+ | m, N \rangle &= 0. \end{aligned} \right\}\tag{26.5}\]
 In the limit $N \rightarrow \infty$, the difference between the states $|m, N\rangle$ and $|m, N+1\rangle$ disappears entirely, and in this sense $\Xi$ becomes the mean value of the operator $\hat{\Psi}$ for that state. It must be emphasized that the finiteness of the limiting value is a characteristic of systems containing a condensate.

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[mechanics]
+\def\lowerboundary{(0,1.72) .. controls (1.46,1.65) and (2.74,.97) .. (3.84,0)}
+\def\upperboundary{(0,3.89) .. controls (2.37,3.36) and (3.54,1.91) .. (3.84,0)}
+\fill[BodyBlue!7] \upperboundary --(0,0)--cycle;
+\fill[FieldTeal!12] \lowerboundary --(0,0)--cycle;
+\draw[Guide] (0,6.5) node[left] {$\mathfrak H$} --(0,0)--(4.37,0) node[below] {$T$};
+\draw[track] \upperboundary node[pos=.31,above right] {$H_{c2}$};
+\draw[FieldTeal,thick] \lowerboundary node[pos=.41,above] {$H_{c1}$};
+\draw[ForceRed,dashed] (0,6.31) .. controls (2.58,4.59) and (3.7,3.16) .. (3.84,0)
+ node[pos=.36,above right] {$H_{c3}$};
+\node at (2.1,5.97) {$n$ phase};
+\node[align=center] at (.92,2.6) {Mixed\\phase};
+\node at (1,.65) {$s$ phase};
+\end{tikzpicture}

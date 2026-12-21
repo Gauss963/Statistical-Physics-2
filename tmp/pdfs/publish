@@ -1,0 +1,7 @@
+set -e
+Q=tmp/pdfs
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+zsh $Q/buildfull
+cp $Q/verified/main.pdf main.pdf
+$P -c "import sys;sys.path.insert(0,'tmp/pdfs');from render import *;d=renders('new','main.pdf');grid(d,'new')" >$Q/edge
+tail $Q/edge

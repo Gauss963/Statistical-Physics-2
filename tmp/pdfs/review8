@@ -1,97 +1,77 @@
-numbering 80 [1, 2, 3, 4, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
-numbering 81 [1, 2, 3, 4, 5, 6, 7, 8, 10]
-numbering 85 [1, 2, 3, 4, 5, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
 324 viii | 
 325 dulx haar | cases
 326 fede felt kaalt rqot | 
 327 dior outlin cutln tfre curly | 
-math 327 \nabla\times _{it} = \varepsilon_{ikt} \partial / \partial x_k
-math 327 (\nabla\times  \mathbf{A})_t = \nabla\times _{it} A_t
-math 327 [\nabla\times _{im} (\mu^{-1}_{mn} \nabla\times _{nk}) - (\omega^2/c^2) \varepsilon_{
+math 327 (\nabla\times)_{il} = e_{ikl} \partial / \partial x_k
+math 327 (\nabla\times  \mathbf{A})_i = (\nabla\times)_{il} A_l
+math 327 [(\nabla\times)_{im} (\mu^{-1}_{mn} (\nabla\times)_{nk}) - (\omega^2/c^2) \varepsilon
 328 eurl coli ahbus ream selo ahby pitaevskil candcurlh | pitaevskii
-math 328 [\nabla\times _{im}(\mu^{-1}_{mn} \nabla\times _{nl}) - (\omega^2/c^2) \varepsilon_{i
-math 328 \nabla\times _{il} D_{ik}(\omega; \mathbf{r}, \mathbf{r}').\tag{75.18}
+math 328 [(\nabla\times)_{im}(\mu^{-1}_{mn} (\nabla\times)_{nl}) - (\omega^2/c^2) \varepsilon_
+math 328 (\nabla\times)_{li} D_{ik}(\omega; \mathbf{r}, \mathbf{r}').\tag{75.18}
 329 weoye coth dudw okike saar phhi fien daslt rall | 
 330 xpxp coth riandre apap fico orth epep bpbp curlg epbp curlb | 
-math 330 (B_i^{(1)} B_k^{(2)})_\omega = \nabla\times _{ij}^{(1)} \nabla\times _{km}^{(2)} (A_i
-math 330 (E_i^{(1)} B_k^{(2)})_\omega = (\ii \omega/c) \nabla\times _{km}^{(2)} (A_i^{(1)} A_m
+math 330 (B_i^{(1)} B_k^{(2)})_\omega = (\nabla\times)_{il}^{(1)} (\nabla\times)_{km}^{(2)} (A
+math 330 (E_i^{(1)} B_k^{(2)})_\omega = (\ii \omega/c) (\nabla\times)_{km}^{(2)} (A_i^{(1)} A_
 331 apap coth oxjix fora | aligned
-math 331 \begin{aligned} \int \frac{\e^{\ii \mathbf{k} \cdot \mathbf{r}}}{k^2 + x^2} \frac{\dd
-math 331 (\Delta - x^2) \frac{e^{-\kappa \mathbf{r}}}{\mathbf{r}} = -4\pi \delta(\mathbf{r}),\
 332 epep coth withw ivree sgno | 
 333 coth | 
-math 333 \left[ \frac{1}{2} \hbar\omega + \frac{\hbar\omega}{e^{\hbar\omega/T} - 1} \right] \f
-math 333 \frac{\hbar\omega}{e^{\hbar\omega/T} - 1} \cdot \frac{2\dd^3k}{(2\pi)^3};
 334 problems prosiem urion elarle fiuctuations hamar ehalt prosem curlyd cutlin | 
 math 334 \mathbf{d}
-math 334 \delta(A_i^{(1)} A_k^{(2)})_\omega = \frac{2\omega^2}{\hbar c^2} \left\{ \frac{1}{2} 
-math 334 \nabla\times _{ik} D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}')
-math 334 m_i = -\alpha_{ik} \nabla\times _{im} D_{mk}^R(\omega; 0, \mathbf{r}');
+math 334 (\nabla\times)_{il} D_{lk}^R(\omega; \mathbf{r}, \mathbf{r}')
 335 curly ctlnn earls curling corl cutlas amar abam eeirrt badan geyer asimple feapaarf flim delo | simple
-math 335 A_t = \nabla\times _{tt} \left[ \frac{1}{r} m_t \e^{\ii \omega r/s} \right];
-math 335 \delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = - \left( \nabla\times _{tt} \frac{
-math 335 \delta D_{tk}^R(\omega; \mathbf{r}, \mathbf{r}') = \hbar \left( \nabla\times _{tt} \f
-math 335 \nabla\times _{mm} \nabla_n = e_{mkn} \nabla_k \nabla_n \equiv 0
-math 335 \frac{1}{2} \coth \frac{\hbar\omega}{2T} = \frac{1}{e^{\hbar\omega/T} - 1} + \frac{1}
-math 335 \delta^{(0)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)
-math 335 \delta^{(T)}(A_{tt}A_{kk})_\omega = \frac{2\omega^2}{\hbar c^2(e^{\hbar\omega/T} - 1)
+math 335 A_i = (\nabla\times)_{il} \left[ \frac{1}{r} m_l \e^{\ii \omega r/c} \right];
+math 335 \delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = - \left( (\nabla\times)_{il} \frac
+math 335 \delta D_{ik}^R(\omega; \mathbf{r}, \mathbf{r}') = \hbar \left( (\nabla\times)_{il} \
+math 335 (\nabla\times)_{mn} \nabla_n = e_{mkn} \nabla_k \nabla_n \equiv 0
 336 zeropoint nonzero ofenergy circuitisq cufz ieaf coth fico | 
 337 dultyry dulles dibs dudbss | aligned
-math 337 [\hat{A}^M(\tau, \mathbf{r})]^+ = [e^{\tau \hat{H}'/\hbar} \hat{A}(\mathbf{r}) e^{-\t
 338 nonmagnetoactive dudes arhdys ests dudbss sits bagley | 
-339 mene wane diml dats leftby fege sits dukes citic | 
+339 mene wane diml dats leftby fege sits dukes citic | photon recursion
 340 didtr dees dmic ones dies duke iekiltic | aligned
 341 pitaevskit | pitaevskii
 342 formt atmg trexp | form aligned
-343 amam wang nard pointis diat trexpf zeroorder asusual | point
-344 dultesrs oates rats odui exdueanmaegiteledx dees duess curly curlim | aligned
-math 344 \left. \begin{aligned} \mathcal{D}_{lk}^E(\zeta_s; \mathbf{r}, \mathbf{r}') &= -\zeta
+343 amam wang nard pointis diat trexpf zeroorder asusual | loop point variation
+344 dultesrs oates rats odui exdueanmaegiteledx dees duess curly curlim | photon first order aligned
+math 344 \left. \begin{aligned} \mathcal{D}_{ik}^E(\zeta_s; \mathbf{r}, \mathbf{r}') &= -\zeta
 345 diesen dill molo pils | 
 346 mained agdule curlim sudil | aligned
-math 346 \hat{A}_{il} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + \nabla\times _{im} \na
+math 346 \hat{\Lambda}_{il} = \zeta_s^2 \varepsilon(\mathbf{r}) \delta_{il} + (\nabla\times)_{
 347 dies duss | 
-348 decn decns dilens | 
+348 decn decns dilens | gathered
 349 ddyy dydt daft drky urlyr curls dixy dyys | aligned
-math 349 \mathcal{D}_{yk}, \quad \mathcal{D}_{zk}, \quad \nabla\times _{yl} \mathcal{D}_{lk}, 
+math 349 \mathcal{D}_{yk}, \quad \mathcal{D}_{zk}, \quad (\nabla\times)_{yl} \mathcal{D}_{lk},
 350 cosh eine etml wiaws | aligned
-math 350 \begin{aligned} \mathcal{D}_{zz} &= Ae^{w_1 x}, \quad x < 0; & \mathcal{D}_{zz} &= Be
-math 350 \mathcal{D}_{zz} = \frac{4\pi}{w_3 \Delta} \cosh w_3(x-x') - \frac{2\pi}{w_3} e^{-w_3
-math 350 \Delta = 1 - e^{2w_3 l} \frac{(w_1 + w_3)(w_2 + w_3)}{(w_1 - w_3)(w_2 - w_3)}.
 351 cosh sinh plnl temembered | aligned remembered
-math 351 \begin{aligned}\mathcal{D}_{yy} &= \frac{4\pi w_3}{\zeta_n^2 \Delta_1} \cosh w_3(x-x'
-352 chjit eepentn rosca apat pwhene | when
+352 chjit eepentn rosca apat pwhene | when gathered
 353 yond mfea devs ufos dong seema dado lexit mlex tecee ites | beyond aligned
-math 353 \begin{aligned} F &= \frac{\hbar}{64\pi^2 l^3} \int_0^\infty \int_0^\infty x^2 e^{-x}
-354 pand essere bdpde tnat annyn | 
+354 pand essere bdpde tnat annyn | gathered
 math 354 \omega \operatorname{im} \varepsilon(\omega) = (2\pi^2 e^2/m) nf(\omega),
-math 354 F = \frac{\hbar c}{32\pi^2 l^4} \int_0^\infty \int_1^\infty \frac{x^3}{p^2} \left\{ \
 355 duleo formulat sede responding | 
-math 355 F = \frac{\hbar c}{32\pi^2 l^4} (\varepsilon_{10} - 1)(\varepsilon_{20} - 1) \int_0^\
 356 snza deeny sovurion corre sponds ayhc pitaevskil | pitaevskii solution
-math 356 F = \frac{\hbar c(\varepsilon_{20}-1)}{32\pi^2 l^4} \int_0^\infty x^3 e^{-x^2} \dd x 
 357 sfict palo longrange fuja | 
 358 otmphasize bulb self sdnlls | must emphasize
 359 obtainingt dules elit dultes nhdyd bags bunt bdul bast bolita dust diles dubs dulls peegeap dhalessrs fult hide | obtaining
 360 aelity ganas eter ayyy singay | 
-math 360 \mathcal{D}_{lm}^2 = \frac{2\hbar^2}{r^2} e^{-2w} \left( 1 + \frac{2}{w} + \frac{5}{w
 361 bact fale eter kikx kiky andthen vdex | 
 362 fence eors | 
 363 mine | 
+math 363 m_e e^2 / \hbar^2 \ll n^{1/3} \ll T / e^2.\tag{85.2}
+math 363 \sim e^2 / n^{4/3}
+math 363 \eta = m_e e^2 / \hbar^2 n^{1/3} \ll 1
 364 alay aand diagtam factorst witha | factors
-math 364 \mathcal{V} = \frac{1}{2} e^2 \sum_{a,b} \int \Psi'_{aa} \Psi'_{bb} + \frac{z_a z_b}{
+math 364 \hat V=\frac12 e^2\sum_{a,b}\int \Psi_{a\alpha}^{+}\Psi_{b\beta}^{\prime+}\frac{z_a z
 math 364 e^2
-365 thirdorder | third
-366 efour mene | 
-missing tag? 366 (85.8)
+365 thirdorder | second third
+366 efour mene | chain bubble recursion
 math 366 (e^2)^n/e^{2n-3} = e^3
 367 egiel prox gots pbog bear deno righthand polatization | aligned
 368 hatez opla ezgp ezabna itis ggete | 
 math 368 \kappa^2 = 4\pi e^2 \sum_a z_a^2 (\partial n_a/\partial \mu_a)_{T,V}.\tag{85.19}
-math 368 \varepsilon_i(\omega) \approx 1 - 4\pi n_e e^2 / m_e \omega^2
-math 368 \varepsilon_i(i | \zeta_s |) = 1 + 4\pi n_e e^2 / m_e \zeta_s^2;
+math 368 \varepsilon_l(\omega) \approx 1 - 4\pi n_e e^2 / m_e \omega^2
+math 368 \varepsilon_l(\ii | \zeta_s |) = 1 + 4\pi n_e e^2 / m_e \zeta_s^2;
 369 avte nvve feor zine | 
-math 369 \zeta_s = 2\pi T \gg (n_e e^2 / m_e)^{1/2}
-math 369 (\partial\Omega/\partial e^2)_{T, V, \mu_a} = \langle \mathcal{V} \rangle / e^2;\tag{
+math 369 \zeta_s = 2s\pi T \gg (n_e e^2 / m_e)^{1/2}
+math 369 (\partial\Omega/\partial e^2)_{T, V, \mu_a} = \langle \hat V \rangle / e^2;\tag{85.22
 math 369 \Omega_{\text{cor}} = -\frac{VT\kappa^3}{12\pi} = -\frac{2\sqrt{\pi}VTe^3}{3} \left[ 
 math 369 F_{\text{cor}} = -\frac{2\sqrt{\pi}Ve^3}{3\sqrt{T}} \left( \sum_a z_a^2 n_a \right)^{
-8 369 144 tags 11 sections 3 problems 4 solutions
+8 369 154 tags 11 sections 3 problems 4 solutions

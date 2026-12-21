@@ -1,0 +1,84 @@
+label	scan	folio	pdf	file	parent	line	method
+Library	1		3	figures/library.tex	publication.tex	19	TikZ
+Imprint	3		5	figures/imprint.tex	publication.tex	66	TikZ
+Fig. 1	52	42	45	figures/fig001.tex	chapter2.tex	279	TikZ
+wick-contractions	58	48	50	figures/wick-contractions.tex	chapter2.tex	407	TikZ
+first-coordinate	59	49	50	figures/first-coordinate.tex	chapter2.tex	423	TikZ
+disconnected	59	49	51	figures/disconnected.tex	chapter2.tex	428	TikZ
+first-momentum	61	51	52	figures/first-momentum.tex	chapter2.tex	470	TikZ
+closed-contraction	62	52	53	figures/closed-contraction.tex	chapter2.tex	486	TikZ
+second-order	62	52	53	figures/second-order.tex	chapter2.tex	490	TikZ
+paired-contraction	63	53	54	figures/paired-contraction.tex	chapter2.tex	499	TikZ
+dyson-series	64	54	55	figures/dyson-series.tex	chapter2.tex	524	TikZ
+dyson	64	54	55	figures/dyson.tex	chapter2.tex	528	TikZ
+skeleton-density	65	55	55	figures/skeleton-density.tex	chapter2.tex	543	TikZ
+self-a	65	55	55	figures/self-a.tex	chapter2.tex	546	TikZ
+self-b	65	55	56	figures/self-b.tex	chapter2.tex	549	TikZ
+free-pair	67	57	58	figures/free-pair.tex	chapter2.tex	603	TikZ
+pair-shifts	68	58	58	figures/pair-shifts.tex	chapter2.tex	607	TikZ
+vertex-first	68	58	58	figures/vertex-first.tex	chapter2.tex	610	TikZ
+vertex-exact	68	58	58	figures/vertex-exact.tex	chapter2.tex	615	TikZ
+vertex-second	69	59	59	figures/vertex-second.tex	chapter2.tex	625	TikZ
+vacuum-cross	71	61	60	figures/vacuum-cross.tex	chapter2.tex	653	TikZ
+vacuum-ladder	71	61	61	figures/vacuum-ladder.tex	chapter2.tex	658	TikZ
+ph-pair	73	63	62	figures/ph-pair.tex	chapter2.tex	689	TikZ
+ph-ladder	74	64	62	figures/ph-ladder.tex	chapter2.tex	697	TikZ
+ph-product	74	64	63	figures/ph-product.tex	chapter2.tex	704	TikZ
+ph-equation	74	64	63	figures/ph-equation.tex	chapter2.tex	707	TikZ
+ph-exchange	78	68	66	figures/ph-exchange.tex	chapter2.tex	776	TikZ
+external-field	82	72	68	figures/external-field.tex	chapter2.tex	849	TikZ
+field-correction	82	72	69	figures/field-correction.tex	chapter2.tex	854	TikZ
+gas-orders	88	78	74	figures/gas-orders.tex	chapter2.tex	983	TikZ
+gas-ladder	90	80	75	figures/gas-ladder.tex	chapter2.tex	1005	TikZ
+Fig. 2	97	87	80	figures/fig002.tex	chapter3.tex	37	TikZ
+Fig. 3	125	115	102	figures/fig003.tex	chapter3.tex	536	TikZ
+Fig. 4	128	118	104	figures/fig004.tex	chapter3.tex	591	TikZ
+bose-vertices	135	125	110	figures/bose-vertices.tex	chapter3.tex	737	TikZ
+closed-bose-line	136	126	111	figures/closed-bose-line.tex	chapter3.tex	750	TikZ
+bose-time-loop	136	126	111	figures/bose-time-loop.tex	chapter3.tex	755	TikZ
+bose-sigma	137	127	112	figures/bose-sigma.tex	chapter3.tex	768	TikZ
+bose-sigma-normal	137	127	112	figures/bose-sigma-normal.tex	chapter3.tex	775	TikZ
+bose-sigma-anomalous	137	127	112	figures/bose-sigma-anomalous.tex	chapter3.tex	776	TikZ
+normal-chains	138	128	112	figures/normal-chains.tex	chapter3.tex	783	TikZ
+anomalous-chains	138	128	112	figures/anomalous-chains.tex	chapter3.tex	785	TikZ
+bose-notation	138	128	113	figures/bose-notation.tex	chapter3.tex	789	TikZ
+bose-system	138	128	113	figures/bose-system.tex	chapter3.tex	791	TikZ
+decay-pair	145	135	118	figures/decay-pair.tex	chapter3.tex	924	TikZ
+decay-dyson	146	136	119	figures/decay-dyson.tex	chapter3.tex	938	TikZ
+decay-series	147	137	120	figures/decay-series.tex	chapter3.tex	946	TikZ
+decay-vertex	147	137	120	figures/decay-vertex.tex	chapter3.tex	949	TikZ
+Fig. 5	167	157	136	figures/fig005.tex	chapter5.tex	95	TikZ
+cooper-system	179	169	144	figures/cooper-system.tex	chapter5.tex	312	TikZ
+Fig. 6	197	187	159	figures/fig006.tex	chapter5.tex	666	TikZ
+Fig. 7	200	190	161	figures/fig007.tex	chapter5.tex	721	TikZ
+Fig. 8	202	192	162	figures/fig008.tex	chapter5.tex	750	TikZ
+Fig. 9	205	195	165	figures/fig009.tex	chapter5.tex	803	TikZ
+cooper-vertex	229	219	184	figures/cooper-vertex.tex	chapter5.tex	1241	TikZ
+cooper-ladder	230	220	184	figures/cooper-ladder.tex	chapter5.tex	1251	TikZ
+cooper-integral	230	220	184	figures/cooper-integral.tex	chapter5.tex	1256	TikZ
+Fig. 10	238	228	191	figures/fig010.tex	chapter6.tex	102	TikZ
+Fig. 11	239	229	192	figures/fig011.tex	chapter6.tex	123	TikZ (calculated)
+Fig. 12	240	230	193	figures/fig012.tex	chapter6.tex	141	TikZ
+Fig. 13	240	230	193	figures/fig013.tex	chapter6.tex	150	TikZ
+Fig. 14	249	239	201	figures/fig014.tex	chapter6.tex	322	TikZ
+Fig. 15	273	263	219	figures/fig015.tex	chapter6.tex	744	TikZ
+Fig. 16	276	266	221	figures/fig016.tex	chapter6.tex	792	TikZ
+electron-line-phonon	278	268	223	figures/electron-line-phonon.tex	chapter6.tex	826	TikZ
+phonon-electron-loop	278	268	223	figures/phonon-electron-loop.tex	chapter6.tex	831	TikZ
+phonon-exchange	279	269	223	figures/phonon-exchange.tex	chapter6.tex	843	TikZ
+photon-lines	339	329	271	figures/photon-lines.tex	chapter8.tex	294	TikZ
+photon-series	339	329	271	figures/photon-series.tex	chapter8.tex	296	TikZ
+photon-recursion	339	329	271	figures/photon-recursion.tex	chapter8.tex	300	TikZ
+photon-loop	343	333	274	figures/photon-loop.tex	chapter8.tex	355	TikZ
+photon-variation	343	333	274	figures/photon-variation.tex	chapter8.tex	364	TikZ
+photon-first-order	344	334	274	figures/photon-first-order.tex	chapter8.tex	368	TikZ
+Fig. 17	348	338	278	figures/fig017.tex	chapter8.tex	440	TikZ
+Fig. 18	355	345	283	figures/fig018.tex	chapter8.tex	549	TikZ
+plasma-first	364	354	290	figures/plasma-first.tex	chapter8.tex	725	TikZ
+plasma-second	365	355	290	figures/plasma-second.tex	chapter8.tex	731	TikZ
+plasma-ring	365	355	291	figures/plasma-ring.tex	chapter8.tex	738	TikZ
+plasma-skeleton	366	356	291	figures/plasma-skeleton.tex	chapter8.tex	746	TikZ
+plasma-chain	366	356	291	figures/plasma-chain.tex	chapter8.tex	749	TikZ
+plasma-bubble	366	356	291	figures/plasma-bubble.tex	chapter8.tex	756	TikZ
+plasma-correlation	366	356	292	figures/plasma-correlation.tex	chapter8.tex	761	TikZ
+plasma-recursion	366	356	292	figures/plasma-recursion.tex	chapter8.tex	764	TikZ

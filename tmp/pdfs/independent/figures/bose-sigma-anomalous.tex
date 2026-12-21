@@ -1,0 +1,14 @@
+\begin{tikzpicture}[graph]
+\node[block] (s) at (0,0) {};
+\draw[prop] (s)--(-.84,0) node[below] {$P$};
+\draw[prop] (s)--(.84,0) node[below] {$-P$};
+\node at (1.27,0) {$=$};
+\begin{scope}[shift={(2.39,.33)}]\boseside2\end{scope}
+\node at (4.18,0) {$+$};
+\begin{scope}[shift={(5.62,.33)}]
+ \draw[link] (0,0)--(.82,0) (0,-.77)--(.82,-.77);
+ \foreach \x/\y in {0/-1,.82/1.82}{
+  \draw[prop] (\x,0)--(\x,-.77);\draw[prop] (\x,-.77)--(\y,-.77);
+  \condline{\y,0}{\x,0}}
+\end{scope}
+\end{tikzpicture}%

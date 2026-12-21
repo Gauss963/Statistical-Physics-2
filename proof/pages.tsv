@@ -1,0 +1,398 @@
+scan	folio	title	section	anchor_pdf	first_pdf	last_pdf	file	line	tags	drawings	anchor_y_pt
+1	i	Library		3	1	3	publication.tex	1		Library	0
+2	ii	Series		4	4	4	publication.tex	35			0
+3	iii	Title		5	5	5	publication.tex	53		Imprint	0
+4	iv	Copyright		6	6	6	publication.tex	71			0
+5	v	Contents		7	7	7	main.tex	196			0
+6	vi	Contents		7	7	8	main.tex	196			0
+7	vii	Contents		8	8	9	main.tex	196			0
+8	xi	Notation		12	12	12	notation.tex	1			0
+9	ix	Preface		10	10	11	preface.tex	1			0
+10	x	Preface		11	11	11	preface.tex	38			0
+11	1	The Normal Fermi Liquid	1	13	13	13	chapter1.tex	1			193.1
+12	2	The Normal Fermi Liquid	1	13	13	14	chapter1.tex	13	1.1		576.5
+13	3	The Normal Fermi Liquid	1	14	14	15	chapter1.tex	29			410.8
+14	4	The Normal Fermi Liquid	1	15	15	15	chapter1.tex	42	1.2,1.3,1.4,1.5,1.6,1.7		219.3
+15	5	The Normal Fermi Liquid	1	16	16	16	chapter1.tex	64	1.8,1.9,1.10,1.11		85.9
+16	6	The Normal Fermi Liquid	1	16	16	17	chapter1.tex	78	1.12,1.13,1.14,1.15		589.6
+17	7	The Normal Fermi Liquid	1	17	17	18	chapter1.tex	98	1.16		434.1
+18	8	The Normal Fermi Liquid	2	18	18	18	chapter1.tex	110	2.1,2.2,2.3,2.4,2.4a		194.3
+19	9	The Normal Fermi Liquid	2	19	19	19	chapter1.tex	128	2.5,2.6,2.7,2.8		83.8
+20	10	The Normal Fermi Liquid	2	19	19	20	chapter1.tex	146	2.9,2.10,2.11,2.12,2.13,2.14		679.3
+21	11	The Normal Fermi Liquid	2	20	20	21	chapter1.tex	166	2.15,2.16,2.17,2.18,2.19,2.20		485.1
+22	12	The Normal Fermi Liquid	3	21	21	22	chapter1.tex	183	3.1,3.2,3.3,3.4		308.0
+23	13	The Normal Fermi Liquid	4	22	22	22	chapter1.tex	207	3.5,4.1,4.2		223.0
+24	14	The Normal Fermi Liquid	4	23	23	23	chapter1.tex	229	4.3,4.4,4.5,4.6		83.8
+25	15	The Normal Fermi Liquid	4	23	23	24	chapter1.tex	251	4.7,4.8		666.8
+26	16	The Normal Fermi Liquid	4	24	24	25	chapter1.tex	272	4.9,4.10,4.11,4.12,4.13		478.9
+27	17	The Normal Fermi Liquid	4	25	25	26	chapter1.tex	291	4.14,4.15,4.16		407.0
+28	18	The Normal Fermi Liquid	4	26	26	26	chapter1.tex	307			190.7
+29	19	The Normal Fermi Liquid	5	26	26	27	chapter1.tex	323	5.1,5.2,5.3,5.4		654.1
+30	20	The Normal Fermi Liquid	5	27	27	28	chapter1.tex	348	5.5,5.6,5.7,5.8		545.8
+31	21	The Normal Fermi Liquid	6	28	28	29	chapter1.tex	374	6.1,6.2		421.6
+32	22	The Normal Fermi Liquid	6	29	29	29	chapter1.tex	392	6.3,6.4,6.5		180.9
+33	23	The Normal Fermi Liquid	6	30	30	30	chapter1.tex	406	6.6,6.7		83.8
+34	24	The Normal Fermi Liquid	6	30	30	31	chapter1.tex	423	6.8,6.9,6.10,6.11		601.2
+35	25	The Normal Fermi Liquid	6	31	31	32	chapter1.tex	444	6.12,6.13,6.14		432.4
+36	26	The Normal Fermi Liquid	6	32	32	33	chapter1.tex	464	6.15,6.16		300.2
+37	27	The Normal Fermi Liquid	6	33	33	33	chapter1.tex	479	6.17,6.18		100.1
+38	28	Green's Functions in a Fermi System at T = 0	7	34	34	34	chapter2.tex	1			215.0
+39	29	Green's Functions in a Fermi System at T = 0	7	34	34	35	chapter2.tex	18	7.1,7.2,7.3,7.4		554.6
+40	30	Green's Functions in a Fermi System at T = 0	7	35	35	36	chapter2.tex	37	7.5,7.6,7.7,7.8,7.9		417.7
+41	31	Green's Functions in a Fermi System at T = 0	7	36	36	37	chapter2.tex	54	7.10,7.11,7.12,7.13,7.14		324.9
+42	32	Green's Functions in a Fermi System at T = 0	7	37	37	37	chapter2.tex	69	7.15,7.16,7.17,7.18,7.19,7.20		168.4
+43	33	Green's Functions in a Fermi System at T = 0	8	38	38	38	chapter2.tex	93	7.21,7.22,7.23,7.24,8.1		83.8
+44	34	Green's Functions in a Fermi System at T = 0	8	38	38	39	chapter2.tex	116	8.2,8.3,8.4,8.5		670.7
+45	35	Green's Functions in a Fermi System at T = 0	8	39	39	40	chapter2.tex	140	8.6,8.7,8.8,8.9,8.10		524.5
+46	36	Green's Functions in a Fermi System at T = 0	8	40	40	41	chapter2.tex	158	8.11,8.12,8.13,8.14,8.15		319.5
+47	37	Green's Functions in a Fermi System at T = 0	8	41	41	41	chapter2.tex	178	8.16		173.3
+48	38	Green's Functions in a Fermi System at T = 0	9	41	41	42	chapter2.tex	194	8.17,8.18,9.1		636.4
+49	39	Green's Functions in a Fermi System at T = 0	9	42	42	43	chapter2.tex	214	9.2,9.3,9.4,9.5		499.7
+50	40	Green's Functions in a Fermi System at T = 0	9	43	43	44	chapter2.tex	232	9.6,9.7,9.8,9.9		337.1
+51	41	Green's Functions in a Fermi System at T = 0	10	44	44	44	chapter2.tex	252	10.1,10.2,10.3,10.4		232.0
+52	42	Green's Functions in a Fermi System at T = 0	11	44	44	45	chapter2.tex	275	11.1,11.2,11.3,11.4,11.5	Fig. 1	745.9
+53	43	Green's Functions in a Fermi System at T = 0	12	45	45	46	chapter2.tex	299	11.6,12.1,12.2,12.3,12.4		633.9
+54	44	Green's Functions in a Fermi System at T = 0	12	46	46	47	chapter2.tex	321	12.5,12.6,12.7,12.8,12.9		535.4
+55	45	Green's Functions in a Fermi System at T = 0	12	47	47	48	chapter2.tex	341	12.10,12.11,12.12,12.13		410.7
+56	46	Green's Functions in a Fermi System at T = 0	13	48	48	49	chapter2.tex	362	12.14,12.15,13.1		277.4
+57	47	Green's Functions in a Fermi System at T = 0	13	49	49	49	chapter2.tex	376	13.2,13.3		99.5
+58	48	Green's Functions in a Fermi System at T = 0	13	49	49	50	chapter2.tex	397	13.4,13.5	wick-contractions	655.6
+59	49	Green's Functions in a Fermi System at T = 0	13	50	50	51	chapter2.tex	418	13.6,13.7	first-coordinate,disconnected	533.3
+60	50	Green's Functions in a Fermi System at T = 0	13	51	51	52	chapter2.tex	435	13.8,13.9,13.10,13.11		457.5
+61	51	Green's Functions in a Fermi System at T = 0	13	52	52	53	chapter2.tex	465	13.12,13.13	first-momentum	426.2
+62	52	Green's Functions in a Fermi System at T = 0	13	53	53	54	chapter2.tex	478	13.14,13.15	closed-contraction,second-order	249.1
+63	53	Green's Functions in a Fermi System at T = 0	14	54	54	54	chapter2.tex	496		paired-contraction	184.8
+64	54	Green's Functions in a Fermi System at T = 0	14	54	54	55	chapter2.tex	515	14.1,14.2,14.3,14.4,14.5,14.6,14.7	dyson-series,dyson	685.2
+65	55	Green's Functions in a Fermi System at T = 0	14	55	55	56	chapter2.tex	540	14.8,14.9,14.10,14.11,14.12,14.13,14.14	skeleton-density,self-a,self-b	517.7
+66	56	Green's Functions in a Fermi System at T = 0	15	56	56	57	chapter2.tex	561	14.15,15.1,15.2,15.3,15.4		442.2
+67	57	Green's Functions in a Fermi System at T = 0	15	57	57	58	chapter2.tex	584	15.5,15.6,15.7,15.8	free-pair	353.5
+68	58	Green's Functions in a Fermi System at T = 0	15	58	58	59	chapter2.tex	604	15.9,15.10	pair-shifts,vertex-first,vertex-exact	286.1
+69	59	Green's Functions in a Fermi System at T = 0	15	59	59	59	chapter2.tex	620	15.11,15.12,15.13	vertex-second	138.0
+70	60	Green's Functions in a Fermi System at T = 0	16	59	59	60	chapter2.tex	635	15.14		755.6
+71	61	Green's Functions in a Fermi System at T = 0	16	60	60	61	chapter2.tex	650	16.1,16.2,16.3	vacuum-cross,vacuum-ladder	556.2
+72	62	Green's Functions in a Fermi System at T = 0	16	61	61	62	chapter2.tex	668	16.4		463.6
+73	63	Green's Functions in a Fermi System at T = 0	17	62	62	62	chapter2.tex	680	17.1,17.2	ph-pair	196.5
+74	64	Green's Functions in a Fermi System at T = 0	17	62	62	63	chapter2.tex	694	17.3,17.4,17.5	ph-ladder,ph-product,ph-equation	662.9
+75	65	Green's Functions in a Fermi System at T = 0	17	63	63	64	chapter2.tex	713	17.6,17.7,17.8,17.9		482.7
+76	66	Green's Functions in a Fermi System at T = 0	17	64	64	65	chapter2.tex	730	17.10,17.11,17.12,17.13		327.5
+77	67	Green's Functions in a Fermi System at T = 0	17	65	65	65	chapter2.tex	750	17.14,17.15,17.16,17.17,17.18		222.0
+78	68	Green's Functions in a Fermi System at T = 0	18	65	65	66	chapter2.tex	771	17.19	ph-exchange	705.4
+79	69	Green's Functions in a Fermi System at T = 0	18	66	66	67	chapter2.tex	790			496.0
+80	70	Green's Functions in a Fermi System at T = 0	18	67	67	68	chapter2.tex	801	18.1,18.2,18.3,18.4,18.5,18.6		300.6
+81	71	Green's Functions in a Fermi System at T = 0	19	68	68	68	chapter2.tex	822	18.7,18.8,18.9,18.10,18.11		110.9
+82	72	Green's Functions in a Fermi System at T = 0	19	68	68	69	chapter2.tex	842	19.1,19.2,19.3,19.4,19.5	external-field,field-correction	606.0
+83	73	Green's Functions in a Fermi System at T = 0	19	69	69	70	chapter2.tex	865	19.6,19.7,19.8		468.4
+84	74	Green's Functions in a Fermi System at T = 0	19	70	70	71	chapter2.tex	887	19.9,19.10,19.11,19.12,19.13		369.9
+85	75	Green's Functions in a Fermi System at T = 0	19	71	71	71	chapter2.tex	908	19.14,19.15		187.2
+86	76	Green's Functions in a Fermi System at T = 0	20	71	71	72	chapter2.tex	927	19.16,19.17,20.1,20.2,20.3		631.8
+87	77	Green's Functions in a Fermi System at T = 0	20	72	72	73	chapter2.tex	948	20.4,20.5,20.6,20.7,20.8		512.6
+88	78	Green's Functions in a Fermi System at T = 0	21	73	73	74	chapter2.tex	968	20.9,20.10,21.1	gas-orders	432.1
+89	79	Green's Functions in a Fermi System at T = 0	21	74	74	75	chapter2.tex	984	21.2,21.3,21.4		308.4
+90	80	Green's Functions in a Fermi System at T = 0	21	75	75	75	chapter2.tex	1000	21.5,21.6,21.7,21.8,21.9,21.10,21.11,21.12	gas-ladder	153.0
+91	81	Green's Functions in a Fermi System at T = 0	21	75	75	76	chapter2.tex	1024	21.13,21.14		736.5
+92	82	Green's Functions in a Fermi System at T = 0	21	76	76	77	chapter2.tex	1040	21.15,21.16,21.17,21.18		485.4
+93	83	Green's Functions in a Fermi System at T = 0	21	77	77	78	chapter2.tex	1059	21.19		404.9
+94	84	Green's Functions in a Fermi System at T = 0	21	78	78	78	chapter2.tex	1075	21.20,21.21		198.2
+95	85	Superfluidity	22	79	79	79	chapter3.tex	1	22.1		193.1
+96	86	Superfluidity	22	79	79	80	chapter3.tex	17	22.2,22.3,22.4,22.5,22.6		515.2
+97	87	Superfluidity	22	80	80	81	chapter3.tex	34	22.7,22.8	Fig. 2	411.8
+98	88	Superfluidity	23	81	81	82	chapter3.tex	48	22.9,22.10		352.5
+99	89	Superfluidity	23	82	82	82	chapter3.tex	67	23.1,23.2,23.3		192.2
+100	90	Superfluidity	23	82	82	83	chapter3.tex	84	23.4		691.7
+101	91	Superfluidity	23	83	83	84	chapter3.tex	101	23.5,23.6		464.1
+102	92	Superfluidity	23	84	84	85	chapter3.tex	115	23.7,23.8		270.8
+103	93	Superfluidity	23	85	85	85	chapter3.tex	132	23.9,23.10		97.4
+104	94	Superfluidity	24	85	85	86	chapter3.tex	154	24.1,24.2,24.3		707.1
+105	95	Superfluidity	24	86	86	87	chapter3.tex	178	24.4,24.5,24.6		660.1
+106	96	Superfluidity	24	87	87	88	chapter3.tex	198	24.7,24.8,24.9		453.4
+107	97	Superfluidity	24	88	88	89	chapter3.tex	216	24.10,24.11		279.1
+108	98	Superfluidity	25	89	89	89	chapter3.tex	233	24.12,24.13,25.1,25.2		178.7
+109	99	Superfluidity	25	89	89	90	chapter3.tex	248	25.3,25.4,25.5,25.6		664.6
+110	100	Superfluidity	25	90	90	91	chapter3.tex	268	25.7,25.8,25.9,25.10,25.11,25.12		548.5
+111	101	Superfluidity	25	91	91	92	chapter3.tex	287	25.13,25.14,25.15		439.7
+112	102	Superfluidity	26	92	92	93	chapter3.tex	306	25.16,25.17,25.18,25.19		268.3
+113	103	Superfluidity	26	93	93	93	chapter3.tex	323	26.1,26.2		131.5
+114	104	Superfluidity	26	93	93	94	chapter3.tex	334	26.3,26.4,26.5,26.6		596.9
+115	105	Superfluidity	26	94	94	95	chapter3.tex	354	26.7,26.8,26.9,26.10,26.11		453.0
+116	106	Superfluidity	27	95	95	96	chapter3.tex	374	26.12,26.13		303.2
+117	107	Superfluidity	27	96	96	96	chapter3.tex	391	27.1,27.2,27.3,27.4		185.7
+118	108	Superfluidity	27	96	96	97	chapter3.tex	408	27.5,27.6,27.7,27.8,27.9,27.10		690.7
+119	109	Superfluidity	28	97	97	98	chapter3.tex	429			557.4
+120	110	Superfluidity	28	98	98	99	chapter3.tex	442	28.1,28.2,28.3		323.9
+121	111	Superfluidity	29	99	99	99	chapter3.tex	456	28.4,29.1		158.0
+122	112	Superfluidity	29	99	99	100	chapter3.tex	473	29.2,29.3,29.4		591.2
+123	113	Superfluidity	29	100	100	101	chapter3.tex	490	29.5,29.6,29.7,29.8,29.9		462.3
+124	114	Superfluidity	29	101	101	102	chapter3.tex	506	29.10,29.11		322.7
+125	115	Superfluidity	29	102	102	103	chapter3.tex	521		Fig. 3	178.7
+126	116	Superfluidity	29	103	103	103	chapter3.tex	543	1,2,3,4		125.0
+127	117	Superfluidity	30	103	103	104	chapter3.tex	570	30.1,30.2,30.3,30.4		786.4
+128	118	Superfluidity	31	104	104	105	chapter3.tex	588		Fig. 4	606.0
+129	119	Superfluidity	31	105	105	106	chapter3.tex	614	31.1,31.2,31.3,31.4,31.5,31.6		505.7
+130	120	Superfluidity	31	106	106	107	chapter3.tex	634	31.7,31.8,31.9,31.10		316.7
+131	121	Superfluidity	31	107	107	107	chapter3.tex	653	31.11,31.12,31.13,31.14,31.15		184.0
+132	122	Superfluidity	31	108	108	108	chapter3.tex	672	31.16,31.17,31.18		83.8
+133	123	Superfluidity	31	108	108	109	chapter3.tex	690	31.19,31.20,31.21,31.22,31.23		434.8
+134	124	Superfluidity	32	109	109	110	chapter3.tex	711	1,32.1		452.1
+135	125	Superfluidity	32	110	110	111	chapter3.tex	732	32.2	bose-vertices	284.0
+136	126	Superfluidity	32	111	111	111	chapter3.tex	745		closed-bose-line,bose-time-loop	124.6
+137	127	Superfluidity	33	111	111	112	chapter3.tex	761	33.1,33.2,33.3,33.4,33.5	bose-sigma,bose-sigma-normal,bose-sigma-anomalous	577.4
+138	128	Superfluidity	33	112	112	113	chapter3.tex	780	33.6,33.7,33.8	normal-chains,anomalous-chains,bose-notation,bose-system	492.9
+139	129	Superfluidity	33	113	113	114	chapter3.tex	797	33.9,33.10,33.11		303.9
+140	130	Superfluidity	33	114	114	114	chapter3.tex	814	33.12,33.13,33.14		97.4
+141	131	Superfluidity	34	114	114	115	chapter3.tex	832	34.1,34.2		678.4
+142	132	Superfluidity	34	115	115	116	chapter3.tex	856	34.3,34.4,34.5		518.1
+143	133	Superfluidity	34	116	116	117	chapter3.tex	870	34.6,34.7,34.8		319.0
+144	134	Superfluidity	34	117	117	118	chapter3.tex	888	34.9,34.10		224.2
+145	135	Superfluidity	35	118	118	118	chapter3.tex	907	35.1	decay-pair	144.0
+146	136	Superfluidity	35	119	119	119	chapter3.tex	925	35.2,35.3,35.4	decay-dyson	83.8
+147	137	Superfluidity	35	119	119	120	chapter3.tex	939	35.5,35.6	decay-series,decay-vertex	568.5
+148	138	Superfluidity	35	120	120	121	chapter3.tex	959	35.7,35.8		443.7
+149	139	Superfluidity	35	121	121	122	chapter3.tex	983	35.9,35.10,35.11,35.12		345.7
+150	140	Superfluidity	35	122	122	122	chapter3.tex	1003	35.13,35.14		175.7
+151	141	Green's Functions at Non-zero Temperatures	36	123	123	123	chapter4.tex	1	36.1,36.2,36.3,36.4		215.0
+152	142	Green's Functions at Non-zero Temperatures	36	123	123	124	chapter4.tex	18	36.5,36.6,36.7		644.0
+153	143	Green's Functions at Non-zero Temperatures	36	124	124	125	chapter4.tex	35	36.8,36.9,36.10,36.11,36.12		521.6
+154	144	Green's Functions at Non-zero Temperatures	36	125	125	126	chapter4.tex	55	36.13,36.14,36.15,36.16,36.17,36.18		362.9
+155	145	Green's Functions at Non-zero Temperatures	36	126	126	127	chapter4.tex	75	36.19,36.20,36.21,36.22,36.23		243.8
+156	146	Green's Functions at Non-zero Temperatures	37	127	127	127	chapter4.tex	101	37.1,37.2		99.6
+157	147	Green's Functions at Non-zero Temperatures	37	127	127	128	chapter4.tex	115	37.3,37.4,37.5,37.6		576.5
+158	148	Green's Functions at Non-zero Temperatures	37	128	128	129	chapter4.tex	137	37.7,37.8a,37.8b,37.9,37.10,37.11,37.12,37.13		452.6
+159	149	Green's Functions at Non-zero Temperatures	38	129	129	130	chapter4.tex	158	37.14,37.15,38.1,38.2,38.3,38.4		307.9
+160	150	Green's Functions at Non-zero Temperatures	38	130	130	130	chapter4.tex	180	38.5,38.6,38.7		173.5
+161	151	Green's Functions at Non-zero Temperatures	38	130	130	131	chapter4.tex	202			721.5
+162	152	Green's Functions at Non-zero Temperatures	38	131	131	131	chapter4.tex	220			517.7
+163	153	Superconductivity	39	132	132	132	chapter5.tex	1	39.1		193.1
+164	154	Superconductivity	39	132	132	133	chapter5.tex	15	39.2,39.3,39.4,39.5,39.6,39.7,39.8		551.2
+165	155	Superconductivity	39	133	133	134	chapter5.tex	37	39.9,39.10,39.11,39.12,39.13		517.1
+166	156	Superconductivity	39	134	134	135	chapter5.tex	61	39.14,39.15,39.16,39.17,39.18,39.19		403.0
+167	157	Superconductivity	39	135	135	136	chapter5.tex	81	39.20	Fig. 5	195.9
+168	158	Superconductivity	39	135	135	136	chapter5.tex	99	39.21		538.9
+169	159	Superconductivity	40	136	136	137	chapter5.tex	115	40.1,40.2,40.3		570.8
+170	160	Superconductivity	40	137	137	138	chapter5.tex	144	40.4,40.5,40.6		253.0
+171	161	Superconductivity	40	138	138	139	chapter5.tex	157	40.7,40.8,40.9		317.9
+172	162	Superconductivity	40	139	139	139	chapter5.tex	173	40.10,40.11,40.12		150.8
+173	163	Superconductivity	40	139	139	140	chapter5.tex	191	40.13,40.14,40.15,40.16		680.2
+174	164	Superconductivity	41	140	140	141	chapter5.tex	208	41.1,41.2,41.3,41.4		441.4
+175	165	Superconductivity	41	141	141	142	chapter5.tex	228	41.5,41.6,41.7		282.3
+176	166	Superconductivity	41	142	142	142	chapter5.tex	247	41.8,41.9,41.10,41.11		124.5
+177	167	Superconductivity	41	142	142	143	chapter5.tex	261	41.12,41.13,41.14,41.15,41.16,41.17		591.5
+178	168	Superconductivity	41	143	143	144	chapter5.tex	284	41.18,41.19,41.20		478.8
+179	169	Superconductivity	42	144	144	145	chapter5.tex	303	41.21,41.22,41.23	cooper-system	351.6
+180	170	Superconductivity	42	145	145	146	chapter5.tex	321	42.1,42.2,42.3,42.4,42.5,42.6		185.7
+181	171	Superconductivity	43	146	146	146	chapter5.tex	343	42.7,42.8,42.9,42.10,42.11		148.8
+182	172	Superconductivity	43	146	146	147	chapter5.tex	366	43.1,43.2,43.3		597.2
+183	173	Superconductivity	44	147	147	148	chapter5.tex	384	44.1,44.2		488.7
+184	174	Superconductivity	44	148	148	149	chapter5.tex	402	44.3,44.4,44.5,44.6,44.7		268.3
+185	175	Superconductivity	44	149	149	149	chapter5.tex	420	44.8,44.9,44.10,44.11,44.12,44.13		198.7
+186	176	Superconductivity	44	149	149	150	chapter5.tex	442	44.14		652.7
+187	177	Superconductivity	44	150	150	151	chapter5.tex	455	44.15,44.16		435.8
+188	178	Superconductivity	45	151	151	152	chapter5.tex	480	45.1,45.2		310.3
+189	179	Superconductivity	45	152	152	152	chapter5.tex	495	45.3,45.4,45.5,45.6,45.7,45.8		110.9
+190	180	Superconductivity	45	152	152	153	chapter5.tex	516	45.9,45.10		572.0
+191	181	Superconductivity	45	153	153	154	chapter5.tex	533	45.11,45.12,45.13,45.14,45.15,45.15a		472.2
+192	182	Superconductivity	45	154	154	155	chapter5.tex	556	45.16,45.17,45.18		277.9
+193	183	Superconductivity	45	155	155	155	chapter5.tex	568	45.19,45.20,45.21		143.2
+194	184	Superconductivity	46	155	155	156	chapter5.tex	589			594.9
+195	185	Superconductivity	46	156	156	157	chapter5.tex	610	46.1,46.2,46.3		603.0
+196	186	Superconductivity	46	157	157	158	chapter5.tex	627	46.4,46.5,46.6,46.7,46.8		344.6
+197	187	Superconductivity	46	158	158	159	chapter5.tex	647	46.9,46.10,46.11,46.12	Fig. 6	263.6
+198	188	Superconductivity	46	158	158	159	chapter5.tex	670	46.13,46.14,46.15,46.16,46.17,46.18		689.3
+199	189	Superconductivity	46	159	159	160	chapter5.tex	686	1,2		663.4
+200	190	Superconductivity	47	160	160	161	chapter5.tex	711		Fig. 7	650.7
+201	191	Superconductivity	47	161	161	162	chapter5.tex	725	47.1,47.2		512.7
+202	192	Superconductivity	47	162	162	163	chapter5.tex	744	47.3	Fig. 8	348.8
+203	193	Superconductivity	48	163	163	164	chapter5.tex	763			248.0
+204	194	Superconductivity	48	164	164	164	chapter5.tex	782	48.1		124.5
+205	195	Superconductivity	48	164	164	165	chapter5.tex	795	48.2,48.3,48.4	Fig. 9	624.4
+206	196	Superconductivity	48	165	165	166	chapter5.tex	809	48.5,48.6,48.7,48.8,48.9		513.5
+207	197	Superconductivity	48	166	166	167	chapter5.tex	829	48.10,48.11,48.12,48.13		344.1
+208	198	Superconductivity	48	167	167	167	chapter5.tex	845	48.14,48.15,48.16,48.17		207.3
+209	199	Superconductivity	48	167	167	168	chapter5.tex	861	48.18,48.19		626.2
+210	200	Superconductivity	48	168	168	169	chapter5.tex	879	1,2,3		631.3
+211	201	Superconductivity	49	169	169	170	chapter5.tex	906	49.1,49.2		722.5
+212	202	Superconductivity	49	170	170	171	chapter5.tex	918	49.3,49.4,49.5,49.6		506.3
+213	203	Superconductivity	49	171	171	172	chapter5.tex	938	49.7,49.8,49.9,49.10		391.4
+214	204	Superconductivity	50	172	172	172	chapter5.tex	954			173.5
+215	205	Superconductivity	50	172	172	173	chapter5.tex	975	50.1,50.2		709.6
+216	206	Superconductivity	50	173	173	174	chapter5.tex	992	50.3,50.4,50.5		575.8
+217	207	Superconductivity	50	174	174	175	chapter5.tex	1010	50.6,50.7,50.8,50.9		305.0
+218	208	Superconductivity	51	175	175	175	chapter5.tex	1033	51.1,51.2,51.3		144.0
+219	209	Superconductivity	51	175	175	176	chapter5.tex	1055	51.4,51.5,51.6,51.7,51.8		634.7
+220	210	Superconductivity	51	176	176	177	chapter5.tex	1078	51.9,51.10,51.11		446.6
+221	211	Superconductivity	51	177	177	178	chapter5.tex	1093	51.12,51.13,51.14,51.15,51.16		273.7
+222	212	Superconductivity	51	178	178	178	chapter5.tex	1109	51.17,51.18		161.9
+223	213	Superconductivity	51	178	178	179	chapter5.tex	1127	51.19,51.20		714.4
+224	214	Superconductivity	52	179	179	180	chapter5.tex	1145	51.21,51.22,52.1		531.5
+225	215	Superconductivity	52	180	180	181	chapter5.tex	1163	52.2,52.3,52.4,52.5		410.7
+226	216	Superconductivity	53	181	181	181	chapter5.tex	1179	52.6,52.7		239.8
+227	217	Superconductivity	53	181	181	182	chapter5.tex	1195	53.1,53.2		706.2
+228	218	Superconductivity	53	182	182	183	chapter5.tex	1207	53.3,53.4,53.5,53.6		577.0
+229	219	Superconductivity	54	183	183	184	chapter5.tex	1226		cooper-vertex	406.6
+230	220	Superconductivity	54	184	184	184	chapter5.tex	1242	54.1,54.2,54.3	cooper-ladder,cooper-integral	209.8
+231	221	Superconductivity	54	185	185	185	chapter5.tex	1263	54.4,54.5,54.6,54.7,54.8		72.9
+232	222	Superconductivity	54	185	185	186	chapter5.tex	1279	54.9,54.10		581.0
+233	223	Electrons in the Crystal Lattice	55	187	187	187	chapter6.tex	1	55.1,55.2,55.3		193.1
+234	224	Electrons in the Crystal Lattice	55	187	187	188	chapter6.tex	18	55.4,55.5,55.6,55.7		626.2
+235	225	Electrons in the Crystal Lattice	55	188	188	189	chapter6.tex	33	55.8,55.9		445.5
+236	226	Electrons in the Crystal Lattice	55	189	189	190	chapter6.tex	50	55.10,55.11,55.12,55.13,55.14		224.5
+237	227	Electrons in the Crystal Lattice	55	190	190	190	chapter6.tex	68	55.15,55.16		142.7
+238	228	Electrons in the Crystal Lattice	55	190	190	191	chapter6.tex	86	55.17,55.18,1,2	Fig. 10	627.4
+239	229	Electrons in the Crystal Lattice	55	191	191	192	chapter6.tex	109	3,4,5,6	Fig. 11	559.5
+240	230	Electrons in the Crystal Lattice	55	192	192	193	chapter6.tex	135		Fig. 12,Fig. 13	638.8
+241	231	Electrons in the Crystal Lattice	55	193	193	194	chapter6.tex	154	1		761.3
+242	232	Electrons in the Crystal Lattice	56	194	194	195	chapter6.tex	177	56.1,56.2,56.3		733.5
+243	233	Electrons in the Crystal Lattice	56	195	195	196	chapter6.tex	194	56.4,56.5,56.6		523.4
+244	234	Electrons in the Crystal Lattice	56	196	196	197	chapter6.tex	213	56.7,56.8,56.9,56.10		320.9
+245	235	Electrons in the Crystal Lattice	56	197	197	197	chapter6.tex	230	56.11,56.12,56.13		242.4
+246	236	Electrons in the Crystal Lattice	57	197	197	198	chapter6.tex	246	57.1,57.2		714.7
+247	237	Electrons in the Crystal Lattice	57	198	198	199	chapter6.tex	267	57.3		544.5
+248	238	Electrons in the Crystal Lattice	57	199	199	200	chapter6.tex	284	57.4,57.5,57.6,57.7		352.8
+249	239	Electrons in the Crystal Lattice	57	200	200	201	chapter6.tex	306	57.8,57.9,57.10	Fig. 14	227.7
+250	240	Electrons in the Crystal Lattice	58	200	200	201	chapter6.tex	326	57.11,58.1,58.2,58.3		637.6
+251	241	Electrons in the Crystal Lattice	58	201	201	202	chapter6.tex	342	58.4,58.5,58.6		670.3
+252	242	Electrons in the Crystal Lattice	58	202	202	203	chapter6.tex	360	58.7,58.8,58.9		449.5
+253	243	Electrons in the Crystal Lattice	59	203	203	204	chapter6.tex	374	58.10,58.11,59.1,59.2		288.1
+254	244	Electrons in the Crystal Lattice	59	204	204	204	chapter6.tex	394	59.3,59.4,59.5,59.6,59.7		146.4
+255	245	Electrons in the Crystal Lattice	59	204	204	205	chapter6.tex	414	59.8,59.9,59.10,59.11		666.7
+256	246	Electrons in the Crystal Lattice	59	205	205	206	chapter6.tex	435	59.12,59.13,59.14,59.15,59.16		567.9
+257	247	Electrons in the Crystal Lattice	60	206	206	207	chapter6.tex	453	1,2,3,4,5		365.5
+258	248	Electrons in the Crystal Lattice	60	207	207	208	chapter6.tex	478	60.1,60.2,60.3,60.4		342.6
+259	249	Electrons in the Crystal Lattice	60	208	208	208	chapter6.tex	497	60.5,60.6,60.7		138.0
+260	250	Electrons in the Crystal Lattice	60	208	208	209	chapter6.tex	514	60.8,60.9,60.10		616.7
+261	251	Electrons in the Crystal Lattice	61	209	209	210	chapter6.tex	535			488.8
+262	252	Electrons in the Crystal Lattice	61	210	210	210	chapter6.tex	550	61.1,61.2,61.3		280.6
+263	253	Electrons in the Crystal Lattice	61	211	211	211	chapter6.tex	569	61.4		83.8
+264	254	Electrons in the Crystal Lattice	61	211	211	212	chapter6.tex	582	61.5,61.6		510.3
+265	255	Electrons in the Crystal Lattice	62	212	212	213	chapter6.tex	600	61.7,61.8,61.9,61.10		394.5
+266	256	Electrons in the Crystal Lattice	62	213	213	214	chapter6.tex	625	62.1,62.2		298.1
+267	257	Electrons in the Crystal Lattice	62	214	214	214	chapter6.tex	640	62.3,62.4,62.5,62.6		110.9
+268	258	Electrons in the Crystal Lattice	62	214	214	215	chapter6.tex	659	62.7		661.1
+269	259	Electrons in the Crystal Lattice	63	215	215	216	chapter6.tex	670	62.8,62.9		458.6
+270	260	Electrons in the Crystal Lattice	63	216	216	217	chapter6.tex	686	63.1,63.2,63.3		299.1
+271	261	Electrons in the Crystal Lattice	63	217	217	217	chapter6.tex	700	63.4,63.5,63.6,63.7,63.8		100.1
+272	262	Electrons in the Crystal Lattice	63	217	217	218	chapter6.tex	719	63.9		589.4
+273	263	Electrons in the Crystal Lattice	63	218	218	219	chapter6.tex	736	63.10,63.11	Fig. 15	346.1
+274	264	Electrons in the Crystal Lattice	63	219	219	220	chapter6.tex	753	63.12,63.13,63.14		355.8
+275	265	Electrons in the Crystal Lattice	63	220	220	220	chapter6.tex	773	63.15,63.16,63.17,63.18		235.8
+276	266	Electrons in the Crystal Lattice	64	221	221	221	chapter6.tex	787		Fig. 16	83.8
+277	267	Electrons in the Crystal Lattice	64	221	221	222	chapter6.tex	802	64.1,64.2,64.3,64.4		696.2
+278	268	Electrons in the Crystal Lattice	64	222	222	223	chapter6.tex	819	64.5,64.6,64.7,64.8	electron-line-phonon,phonon-electron-loop	538.3
+279	269	Electrons in the Crystal Lattice	64	223	223	224	chapter6.tex	838	64.9,64.10,64.11	phonon-exchange	395.8
+280	270	Electrons in the Crystal Lattice	65	224	224	225	chapter6.tex	855	65.1,65.2,65.3,65.4		216.4
+281	271	Electrons in the Crystal Lattice	65	225	225	225	chapter6.tex	880	65.5,65.6,65.7,65.8		122.9
+282	272	Electrons in the Crystal Lattice	65	225	225	226	chapter6.tex	897	65.9,65.10,65.11		671.3
+283	273	Electrons in the Crystal Lattice	65	226	226	227	chapter6.tex	910	65.12,65.13		418.4
+284	274	Electrons in the Crystal Lattice	66	227	227	228	chapter6.tex	933			333.3
+285	275	Electrons in the Crystal Lattice	66	228	228	228	chapter6.tex	952	66.1		151.6
+286	276	Electrons in the Crystal Lattice	66	228	228	229	chapter6.tex	965	66.2,66.3		637.4
+287	277	Electrons in the Crystal Lattice	67	229	229	230	chapter6.tex	976	67.1		478.4
+288	278	Electrons in the Crystal Lattice	67	230	230	231	chapter6.tex	993	67.2,67.3,67.4,67.5		252.9
+289	279	Electrons in the Crystal Lattice	68	231	231	231	chapter6.tex	1011	67.6,67.7		141.8
+290	280	Electrons in the Crystal Lattice	68	231	231	232	chapter6.tex	1028	68.1		579.9
+291	281	Electrons in the Crystal Lattice	68	232	232	233	chapter6.tex	1048	68.2,68.3		487.9
+292	282	Electrons in the Crystal Lattice	68	233	233	234	chapter6.tex	1064	68.4,68.5,68.6		339.4
+293	283	Electrons in the Crystal Lattice	68	234	234	234	chapter6.tex	1082	68.7		171.7
+294	284	Magnetism	69	235	235	235	chapter7.tex	1			193.1
+295	285	Magnetism	69	235	235	236	chapter7.tex	14	69.1		578.7
+296	286	Magnetism	69	236	236	237	chapter7.tex	24	69.2,69.3,69.4,69.5		384.5
+297	287	Magnetism	69	237	237	237	chapter7.tex	43	69.6,69.7,69.8		243.5
+298	288	Magnetism	69	238	238	238	chapter7.tex	59	69.9,69.10,69.11		83.8
+299	289	Magnetism	70	238	238	239	chapter7.tex	79	69.12,69.13,69.14		599.8
+300	290	Magnetism	70	239	239	240	chapter7.tex	96	70.1,70.2,70.3,70.4		417.3
+301	291	Magnetism	70	240	240	241	chapter7.tex	115	70.5,70.6,70.7,70.8		252.3
+302	292	Magnetism	70	241	241	241	chapter7.tex	137	70.9,70.10,70.11		132.8
+303	293	Magnetism	70	241	241	242	chapter7.tex	153	70.12		646.8
+304	294	Magnetism	71	242	242	243	chapter7.tex	170	71.1		368.4
+305	295	Magnetism	71	243	243	243	chapter7.tex	192	71.2,71.3,71.4		256.3
+306	296	Magnetism	71	244	244	244	chapter7.tex	208	71.5,71.6,71.7,71.8		83.8
+307	297	Magnetism	71	244	244	245	chapter7.tex	231	71.9,71.10,71.11,71.12,71.13		634.5
+308	298	Magnetism	71	245	245	246	chapter7.tex	255			452.6
+309	299	Magnetism	71	246	246	247	chapter7.tex	275			411.8
+310	300	Magnetism	72	247	247	248	chapter7.tex	304	72.1		379.0
+311	301	Magnetism	72	248	248	249	chapter7.tex	318	72.2,72.3,72.4,72.5,72.6,72.7		181.4
+312	302	Magnetism	72	249	249	249	chapter7.tex	343	72.8,72.9,72.10,72.11,72.12		158.9
+313	303	Magnetism	72	250	250	250	chapter7.tex	362	72.13,72.14,72.15		83.8
+314	304	Magnetism	72	250	250	251	chapter7.tex	381	72.16,72.17		565.9
+315	305	Magnetism	73	251	251	252	chapter7.tex	402	73.1		409.1
+316	306	Magnetism	73	252	252	253	chapter7.tex	426	73.2,73.3,73.4		346.3
+317	307	Magnetism	73	253	253	253	chapter7.tex	444	73.5,73.6,73.7,73.8,73.9		208.3
+318	308	Magnetism	73	254	254	254	chapter7.tex	462	73.10,73.11,73.12		83.8
+319	309	Magnetism	73	254	254	255	chapter7.tex	481	73.13,73.14		604.3
+320	310	Magnetism	74	255	255	256	chapter7.tex	504	74.1		402.9
+321	311	Magnetism	74	256	256	257	chapter7.tex	523	74.2,74.3,74.4		297.1
+322	312	Magnetism	74	257	257	257	chapter7.tex	538	74.5,74.6,74.7,74.8,74.9		97.4
+323	313	Magnetism	74	257	257	258	chapter7.tex	556	74.10,74.11,74.12,74.13		570.1
+324	314	Electromagnetic Fluctuations	75	259	259	259	chapter8.tex	1	75.1		193.1
+325	315	Electromagnetic Fluctuations	75	259	259	260	chapter8.tex	18	75.2,75.3,75.4,75.5,75.6		591.2
+326	316	Electromagnetic Fluctuations	75	260	260	261	chapter8.tex	36	75.7,75.8,75.9,75.10		447.6
+327	317	Electromagnetic Fluctuations	75	261	261	261	chapter8.tex	54	75.11,75.12,75.13,75.14		309.9
+328	318	Electromagnetic Fluctuations	75	262	262	262	chapter8.tex	71	75.15,75.16,75.17,75.18,75.19		72.9
+329	319	Electromagnetic Fluctuations	76	262	262	263	chapter8.tex	85	75.20,75.21,75.22,75.23		519.7
+330	320	Electromagnetic Fluctuations	76	263	263	264	chapter8.tex	108	76.1,76.2,76.3,76.4,76.5,76.6		410.8
+331	321	Electromagnetic Fluctuations	77	264	264	265	chapter8.tex	128	77.1,77.2,77.3,77.4,77.5,77.6		270.2
+332	322	Electromagnetic Fluctuations	77	265	265	265	chapter8.tex	148	77.7,77.8,77.9,77.10,77.11		161.1
+333	323	Electromagnetic Fluctuations	77	265	265	266	chapter8.tex	166	77.12,77.13		722.4
+334	324	Electromagnetic Fluctuations	77	266	266	267	chapter8.tex	182	1		488.2
+335	325	Electromagnetic Fluctuations	77	267	267	268	chapter8.tex	204	2,3,4		517.9
+336	326	Electromagnetic Fluctuations	78	268	268	269	chapter8.tex	228	78.1,78.2		600.6
+337	327	Electromagnetic Fluctuations	79	269	269	270	chapter8.tex	250	78.3,79.1,79.2,79.3,79.4		476.1
+338	328	Electromagnetic Fluctuations	79	270	270	271	chapter8.tex	274	79.5,79.6,79.7,79.8,79.9,79.10		365.6
+339	329	Electromagnetic Fluctuations	79	271	271	271	chapter8.tex	289	79.11,79.12,79.13,79.14,79.15,79.16	photon-lines,photon-series,photon-recursion	155.4
+340	330	Electromagnetic Fluctuations	79	271	271	272	chapter8.tex	311	79.17,79.18		584.5
+341	331	Electromagnetic Fluctuations	80	272	272	273	chapter8.tex	327			478.6
+342	332	Electromagnetic Fluctuations	80	273	273	274	chapter8.tex	338	80.1,80.2,80.3,80.4		273.5
+343	333	Electromagnetic Fluctuations	80	274	274	274	chapter8.tex	352	80.5,80.6,80.7	photon-loop,photon-variation	113.0
+344	334	Electromagnetic Fluctuations	80	274	274	275	chapter8.tex	365	80.8,80.9,80.10	photon-first-order	613.4
+345	335	Electromagnetic Fluctuations	80	275	275	276	chapter8.tex	383	80.11,80.12,80.13,80.14		438.7
+346	336	Electromagnetic Fluctuations	80	276	276	277	chapter8.tex	403	80.15,80.16		407.2
+347	337	Electromagnetic Fluctuations	80	277	277	277	chapter8.tex	420	80.17,80.18		233.5
+348	338	Electromagnetic Fluctuations	81	277	277	278	chapter8.tex	432	81.1,81.2	Fig. 17	668.5
+349	339	Electromagnetic Fluctuations	81	278	278	279	chapter8.tex	449	81.3,81.4,81.5,81.6		506.8
+350	340	Electromagnetic Fluctuations	81	279	279	280	chapter8.tex	465	81.7,81.8		355.8
+351	341	Electromagnetic Fluctuations	81	280	280	280	chapter8.tex	482	81.9		168.0
+352	342	Electromagnetic Fluctuations	82	280	280	281	chapter8.tex	495	81.10,82.1		621.4
+353	343	Electromagnetic Fluctuations	82	281	281	282	chapter8.tex	511	82.2,82.3		485.3
+354	344	Electromagnetic Fluctuations	82	282	282	282	chapter8.tex	527	82.4,82.5		238.2
+355	345	Electromagnetic Fluctuations	82	282	282	283	chapter8.tex	542	82.6,82.7,82.8	Fig. 18	703.8
+356	346	Electromagnetic Fluctuations	82	283	283	284	chapter8.tex	560	82.9,82.10,1,2		700.7
+357	347	Electromagnetic Fluctuations	83	284	284	285	chapter8.tex	580	83.1,83.2		535.6
+358	348	Electromagnetic Fluctuations	83	285	285	286	chapter8.tex	599	83.3,83.4,83.5,83.6,83.7,83.8		344.5
+359	349	Electromagnetic Fluctuations	83	286	286	286	chapter8.tex	619	83.9,83.10,83.11,83.12,83.13,83.14		185.0
+360	350	Electromagnetic Fluctuations	84	286	286	287	chapter8.tex	637	83.15,83.16,83.17,83.18,83.19		692.5
+361	351	Electromagnetic Fluctuations	84	287	287	288	chapter8.tex	658	84.1,84.2,84.3,84.4		461.0
+362	352	Electromagnetic Fluctuations	84	288	288	289	chapter8.tex	676	84.5,84.6,84.7,84.8		305.3
+363	353	Electromagnetic Fluctuations	85	289	289	289	chapter8.tex	694	84.9,84.10,85.1,85.2		100.1
+364	354	Electromagnetic Fluctuations	85	289	289	290	chapter8.tex	712	85.3,85.4,85.5,85.6	plasma-first	626.8
+365	355	Electromagnetic Fluctuations	85	290	290	291	chapter8.tex	726	85.7	plasma-second,plasma-ring	510.8
+366	356	Electromagnetic Fluctuations	85	291	291	292	chapter8.tex	743	85.8,85.9,85.10,85.11,85.12	plasma-skeleton,plasma-chain,plasma-bubble,plasma-correlation,plasma-recursion	371.6
+367	357	Electromagnetic Fluctuations	85	292	292	292	chapter8.tex	768	85.13,85.14,85.15,85.16		279.2
+368	358	Electromagnetic Fluctuations	85	293	293	293	chapter8.tex	784	85.17,85.18,85.19,85.20,85.21		83.8
+369	359	Electromagnetic Fluctuations	85	293	293	294	chapter8.tex	804	85.22,85.23,85.24		674.6
+370	360	Hydrodynamic Fluctuations	86	295	295	295	chapter9.tex	1	86.1,86.2,86.3,86.4,86.5		193.1
+371	361	Hydrodynamic Fluctuations	86	295	295	296	chapter9.tex	18	86.6,86.7,86.8,86.9,86.10,86.11		585.0
+372	362	Hydrodynamic Fluctuations	86	296	296	297	chapter9.tex	34	86.12,86.13,86.14,86.15,86.16		420.2
+373	363	Hydrodynamic Fluctuations	86	297	297	297	chapter9.tex	52	86.17,86.18,86.19,86.20,86.21		202.8
+374	364	Hydrodynamic Fluctuations	87	297	297	298	chapter9.tex	70	1,2,3		677.5
+375	365	Hydrodynamic Fluctuations	87	298	298	299	chapter9.tex	95	87.1,87.2,87.3		772.9
+376	366	Hydrodynamic Fluctuations	87	299	299	300	chapter9.tex	115	87.4,87.5,87.6		581.1
+377	367	Hydrodynamic Fluctuations	87	300	300	301	chapter9.tex	130	87.7,87.8,87.9,87.10		352.8
+378	368	Hydrodynamic Fluctuations	87	301	301	302	chapter9.tex	150	1,2,3		288.0
+379	369	Hydrodynamic Fluctuations	88	302	302	303	chapter9.tex	172	4,6		284.7
+380	370	Hydrodynamic Fluctuations	88	303	303	303	chapter9.tex	195	88.1,88.2,88.3,88.4,88.5		178.7
+381	371	Hydrodynamic Fluctuations	88	303	303	304	chapter9.tex	210	88.6,88.7,88.8,88.9,88.10		616.9
+382	372	Hydrodynamic Fluctuations	88	304	304	305	chapter9.tex	230	88.11,88.12,88.13,88.14,88.15,88.16,88.17		461.5
+383	373	Hydrodynamic Fluctuations	89	305	305	306	chapter9.tex	254	88.18,88.19,88.20,88.21,89.1		309.1
+384	374	Hydrodynamic Fluctuations	89	306	306	306	chapter9.tex	273	89.2,89.3,89.4,89.5,89.6,89.7,89.8,89.9,89.10		153.9
+385	375	Hydrodynamic Fluctuations	89	307	307	307	chapter9.tex	293	89.11,89.12,89.13,89.14,89.15,89.16,89.17		83.8
+386	376	Hydrodynamic Fluctuations	89	307	307	308	chapter9.tex	314	89.18,89.19,89.20		649.8
+387	377	Hydrodynamic Fluctuations	89	308	308	309	chapter9.tex	335	89.21,89.22,89.23,89.24,89.25		486.4
+388	378	Hydrodynamic Fluctuations	90	309	309	310	chapter9.tex	357	90.1		336.9
+389	379	Hydrodynamic Fluctuations	90	310	310	310	chapter9.tex	380	90.2,90.3,90.4		347.0
+390	380	Hydrodynamic Fluctuations	91	311	311	311	chapter9.tex	396	90.5,90.6		83.8
+391	381	Hydrodynamic Fluctuations	91	311	311	312	chapter9.tex	414	91.1,91.2,91.3,91.4,91.5		566.9
+392	382	Hydrodynamic Fluctuations	91	312	312	313	chapter9.tex	435	91.6,91.7,91.8,91.9,91.10		464.6
+393	383	Hydrodynamic Fluctuations	91	313	313	313	chapter9.tex	461	91.11		330.2
+394	384	Blank		313	313	313	chapter9.tex	479			690.7
+395	385	Index		314	314	314	index.tex	12			0
+396	386	Index		314	314	315	index.tex	107			0
+397	387	Index		315	315	316	index.tex	219			0
